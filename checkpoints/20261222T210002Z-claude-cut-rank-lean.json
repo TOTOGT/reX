@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T21:00:02.389762+00:00",
+ "id": "20261222T210002Z-claude-cut-rank-lean",
+ "items": [
+  {
+   "bytes": 59029,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Adds card_starts, choose_le_fibre, sum_choose_div, exists_many_endpoints, cutMat, cut_rank_ge, cut_rank_bound. No sorry.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "0c3a27c4cd3830b1808c4a1e83512e07967a9a42ee4302cc03cf5143e95e168d",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0, 2026-12-22",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2938,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "e9ea9d4177dd742acdd21c87e11dbde211a65c5a1ddb4caec1362b54d7dfcffc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1690,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Now formalized; see Lean file.",
+   "path": "deliverables/claude/collatz-shortcut/cut-matrix-definition.md",
+   "sha256": "baf836e5c0f1d9ff6cbea061dc673eb6dd86a3599b3e4c6ead3bc4938ac3db61",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "86197536602a1f54ba6fb9b57dc19c19eff0b53f",
+ "summary": null,
+ "topic": "cut-rank-lean"
+}

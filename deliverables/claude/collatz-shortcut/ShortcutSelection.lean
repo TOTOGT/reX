@@ -1096,6 +1096,193 @@ theorem block_tv {a : ℕ} (h : ZMod (3 ^ a)) (hh : 2 * h = 1) (π : ZMod (3 ^ a
       ≤ ∑ x ∈ Finset.Ico N (N + 2 ^ n), |g (((Tn n x : ℤ)) : ZMod (3 ^ a)) - H (itin n x)| :=
         Finset.abs_sum_le_sum_abs _ _
     _ ≤ _ := Finset.sum_le_sum (fun x _ => hpt x)
+/-! ## Cut-rank: counting starts, fibre inequality, averaging -/
+
+/-- Starts in `[0,2^k)` with exactly `b` odd steps. -/
+noncomputable def starts (k b : ℕ) : Finset ℤ := (Finset.Ico (0:ℤ) (2 ^ k)).filter (fun r => odd (itin k r) = b)
+
+/-- Their distinct endpoints. -/
+noncomputable def endpts (k b : ℕ) : Finset ℤ := (starts k b).image (Tn k)
+
+theorem card_starts (k b : ℕ) : (starts k b).card = Nat.choose k b := by
+  have h1 : ((starts k b).card : ℝ)
+      = ∑ x ∈ Finset.Ico (0:ℤ) (0 + 2 ^ k), (if odd (itin k x) = b then (1:ℝ) else 0) := by
+    simp [starts, Finset.sum_boole]
+  have h2 : ∑ x ∈ Finset.Ico (0:ℤ) (0 + 2 ^ k), (if odd (itin k x) = b then (1:ℝ) else 0)
+      = lowcount k (b + 1) - lowcount k b := by
+    rw [window_sum 0 k (fun w => if odd w = b then (1:ℝ) else 0), ← wsum_eq_sum]
+    unfold lowcount
+    have : (fun w : List Bool => (if odd w = b then (1:ℝ) else 0))
+        = fun w => (if odd w < b + 1 then (1:ℝ) else 0) + (-1) * (if odd w < b then (1:ℝ) else 0) := by
+      funext w
+      by_cases h : odd w < b
+      · have h' : odd w < b + 1 := by omega
+        have h'' : odd w ≠ b := by omega
+        simp [h, h', h'']
+      · by_cases h' : odd w = b
+        · have : odd w < b + 1 := by omega
+          simp [h, h', this]
+        · have : ¬ odd w < b + 1 := by omega
+          simp [h, h', this]
+    rw [this, wsum_add, wsum_mul]; ring
+  have h3 : lowcount k (b + 1) - lowcount k b = (Nat.choose k b : ℝ) := by
+    rw [lowcount_eq, lowcount_eq, Finset.sum_range_succ]; ring
+  exact_mod_cast h1.trans (h2.trans h3)
+
+theorem choose_le_fibre (k b : ℕ) :
+    Nat.choose k b ≤ 2 ^ (k - b) * (endpts k b).card := by
+  rw [← card_starts k b]
+  apply Finset.card_le_mul_card_image
+  intro t ht
+  have hfb := fibre_bound k b t
+  have : ((starts k b).filter (fun r => Tn k r = t)) =
+      (Finset.Ico (0:ℤ) (2 ^ k)).filter (fun r => odd (itin k r) = b ∧ Tn k r = t) := by
+    ext r; simp [starts, Finset.mem_filter, and_assoc]
+  rw [this]
+  exact_mod_cast hfb
+
+theorem sum_choose_div (k : ℕ) :
+    ∑ b ∈ Finset.range (k + 1), (Nat.choose k b : ℝ) / 2 ^ (k - b) = (3 / 2 : ℝ) ^ k := by
+  have h := add_pow (1 : ℝ) (1 / 2) k
+  have e : ((1 : ℝ) + 1 / 2) = 3 / 2 := by norm_num
+  rw [e] at h
+  rw [h]
+  apply Finset.sum_congr rfl; intro b _
+  simp [div_eq_mul_inv, inv_pow]; ring
+
+/-- Averaging: some odd-step count `b` has at least `(3/2)^k/(k+1)` distinct endpoints. -/
+theorem exists_many_endpoints (k : ℕ) :
+    ∃ b ≤ k, (3 / 2 : ℝ) ^ k / (k + 1) ≤ (endpts k b).card := by
+  by_contra hcon
+  push_neg at hcon
+  have hlt : ∀ b ∈ Finset.range (k + 1), (Nat.choose k b : ℝ) / 2 ^ (k - b) < (3 / 2 : ℝ) ^ k / (k + 1) := by
+    intro b hb
+    have hbk : b ≤ k := Nat.lt_succ_iff.1 (Finset.mem_range.1 hb)
+    have h1 : (Nat.choose k b : ℝ) ≤ 2 ^ (k - b) * (endpts k b).card := by exact_mod_cast choose_le_fibre k b
+    have hp : (0:ℝ) < 2 ^ (k - b) := by positivity
+    calc (Nat.choose k b : ℝ) / 2 ^ (k - b) ≤ (endpts k b).card := by
+          rw [div_le_iff₀ hp]; linarith
+      _ < _ := hcon b hbk
+  have hsum := Finset.sum_lt_sum_of_nonempty (Finset.nonempty_range_iff.2 (Nat.succ_ne_zero k)) hlt
+  rw [sum_choose_div, Finset.sum_const, Finset.card_range, nsmul_eq_mul] at hsum
+  have : ((k + 1 : ℕ) : ℝ) * ((3 / 2 : ℝ) ^ k / (k + 1)) = (3 / 2 : ℝ) ^ k := by
+    push_cast; field_simp
+  linarith
+
+/-! ## Cut-rank: the actual cut matrix and its rank lower bound -/
+
+lemma itin_append : ∀ (k m : ℕ) (x : ℤ), itin (k + m) x = itin k x ++ itin m (Tn k x)
+  | 0, m, x => by simp [itin, Tn]
+  | k + 1, m, x => by
+    have : k + 1 + m = (k + m) + 1 := by omega
+    rw [this]
+    simp only [itin, Tn]
+    rw [itin_append k m (T x)]
+    simp
+
+lemma T_nonneg {x : ℤ} (hx : 0 ≤ x) : 0 ≤ T x := by
+  unfold T; split_ifs <;> omega
+
+lemma Tn_nonneg : ∀ (k : ℕ) (x : ℤ), 0 ≤ x → 0 ≤ Tn k x
+  | 0, x, hx => hx
+  | k + 1, x, hx => Tn_nonneg k (T x) (T_nonneg hx)
+
+lemma T_growth {x : ℤ} (hx : 0 ≤ x) : 2 * (T x + 1) ≤ 3 * (x + 1) := by
+  by_cases h : x % 2 = 0
+  · have := T_even h; omega
+  · have := T_odd (by omega : x % 2 = 1); omega
+
+/-- Growth bound: `2^k (T^k x + 1) ≤ 3^k (x+1)`. -/
+lemma Tn_growth : ∀ (k : ℕ) (x : ℤ), 0 ≤ x → 2 ^ k * (Tn k x + 1) ≤ 3 ^ k * (x + 1)
+  | 0, x, _ => by simp [Tn]
+  | k + 1, x, hx => by
+    have ih := Tn_growth k (T x) (T_nonneg hx)
+    have hg := T_growth hx
+    simp only [Tn, pow_succ]
+    have h3 : (0:ℤ) ≤ 3 ^ k := by positivity
+    calc 2 ^ k * 2 * (Tn k (T x) + 1) = 2 * (2 ^ k * (Tn k (T x) + 1)) := by ring
+      _ ≤ 2 * (3 ^ k * (T x + 1)) := by linarith
+      _ = 3 ^ k * (2 * (T x + 1)) := by ring
+      _ ≤ 3 ^ k * (3 * (x + 1)) := mul_le_mul_of_nonneg_left hg h3
+      _ = 3 ^ k * 3 * (x + 1) := by ring
+
+/-- Endpoints of canonical starts are below `3^k`. -/
+lemma Tn_lt_three_pow (k : ℕ) {x : ℤ} (hx0 : 0 ≤ x) (hx : x < 2 ^ k) : Tn k x < 3 ^ k := by
+  have h := Tn_growth k x hx0
+  have hp : (0:ℤ) < 2 ^ k := by positivity
+  have h3 : (0:ℤ) < 3 ^ k := by positivity
+  by_contra hc
+  push_neg at hc
+  have : 2 ^ k * (3 ^ k + 1) ≤ 2 ^ k * (Tn k x + 1) := mul_le_mul_of_nonneg_left (by linarith) hp.le
+  nlinarith
+
+/-- The cut matrix: rows are (low `k` bits, first `k` parities), columns are (high `m` bits, last `m`
+parities); the entry is `1` exactly when the proposed parities are the itinerary of the `(k+m)`-bit input. -/
+noncomputable def cutMat (k m : ℕ) :
+    Matrix (↥(Finset.Ico (0:ℤ) (2 ^ k)) × ↥(words k)) (↥(Finset.Ico (0:ℤ) (2 ^ m)) × ↥(words m)) ℝ :=
+  fun i j => if itin (k + m) ((i.1 : ℤ) + 2 ^ k * (j.1 : ℤ)) = (i.2 : List Bool) ++ (j.2 : List Bool)
+    then 1 else 0
+
+/-- **Rank lower bound.** If `3^k ≤ 2^m`, the rank of the cut matrix is at least the number of distinct
+endpoints `T^k r`, `0 ≤ r < 2^k`. -/
+theorem cut_rank_ge (k m : ℕ) (hm : 3 ^ k ≤ 2 ^ m) :
+    ((Finset.Ico (0:ℤ) (2 ^ k)).image (Tn k)).card ≤ (cutMat k m).rank := by
+  set E := (Finset.Ico (0:ℤ) (2 ^ k)).image (Tn k) with hE
+  have hrep : ∀ t : ↥E, ∃ r : ℤ, r ∈ Finset.Ico (0:ℤ) (2 ^ k) ∧ Tn k r = t.1 := fun t =>
+    Finset.mem_image.1 t.2
+  choose rep hrepmem hrepT using hrep
+  let rowIdx : ↥E → (↥(Finset.Ico (0:ℤ) (2 ^ k)) × ↥(words k)) := fun t =>
+    (⟨rep t, hrepmem t⟩, ⟨itin k (rep t), (mem_words k _).2 (itin_length k _)⟩)
+  have hbd : ∀ t : ↥E, 0 ≤ t.1 ∧ t.1 < 2 ^ m := by
+    intro t
+    have hr := Finset.mem_Ico.1 (hrepmem t)
+    rw [← hrepT t]
+    refine ⟨Tn_nonneg k _ hr.1, lt_of_lt_of_le (Tn_lt_three_pow k hr.1 hr.2) ?_⟩
+    exact_mod_cast hm
+  let colIdx : ↥E → (↥(Finset.Ico (0:ℤ) (2 ^ m)) × ↥(words m)) := fun t =>
+    (⟨0, Finset.mem_Ico.2 ⟨le_refl _, by positivity⟩⟩,
+      ⟨itin m t.1, (mem_words m _).2 (itin_length m _)⟩)
+  have key : ∀ t t0 : ↥E, cutMat k m (rowIdx t) (colIdx t0) = if t = t0 then 1 else 0 := by
+    intro t t0
+    simp only [cutMat, rowIdx, colIdx, mul_zero, add_zero]
+    rw [itin_append, hrepT t]
+    have hiff : (itin k (rep t) ++ itin m t.1 = itin k (rep t) ++ itin m t0.1) ↔ t = t0 := by
+      rw [List.append_cancel_left_eq, itin_eq_iff_dvd]
+      constructor
+      · intro hd
+        have b1 := hbd t; have b2 := hbd t0
+        have : t.1 - t0.1 = 0 := Int.eq_zero_of_abs_lt_dvd hd (by
+          rw [abs_lt]; constructor <;> linarith [b1.1, b1.2, b2.1, b2.2])
+        exact Subtype.ext (by omega)
+      · rintro rfl; simp
+    by_cases h : t = t0
+    · simp [hiff.2 h, h]
+    · have : ¬ (itin k (rep t) ++ itin m t.1 = itin k (rep t) ++ itin m t0.1) := fun hh => h (hiff.1 hh)
+      simp [this, h]
+  let v : ↥E → (↥(Finset.Ico (0:ℤ) (2 ^ m)) × ↥(words m) → ℝ) := fun t => cutMat k m (rowIdx t)
+  have li : LinearIndependent ℝ v := by
+    rw [Fintype.linearIndependent_iff]
+    intro g hg t0
+    have := congrFun hg (colIdx t0)
+    simp only [Pi.zero_apply, Finset.sum_apply, Pi.smul_apply, smul_eq_mul, v, key] at this
+    simpa using this
+  have hspan : Submodule.span ℝ (Set.range v) ≤ Submodule.span ℝ (Set.range (cutMat k m)) :=
+    Submodule.span_mono (by rintro _ ⟨t, rfl⟩; exact ⟨rowIdx t, rfl⟩)
+  calc E.card = Fintype.card ↥E := (Fintype.card_coe E).symm
+    _ = Module.finrank ℝ (Submodule.span ℝ (Set.range v)) := (finrank_span_eq_card li).symm
+    _ ≤ Module.finrank ℝ (Submodule.span ℝ (Set.range (cutMat k m))) := Submodule.finrank_mono hspan
+    _ = (cutMat k m).rank := (Matrix.rank_eq_finrank_span_row _).symm
+
+/-- **Cut-rank theorem.** For `2^m ≥ 3^k` the cut matrix has rank at least `(3/2)^k/(k+1)`. -/
+theorem cut_rank_bound (k m : ℕ) (hm : 3 ^ k ≤ 2 ^ m) :
+    (3 / 2 : ℝ) ^ k / (k + 1) ≤ (cutMat k m).rank := by
+  obtain ⟨b, _, hb⟩ := exists_many_endpoints k
+  have hsub : endpts k b ⊆ (Finset.Ico (0:ℤ) (2 ^ k)).image (Tn k) :=
+    Finset.image_subset_image (Finset.filter_subset _ _)
+  have h1 := Finset.card_le_card hsub
+  have h2 := cut_rank_ge k m hm
+  have : ((endpts k b).card : ℝ) ≤ (cutMat k m).rank := by exact_mod_cast h1.trans h2
+  linarith
 end ShortcutSelection
 
 #print axioms ShortcutSelection.affine_composition
@@ -1119,6 +1306,10 @@ end ShortcutSelection
 #print axioms ShortcutSelection.noninteger_iff
 #print axioms ShortcutSelection.fibre_bound
 #print axioms ShortcutSelection.block_tv
+#print axioms ShortcutSelection.exists_many_endpoints
+#print axioms ShortcutSelection.card_starts
+#print axioms ShortcutSelection.cut_rank_ge
+#print axioms ShortcutSelection.cut_rank_bound
 #print axioms ShortcutSelection.stat_iter
 #print axioms ShortcutSelection.window_sum
 #print axioms ShortcutSelection.cast_Tn

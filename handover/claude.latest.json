@@ -1,6 +1,6 @@
 {
- "latest": "20261222T204026Z-claude-block-tv-lean",
- "checkpoint": "checkpoints/20261222T204026Z-claude-block-tv-lean.json",
- "checkpoint_sha256": "a05c41e7564d6f089f0afaa7747fdd748bfd928c7bcbac09870f9d2c79175b00",
+ "latest": "20261222T210002Z-claude-cut-rank-lean",
+ "checkpoint": "checkpoints/20261222T210002Z-claude-cut-rank-lean.json",
+ "checkpoint_sha256": "5f0060aa84a3e83ff2fdeab03219472853a67ebfaac382d3ee2f15facbc0a075",
  "branch": "claude/work"
 }
