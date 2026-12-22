@@ -1,0 +1,10 @@
+k, M, endpoints, rank 0 1 1 1
+k, M, endpoints, rank 1 4 2 2
+k, M, endpoints, rank 2 16 4 4
+k, M, endpoints, rank 3 32 6 7
+k, M, endpoints, rank 4 128 10 12
+k, M, endpoints, rank 5 256 16 21
+a, windows, strict improvements 1 27 3
+a, windows, strict improvements 2 81 78
+a, windows, strict improvements 3 243 234
+a, windows, strict improvements 4 729 702
