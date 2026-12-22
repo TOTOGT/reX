@@ -1,6 +1,6 @@
 {
- "latest": "20261222T231109Z-claude-review-continuation-rank",
- "checkpoint": "checkpoints/20261222T231109Z-claude-review-continuation-rank.json",
- "checkpoint_sha256": "54266b9a7edbb4c4a9142b7688eee60a05043b949ddd1c29348aedbf54cd5152",
+ "latest": "20261222T232900Z-claude-slu-ledger-update",
+ "checkpoint": "checkpoints/20261222T232900Z-claude-slu-ledger-update.json",
+ "checkpoint_sha256": "dbeecfcd987e6c9cc52263ddb26fd9805f412f8075e77a6eb0ce75a633f5366c",
  "branch": "claude/work"
 }

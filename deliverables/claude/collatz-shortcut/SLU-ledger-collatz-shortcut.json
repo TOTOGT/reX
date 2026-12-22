@@ -1,6 +1,6 @@
 {
  "schema": "source-provenance-dependency-status-evidence (neutral; to be mapped to the PHAT SLU architecture)",
- "lean_file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8",
+ "lean_file_sha256": "665855d599ad841004eba45db325295d231155816fd7ed8f2f52bcc682f8a15f",
  "entries": [
   {
    "id": "D1",
@@ -151,26 +151,26 @@
   },
   {
    "id": "H1",
-   "kind": "hand_proof",
+   "kind": "theorem",
    "name": "cut-rank lower bound",
    "statement": "rank >= (3/2)^k/(k+1); table k=4,8,12,16",
-   "status": "partly formalized: fibre bound proved (T13); open: #words(b)=C(k,b), averaging over b, real-matrix rank = number of distinct endpoints",
+   "status": "proved",
    "depends_on": [
     "T4",
     "T5"
    ],
    "provenance": "Chapter Section 4; Lean definitions of the cut-rank matrix not yet fixed",
-   "evidence": "ch-collatz-verify.py recomputes the table"
+   "evidence": "Lean: card_starts, choose_le_fibre, sum_choose_div, exists_many_endpoints, cutMat, cut_rank_ge, cut_rank_bound (rank >= (3/2)^k/(k+1) for 2^m >= 3^k); ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry); numerics for k<=5 reproduced by two systems (cut-matrix-crosscheck.md)"
   },
   {
    "id": "H2",
-   "kind": "hand_proof",
+   "kind": "theorem",
    "name": "block total-variation bound",
    "statement": "TV <= 2^-n sum_{j<a} C(n,j) . Setting (verify script block 6): mu_n = law of T^n(x) mod 3^a for x in a window of 2^n consecutive integers; pi_a = stationary law of the ternary-tower chain; TV(mu_n,pi_a) <= P(Bin(n,1/2) < a). Reason: if the word has b >= a odd steps, T^n(x) = (3^b x + D)/2^n is = D*2^-n mod 3^a, a function of the word alone, so mu_n agrees with the chain's law except on words with b < a.",
-   "status": "hand proof, not formalized; setting identified (see U1)",
+   "status": "proved",
    "depends_on": [],
    "provenance": "Chapter; n=20,a=4: 0.00085736<=0.00128841 recomputed",
-   "evidence": "ch-collatz-verify.py"
+   "evidence": "Lean: block_tv, with stat_iter, window_sum, cast_Tn, Phi_sub, Phi_eq_of_odd_ge, lowcount_eq; ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry); hand proof by ChatGPT (321feb4), formalized by Claude"
   },
   {
    "id": "O1",
@@ -208,14 +208,14 @@
    "id": "U1",
    "kind": "obligation",
    "name": "link block-TV to piLaw, Mmax, 1.497",
-   "statement": "Formalize H2 and relate it to piLaw, Mmax and 1.497. Exact missing interface: the Lean definitions of the chain kernel and piLaw/Mmax live in the public repository TOTOGT/Collatz-Spectral-Geometry (StationaryMassBound etc.) and the private workspace (PeakEnc, PeakSpeed, PeakLimit, PeakMax); neither is imported by ShortcutSelection.lean. Needed: (1) a pure-arithmetic lemma that for words with b>=a the endpoint mod 3^a depends on the word only (provable from affine_composition); (2) coupling of the window law with the chain law on those words; (3) import of piLaw.",
-   "status": "open; obstruction identified",
+   "statement": "link block-TV to piLaw, Mmax, 1.497",
+   "status": "partly closed",
    "depends_on": [
     "H2",
     "P1"
    ],
    "provenance": "",
-   "evidence": ""
+   "evidence": "Compiled: PiLawBridge.lean (block_tv_piLaw, window_residue_freq_le) against public Collatz-Spectral-Geometry a51b94a. EnclosureBridge.lean: freq_le_enclosure and freq_neg_one_ge, conditional on the four statements of the public chapter (StatedFacts), whose Lean proofs are in a private workspace, source pending. Open: unconditional version needs those sources public."
   },
   {
    "id": "U2",
@@ -318,6 +318,57 @@
    ],
    "provenance": "Lean; arithmetic core of cut-rank hand proof H1",
    "evidence": "ShortcutSelection.lean"
+  },
+  {
+   "id": "T14",
+   "kind": "theorem",
+   "name": "sum_endpts_ge",
+   "statement": "sum over b of distinct endpoint counts >= (3/2)^k",
+   "status": "proved",
+   "depends_on": [
+    "T13",
+    "H1"
+   ],
+   "provenance": "Claude",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "C1",
+   "kind": "hand_proof",
+   "name": "exact continuation rank",
+   "statement": "rank of cutMat k m = number of distinct pairs (b,t), b odd steps, t=T^k r, when 2^m >= 3^k; hence rank >= (3/2)^k with no k+1 loss",
+   "status": "hand_proof; reviewed by Claude (no gap found); numerics k<=6; not formalized",
+   "depends_on": [
+    "H1",
+    "T13"
+   ],
+   "provenance": "ChatGPT, reX chatgpt/work 1086aff; review ce35715",
+   "evidence": "review-of-continuation-rank.md"
+  },
+  {
+   "id": "C2",
+   "kind": "hand_proof",
+   "name": "sharpened block TV",
+   "statement": "TV(mu,pi_a) <= 2^-n sum_{x: b(x)<a} [1 - pi_{a-b}(x mod 3^(a-b))] <= P(Bin(n,1/2)<a)",
+   "status": "hand_proof; reviewed by Claude; not formalized",
+   "depends_on": [
+    "H2"
+   ],
+   "provenance": "ChatGPT, reX chatgpt/work 1086aff",
+   "evidence": "review-of-continuation-rank.md; uses public collatz_marginal_consistency"
+  },
+  {
+   "id": "U6",
+   "kind": "obligation",
+   "name": "formalize C1 and C2 in Lean",
+   "statement": "character-sum independence of graph rows; marginal-consistency coupling",
+   "status": "open",
+   "depends_on": [
+    "C1",
+    "C2"
+   ],
+   "provenance": "",
+   "evidence": ""
   }
  ]
 }

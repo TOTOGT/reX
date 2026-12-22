@@ -17,12 +17,12 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T7 | theorem | Pk_unique, Pk_compat | proved | T2, T6 |
 | T8 | theorem | realizable_iff_stabilizes | proved | T7 |
 | T9 | theorem | allodd_not_realized | proved | T2 |
-| H1 | hand_proof | cut-rank lower bound | partly formalized: fibre bound proved (T13); open: #words(b)=C(k,b), averaging over b, real-matrix rank = number of distinct endpoints | T4, T5 |
-| H2 | hand_proof | block total-variation bound | hand proof, not formalized; setting identified (see U1) |  |
+| H1 | theorem | cut-rank lower bound | proved in Lean (cut_rank_bound); see T14, C1 | T4, T5, T13 |
+| H2 | theorem | block total-variation bound | proved in Lean (block_tv) | |
 | O1 | observation | odd-run bound | checked, finite range | T2 |
 | O2 | observation | ternary-tower constants | computed |  |
 | P1 | private_result | lambda=1/2, max at -1, normalized_speed, C_infty in [1.462,1.497] | machine-checked privately; unreplayed; unreviewed |  |
-| U1 | obligation | link block-TV to piLaw, Mmax, 1.497 | open; obstruction identified | H2, P1 |
+| U1 | obligation | link block-TV to piLaw, Mmax, 1.497 | partly closed: PiLawBridge compiled; EnclosureBridge conditional on four stated chapter facts | H2, P1 |
 | U2 | obligation | constraints on non-stabilizing itineraries | open | T8, P1 |
 | U3 | obligation | original permutation selection theorem | open | T2 |
 | U4 | obligation | distribution of admissible offsets | open | T4, T5 |
@@ -31,3 +31,7 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T11 | theorem | tendsto_zero_iff, tendsto_one_iff, no_limit_iff | proved | T10 |
 | T12 | theorem | nonneg_iff, neg_iff, noninteger_iff | proved | T8, T10, T11 |
 | T13 | theorem | fibre_bound | proved | T3, T4, T6 |
+| T14 | theorem | sum_endpts_ge | proved | T13, H1 |
+| C1 | hand_proof | exact continuation rank = #pairs (b,t) | ChatGPT 1086aff, reviewed by Claude, not formalized | H1 |
+| C2 | hand_proof | sharpened block TV | ChatGPT 1086aff, reviewed by Claude, not formalized | H2 |
+| U6 | obligation | formalize C1 and C2 in Lean | open | C1, C2 |
