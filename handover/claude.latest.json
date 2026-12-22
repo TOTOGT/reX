@@ -1,6 +1,6 @@
 {
- "latest": "20261222T210002Z-claude-cut-rank-lean",
- "checkpoint": "checkpoints/20261222T210002Z-claude-cut-rank-lean.json",
- "checkpoint_sha256": "5f0060aa84a3e83ff2fdeab03219472853a67ebfaac382d3ee2f15facbc0a075",
+ "latest": "20261222T210934Z-claude-cut-matrix-crosscheck",
+ "checkpoint": "checkpoints/20261222T210934Z-claude-cut-matrix-crosscheck.json",
+ "checkpoint_sha256": "6d32d9e5e707820c1da9aa493d6f033f63b486a845ef16d76f1e718762d5b414",
  "branch": "claude/work"
 }

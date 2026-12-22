@@ -1,0 +1,25 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T21:09:34.453077+00:00",
+ "id": "20261222T210934Z-claude-cut-matrix-crosscheck",
+ "items": [
+  {
+   "bytes": 954,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Numerical reproduction of cut matrix invariants for k=2..5 by both systems.",
+   "path": "deliverables/claude/collatz-shortcut/cut-matrix-crosscheck.md",
+   "sha256": "b550fe98e5b1e70fd72d1ad57b2d439edf20fcd1df2c72cbd2ce9fb2f9599a58",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "e2593e3677d968fceaf5b890e3d5d75ec7bbd80a",
+ "summary": null,
+ "topic": "cut-matrix-crosscheck"
+}
