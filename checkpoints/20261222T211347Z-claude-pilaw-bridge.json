@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T21:13:47.932171+00:00",
+ "id": "20261222T211347Z-claude-pilaw-bridge",
+ "items": [
+  {
+   "bytes": 3286,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled as an import of two modules; needs the public repo built.",
+   "path": "deliverables/claude/collatz-shortcut/PiLawBridge.lean",
+   "sha256": "2cef93ab87446f53d80b133426aef3deba7fddcd51a4e13c24670f19a2256345",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0; imports RamanujanJordan.RateSandwich from Collatz-Spectral-Geometry a51b94a and ShortcutSelection.lean (this checkpoint)",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1145,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/pilaw-bridge-note.md",
+   "sha256": "f147eeb8f1d868f69093ca76bab91d231db3cf60ac79bc1a767be70f000cf876",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "ea0e8fe0d9a2c35ea22f5d4f11fcb2264e40c53a",
+ "summary": null,
+ "topic": "pilaw-bridge"
+}
