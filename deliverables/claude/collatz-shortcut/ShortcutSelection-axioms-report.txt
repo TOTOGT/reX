@@ -23,6 +23,7 @@
 'ShortcutSelection.card_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShortcutSelection.cut_rank_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShortcutSelection.cut_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortcutSelection.sum_endpts_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShortcutSelection.stat_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShortcutSelection.window_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShortcutSelection.cast_Tn' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1169,6 +1169,18 @@ theorem exists_many_endpoints (k : ℕ) :
     push_cast; field_simp
   linarith
 
+
+/-- Summed over all odd-step counts, the distinct endpoints number at least `(3/2)^k` (no pigeonhole loss). -/
+theorem sum_endpts_ge (k : ℕ) :
+    (3 / 2 : ℝ) ^ k ≤ ∑ b ∈ Finset.range (k + 1), ((endpts k b).card : ℝ) := by
+  rw [← sum_choose_div]
+  apply Finset.sum_le_sum
+  intro b hb
+  have h1 : (Nat.choose k b : ℝ) ≤ 2 ^ (k - b) * (endpts k b).card := by
+    exact_mod_cast choose_le_fibre k b
+  have hp : (0:ℝ) < 2 ^ (k - b) := by positivity
+  rw [div_le_iff₀ hp]; linarith
+
 /-! ## Cut-rank: the actual cut matrix and its rank lower bound -/
 
 lemma itin_append : ∀ (k m : ℕ) (x : ℤ), itin (k + m) x = itin k x ++ itin m (Tn k x)
@@ -1310,6 +1322,7 @@ end ShortcutSelection
 #print axioms ShortcutSelection.card_starts
 #print axioms ShortcutSelection.cut_rank_ge
 #print axioms ShortcutSelection.cut_rank_bound
+#print axioms ShortcutSelection.sum_endpts_ge
 #print axioms ShortcutSelection.stat_iter
 #print axioms ShortcutSelection.window_sum
 #print axioms ShortcutSelection.cast_Tn
