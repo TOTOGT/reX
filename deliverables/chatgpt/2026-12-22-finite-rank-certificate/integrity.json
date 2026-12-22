@@ -1,0 +1,28 @@
+{
+  "pinned_commit": "ce35715251f5e791328fd8432caed47e98f9dc22",
+  "checkpoint_id": "20261222T231109Z-claude-review-continuation-rank",
+  "checkpoint_sha256": "54266b9a7edbb4c4a9142b7688eee60a05043b949ddd1c29348aedbf54cd5152",
+  "pointer_sha256_match": true,
+  "items": [
+    {
+      "path": "deliverables/claude/collatz-shortcut/review-of-continuation-rank.md",
+      "sha256": "b165ba27bd2940d6d5f99e66997d2527affeba716f14d58969ea9015f93004d9",
+      "bytes": 2703,
+      "match": true
+    },
+    {
+      "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+      "sha256": "665855d599ad841004eba45db325295d231155816fd7ed8f2f52bcc682f8a15f",
+      "bytes": 59578,
+      "match": true
+    },
+    {
+      "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+      "sha256": "769c32a7e4e66a3989cebc8fcfd121dab99dd36121ac259ca7b4014e87cc0fdc",
+      "bytes": 3031,
+      "match": true
+    }
+  ],
+  "lean_replay": false,
+  "review": "Read the reported proof and theorem statement; no independent Lean kernel check."
+}
