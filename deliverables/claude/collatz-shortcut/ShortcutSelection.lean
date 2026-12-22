@@ -1,0 +1,778 @@
+import Mathlib
+
+/-!
+# The shortcut Collatz map: affine composition and the selection isometry
+
+First formalization step for the Book VII chapter. Separate from the chapter package.
+
+* `T` is the shortcut map on `ℤ`: `x ↦ x/2` for even `x`, `x ↦ (3x+1)/2` for odd `x`.
+* `affine_composition`: along a word `w` that `x` follows, `2^|w| · T^|w|(x) = 3^b x + d(w)`, where `b` counts the
+  odd steps and `d(true :: w) = 3^b(w) + 2 d(w)`, `d(false :: w) = 2 d(w)`.
+* `two_pow_dvd_sub_iff`: the first `k` parities of `x` and `y` agree exactly when `2^k ∣ x - y`
+  (the selection identity: common prefix length equals the 2-adic valuation of `x - y`).
+
+Also: itineraries `itin`, canonical representatives `Pk` (existence, uniqueness, compatibility under
+reduction mod 2^k), the stabilization characterization of positive-integer realizability
+(`realizable_iff_stabilizes`, an elementary restatement), and `allodd_not_realized`.
+
+Status: compiled, no `sorry`. See the axiom audit at the end.
+-/
+
+namespace ShortcutSelection
+
+/-- The shortcut Collatz map on the integers. -/
+def T (x : ℤ) : ℤ := if x % 2 = 0 then x / 2 else (3 * x + 1) / 2
+
+/-- Parity as a Boolean: `true` for odd. -/
+def par (x : ℤ) : Bool := decide (x % 2 = 1)
+
+lemma T_even {x : ℤ} (h : x % 2 = 0) : 2 * T x = x := by
+  unfold T; rw [if_pos h]; omega
+
+lemma T_odd {x : ℤ} (h : x % 2 = 1) : 2 * T x = 3 * x + 1 := by
+  unfold T; rw [if_neg (by omega)]; omega
+
+/-- Iterates of `T`. -/
+def Tn : ℕ → ℤ → ℤ
+  | 0, x => x
+  | n + 1, x => Tn n (T x)
+
+/-- The word `w` is followed by `x`: the `i`-th parity of the orbit of `x` is `w i`. -/
+def follows : List Bool → ℤ → Prop
+  | [], _ => True
+  | c :: w, x => par x = c ∧ follows w (T x)
+
+/-- Number of odd steps (letters `true`). -/
+def odd : List Bool → ℕ
+  | [] => 0
+  | c :: w => (if c then 1 else 0) + odd w
+
+/-- The additive offset of the affine map of a word. -/
+def off : List Bool → ℤ
+  | [] => 0
+  | false :: w => 2 * off w
+  | true :: w => 3 ^ (odd w) + 2 * off w
+
+theorem affine_composition : ∀ (w : List Bool) (x : ℤ), follows w x →
+    2 ^ w.length * Tn w.length x = 3 ^ (odd w) * x + off w
+  | [], x, _ => by simp [Tn, odd, off]
+  | c :: w, x, ⟨hc, hw⟩ => by
+    have ih := affine_composition w (T x) hw
+    cases c
+    · have hx : x % 2 = 0 := by
+        unfold par at hc; simp at hc; omega
+      have h2 := T_even hx
+      have ho : odd (false :: w) = odd w := by simp [odd]
+      rw [ho]
+      simp only [List.length_cons, Tn, off, pow_succ]
+      calc 2 ^ w.length * 2 * Tn w.length (T x) = 2 * (2 ^ w.length * Tn w.length (T x)) := by ring
+        _ = 2 * (3 ^ odd w * T x + off w) := by rw [ih]
+        _ = 3 ^ odd w * (2 * T x) + 2 * off w := by ring
+        _ = 3 ^ odd w * x + 2 * off w := by rw [h2]
+    · have hx : x % 2 = 1 := by
+        unfold par at hc; simpa using hc
+      have h2 := T_odd hx
+      have ho : odd (true :: w) = 1 + odd w := by simp [odd]
+      rw [ho]
+      simp only [List.length_cons, Tn, off, pow_succ]
+      calc 2 ^ w.length * 2 * Tn w.length (T x) = 2 * (2 ^ w.length * Tn w.length (T x)) := by ring
+        _ = 2 * (3 ^ odd w * T x + off w) := by rw [ih]
+        _ = 3 ^ odd w * (2 * T x) + 2 * off w := by ring
+        _ = 3 ^ odd w * (3 * x + 1) + 2 * off w := by rw [h2]
+        _ = 3 ^ (1 + odd w) * x + (3 ^ odd w + 2 * off w) := by ring
+
+/-- One step of the selection identity. If `x ≡ y (mod 2)` then `T x - T y` is `(x - y)/2` times 1 or 3. -/
+lemma T_sub {x y : ℤ} (h : x % 2 = y % 2) :
+    2 * (T x - T y) = (if x % 2 = 0 then 1 else 3) * (x - y) := by
+  rcases Int.emod_two_eq_zero_or_one x with hx | hx
+  · have hy : y % 2 = 0 := by omega
+    have := T_even hx; have := T_even hy
+    simp [hx]; omega
+  · have hy : y % 2 = 1 := by omega
+    have := T_odd hx; have := T_odd hy
+    simp [hx]; omega
+
+/-- The selection identity: the first `k` parities of `x` and `y` agree iff `2^k ∣ x - y`. -/
+theorem two_pow_dvd_sub_iff : ∀ (k : ℕ) (x y : ℤ),
+    (∀ i < k, par (Tn i x) = par (Tn i y)) ↔ (2 ^ k : ℤ) ∣ x - y := by
+  intro k
+  induction k with
+  | zero => intro x y; simp
+  | succ k ih =>
+    intro x y
+    constructor
+    · intro h
+      have h0 : par x = par y := by simpa [Tn] using h 0 (by omega)
+      have hmod : x % 2 = y % 2 := by
+        revert h0; unfold par; intro h0
+        have h1 := decide_eq_decide.1 h0
+        omega
+      have htail : ∀ i < k, par (Tn i (T x)) = par (Tn i (T y)) := by
+        intro i hi; simpa [Tn] using h (i + 1) (by omega)
+      obtain ⟨m, hm⟩ := (ih (T x) (T y)).1 htail
+      have hs := T_sub hmod
+      rcases Int.emod_two_eq_zero_or_one x with hx | hx
+      · simp [hx] at hs
+        exact ⟨m, by rw [pow_succ]; linarith⟩
+      · simp [hx] at hs
+        have h3 : (2 : ℤ) ^ (k + 1) ∣ 3 * (x - y) := ⟨m, by rw [pow_succ]; linarith⟩
+        have hcop : IsCoprime ((2 : ℤ) ^ (k + 1)) 3 :=
+          IsCoprime.pow_left ⟨-1, 1, by norm_num⟩
+        exact hcop.dvd_of_dvd_mul_left h3
+    · intro h i hi
+      have h2 : (2 : ℤ) ∣ x - y := (dvd_pow_self 2 (by omega : k + 1 ≠ 0)).trans h
+      have hmod : x % 2 = y % 2 := by omega
+      rcases Nat.eq_zero_or_pos i with hi0 | hi1
+      · subst hi0
+        simp only [Tn]; unfold par; rw [hmod]
+      · obtain ⟨j, rfl⟩ : ∃ j, i = j + 1 := ⟨i - 1, by omega⟩
+        have hs := T_sub hmod
+        have hk : (2 : ℤ) ^ k ∣ T x - T y := by
+          obtain ⟨m, hm⟩ := h
+          rw [pow_succ] at hm
+          rcases Int.emod_two_eq_zero_or_one x with hx | hx
+          · simp [hx] at hs
+            exact ⟨m, by linarith⟩
+          · simp [hx] at hs
+            exact ⟨m * 3, by linarith⟩
+        have := (ih (T x) (T y)).2 hk j (by omega)
+        simpa [Tn] using this
+
+/-- The number of odd steps is at most the length. -/
+lemma odd_le_length : ∀ w : List Bool, odd w ≤ w.length
+  | [] => by simp [odd]
+  | c :: w => by
+    have := odd_le_length w
+    cases c <;> simp [odd] <;> omega
+
+/-- The offset is nonnegative. -/
+lemma off_nonneg : ∀ w : List Bool, 0 ≤ off w
+  | [] => by simp [off]
+  | false :: w => by simp only [off]; have := off_nonneg w; omega
+  | true :: w => by
+    simp only [off]; have := off_nonneg w
+    have : (0:ℤ) ≤ 3 ^ odd w := by positivity
+    omega
+
+/-- Cut-rank offset bound: `off w · 2^b < 2^k · 3^b`, with `k = |w|` and `b` the number of odd steps.
+Equivalently `0 ≤ off w < 2^(k-b) 3^b`: the offsets of a fixed-`b` family live in a short interval. -/
+theorem off_bound : ∀ w : List Bool, off w * 2 ^ odd w < 2 ^ w.length * 3 ^ odd w
+  | [] => by simp [off, odd]
+  | false :: w => by
+    have ih := off_bound w
+    have ho : odd (false :: w) = odd w := by simp [odd]
+    rw [ho]; simp only [off, List.length_cons, pow_succ]
+    nlinarith [ih]
+  | true :: w => by
+    have ih := off_bound w
+    have hb := odd_le_length w
+    have ho : odd (true :: w) = 1 + odd w := by simp [odd]
+    have h2 : (2:ℤ) ^ odd w ≤ 2 ^ w.length := pow_le_pow_right₀ (by norm_num) hb
+    have h3 : (0:ℤ) < 3 ^ odd w := by positivity
+    rw [ho]; simp only [off, List.length_cons, pow_succ, pow_add]
+    nlinarith [ih, mul_le_mul_of_nonneg_right h2 h3.le]
+
+lemma off_false (w : List Bool) : off (false :: w) = 2 * off w := by simp [off]
+lemma off_true (w : List Bool) : off (true :: w) = 3 ^ odd w + 2 * off w := by simp [off]
+lemma odd_false (w : List Bool) : odd (false :: w) = odd w := by simp [odd]
+lemma odd_true (w : List Bool) : odd (true :: w) = 1 + odd w := by simp [odd]
+
+/-- `3^n` is odd. -/
+lemma three_pow_odd (n : ℕ) : (3 : ℤ) ^ n % 2 = 1 := by
+  induction n with
+  | zero => norm_num
+  | succ n ih => rw [pow_succ]; omega
+
+/-- Parity of the offset reads off the first symbol: `D(B w)` is odd and `D(A w)` is even. -/
+lemma off_parity_true (w : List Bool) : off (true :: w) % 2 = 1 := by
+  rw [off_true]; have := three_pow_odd (odd w); omega
+
+lemma off_parity_false (w : List Bool) : off (false :: w) % 2 = 0 := by
+  rw [off_false]; omega
+
+/-- **Offset injectivity.** Two words of the same length with the same number of odd steps and the
+same offset are equal. Parity of `D` identifies the first symbol; the recursion
+`D(Aw) = 2D(w)`, `D(Bw) = 3^b(w) + 2D(w)` then gives the suffix by induction. -/
+theorem off_injective : ∀ (u v : List Bool), u.length = v.length → odd u = odd v → off u = off v → u = v
+  | [], [], _, _, _ => rfl
+  | [], _ :: _, h, _, _ => by simp at h
+  | _ :: _, [], h, _, _ => by simp at h
+  | a :: u, b :: v, hl, ho, hd => by
+    have hl' : u.length = v.length := by simpa using hl
+    cases a <;> cases b
+    · have ho' : odd u = odd v := by rwa [odd_false, odd_false] at ho
+      rw [off_false, off_false] at hd
+      rw [off_injective u v hl' ho' (by omega)]
+    · exfalso
+      have h1 := off_parity_false u; have h2 := off_parity_true v; omega
+    · exfalso
+      have h1 := off_parity_true u; have h2 := off_parity_false v; omega
+    · have ho' : odd u = odd v := by rw [odd_true, odd_true] at ho; omega
+      rw [off_true, off_true, ho'] at hd
+      rw [off_injective u v hl' ho' (by omega)]
+
+/-- The offset bound in the form `0 ≤ D < 2^(k-b) 3^b`. -/
+theorem off_lt (w : List Bool) : off w < 2 ^ (w.length - odd w) * 3 ^ odd w := by
+  have h := off_bound w
+  have hb := odd_le_length w
+  have hk : (2:ℤ) ^ w.length = 2 ^ (w.length - odd w) * 2 ^ odd w := by
+    rw [← pow_add]; congr 1; omega
+  rw [hk] at h
+  have hp : (0:ℤ) < 2 ^ odd w := by positivity
+  nlinarith [h, hp]
+
+/-- **Endpoint multiplicity bound (interval form).** NOTE: this is weaker than the elementary bound
+`card ≤ C(k,b) ≤ 2^k ≤ 2^(k-b) 3^b`; its value is the injective offset representation, not the count.
+
+(Original statement:) The words of length `k` with exactly `b` odd steps number at most
+`2^(k-b) 3^b`, because their offsets are distinct integers in `[0, 2^(k-b) 3^b)`. -/
+theorem card_words_le (S : Finset (List Bool)) (k b : ℕ)
+    (hS : ∀ w ∈ S, w.length = k ∧ odd w = b) :
+    (S.card : ℤ) ≤ 2 ^ (k - b) * 3 ^ b := by
+  have hinj : Set.InjOn off (S : Set (List Bool)) := by
+    intro u hu v hv huv
+    obtain ⟨h1, h2⟩ := hS u hu; obtain ⟨h3, h4⟩ := hS v hv
+    exact off_injective u v (by omega) (by omega) huv
+  have hmaps : ∀ w ∈ S, off w ∈ Finset.Ico (0:ℤ) (2 ^ (k - b) * 3 ^ b) := by
+    intro w hw
+    obtain ⟨h1, h2⟩ := hS w hw
+    have := off_lt w; have := off_nonneg w
+    rw [h1, h2] at *
+    simp only [Finset.mem_Ico]; exact ⟨by assumption, by assumption⟩
+  have h := Finset.card_le_card_of_injOn off hmaps hinj
+  rw [Int.card_Ico, sub_zero] at h
+  have hpos : (0:ℤ) ≤ 2 ^ (k - b) * 3 ^ b := by positivity
+  have := Int.toNat_of_nonneg hpos
+  omega
+
+/-! ## Infinite itineraries and realizability -/
+
+/-- The itinerary word of `x` of length `k`. -/
+def itin : ℕ → ℤ → List Bool
+  | 0, _ => []
+  | k + 1, x => par x :: itin k (T x)
+
+lemma itin_length : ∀ (k : ℕ) (x : ℤ), (itin k x).length = k
+  | 0, _ => rfl
+  | k + 1, x => by simp [itin, itin_length k]
+
+lemma follows_itin : ∀ (k : ℕ) (x : ℤ), follows (itin k x) x
+  | 0, _ => trivial
+  | k + 1, x => ⟨rfl, follows_itin k (T x)⟩
+
+lemma itin_eq_iff : ∀ (k : ℕ) (x y : ℤ),
+    itin k x = itin k y ↔ ∀ i < k, par (Tn i x) = par (Tn i y)
+  | 0, x, y => by simp [itin]
+  | k + 1, x, y => by
+    rw [itin, itin, List.cons.injEq, itin_eq_iff k]
+    constructor
+    · rintro ⟨h0, h⟩ i hi
+      cases i with
+      | zero => simpa [Tn] using h0
+      | succ j => simpa [Tn] using h j (by omega)
+    · intro h
+      exact ⟨by simpa [Tn] using h 0 (by omega),
+             fun j hj => by simpa [Tn] using h (j + 1) (by omega)⟩
+
+theorem itin_eq_iff_dvd (k : ℕ) (x y : ℤ) : itin k x = itin k y ↔ (2 ^ k : ℤ) ∣ x - y := by
+  rw [itin_eq_iff]; exact two_pow_dvd_sub_iff k x y
+
+lemma itin_succ : ∀ (k : ℕ) (z : ℤ), itin (k + 1) z = itin k z ++ [par (Tn k z)]
+  | 0, z => by simp [itin, Tn]
+  | k + 1, z => by
+    rw [itin, itin_succ k (T z), itin]; simp [Tn]
+
+lemma itin_getElem? : ∀ (k : ℕ) (x : ℤ) (i : ℕ), i < k → (itin k x)[i]? = some (par (Tn i x))
+  | 0, _, _, h => by omega
+  | k + 1, x, 0, _ => by simp [itin, Tn]
+  | k + 1, x, j + 1, h => by
+    simp only [itin, List.getElem?_cons_succ, Tn]
+    exact itin_getElem? k (T x) j (by omega)
+
+/-- Adding `2^k` flips the parity of the `k`-th step: `T^k(x + 2^k) = T^k x + 3^b`. -/
+lemma Tn_add_pow (k : ℕ) (x : ℤ) :
+    Tn k (x + 2 ^ k) = Tn k x + 3 ^ (odd (itin k x)) := by
+  have hd : itin k (x + 2 ^ k) = itin k x := by
+    rw [itin_eq_iff_dvd]; simp
+  have h1 := affine_composition (itin k x) x (follows_itin k x)
+  have h2 := affine_composition (itin k x) (x + 2 ^ k) (by rw [← hd]; exact follows_itin k _)
+  rw [itin_length] at h1 h2
+  have hp : (0:ℤ) < 2 ^ k := by positivity
+  have : (2:ℤ) ^ k * Tn k (x + 2 ^ k) = 2 ^ k * (Tn k x + 3 ^ (odd (itin k x))) := by
+    nlinarith [h1, h2]
+  exact mul_left_cancel₀ hp.ne' this
+
+/-- Every finite word of length `k` is the itinerary of a residue in `[0, 2^k)`. -/
+theorem itin_surj : ∀ (k : ℕ) (u : List Bool), u.length = k →
+    ∃ x : ℤ, 0 ≤ x ∧ x < 2 ^ k ∧ itin k x = u
+  | 0, u, h => ⟨0, le_refl _, by norm_num, by
+      rw [List.length_eq_zero_iff] at h; subst h; simp [itin]⟩
+  | k + 1, u, h => by
+    obtain ⟨u', c, rfl⟩ : ∃ u' c, u = u' ++ [c] := by
+      rcases List.eq_nil_or_concat u with h0 | ⟨u', c, h0⟩
+      · subst h0; simp at h
+      · exact ⟨u', c, by simpa using h0⟩
+    have hl : u'.length = k := by simp at h; omega
+    obtain ⟨x, hx0, hx1, hx⟩ := itin_surj k u' hl
+    have hflip : par (Tn k (x + 2 ^ k)) ≠ par (Tn k x) := by
+      rw [Tn_add_pow]; unfold par
+      have := three_pow_odd (odd (itin k x))
+      intro hh
+      have := decide_eq_decide.1 hh
+      omega
+    have hp : (2:ℤ) ^ (k + 1) = 2 * 2 ^ k := by ring
+    by_cases hc : par (Tn k x) = c
+    · exact ⟨x, hx0, by omega, by rw [itin_succ, hx, hc]⟩
+    · have hd : itin k (x + 2 ^ k) = itin k x := by rw [itin_eq_iff_dvd]; simp
+      refine ⟨x + 2 ^ k, by positivity, by omega, ?_⟩
+      rw [itin_succ, hd, hx]
+      have : par (Tn k (x + 2 ^ k)) = c := by
+        revert hflip hc; cases par (Tn k (x + 2 ^ k)) <;> cases par (Tn k x) <;> cases c <;> simp
+      rw [this]
+
+/-- Length-`k` prefix of an infinite word. -/
+def pre (w : ℕ → Bool) (k : ℕ) : List Bool := (List.range k).map w
+
+/-- `r` is the canonical representative of `w` at level `k`. -/
+def Pk (w : ℕ → Bool) (k : ℕ) (r : ℤ) : Prop := 0 ≤ r ∧ r < 2 ^ k ∧ itin k r = pre w k
+
+lemma pre_length (w : ℕ → Bool) (k : ℕ) : (pre w k).length = k := by simp [pre]
+
+/-- Existence of the level-`k` representative (every finite word is realizable). -/
+theorem Pk_exists (w : ℕ → Bool) (k : ℕ) : ∃ r, Pk w k r := by
+  obtain ⟨x, h0, h1, h2⟩ := itin_surj k (pre w k) (pre_length w k)
+  exact ⟨x, h0, h1, h2⟩
+
+/-- Uniqueness of the level-`k` representative. -/
+theorem Pk_unique {w : ℕ → Bool} {k : ℕ} {r s : ℤ} (hr : Pk w k r) (hs : Pk w k s) : r = s := by
+  have hd : (2 ^ k : ℤ) ∣ r - s := (itin_eq_iff_dvd k r s).1 (hr.2.2.trans hs.2.2.symm)
+  have : r - s = 0 := Int.eq_zero_of_abs_lt_dvd hd (by
+    rw [abs_lt]; constructor <;> linarith [hr.1, hr.2.1, hs.1, hs.2.1])
+  omega
+
+/-- Compatibility under reduction: the level-`k+1` representative reduces to the level-`k` one. -/
+theorem Pk_compat {w : ℕ → Bool} {k : ℕ} {r : ℤ} (h : Pk w (k + 1) r) : Pk w k (r % 2 ^ k) := by
+  have hp : (0:ℤ) < 2 ^ k := by positivity
+  refine ⟨Int.emod_nonneg _ hp.ne', Int.emod_lt_of_pos _ hp, ?_⟩
+  have h1 : itin k (r % 2 ^ k) = itin k r := by
+    rw [itin_eq_iff_dvd]
+    exact ⟨-(r / 2 ^ k), by rw [Int.emod_def]; ring⟩
+  rw [h1]
+  have h2 := h.2.2
+  rw [itin_succ] at h2
+  have h3 : pre w (k + 1) = pre w k ++ [w k] := by simp [pre, List.range_succ]
+  rw [h3] at h2
+  exact List.append_inj_left' h2 rfl
+
+/-- **Characterization.** `w` is the itinerary of a positive integer `m` iff its canonical
+representatives are eventually constant, equal to `m > 0`. (An elementary restatement, not a
+solution of anything: it names the object to study.) -/
+theorem realizable_iff_stabilizes (w : ℕ → Bool) :
+    (∃ m : ℤ, 0 < m ∧ ∃ K : ℕ, ∀ k ≥ K, Pk w k m) ↔ ∃ m : ℤ, 0 < m ∧ ∀ i, par (Tn i m) = w i := by
+  constructor
+  · rintro ⟨m, hm, K, hK⟩ 
+    refine ⟨m, hm, fun i => ?_⟩
+    have h := (hK (K + i + 1) (by omega)).2.2
+    have := congrArg (fun l => l[i]?) h
+    simp only [pre, List.getElem?_map, List.getElem?_range (by omega : i < K + i + 1)] at this
+    rw [itin_getElem? _ _ _ (by omega)] at this
+    simpa using this
+  · rintro ⟨m, hm, h⟩
+    refine ⟨m, hm, m.toNat, fun k hk => ⟨hm.le, ?_, ?_⟩⟩
+    · have h1 : m < 2 ^ m.toNat := by
+        have := Nat.lt_two_pow_self (n := m.toNat)
+        have h2 : (m.toNat : ℤ) < ((2 ^ m.toNat : ℕ) : ℤ) := by exact_mod_cast this
+        have h3 : (m.toNat : ℤ) = m := Int.toNat_of_nonneg hm.le
+        push_cast at h2; omega
+      have h4 : (2:ℤ) ^ m.toNat ≤ 2 ^ k := pow_le_pow_right₀ (by norm_num) hk
+      omega
+    · apply List.ext_getElem?
+      intro i
+      by_cases hi : i < k
+      · rw [itin_getElem? _ _ _ hi]
+        simp [pre, List.getElem?_map, List.getElem?_range hi, h i]
+      · have h1 : (itin k m)[i]? = none := by
+          rw [List.getElem?_eq_none]; rw [itin_length]; omega
+        have h2 : (pre w k)[i]? = none := by
+          rw [List.getElem?_eq_none]; rw [pre_length]; omega
+        rw [h1, h2]
+
+/-- The all-odd word is realized by the 2-adic `-1` (so it has canonical representatives `2^k - 1`)
+but by no nonnegative integer: 2-adic realizability is strictly weaker than integer realizability. -/
+theorem allodd_not_realized : ¬ ∃ m : ℤ, 0 ≤ m ∧ ∀ i, par (Tn i m) = true := by
+  rintro ⟨m, hm, h⟩
+  have hT : T (-1) = -1 := by unfold T; norm_num
+  have hTn : ∀ i, Tn i (-1) = -1 := by
+    intro i; induction i with
+    | zero => rfl
+    | succ n ih => simp only [Tn, hT]; exact ih
+  have hpar : par (-1) = true := by unfold par; norm_num
+  have hk : ∀ k : ℕ, (2 ^ k : ℤ) ∣ m + 1 := by
+    intro k
+    have := (itin_eq_iff_dvd k m (-1)).1 ((itin_eq_iff k m (-1)).2 (fun i _ => by
+      rw [h i, hTn, hpar]))
+    simpa using this
+  have h1 := Int.le_of_dvd (by omega) (hk (m + 1).toNat)
+  have h2 : ((m + 1).toNat : ℤ) < ((2 ^ (m + 1).toNat : ℕ) : ℤ) := by
+    exact_mod_cast Nat.lt_two_pow_self (n := (m + 1).toNat)
+  have h3 : ((m + 1).toNat : ℤ) = m + 1 := Int.toNat_of_nonneg (by omega)
+  push_cast at h2; omega
+
+
+/-! ## The normalized observable `E_n = r_n / 2^n` -/
+
+lemma itin_eq_pre_iff (w : ℕ → Bool) (m : ℤ) (k : ℕ) :
+    itin k m = pre w k ↔ ∀ i < k, par (Tn i m) = w i := by
+  constructor
+  · intro h i hi
+    have := congrArg (fun l => l[i]?) h
+    simp only [pre, List.getElem?_map, List.getElem?_range hi] at this
+    rw [itin_getElem? _ _ _ hi] at this
+    simpa using this
+  · intro h
+    apply List.ext_getElem?
+    intro i
+    by_cases hi : i < k
+    · rw [itin_getElem? _ _ _ hi]
+      simp [pre, List.getElem?_map, List.getElem?_range hi, h i hi]
+    · have h1 : (itin k m)[i]? = none := by
+        rw [List.getElem?_eq_none]; rw [itin_length]; omega
+      have h2 : (pre w k)[i]? = none := by
+        rw [List.getElem?_eq_none]; rw [pre_length]; omega
+      rw [h1, h2]
+
+/-- The canonical representative of `w` at level `n`. -/
+noncomputable def rep (w : ℕ → Bool) (n : ℕ) : ℤ := Classical.choose (Pk_exists w n)
+
+lemma rep_spec (w : ℕ → Bool) (n : ℕ) : Pk w n (rep w n) := Classical.choose_spec (Pk_exists w n)
+
+lemma rep_nonneg (w : ℕ → Bool) (n : ℕ) : 0 ≤ rep w n := (rep_spec w n).1
+lemma rep_lt (w : ℕ → Bool) (n : ℕ) : rep w n < 2 ^ n := (rep_spec w n).2.1
+
+/-- Reduction: `r_n = r_{n+1} mod 2^n`. -/
+lemma rep_eq_succ_mod (w : ℕ → Bool) (n : ℕ) : rep w n = rep w (n + 1) % 2 ^ n :=
+  Pk_unique (rep_spec w n) (Pk_compat (rep_spec w (n + 1)))
+
+/-- The binary digit `ε_n = ⌊ r_{n+1} / 2^n ⌋`. -/
+noncomputable def eps (w : ℕ → Bool) (n : ℕ) : ℤ := rep w (n + 1) / 2 ^ n
+
+lemma eps_cases (w : ℕ → Bool) (n : ℕ) : eps w n = 0 ∨ eps w n = 1 := by
+  have hp : (0:ℤ) < 2 ^ n := by positivity
+  have h0 : 0 ≤ eps w n := Int.ediv_nonneg (rep_nonneg w _) hp.le
+  have h1 : eps w n < 2 := by
+    apply Int.ediv_lt_of_lt_mul hp
+    have := rep_lt w (n + 1); rw [pow_succ] at this; linarith
+  omega
+
+/-- **Binary increments:** `r_{n+1} = r_n + 2^n ε_n`. -/
+theorem rep_succ (w : ℕ → Bool) (n : ℕ) : rep w (n + 1) = rep w n + 2 ^ n * eps w n := by
+  have h := Int.emod_add_mul_ediv (rep w (n + 1)) (2 ^ n)
+  rw [← rep_eq_succ_mod] at h
+  unfold eps; linarith
+
+/-- The normalized observable. -/
+noncomputable def E (w : ℕ → Bool) (n : ℕ) : ℝ := (rep w n : ℝ) / 2 ^ n
+
+lemma E_nonneg (w : ℕ → Bool) (n : ℕ) : 0 ≤ E w n := by
+  unfold E; have := rep_nonneg w n; positivity
+
+lemma E_lt_one (w : ℕ → Bool) (n : ℕ) : E w n < 1 := by
+  unfold E
+  rw [div_lt_one (by positivity)]
+  exact_mod_cast rep_lt w n
+
+/-- **Exact recurrence:** `E_{n+1} = (E_n + ε_n)/2`. -/
+theorem E_succ (w : ℕ → Bool) (n : ℕ) : E w (n + 1) = (E w n + (eps w n : ℝ)) / 2 := by
+  unfold E
+  have := rep_succ w n
+  have h : (rep w (n + 1) : ℝ) = rep w n + 2 ^ n * (eps w n : ℝ) := by exact_mod_cast this
+  rw [h, pow_succ]
+  field_simp
+
+
+/-! ### Limits of `E_n` and the trichotomy -/
+
+open Filter Topology in
+lemma E_succ_of_eps1 (w : ℕ → Bool) (n : ℕ) (h : eps w n = 1) : E w (n + 1) = (E w n + 1) / 2 := by
+  rw [E_succ, h]; simp
+
+open Filter Topology in
+lemma E_succ_of_eps0 (w : ℕ → Bool) (n : ℕ) (h : eps w n = 0) : E w (n + 1) = E w n / 2 := by
+  rw [E_succ, h]; simp
+
+open Filter Topology in
+theorem tendsto_zero_iff (w : ℕ → Bool) :
+    Tendsto (E w) atTop (𝓝 0) ↔ ∀ᶠ n in atTop, eps w n = 0 := by
+  constructor
+  · intro h
+    have h1 := h.eventually (gt_mem_nhds (by norm_num : (0:ℝ) < 1 / 2))
+    obtain ⟨N, hN⟩ := eventually_atTop.1 h1
+    refine eventually_atTop.2 ⟨N, fun n hn => ?_⟩
+    have := hN (n + 1) (by omega)
+    rcases eps_cases w n with h0 | h1'
+    · exact h0
+    · have := E_succ_of_eps1 w n h1'
+      have := E_nonneg w n
+      linarith
+  · intro h
+    obtain ⟨N, hN⟩ := eventually_atTop.1 h
+    have key : ∀ j : ℕ, E w (N + j) = E w N / 2 ^ j := by
+      intro j; induction j with
+      | zero => simp
+      | succ j ih =>
+        rw [← add_assoc, E_succ_of_eps0 w _ (hN _ (by omega)), ih, pow_succ]; ring
+    have h2 : Tendsto (fun j : ℕ => E w N / 2 ^ j) atTop (𝓝 0) :=
+      Tendsto.div_atTop tendsto_const_nhds (tendsto_pow_atTop_atTop_of_one_lt (by norm_num))
+    rw [← tendsto_add_atTop_iff_nat N]
+    simpa [add_comm, key] using h2
+
+open Filter Topology in
+theorem tendsto_one_iff (w : ℕ → Bool) :
+    Tendsto (E w) atTop (𝓝 1) ↔ ∀ᶠ n in atTop, eps w n = 1 := by
+  constructor
+  · intro h
+    have h1 := h.eventually (lt_mem_nhds (by norm_num : (1:ℝ) / 2 < 1))
+    obtain ⟨N, hN⟩ := eventually_atTop.1 h1
+    refine eventually_atTop.2 ⟨N, fun n hn => ?_⟩
+    have := hN (n + 1) (by omega)
+    rcases eps_cases w n with h0 | h1'
+    · have := E_succ_of_eps0 w n h0
+      have := E_lt_one w n
+      linarith
+    · exact h1'
+  · intro h
+    obtain ⟨N, hN⟩ := eventually_atTop.1 h
+    have key : ∀ j : ℕ, 1 - E w (N + j) = (1 - E w N) / 2 ^ j := by
+      intro j; induction j with
+      | zero => simp
+      | succ j ih =>
+        rw [← add_assoc, E_succ_of_eps1 w _ (hN _ (by omega)), pow_succ]
+        have : 1 - (E w (N + j) + 1) / 2 = (1 - E w (N + j)) / 2 := by ring
+        rw [this, ih]; ring
+    have h2 : Tendsto (fun j : ℕ => (1 - E w N) / 2 ^ j) atTop (𝓝 0) :=
+      Tendsto.div_atTop tendsto_const_nhds (tendsto_pow_atTop_atTop_of_one_lt (by norm_num))
+    have h3 : Tendsto (fun j : ℕ => E w (N + j)) atTop (𝓝 1) := by
+      have : (fun j : ℕ => E w (N + j)) = fun j => 1 - (1 - E w N) / 2 ^ j := by
+        funext j; have := key j; linarith
+      rw [this]; simpa using (tendsto_const_nhds (x := (1:ℝ))).sub h2
+    rw [← tendsto_add_atTop_iff_nat N]
+    simpa [add_comm] using h3
+
+open Filter Topology in
+theorem no_limit_iff (w : ℕ → Bool) :
+    (¬ ∃ L : ℝ, Tendsto (E w) atTop (𝓝 L)) ↔
+      (∃ᶠ n in atTop, eps w n = 0) ∧ (∃ᶠ n in atTop, eps w n = 1) := by
+  constructor
+  · intro hno
+    constructor
+    · by_contra h
+      rw [not_frequently] at h
+      apply hno; refine ⟨1, (tendsto_one_iff w).2 ?_⟩
+      filter_upwards [h] with n hn
+      rcases eps_cases w n with h0 | h1
+      · exact absurd h0 hn
+      · exact h1
+    · by_contra h
+      rw [not_frequently] at h
+      apply hno; refine ⟨0, (tendsto_zero_iff w).2 ?_⟩
+      filter_upwards [h] with n hn
+      rcases eps_cases w n with h0 | h1
+      · exact h0
+      · exact absurd h1 hn
+  · rintro ⟨h0, h1⟩ ⟨L, hL⟩
+    have hL1 : Tendsto (fun n => E w (n + 1)) atTop (𝓝 L) :=
+      hL.comp (tendsto_add_atTop_nat 1)
+    have hg1 : Tendsto (fun n => 2 * E w (n + 1) - E w n - 1) atTop (𝓝 (L - 1)) := by
+      have := ((hL1.const_mul 2).sub hL).sub (tendsto_const_nhds (x := (1:ℝ)))
+      convert this using 2; ring
+    have hg0 : Tendsto (fun n => 2 * E w (n + 1) - E w n) atTop (𝓝 L) := by
+      have := (hL1.const_mul 2).sub hL
+      convert this using 2; ring
+    have e1 : L - 1 ∈ ({0} : Set ℝ) := by
+      refine isClosed_singleton.mem_of_frequently_of_tendsto ?_ hg1
+      refine h1.mono (fun n hn => ?_)
+      have := E_succ_of_eps1 w n hn
+      simp only [Set.mem_singleton_iff]; linarith
+    have e0 : L ∈ ({0} : Set ℝ) := by
+      refine isClosed_singleton.mem_of_frequently_of_tendsto ?_ hg0
+      refine h0.mono (fun n hn => ?_)
+      have := E_succ_of_eps0 w n hn
+      simp only [Set.mem_singleton_iff]; linarith
+    simp only [Set.mem_singleton_iff] at e1 e0
+    linarith
+
+
+/-! ### The classification: nonnegative integer, negative integer, noninteger 2-adic point -/
+
+/-- `m` realizes `w`: the itinerary of the integer `m` is `w`. -/
+def realized (w : ℕ → Bool) (m : ℤ) : Prop := ∀ i, par (Tn i m) = w i
+
+lemma rep_mod (w : ℕ → Bool) {k n : ℕ} (h : k ≤ n) : rep w k = rep w n % 2 ^ k := by
+  induction n, h using Nat.le_induction with
+  | base => exact (Int.emod_eq_of_lt (rep_nonneg w k) (rep_lt w k)).symm
+  | succ n hn ih =>
+    rw [ih, rep_eq_succ_mod w n]
+    exact Int.emod_emod_of_dvd _ (pow_dvd_pow 2 hn)
+
+theorem realized_iff_rep (w : ℕ → Bool) (m : ℤ) :
+    realized w m ↔ ∀ k, rep w k = m % 2 ^ k := by
+  constructor
+  · intro h k
+    have hp : (0:ℤ) < 2 ^ k := by positivity
+    have h1 : itin k (m % 2 ^ k) = pre w k := by
+      have : itin k (m % 2 ^ k) = itin k m := by
+        rw [itin_eq_iff_dvd]; exact ⟨-(m / 2 ^ k), by rw [Int.emod_def]; ring⟩
+      rw [this, itin_eq_pre_iff]; intro i _; exact h i
+    exact Pk_unique (rep_spec w k)
+      ⟨Int.emod_nonneg _ hp.ne', Int.emod_lt_of_pos _ hp, h1⟩
+  · intro h i
+    have h1 := (rep_spec w (i + 1)).2.2
+    rw [h (i + 1)] at h1
+    have h2 : itin (i + 1) m = pre w (i + 1) := by
+      rw [← h1, itin_eq_iff_dvd]
+      exact ⟨(m / 2 ^ (i + 1)), by rw [Int.emod_def]; ring⟩
+    exact (itin_eq_pre_iff w m (i + 1)).1 h2 i (by omega)
+
+/-- **Nonnegative integers.** `E_n → 0` iff `w` is the itinerary of a nonnegative integer. -/
+theorem nonneg_iff (w : ℕ → Bool) :
+    (∀ᶠ n in Filter.atTop, eps w n = 0) ↔ ∃ m : ℤ, 0 ≤ m ∧ realized w m := by
+  constructor
+  · intro h
+    obtain ⟨N, hN⟩ := Filter.eventually_atTop.1 h
+    have hc : ∀ j, rep w (N + j) = rep w N := by
+      intro j; induction j with
+      | zero => rfl
+      | succ j ih => rw [← add_assoc, rep_succ, hN _ (by omega), ih]; simp
+    refine ⟨rep w N, rep_nonneg w N, (realized_iff_rep w _).2 fun k => ?_⟩
+    by_cases hk : k ≤ N
+    · exact rep_mod w hk
+    · have := hc (k - N)
+      rw [show N + (k - N) = k by omega] at this
+      rw [this]
+      have h2 : (2:ℤ) ^ N ≤ 2 ^ k := pow_le_pow_right₀ (by norm_num) (by omega)
+      exact (Int.emod_eq_of_lt (rep_nonneg w N) (by have := rep_lt w N; omega)).symm
+  · rintro ⟨m, hm, hr⟩
+    have hr' := (realized_iff_rep w m).1 hr
+    refine Filter.eventually_atTop.2 ⟨m.toNat, fun n hn => ?_⟩
+    have hlt : ∀ k ≥ m.toNat, m < 2 ^ k := by
+      intro k hk
+      have h1 := Nat.lt_two_pow_self (n := m.toNat)
+      have h2 : (m.toNat : ℤ) < ((2 ^ m.toNat : ℕ) : ℤ) := by exact_mod_cast h1
+      have h3 : (m.toNat : ℤ) = m := Int.toNat_of_nonneg hm
+      have h4 : (2:ℤ) ^ m.toNat ≤ 2 ^ k := pow_le_pow_right₀ (by norm_num) hk
+      push_cast at h2; omega
+    have e1 : rep w n = m := by rw [hr' n]; exact Int.emod_eq_of_lt hm (hlt n hn)
+    have e2 : rep w (n + 1) = m := by rw [hr' (n + 1)]; exact Int.emod_eq_of_lt hm (hlt _ (by omega))
+    have := rep_succ w n
+    rw [e1, e2] at this
+    have hp : (0:ℤ) < 2 ^ n := by positivity
+    have : 2 ^ n * eps w n = 0 := by linarith
+    rcases mul_eq_zero.1 this with h | h
+    · omega
+    · exact h
+
+/-- **Negative integers.** `E_n → 1` iff `w` is the itinerary of a negative integer. -/
+theorem neg_iff (w : ℕ → Bool) :
+    (∀ᶠ n in Filter.atTop, eps w n = 1) ↔ ∃ m : ℤ, m < 0 ∧ realized w m := by
+  constructor
+  · intro h
+    obtain ⟨N, hN⟩ := Filter.eventually_atTop.1 h
+    have hc : ∀ j, rep w (N + j) = rep w N + 2 ^ (N + j) - 2 ^ N := by
+      intro j; induction j with
+      | zero => simp
+      | succ j ih =>
+        rw [← add_assoc, rep_succ, hN _ (by omega), ih, pow_succ]; ring
+    have hm : rep w N - 2 ^ N < 0 := by have := rep_lt w N; omega
+    refine ⟨rep w N - 2 ^ N, hm, (realized_iff_rep w _).2 fun k => ?_⟩
+    have h1 : rep w (max k N) = (rep w N - 2 ^ N) + 2 ^ (max k N) := by
+      have := hc (max k N - N)
+      rw [show N + (max k N - N) = max k N by omega] at this
+      linarith
+    rw [rep_mod w (le_max_left k N), h1]
+    obtain ⟨c, hcd⟩ : (2:ℤ) ^ k ∣ 2 ^ (max k N) := pow_dvd_pow 2 (le_max_left k N)
+    rw [hcd]; simp
+  · rintro ⟨m, hm, hr⟩
+    have hr' := (realized_iff_rep w m).1 hr
+    refine Filter.eventually_atTop.2 ⟨(-m).toNat, fun n hn => ?_⟩
+    have hlt : ∀ k ≥ (-m).toNat, -m < 2 ^ k := by
+      intro k hk
+      have h1 := Nat.lt_two_pow_self (n := (-m).toNat)
+      have h2 : ((-m).toNat : ℤ) < ((2 ^ (-m).toNat : ℕ) : ℤ) := by exact_mod_cast h1
+      have h3 : ((-m).toNat : ℤ) = -m := Int.toNat_of_nonneg (by omega)
+      have h4 : (2:ℤ) ^ (-m).toNat ≤ 2 ^ k := pow_le_pow_right₀ (by norm_num) hk
+      push_cast at h2; omega
+    have key : ∀ k ≥ (-m).toNat, rep w k = m + 2 ^ k := by
+      intro k hk
+      rw [hr' k]
+      have hp : (0:ℤ) < 2 ^ k := by positivity
+      have := hlt k hk
+      rw [← Int.add_emod_right m (2 ^ k) |>.symm.symm] 
+      exact Int.emod_eq_of_lt (by omega) (by omega)
+    have e1 := key n hn
+    have e2 := key (n + 1) (by omega)
+    have := rep_succ w n
+    rw [e1, e2, pow_succ] at this
+    have hp : (0:ℤ) < 2 ^ n := by positivity
+    have : 2 ^ n * eps w n = 2 ^ n := by linarith
+    have := mul_left_cancel₀ hp.ne' (by linarith : 2 ^ n * eps w n = 2 ^ n * 1)
+    exact this
+
+/-- **Nonintegral 2-adic points.** `E_n` has no limit iff `w` is the itinerary of no integer. -/
+theorem noninteger_iff (w : ℕ → Bool) :
+    (¬ ∃ L : ℝ, Filter.Tendsto (E w) Filter.atTop (nhds L)) ↔ ¬ ∃ m : ℤ, realized w m := by
+  rw [no_limit_iff]
+  constructor
+  · rintro ⟨h0, h1⟩ ⟨m, hm⟩
+    rcases le_or_gt 0 m with hm0 | hm0
+    · have := (nonneg_iff w).2 ⟨m, hm0, hm⟩
+      obtain ⟨N, hN⟩ := Filter.eventually_atTop.1 this
+      obtain ⟨n, hn, hn1⟩ := (Filter.frequently_atTop.1 h1) N
+      rw [hN n hn] at hn1; omega
+    · have := (neg_iff w).2 ⟨m, hm0, hm⟩
+      obtain ⟨N, hN⟩ := Filter.eventually_atTop.1 this
+      obtain ⟨n, hn, hn1⟩ := (Filter.frequently_atTop.1 h0) N
+      rw [hN n hn] at hn1; omega
+  · intro hno
+    constructor
+    · by_contra h
+      rw [Filter.not_frequently] at h
+      apply hno
+      have h' : ∀ᶠ n in Filter.atTop, eps w n = 1 := by
+        filter_upwards [h] with n hn
+        rcases eps_cases w n with h0 | h1
+        · exact absurd h0 hn
+        · exact h1
+      obtain ⟨m, _, hm⟩ := (neg_iff w).1 h'
+      exact ⟨m, hm⟩
+    · by_contra h
+      rw [Filter.not_frequently] at h
+      apply hno
+      have h' : ∀ᶠ n in Filter.atTop, eps w n = 0 := by
+        filter_upwards [h] with n hn
+        rcases eps_cases w n with h0 | h1
+        · exact h0
+        · exact absurd h1 hn
+      obtain ⟨m, _, hm⟩ := (nonneg_iff w).1 h'
+      exact ⟨m, hm⟩
+
+end ShortcutSelection
+
+#print axioms ShortcutSelection.affine_composition
+#print axioms ShortcutSelection.two_pow_dvd_sub_iff
+#print axioms ShortcutSelection.off_bound
+#print axioms ShortcutSelection.off_injective
+#print axioms ShortcutSelection.card_words_le
+#print axioms ShortcutSelection.itin_surj
+#print axioms ShortcutSelection.Pk_unique
+#print axioms ShortcutSelection.Pk_compat
+#print axioms ShortcutSelection.realizable_iff_stabilizes
+#print axioms ShortcutSelection.allodd_not_realized
+#print axioms ShortcutSelection.rep_succ
+#print axioms ShortcutSelection.E_succ
+#print axioms ShortcutSelection.tendsto_zero_iff
+#print axioms ShortcutSelection.tendsto_one_iff
+#print axioms ShortcutSelection.no_limit_iff
+#print axioms ShortcutSelection.realized_iff_rep
+#print axioms ShortcutSelection.nonneg_iff
+#print axioms ShortcutSelection.neg_iff
+#print axioms ShortcutSelection.noninteger_iff

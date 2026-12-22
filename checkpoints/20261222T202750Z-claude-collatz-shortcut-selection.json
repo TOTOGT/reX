@@ -1,0 +1,91 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T20:27:50.995836+00:00",
+ "id": "20261222T202750Z-claude-collatz-shortcut-selection",
+ "items": [
+  {
+   "bytes": 33613,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "778 lines, no sorry, axioms propext/Classical.choice/Quot.sound. Includes offset injectivity, fibre bound, canonical representatives, E_n classification. Cut-rank counting and block TV NOT included (unfinished).",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "6db517eace5d9cf9f8bd464c0992488081295c5f345d00cb426196213745e10a",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0, recompiled 2026-12-22 15:27 ET",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2106,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axiom_gate report, 20 theorems.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "b353c19953c0c6bf734c5eb39fc8be76e94b3bf02b140d675cd8a74fc2f4f1ae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3989,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/TO-realizability-note-1.md",
+   "sha256": "bc89fe5bf7410eae04354588d86514d3f101c7c2639fea42aad7837e7158e557",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2741,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/TO-realizability-note-2.md",
+   "sha256": "e68d9757d475d2cfea77b076a605ee84691bd5e2fb3b3340c0b44ad9ee45b392",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 11238,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Open items U1-U5 unproved.",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.json",
+   "sha256": "1f5fdc7baa6c829ac1eba0380976920918f02890a37621d7fbb0533b93612bce",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2317,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "0f9660ad32d2666964449559480ac1ed496cc4700931c133ffa85e85c1cdb810",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 29273,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Provisional rids only; no oid; canonical encoding unspecified.",
+   "path": "deliverables/claude/collatz-shortcut/SLU-PHAT-knowledge-objects-collatz.json",
+   "sha256": "ff38593776da883ae971d04fdd4297903c66f7e93397ea501decc9c509bb99c2",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "c0b1ca106e45ac86ab2b0273eeabd48584633cd4",
+ "summary": null,
+ "topic": "collatz-shortcut-selection"
+}

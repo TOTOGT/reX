@@ -1,0 +1,6 @@
+{
+ "latest": "20261222T202750Z-claude-collatz-shortcut-selection",
+ "checkpoint": "checkpoints/20261222T202750Z-claude-collatz-shortcut-selection.json",
+ "checkpoint_sha256": "90f13139dc15b4ebc6a02eb4d2291955527f580ee0b003e8cb0369af49f8b37b",
+ "branch": "claude/work"
+}
