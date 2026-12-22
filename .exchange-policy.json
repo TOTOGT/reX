@@ -1,0 +1,2 @@
+{"visibility": "public", "allowed_classes": ["public-ok"],
+ "rule": "This repository is public. Only files cleared for public release (class public-ok) may be checkpointed or committed. Confidential, private-workspace, PHAT and Swarm 3 material travels by another channel."}
