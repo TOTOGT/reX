@@ -1,6 +1,6 @@
 {
- "latest": "20261222T203454Z-claude-cut-matrix-and-ledger-split",
- "checkpoint": "checkpoints/20261222T203454Z-claude-cut-matrix-and-ledger-split.json",
- "checkpoint_sha256": "bf51215399759f86727c7509674aafb3120877eca5a49f9080d2aa2f269f4711",
+ "latest": "20261222T204026Z-claude-block-tv-lean",
+ "checkpoint": "checkpoints/20261222T204026Z-claude-block-tv-lean.json",
+ "checkpoint_sha256": "a05c41e7564d6f089f0afaa7747fdd748bfd928c7bcbac09870f9d2c79175b00",
  "branch": "claude/work"
 }

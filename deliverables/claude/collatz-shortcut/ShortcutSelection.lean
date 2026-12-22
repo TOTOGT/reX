@@ -826,6 +826,276 @@ theorem fibre_bound (k b : ℕ) (t : ℤ) :
   have := Int.toNat_of_nonneg hpos
   omega
 
+/-! ## Block total variation: word sums, counting, window bijection -/
+
+/-- Sum of `f` over all words of length `n` (recursive, no `Finset`). -/
+def wsum : ℕ → (List Bool → ℝ) → ℝ
+  | 0, f => f []
+  | n + 1, f => wsum n (fun w => f (false :: w)) + wsum n (fun w => f (true :: w))
+
+/-- All words of length `n`. -/
+def words : ℕ → Finset (List Bool)
+  | 0 => {[]}
+  | n + 1 => (words n).image (List.cons false) ∪ (words n).image (List.cons true)
+
+lemma mem_words : ∀ (n : ℕ) (u : List Bool), u ∈ words n ↔ u.length = n
+  | 0, u => by
+    constructor
+    · intro h; simp [words] at h; subst h; rfl
+    · intro h; simp [words]; exact List.length_eq_zero_iff.1 h
+  | n + 1, u => by
+    constructor
+    · intro h
+      simp only [words, Finset.mem_union, Finset.mem_image] at h
+      rcases h with ⟨w, hw, rfl⟩ | ⟨w, hw, rfl⟩ <;>
+        simp [(mem_words n w).1 hw]
+    · intro h
+      cases u with
+      | nil => simp at h
+      | cons c w =>
+        have hw : w.length = n := by simpa using h
+        simp only [words, Finset.mem_union, Finset.mem_image]
+        cases c
+        · exact Or.inl ⟨w, (mem_words n w).2 hw, rfl⟩
+        · exact Or.inr ⟨w, (mem_words n w).2 hw, rfl⟩
+
+lemma wsum_eq_sum : ∀ (n : ℕ) (f : List Bool → ℝ), wsum n f = ∑ w ∈ words n, f w
+  | 0, f => by simp [wsum, words]
+  | n + 1, f => by
+    have hd : Disjoint ((words n).image (List.cons false)) ((words n).image (List.cons true)) := by
+      rw [Finset.disjoint_left]
+      intro u h1 h2
+      simp only [Finset.mem_image] at h1 h2
+      obtain ⟨a, _, rfl⟩ := h1
+      obtain ⟨b, _, hb⟩ := h2
+      simp at hb
+    simp only [words]
+    rw [Finset.sum_union hd, Finset.sum_image (by intro a _ b _ h; simpa using h),
+        Finset.sum_image (by intro a _ b _ h; simpa using h), wsum, wsum_eq_sum n, wsum_eq_sum n]
+
+/-- Words of length `n` with fewer than `a` odd letters. -/
+def lowcount (n a : ℕ) : ℝ := wsum n (fun w => if odd w < a then 1 else 0)
+
+lemma lowcount_succ_zero (n : ℕ) : lowcount n 0 = 0 := by
+  unfold lowcount
+  have : ∀ w : List Bool, (if odd w < 0 then (1:ℝ) else 0) = 0 := fun w => by simp
+  simp only [this]
+  induction n with
+  | zero => simp [wsum]
+  | succ n ih => simp [wsum, ih]
+
+lemma pascal_sum (n : ℕ) : ∀ a : ℕ,
+    ∑ j ∈ Finset.range (a + 1), (Nat.choose (n + 1) j : ℝ) =
+      ∑ j ∈ Finset.range (a + 1), (Nat.choose n j : ℝ) + ∑ j ∈ Finset.range a, (Nat.choose n j : ℝ)
+  | 0 => by simp
+  | a + 1 => by
+    rw [Finset.sum_range_succ _ (a + 1), pascal_sum n a, Finset.sum_range_succ _ (a + 1),
+        Finset.sum_range_succ (fun j => (Nat.choose n j : ℝ)) a, Nat.choose_succ_succ]
+    push_cast
+    ring
+
+theorem lowcount_eq (n a : ℕ) : lowcount n a = ∑ j ∈ Finset.range a, (Nat.choose n j : ℝ) := by
+  induction n generalizing a with
+  | zero =>
+    unfold lowcount
+    cases a with
+    | zero => simp [wsum, odd]
+    | succ a => simp [wsum, odd, Finset.sum_range_succ', Nat.choose_zero_succ]
+  | succ n ih =>
+    cases a with
+    | zero => simp [lowcount_succ_zero]
+    | succ a =>
+      have h1 : lowcount (n + 1) (a + 1) = lowcount n (a + 1) + lowcount n a := by
+        unfold lowcount
+        rw [wsum]
+        congr 1
+        · apply congrArg; funext w; simp [odd]
+        · apply congrArg; funext w
+          by_cases h : odd w < a
+          · have h' : 1 + odd w < a + 1 := by omega
+            simp [odd, h, h']
+          · have h' : ¬ (1 + odd w < a + 1) := by omega
+            simp [odd, h, h']
+      rw [h1, ih, ih, pascal_sum]
+
+lemma wsum_add : ∀ (n : ℕ) (f g : List Bool → ℝ), wsum n (fun w => f w + g w) = wsum n f + wsum n g
+  | 0, f, g => by simp [wsum]
+  | n + 1, f, g => by
+    simp only [wsum]
+    rw [wsum_add n, wsum_add n]; ring
+
+lemma wsum_mul : ∀ (n : ℕ) (c : ℝ) (f : List Bool → ℝ), wsum n (fun w => c * f w) = c * wsum n f
+  | 0, c, f => by simp [wsum]
+  | n + 1, c, f => by
+    simp only [wsum]
+    rw [wsum_mul n, wsum_mul n]; ring
+
+/-- The window bijection: on any `2^n` consecutive integers the itinerary of length `n` is a bijection
+onto the words of length `n` (parity-prefix selection). -/
+theorem window_sum (N : ℤ) (n : ℕ) (F : List Bool → ℝ) :
+    ∑ x ∈ Finset.Ico N (N + 2 ^ n), F (itin n x) = ∑ w ∈ words n, F w := by
+  refine Finset.sum_bij (fun x _ => itin n x) ?_ ?_ ?_ ?_
+  · intro x _; exact (mem_words n _).2 (itin_length n x)
+  · intro x hx y hy hxy
+    have hd := (itin_eq_iff_dvd n x y).1 hxy
+    have hx' := Finset.mem_Ico.1 hx
+    have hy' := Finset.mem_Ico.1 hy
+    have : x - y = 0 := Int.eq_zero_of_abs_lt_dvd hd (by
+      rw [abs_lt]; constructor <;> linarith [hx'.1, hx'.2, hy'.1, hy'.2])
+    omega
+  · intro w hw
+    obtain ⟨x0, _, _, hx0⟩ := itin_surj n w ((mem_words n w).1 hw)
+    have hpos : (0:ℤ) < 2 ^ n := by positivity
+    refine ⟨N + (x0 - N) % 2 ^ n, ?_, ?_⟩
+    · have h1 := Int.emod_nonneg (x0 - N) hpos.ne'
+      have h2 := Int.emod_lt_of_pos (x0 - N) hpos
+      exact Finset.mem_Ico.2 ⟨by linarith, by linarith⟩
+    · rw [← hx0, itin_eq_iff_dvd]
+      refine ⟨-((x0 - N) / 2 ^ n), ?_⟩
+      have := Int.emod_add_mul_ediv (x0 - N) (2 ^ n)
+      linarith
+  · intro x _; rfl
+
+/-! ### The branch maps on `ZMod (3^a)` and the cast of the shortcut map -/
+
+/-- One branch of the halving tower: `A y = h*y`, `B y = h*(3y+1)` with `2*h = 1`
+(these are the maps `A`, `B` of `CollatzTower.lean`, with `h = half a`). -/
+def stp {a : ℕ} (h : ZMod (3 ^ a)) (c : Bool) (y : ZMod (3 ^ a)) : ZMod (3 ^ a) :=
+  if c then h * (3 * y + 1) else h * y
+
+/-- Composition of branch maps along a word (first letter first). -/
+def Phi {a : ℕ} (h : ZMod (3 ^ a)) : List Bool → ZMod (3 ^ a) → ZMod (3 ^ a)
+  | [], y => y
+  | c :: w, y => Phi h w (stp h c y)
+
+lemma cast_T {a : ℕ} (h : ZMod (3 ^ a)) (hh : 2 * h = 1) (x : ℤ) :
+    ((T x : ℤ) : ZMod (3 ^ a)) = stp h (par x) (x : ZMod (3 ^ a)) := by
+  by_cases hx : x % 2 = 0
+  · have hp : par x = false := by unfold par; simp [hx]
+    have e := congrArg (Int.cast : ℤ → ZMod (3 ^ a)) (T_even hx)
+    push_cast at e
+    rw [hp]; simp only [stp, if_false]
+    calc ((T x : ℤ) : ZMod (3 ^ a)) = (h * 2) * (T x : ZMod (3 ^ a)) := by
+          rw [mul_comm h 2, hh, one_mul]
+      _ = h * (x : ZMod (3 ^ a)) := by rw [mul_assoc, e]
+  · have hx1 : x % 2 = 1 := by omega
+    have hp : par x = true := by unfold par; simp [hx1]
+    have e := congrArg (Int.cast : ℤ → ZMod (3 ^ a)) (T_odd hx1)
+    push_cast at e
+    rw [hp]; simp only [stp, if_true]
+    calc ((T x : ℤ) : ZMod (3 ^ a)) = (h * 2) * (T x : ZMod (3 ^ a)) := by
+          rw [mul_comm h 2, hh, one_mul]
+      _ = h * (3 * (x : ZMod (3 ^ a)) + 1) := by rw [mul_assoc, e]
+
+theorem cast_Tn {a : ℕ} (h : ZMod (3 ^ a)) (hh : 2 * h = 1) :
+    ∀ (k : ℕ) (x : ℤ), ((Tn k x : ℤ) : ZMod (3 ^ a)) = Phi h (itin k x) (x : ZMod (3 ^ a))
+  | 0, x => by simp [Tn, itin, Phi]
+  | k + 1, x => by
+    simp only [Tn, itin, Phi]
+    rw [cast_Tn h hh k (T x), cast_T h hh x]
+
+theorem Phi_sub {a : ℕ} (h : ZMod (3 ^ a)) :
+    ∀ (w : List Bool) (y z : ZMod (3 ^ a)),
+      Phi h w y - Phi h w z = h ^ w.length * 3 ^ (odd w) * (y - z)
+  | [], y, z => by simp [Phi, odd]
+  | c :: w, y, z => by
+    simp only [Phi]
+    rw [Phi_sub h w]
+    cases c <;> simp [stp, odd, pow_succ] <;> ring
+
+lemma three_pow_zero (a : ℕ) {m : ℕ} (hm : a ≤ m) : (3 : ZMod (3 ^ a)) ^ m = 0 := by
+  have h0 : (((3 ^ a : ℕ)) : ZMod (3 ^ a)) = 0 := ZMod.natCast_self _
+  push_cast at h0
+  obtain ⟨d, rfl⟩ := Nat.exists_eq_add_of_le hm
+  rw [pow_add, h0, zero_mul]
+
+theorem Phi_eq_of_odd_ge {a : ℕ} (h : ZMod (3 ^ a)) (w : List Bool) (hw : a ≤ odd w)
+    (y z : ZMod (3 ^ a)) : Phi h w y = Phi h w z := by
+  have := Phi_sub h w y z
+  rw [three_pow_zero a hw] at this
+  simp at this
+  exact sub_eq_zero.1 this
+
+/-- `n`-fold stationarity: a weight stationary for the fair mixture of `A` and `B` is stationary for the
+average over all `2^n` words. -/
+theorem stat_iter {a : ℕ} (h : ZMod (3 ^ a)) (π : ZMod (3 ^ a) → ℝ)
+    (hπ : ∀ g : ZMod (3 ^ a) → ℝ, ∑ y, π y * ((g (stp h false y) + g (stp h true y)) / 2) = ∑ y, π y * g y) :
+    ∀ (n : ℕ) (g : ZMod (3 ^ a) → ℝ),
+      ∑ y, π y * g y = (1 / 2 ^ n) * wsum n (fun w => ∑ y, π y * g (Phi h w y))
+  | 0, g => by simp [wsum, Phi]
+  | n + 1, g => by
+    have hH : ∀ w : List Bool,
+        (∑ y, π y * g (Phi h (false :: w) y)) + (∑ y, π y * g (Phi h (true :: w) y))
+          = 2 * ∑ y, π y * g (Phi h w y) := by
+      intro w
+      have := hπ (fun y => g (Phi h w y))
+      simp only [Phi]
+      rw [← this, Finset.mul_sum, ← Finset.sum_add_distrib]
+      apply Finset.sum_congr rfl; intro y _; ring
+    have e1 : wsum (n + 1) (fun w => ∑ y, π y * g (Phi h w y))
+        = 2 * wsum n (fun w => ∑ y, π y * g (Phi h w y)) := by
+      simp only [wsum]
+      rw [← wsum_add, ← wsum_mul]
+      congr 1; funext w; exact hH w
+    rw [e1, stat_iter h π hπ n g]
+    field_simp
+    ring
+
+/-- **Block total variation, finite form.** For every `[0,1]`-valued test function `g` on `ZMod (3^a)`,
+the average of `g` over the shortcut endpoints `T^n x`, `x` in any window of `2^n` consecutive integers,
+differs from its average under any stationary weight `π` of the tower chain by at most
+`2^{-n} ∑_{j<a} C(n,j)`. Taking `g` an indicator gives the total-variation bound. -/
+theorem block_tv {a : ℕ} (h : ZMod (3 ^ a)) (hh : 2 * h = 1) (π : ZMod (3 ^ a) → ℝ)
+    (hπ0 : ∀ y, 0 ≤ π y) (hπ1 : ∑ y, π y = 1)
+    (hπ : ∀ g : ZMod (3 ^ a) → ℝ, ∑ y, π y * ((g (stp h false y) + g (stp h true y)) / 2) = ∑ y, π y * g y)
+    (g : ZMod (3 ^ a) → ℝ) (hg0 : ∀ y, 0 ≤ g y) (hg1 : ∀ y, g y ≤ 1) (N : ℤ) (n : ℕ) :
+    |(1 / 2 ^ n) * ∑ x ∈ Finset.Ico N (N + 2 ^ n), g (((Tn n x : ℤ)) : ZMod (3 ^ a))
+        - ∑ y, π y * g y|
+      ≤ (1 / 2 ^ n) * ∑ j ∈ Finset.range a, (Nat.choose n j : ℝ) := by
+  set H : List Bool → ℝ := fun w => ∑ y, π y * g (Phi h w y) with hH
+  have hπg : ∑ y, π y * g y = (1 / 2 ^ n) * ∑ x ∈ Finset.Ico N (N + 2 ^ n), H (itin n x) := by
+    rw [stat_iter h π hπ n g, window_sum, wsum_eq_sum]
+  have hcnt : ∑ x ∈ Finset.Ico N (N + 2 ^ n), (if odd (itin n x) < a then (1:ℝ) else 0)
+      = ∑ j ∈ Finset.range a, (Nat.choose n j : ℝ) := by
+    rw [window_sum N n (fun w => if odd w < a then (1:ℝ) else 0), ← wsum_eq_sum]
+    exact lowcount_eq n a
+  have hpt : ∀ x : ℤ, |g (((Tn n x : ℤ)) : ZMod (3 ^ a)) - H (itin n x)|
+      ≤ if odd (itin n x) < a then (1:ℝ) else 0 := by
+    intro x
+    have hE : g (((Tn n x : ℤ)) : ZMod (3 ^ a))
+        = ∑ y, π y * g (Phi h (itin n x) (x : ZMod (3 ^ a))) := by
+      rw [cast_Tn h hh, ← Finset.sum_mul, hπ1, one_mul]
+    by_cases hb : odd (itin n x) < a
+    · rw [if_pos hb, hE]
+      have : ∑ y, π y * g (Phi h (itin n x) (x : ZMod (3 ^ a))) - H (itin n x)
+          = ∑ y, π y * (g (Phi h (itin n x) (x : ZMod (3 ^ a))) - g (Phi h (itin n x) y)) := by
+        simp only [hH, mul_sub, Finset.sum_sub_distrib]
+      rw [this]
+      calc |∑ y, π y * (g (Phi h (itin n x) (x : ZMod (3 ^ a))) - g (Phi h (itin n x) y))|
+          ≤ ∑ y, |π y * (g (Phi h (itin n x) (x : ZMod (3 ^ a))) - g (Phi h (itin n x) y))| :=
+            Finset.abs_sum_le_sum_abs _ _
+        _ ≤ ∑ y, π y * 1 := by
+            apply Finset.sum_le_sum; intro y _
+            rw [abs_mul, abs_of_nonneg (hπ0 y)]
+            apply mul_le_mul_of_nonneg_left _ (hπ0 y)
+            rw [abs_le]; constructor <;> linarith [hg0 (Phi h (itin n x) (x : ZMod (3 ^ a))),
+              hg1 (Phi h (itin n x) (x : ZMod (3 ^ a))), hg0 (Phi h (itin n x) y), hg1 (Phi h (itin n x) y)]
+        _ = 1 := by simp [hπ1]
+    · rw [if_neg hb, hE]
+      have : ∑ y, π y * g (Phi h (itin n x) (x : ZMod (3 ^ a))) - H (itin n x) = 0 := by
+        simp only [hH, ← Finset.sum_sub_distrib]
+        apply Finset.sum_eq_zero; intro y _
+        rw [Phi_eq_of_odd_ge h (itin n x) (by omega) (x : ZMod (3 ^ a)) y]; ring
+      rw [this]; simp
+  rw [hπg, ← mul_sub, abs_mul, ← Finset.sum_sub_distrib]
+  have h2n : (0:ℝ) < 1 / 2 ^ n := by positivity
+  rw [abs_of_pos h2n]
+  apply mul_le_mul_of_nonneg_left _ h2n.le
+  rw [← hcnt]
+  calc |∑ x ∈ Finset.Ico N (N + 2 ^ n), (g (((Tn n x : ℤ)) : ZMod (3 ^ a)) - H (itin n x))|
+      ≤ ∑ x ∈ Finset.Ico N (N + 2 ^ n), |g (((Tn n x : ℤ)) : ZMod (3 ^ a)) - H (itin n x)| :=
+        Finset.abs_sum_le_sum_abs _ _
+    _ ≤ _ := Finset.sum_le_sum (fun x _ => hpt x)
 end ShortcutSelection
 
 #print axioms ShortcutSelection.affine_composition
@@ -848,3 +1118,11 @@ end ShortcutSelection
 #print axioms ShortcutSelection.neg_iff
 #print axioms ShortcutSelection.noninteger_iff
 #print axioms ShortcutSelection.fibre_bound
+#print axioms ShortcutSelection.block_tv
+#print axioms ShortcutSelection.stat_iter
+#print axioms ShortcutSelection.window_sum
+#print axioms ShortcutSelection.cast_Tn
+#print axioms ShortcutSelection.Phi_eq_of_odd_ge
+#print axioms ShortcutSelection.lowcount_eq
+#print axioms ShortcutSelection.mem_words
+#print axioms ShortcutSelection.wsum_eq_sum
