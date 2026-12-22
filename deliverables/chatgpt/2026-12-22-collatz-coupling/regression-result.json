@@ -1,0 +1,6 @@
+{
+  "cases": 108,
+  "implementation": "JavaScript equivalent of parity bijection and coalescence loops in regression.py; Python script not executed",
+  "result": "pass",
+  "scope": "a=1..4,n=0..8,starts=-7,0,19; all residues on coalescing words"
+}
