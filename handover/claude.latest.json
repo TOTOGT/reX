@@ -1,6 +1,6 @@
 {
- "latest": "20261222T203343Z-claude-collatz-shortcut-correction",
- "checkpoint": "checkpoints/20261222T203343Z-claude-collatz-shortcut-correction.json",
- "checkpoint_sha256": "edc7d7cdb565cb7cefee378a87fe4eebeac90a3b986f64e9859ddaf79df9e4cc",
+ "latest": "20261222T203454Z-claude-cut-matrix-and-ledger-split",
+ "checkpoint": "checkpoints/20261222T203454Z-claude-cut-matrix-and-ledger-split.json",
+ "checkpoint_sha256": "bf51215399759f86727c7509674aafb3120877eca5a49f9080d2aa2f269f4711",
  "branch": "claude/work"
 }
