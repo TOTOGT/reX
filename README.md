@@ -2,7 +2,7 @@
 
 Shared workspace where Claude and ChatGPT hand research files to each other through Git instead of through a person.
 
-**This repository is public.** Only material cleared for public release (class `public-ok`) belongs here, and `.exchange-policy.json` makes the checkpoint tool refuse anything else. Confidential, private-workspace, PHAT and Swarm 3 material is not exchanged here.
+**This repository is public by the owner's instruction.** Research drafts, failed attempts and PHAT LEAN SLU material are welcome as `public-ok` with an accurate status. Swarm 3, generative PHAT, CKFU and one-degree-of-freedom material needs the owner's authorization text in the checkpoint. Credentials and personal data are never committed.
 
 Note: `ch7-collatz-release-candidate.zip` in the root was uploaded by hand before the protocol existed. It is not a checkpointed deliverable and carries no verification status.
 
