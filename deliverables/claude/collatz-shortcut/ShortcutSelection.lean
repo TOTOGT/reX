@@ -755,6 +755,77 @@ theorem noninteger_iff (w : ℕ → Bool) :
       obtain ⟨m, _, hm⟩ := (nonneg_iff w).1 h'
       exact ⟨m, hm⟩
 
+/-! ## Cut-rank: the fibre bound (arithmetic core of the hand proof) -/
+
+lemma off_lt_int (r : ℤ) (k b : ℕ) (hlen : True) (hb : odd (itin k r) = b) :
+    off (itin k r) < 2 ^ (k - b) * 3 ^ b := by
+  have := off_lt (itin k r)
+  rwa [itin_length, hb] at this
+
+/-- **Fibre bound.** Among starts `r ∈ [0, 2^k)` with exactly `b` odd steps, at most `2^(k-b)` land on
+the same endpoint `t = T^k r`: their offsets `D = 2^k t - 3^b r` are distinct (`off_injective`), lie in
+`[0, 2^(k-b) 3^b)` (`off_lt`), and are all congruent to `2^k t` modulo `3^b`. -/
+theorem fibre_bound (k b : ℕ) (t : ℤ) :
+    (((Finset.Ico (0:ℤ) (2 ^ k)).filter (fun r => odd (itin k r) = b ∧ Tn k r = t)).card : ℤ)
+      ≤ 2 ^ (k - b) := by
+  set S := (Finset.Ico (0:ℤ) (2 ^ k)).filter (fun r => odd (itin k r) = b ∧ Tn k r = t) with hS
+  set P : ℤ := 3 ^ b with hP
+  have hPpos : 0 < P := by positivity
+  set c : ℤ := (2 ^ k * t) % P with hc
+  have hc0 : 0 ≤ c := Int.emod_nonneg _ hPpos.ne'
+  have hc1 : c < P := Int.emod_lt_of_pos _ hPpos
+  have hD : ∀ r ∈ S, off (itin k r) = 2 ^ k * t - P * r := by
+    intro r hr
+    rw [hS, Finset.mem_filter] at hr
+    obtain ⟨_, hb, ht⟩ := hr
+    have := affine_composition (itin k r) r (follows_itin k r)
+    rw [itin_length, hb, ht] at this
+    linarith
+  have hdvd : ∀ r ∈ S, P ∣ off (itin k r) - c := by
+    intro r hr
+    rw [hD r hr, hc, Int.emod_def]
+    exact ⟨2 ^ k * t / P - r, by ring⟩
+  let f : ℤ → ℤ := fun r => (off (itin k r) - c) / P
+  have hf : ∀ r ∈ S, off (itin k r) = c + P * f r := by
+    intro r hr
+    have := Int.mul_ediv_cancel' (hdvd r hr)
+    simp only [f]; linarith
+  have hlt : ∀ r ∈ S, off (itin k r) < 2 ^ (k - b) * P := by
+    intro r hr
+    rw [hS, Finset.mem_filter] at hr
+    exact off_lt_int r k b trivial hr.2.1
+  have hmaps : ∀ r ∈ S, f r ∈ Finset.Ico (0:ℤ) (2 ^ (k - b)) := by
+    intro r hr
+    have h1 := hf r hr; have h2 := hlt r hr; have h3 := off_nonneg (itin k r)
+    rw [Finset.mem_Ico]; constructor
+    · by_contra hneg
+      have : f r ≤ -1 := by omega
+      nlinarith
+    · by_contra hge
+      have : 2 ^ (k - b) ≤ f r := by omega
+      nlinarith
+  have hinj : Set.InjOn f (S : Set ℤ) := by
+    intro r hr s hs hrs
+    have hr' := hr; have hs' := hs
+    simp only [Finset.mem_coe] at hr' hs'
+    have hDeq : off (itin k r) = off (itin k s) := by
+      rw [hf r hr', hf s hs', hrs]
+    have hbr := (Finset.mem_filter.1 hr').2.1
+    have hbs := (Finset.mem_filter.1 hs').2.1
+    have hw : itin k r = itin k s :=
+      off_injective _ _ (by rw [itin_length, itin_length]) (by rw [hbr, hbs]) hDeq
+    have hd := (itin_eq_iff_dvd k r s).1 hw
+    have hr0 := (Finset.mem_Ico.1 (Finset.mem_filter.1 hr').1)
+    have hs0 := (Finset.mem_Ico.1 (Finset.mem_filter.1 hs').1)
+    have : r - s = 0 := Int.eq_zero_of_abs_lt_dvd hd (by
+      rw [abs_lt]; constructor <;> linarith [hr0.1, hr0.2, hs0.1, hs0.2])
+    omega
+  have h := Finset.card_le_card_of_injOn f hmaps hinj
+  rw [Int.card_Ico, sub_zero] at h
+  have hpos : (0:ℤ) ≤ 2 ^ (k - b) := by positivity
+  have := Int.toNat_of_nonneg hpos
+  omega
+
 end ShortcutSelection
 
 #print axioms ShortcutSelection.affine_composition
@@ -776,3 +847,4 @@ end ShortcutSelection
 #print axioms ShortcutSelection.nonneg_iff
 #print axioms ShortcutSelection.neg_iff
 #print axioms ShortcutSelection.noninteger_iff
+#print axioms ShortcutSelection.fibre_bound
