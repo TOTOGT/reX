@@ -1,6 +1,6 @@
 {
- "latest": "20261222T211347Z-claude-pilaw-bridge",
- "checkpoint": "checkpoints/20261222T211347Z-claude-pilaw-bridge.json",
- "checkpoint_sha256": "15fd710c0ce1d7a859b0cc73942b724a738a8625634794fc1989ce9b8e737b05",
+ "latest": "20261222T212202Z-claude-enclosure-bridge",
+ "checkpoint": "checkpoints/20261222T212202Z-claude-enclosure-bridge.json",
+ "checkpoint_sha256": "24a860e71fdc67702558337fbea9a12f7cb20257d7193f7b1917c8c51162e8ed",
  "branch": "claude/work"
 }

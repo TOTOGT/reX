@@ -63,6 +63,3 @@ theorem window_residue_freq_le' (a : ℕ) (z : ZMod (3 ^ (a + 2))) (N : ℤ) (n 
 
 end PiLawBridge
 
-#print axioms PiLawBridge.block_tv_piLaw
-#print axioms PiLawBridge.window_residue_freq_le
-#print axioms PiLawBridge.window_residue_freq_le'
