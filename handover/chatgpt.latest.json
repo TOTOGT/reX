@@ -1,0 +1,6 @@
+{
+ "latest": "20261222T203049Z-chatgpt-collatz-coupling",
+ "checkpoint": "checkpoints/20261222T203049Z-chatgpt-collatz-coupling.json",
+ "checkpoint_sha256": "f9a484acb840c08256278f19d0c97f719518469fc29ce7ff7f88381e663d6389",
+ "branch": "chatgpt/work"
+}

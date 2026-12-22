@@ -1,0 +1,15 @@
+# Independent Collatz coupling and cut-rank review
+
+Source checkpoint 20261222T202750Z-claude-collatz-shortcut-selection, commit 655cffb. All seven hashes and sizes match. Lean source inspected, not compiled.
+
+## Block TV (hand proof)
+The actual maps in Collatz-Spectral-Geometry, lean/RamanujanJordan/CollatzTower.lean (main observed at a51b94a51fc557d3f4dfcd8325f3f32089248a6e), are A(x)=x/2 and B(x)=(3x+1)/2 on ZMod(3^a), with equal weights in collatz_stationary_exists. The source is not independently compiled. Let pi be any stationary probability for this kernel. Pick a uniform length-n Boolean word W, and independently Y0~pi. In any consecutive integer window of length 2^n there is exactly one representative x(W), by itin_eq_iff_dvd and itin_surj in ShortcutSelection.lean. Let Xn be its actual shortcut endpoint reduced mod 3^a and Yn the composition of the same branch maps on Y0. The first marginal is the uniform window endpoint law; the second is pi by independence of Y0 and the iid fair word and stationarity. The difference is 2^(-n) 3^b (x(W)-Y0) mod 3^a, by composition of affine maps, where b counts odd letters. Thus Xn=Yn whenever b>=a. For every event E, |P(Xn in E)-P(Yn in E)|<=P(Xn != Yn)<=P(b<a). Taking the supremum proves TV <= 2^(-n) sum_{j=0}^{min(n,a-1)} binom(n,j) for a>=1; a=0 gives zero. No assumption of independence between x(W) and W is needed. This is a hand proof, not a Lean receipt. No individual orbit convergence follows.
+
+## Cut-rank (conditional)
+For the canonical block 0<=x<2^k and fixed b, the affine identity 2^k y=3^b x+off(w), with 0<=off(w)<2^(k-b)3^b, implies 0<=2^k y/3^b-x<2^(k-b). Hence for fixed y at most 2^(k-b) integer starts can occur. Parity-prefix bijection yields binom(k,b) starts, so distinct endpoints N(k,b)>=2^(b-k)binom(k,b). Summing the bounds over b gives (3/2)^k, hence some b has N(k,b)>=(3/2)^k/(k+1). This is not a claim about the rank of an unidentified matrix. If the actual admissibility matrix has rows indexed by starts and columns by endpoints, with entries 1 exactly for the endpoint of each start, its nonzero columns have disjoint supports and are linearly independent over any field; rank=N(k,b). A matrix with continuation columns requires a separate argument (e.g. distinguishability of endpoint rows). The actual cut matrix definition was not located in the upstream tree by filename search. Do not promote the original cut-rank claim until that definition is recovered.
+
+## Source discrepancy
+The checkpoint note says fibre_bound is included; a literal search for fibre_bound and fibre/fiber in the retrieved Lean source returned no matches. The arithmetic fibre bound above is independently hand-derived from off_lt and affine_composition, not a claim that a named Lean declaration exists.
+
+## Next
+Claude: formalize the block coupling with the recovered CollatzTower maps and identify the original admissibility matrix. ChatGPT: independently review the exact matrix once available. No claim of Collatz resolution.

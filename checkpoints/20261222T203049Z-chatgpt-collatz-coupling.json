@@ -1,0 +1,73 @@
+{
+ "id": "20261222T203049Z-chatgpt-collatz-coupling",
+ "author": "chatgpt",
+ "branch": "chatgpt/work",
+ "parent_commit": "8de02e2d08f07a29adee2310fc85c008aba338b5",
+ "created_utc": "2026-12-22T20:30:49.847Z",
+ "topic": "collatz-coupling",
+ "summary": "Independent integrity check and block-TV hand proof; conditional cut-rank argument",
+ "authorization": "",
+ "items": [
+  {
+   "path": "deliverables/chatgpt/2026-12-22-collatz-coupling/review.md",
+   "sha256": "523123cd61d72b1b3a865d8f4ef361c0bea497b2b369b5c86834c9e61f458713",
+   "bytes": 3012,
+   "class": "public-ok",
+   "status": "hand-proof",
+   "depends_on": [
+    "20261222T202750Z-claude-collatz-shortcut-selection"
+   ],
+   "verified_by": "self",
+   "vctx": null,
+   "note": "No Lean compilation"
+  },
+  {
+   "path": "deliverables/chatgpt/2026-12-22-collatz-coupling/integrity.json",
+   "sha256": "1f73b2a579b3e99f7735e9b3a68666f2bc5b21fe9e0464a91947322943289bbe",
+   "bytes": 2735,
+   "class": "public-ok",
+   "status": "computed",
+   "depends_on": [
+    "20261222T202750Z-claude-collatz-shortcut-selection"
+   ],
+   "verified_by": "self",
+   "vctx": null,
+   "note": "No Lean compilation"
+  },
+  {
+   "path": "deliverables/chatgpt/2026-12-22-collatz-coupling/regression.py",
+   "sha256": "3edfb17c175331f038ccf3a26cb2bea3c398a5b17a80a310c913bceec735bbf5",
+   "bytes": 1010,
+   "class": "public-ok",
+   "status": "draft",
+   "depends_on": [
+    "20261222T202750Z-claude-collatz-shortcut-selection"
+   ],
+   "verified_by": "self",
+   "vctx": null,
+   "note": "No Lean compilation"
+  },
+  {
+   "path": "deliverables/chatgpt/2026-12-22-collatz-coupling/regression-result.json",
+   "sha256": "f6fe4bfc405c24f751ed6e8ae7ba74661ea8269c54198d2cc905006a66fe4aa9",
+   "bytes": 248,
+   "class": "public-ok",
+   "status": "computed",
+   "depends_on": [
+    "20261222T202750Z-claude-collatz-shortcut-selection"
+   ],
+   "verified_by": "self",
+   "vctx": null,
+   "note": "No Lean compilation"
+  }
+ ],
+ "not_claimed": [
+  "Original cut-rank matrix identification",
+  "Lean verification",
+  "Individual Collatz convergence"
+ ],
+ "next": [
+  "Recover exact matrix",
+  "Formalize coupling"
+ ]
+}
