@@ -1,0 +1,4 @@
+m=8 class b=5 k=69: b reaches 162, b+64 reaches 1, union 162 of 256
+m=8 class b=5 k=70: b reaches 162, b+64 reaches 65, union 191 of 256
+m=8 class b=5 k=71: b reaches 162, b+64 reaches 256, union 256 of 256
+m=8 class b=5 k=72: b reaches 162, b+64 reaches 256, union 256 of 256

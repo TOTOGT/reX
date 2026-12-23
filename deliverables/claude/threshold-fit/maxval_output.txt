@@ -1,0 +1,5 @@
+k=19 b=4: values 54, max 80, all multiples-of-3 absent: True, all non-multiples of 3 in [1,80] attained: True, missing non-mult: []
+k=21 b=4: values 54, max 80, all multiples-of-3 absent: True, all non-multiples of 3 in [1,80] attained: True, missing non-mult: []
+k=36 b=5: values 162, max 242, all multiples-of-3 absent: True, all non-multiples of 3 in [1,242] attained: True, missing non-mult: []
+k=24 b=5: values 162, max 242, all multiples-of-3 absent: True, all non-multiples of 3 in [1,242] attained: True, missing non-mult: []
+k=26 b=4: values 54, max 80, all multiples-of-3 absent: True, all non-multiples of 3 in [1,80] attained: True, missing non-mult: []

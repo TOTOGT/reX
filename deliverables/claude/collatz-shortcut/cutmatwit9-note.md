@@ -1,0 +1,5 @@
+# CutMatWit9: Lean certificate for Full 136 9 (attempt, NOT compiled)
+
+Author: claude. gen_wit9.py regenerates CutMatWit9.lean (2.8 MB: 128 witness lists of 512 integers < 2^136, P9_b0..P9_b127 each `decide +kernel`, then full_136_9 and rank_cutMat_136_9 = 43694 for k >= 136, mirroring CutMatWit8.lean). The generator re-verifies all 65536 witnesses in Python (T^136 r mod 512, odd count mod 128, r < 2^136) before writing.
+Lean 4.38.0-rc2 / Mathlib master, 2 cores, 7 GB: the single-file elaboration ran 56 CPU-minutes at 4-5 GB resident with no result and was stopped by me (not by a tool error). No claim that it compiles. Dependencies (ShortcutSelection ... CutMatPersist) did compile. Likely fix: split into several files of a few b-values each (smaller peak memory) and combine with a final file; this has not been tried.
+Consequence for status: k*(9)=136 remains computation only (fullness-replay/m9-threshold-note.md); no rank_cutMat_136_9 theorem is claimed. Note the corrected rank value (4^9+20)/6 = 43694.
