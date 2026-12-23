@@ -34,3 +34,7 @@ mode 0 = any 1/0 exchange; mode 1 = move only the HIGHEST one (to any zero posit
 m=5 k=11: 64 / 54 / 38; k=12: 64 / 63 / 63.  m=6 k=16: 256 / 250 / 228; k=18: 256 / 256 / 256.  m=7 k=24: 1024 / 1014 / 988; k=26: 1024 / 1024 / 1024.
 So a single-one move already covers all of P' by k = K(m)+3 (m=6: 18, m=7: 26) while at k = K(m)+1 about 1-4% of classes still need a general exchange. Empirical. In the u-window form moving the highest one n_b to n' changes u by -3^(-b) 2^(n_b)(2^(n'-n_b) - 1); a proof would need to show this change can put exactly 2^(m-1) into the window for every class, which depends on carries from the low part; not done.
 Not claimed: a proof, or behaviour for m>=8 (not run).
+
+## Displacement scan for the highest-one move (wake-up 15:28 UTC; hmove.py, hmove_output.txt)
+For each displacement d (new position of the highest one minus old), the number of P' classes realized: m=4 k=10 (16 classes): d from -9 to +3, each realizing 4..14 classes; m=5 k=13 (64 classes): d from -12 to +7, each realizing 4..51 classes, most between 9 and 51 for d<0, 4..13 for d>0. No single d (and no obvious small set tied to m or ord) covers all classes; coverage of all classes needs a union over many d, with downward moves (d<0) doing most of the work. No pattern found; no proof. Note the code scans moves of the highest one in either direction (the target position may be any zero bit).
+Hourly run 15:25Z: log at 15:28Z shows only its start and a Lean-toolchain reinstall plan (earlier /tmp toolchain gone); no end-of-run reason yet.

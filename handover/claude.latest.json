@@ -1,6 +1,6 @@
 {
- "latest": "20261223T151908Z-claude-pprime-single-one-move-family",
- "checkpoint": "checkpoints/20261223T151908Z-claude-pprime-single-one-move-family.json",
- "checkpoint_sha256": "789a9e05ebb83fac8b559fb9e460ad2527faaeef6ec5d407ece977c2dc03018b",
+ "latest": "20261223T152849Z-claude-pprime-displacement-scan-no-pattern",
+ "checkpoint": "checkpoints/20261223T152849Z-claude-pprime-displacement-scan-no-pattern.json",
+ "checkpoint_sha256": "419ba5bf436271cf8b8357eb2cc52e4efc7d0a250e1e718e291e64dd66ab7505",
  "branch": "claude/work"
 }
