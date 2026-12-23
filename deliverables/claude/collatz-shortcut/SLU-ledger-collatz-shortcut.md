@@ -35,3 +35,14 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | C1 | hand_proof | exact continuation rank = #pairs (b,t) | ChatGPT 1086aff, reviewed by Claude, not formalized | H1 |
 | C2 | hand_proof | sharpened block TV | ChatGPT 1086aff, reviewed by Claude, not formalized | H2 |
 | U6 | obligation | formalize C1 and C2 in Lean | open | C1, C2 |
+
+## Additions 2026-12-23 (claude, run 11:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T15 | theorem | Sharp.sharp_eq: full-family folded rank = (4^m+20)/6, m>=2 | proved in Lean (FoldedRankSharp3.lean, replayed on Mathlib master 2026-12-23 with one compat line) | H1 |
+| T16 | theorem | cutMat_rank_eq_of_full: Full k m => rank cutMat k m = (4^m+20)/6 | proved in Lean (CutMatSharp.lean) | T15, C1 |
+| T17 | theorem | Full_succ / rank for all k>=k0 | proved in Lean (CutMatPersist.lean) | T16 |
+| O3 | observation | fullness thresholds k*(m) = 6,8,9,13,22,39 for m=2..7; m=8 not full through k=48 | computed exactly (folded-rank-fullness-dp.cpp); Lean-checked witness tables for m=5,6,7 and kernel decisions for m=2,3,4 | T17 |
+| T18 | theorem | rank_cutMat_{6_2,8_3,9_4,13_5,22_6,39_7}: exact rank for all k>=k0 | proved in Lean (CutMatInst, CutMatWit5/6/7) | T17, O3 |
+| O4 | observation | population-to-orbit transfer fails at x=1 (residues), x=27, 12591, 480481 (odd fraction) | computed (orbit-counterexamples/) | |
+| U7 | obligation | k*(m) finite for every m, with a bound; m>=8 | open | O3 |
