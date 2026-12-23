@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:33:14.524533+00:00",
+ "id": "20261223T113314Z-claude-stationary-law-replay-a-le-4",
+ "items": [
+  {
+   "bytes": 2355,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact rational, a<=4.",
+   "path": "deliverables/claude/stationary-replay/stationary_replay.py",
+   "sha256": "d575682e6afaf0849fdc4e3fcbfc90c83366199ff6960bd2f28ae55d29dfb0fa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 502,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/stationary-replay/stationary_replay_output.txt",
+   "sha256": "02461ac54843bc2a7ef898eb75662a091e635452fdff497469966e61441f5489",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Replay a=5..9 with a sparse exact solver",
+  "B2 fullness thresholds for m=7,8 need a method better than 2^k enumeration (k<=31 gives m7: 3302/4096, m8: 6368/16384, not full)"
+ ],
+ "not_claimed": [
+  "Levels a>=5 replayed (dense elimination does not scale; needs a separate method)",
+  "The general denominator identity or the global maximiser claim",
+  "Any statement about Collatz trajectories",
+  "Independent verification of ChatGPT's hand derivation"
+ ],
+ "parent_commit": "43c04419c1efa5f5643886bbeda29a313bfb84e2",
+ "summary": "Independent exact replay of the fair affine chain stationary law on Z/3^a for a=1..4 by dense Fraction Gaussian elimination from the chain definition (no cycle formula). Results agree with ChatGPT run.txt (3326c62): stationary equation holds exactly, support is exactly the units, unique maximiser at -1, c_a = 1.333333333333, 1.396825396825, 1.421209034763, 1.435760728329, common denominator exactly 2^(2*3^(a-1))-1.",
+ "topic": "stationary-law-replay-a-le-4"
+}
