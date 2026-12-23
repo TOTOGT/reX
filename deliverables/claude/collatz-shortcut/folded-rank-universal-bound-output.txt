@@ -1,0 +1,9 @@
+m 2 |<3>| 2 full rank 6 formula 6 OK
+m 3 |<3>| 2 full rank 14 formula 14 OK
+m 4 |<3>| 4 full rank 46 formula 46 OK
+m 5 |<3>| 8 full rank 174 formula 174 OK
+m 6 |<3>| 16 full rank 686 formula 686 OK
+m 7 |<3>| 32 full rank 2734 formula 2734 OK
+m 8 |<3>| 64 full rank 10926 formula 10926 OK
+m 9 |<3>| 128 full rank 43694 formula 43694 OK
+formula failures 0 ; bound checks 96 violations 0
