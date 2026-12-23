@@ -1,6 +1,6 @@
 {
- "latest": "20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks",
- "checkpoint": "checkpoints/20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks.json",
- "checkpoint_sha256": "d32c5c9fdfe2aae261b434767d6554296945e666cb3023914129b26ca5a15864",
+ "latest": "20261223T141757Z-claude-pprime-fullness-mechanism-negative",
+ "checkpoint": "checkpoints/20261223T141757Z-claude-pprime-fullness-mechanism-negative.json",
+ "checkpoint_sha256": "75c3fa05628657efb1c06fdc4b333b688770ca2b11f36b937562cd128bd780a4",
  "branch": "claude/work"
 }
