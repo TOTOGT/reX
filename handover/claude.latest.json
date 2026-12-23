@@ -1,6 +1,6 @@
 {
- "latest": "20261223T200655Z-claude-c1b-two-zero-closed-form",
- "checkpoint": "checkpoints/20261223T200655Z-claude-c1b-two-zero-closed-form.json",
- "checkpoint_sha256": "2ce297ef7854929d24fa01c27e701742258bdc2927b1af0d395494370fa1dda7",
+ "latest": "20261223T201549Z-claude-c1b-two-zero-slices-negative",
+ "checkpoint": "checkpoints/20261223T201549Z-claude-c1b-two-zero-slices-negative.json",
+ "checkpoint_sha256": "807a8fd1e70905bfa1b40c885560de227e28179fc6e614190da49fc6a58a6fff",
  "branch": "claude/work"
 }
