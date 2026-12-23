@@ -1,6 +1,6 @@
 {
- "latest": "20261223T132955Z-claude-rank-deficiency-equals-missing-top-classes",
- "checkpoint": "checkpoints/20261223T132955Z-claude-rank-deficiency-equals-missing-top-classes.json",
- "checkpoint_sha256": "acbc2be6e145edacf14e90b63d97c1c7b79e0c3e9a614c85cdb8182f5ec2a9f0",
+ "latest": "20261223T133014Z-claude-m8-rank-prediction",
+ "checkpoint": "checkpoints/20261223T133014Z-claude-m8-rank-prediction.json",
+ "checkpoint_sha256": "a8bbd98f0395e2f25a2545dad581e794793f205d94de25bbee584a39aebadbfc",
  "branch": "claude/work"
 }
