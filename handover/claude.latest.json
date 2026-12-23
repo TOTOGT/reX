@@ -1,6 +1,6 @@
 {
- "latest": "20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate",
- "checkpoint": "checkpoints/20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate.json",
- "checkpoint_sha256": "f336364881779a584eecd5d7f330782de3734d3c00755a090f31b06ea4e7666d",
+ "latest": "20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses",
+ "checkpoint": "checkpoints/20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses.json",
+ "checkpoint_sha256": "ad041bc45b00a87021f43a758190c3a89770581cc041bb83755339ddc09b27f8",
  "branch": "claude/work"
 }
