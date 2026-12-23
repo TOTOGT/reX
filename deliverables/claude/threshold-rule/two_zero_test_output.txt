@@ -1,0 +1,10 @@
+m=5 c=4 b=3 k=d+c+1=13 |V_b mod M|=18 two-zero image=30 uncovered=0
+m=6 c=5 b=4 k=d+c+1=22 |V_b mod M|=48 two-zero image=64 uncovered=0
+m=7 c=6 b=5 k=d+c+1=39 |V_b mod M|=124 two-zero image=128 uncovered=0
+m=8 c=6 b=5 k=d+c+1=71 |V_b mod M|=162 two-zero image=256 uncovered=0
+m=9 c=7 b=6 k=d+c+1=136 |V_b mod M|=414 two-zero image=512 uncovered=0
+m=10 c=7 b=6 k=d+c+1=264 |V_b mod M|=486 two-zero image=1024 uncovered=0
+m=11 c=8 b=7 k=d+c+1=521 |V_b mod M|=1412 two-zero image=2048 uncovered=0
+m=12 c=9 b=8 k=d+c+1=1034 |V_b mod M|=3552 two-zero image=4096 uncovered=0
+m=13 c=9 b=8 k=d+c+1=2058 |V_b mod M|=4374 two-zero image=8192 uncovered=0
+m=14 c=10 b=9 k=d+c+1=4107 |V_b mod M|=12022 two-zero image=16384 uncovered=0

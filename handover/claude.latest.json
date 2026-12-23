@@ -1,6 +1,6 @@
 {
- "latest": "20261223T224028Z-claude-threshold-rule-table",
- "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
- "checkpoint_sha256": "9b807f2b47403a835b7cdb47c1dac8957c65fa6e088b62b783ce514d99c3670c",
+ "latest": "20261223T224919Z-claude-threshold-rule-B",
+ "checkpoint": "checkpoints/20261223T224919Z-claude-threshold-rule-B.json",
+ "checkpoint_sha256": "ab33d1ae7e74e161307ce8031ce78c9cb927f2b46dc60dcc0c578fe3334f9b1e",
  "branch": "claude/work"
 }
