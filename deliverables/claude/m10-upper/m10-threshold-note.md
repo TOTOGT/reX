@@ -14,3 +14,5 @@ At k=263, class s=6 consists of b=6 and b=262 only. For b=6, T^k r < 741 (CutFol
 Result: k*(10) = 264 = 2^8 + 8. Sequence m=2..10: 6, 8, 9, 13, 22, 39, 71, 136, 264. s_m = k* - 2^(m-2): 5,6,5,5,6,7,7,8,8. Falls in the 264..266 range guessed in threshold-fit/note.md (a guess made before the computation).
 Not claimed: Lean witness tables for m=10, any m>=11, a formula, independent verification, the rank-saturation threshold for m=10 (differs from coverage at m=6,7).
 Rerun: python3 m10_witness.py 264 10 40000 4 100000 (about 5 min on 2 cores; random sampling, so a different seed could in principle leave a key uncovered; the recorded run covered all).
+
+Relation to the parallel conjecture k*(m)=2^(m-2)+b*(m)+2 (threshold-fit/hourly checkpoint 20261223T170656Z, not proved): it predicted k*(10)=264 before this computation; the computed value agrees. One agreeing data point beyond the fitted range m=4..9; it is not a proof. Its prediction k*(11)=521 is untested (about 1M keys, Python search too slow; needs a C implementation with bignum or a smarter construction).
