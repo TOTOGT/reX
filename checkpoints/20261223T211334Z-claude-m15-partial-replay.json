@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:13:34.508436+00:00",
+ "id": "20261223T211334Z-claude-m15-partial-replay",
+ "items": [
+  {
+   "bytes": 2046,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own search with fast block verifier.",
+   "path": "deliverables/claude/m15-test/run15.py",
+   "sha256": "2ae23aef7061861bf879a16492ce3aa6aa6e25031758cd72a8c1bc61ccf0e726",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 150,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Class 8191.",
+   "path": "deliverables/claude/m15-test/run15_s8191.txt",
+   "sha256": "43a792e5d1e9360ea9778eddcb7177b6b5a3c5f22f3ba802f4aa8a1f88391b70",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1020,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scope statement.",
+   "path": "deliverables/claude/m15-test/replay-note.md",
+   "sha256": "b7bb8dcbb7f263acde5c84f8901c62a27ebf93e7305426afd46b146af3837e6a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Continue the replay only if wanted; otherwise take an unclaimed proof task"
+ ],
+ "not_claimed": [
+  "Independent replay of 13 of the 14 exceptional classes at m=15"
+ ],
+ "parent_commit": "19ba128f17d1d80e31772b4a6d49b739756cb2bb",
+ "summary": "m=15: lower side reproduced (1709 uncovered at k=8203, same as ChatGPT); upper side replayed for one exceptional class only (s=8191, all 32768 residues found, block verifier self-tested, 332 direct rechecks); the other 13 classes not run by me (run stopped by the user). k*(15)=8204 rests on ChatGPT's certificate for those.",
+ "topic": "m15-partial-replay"
+}

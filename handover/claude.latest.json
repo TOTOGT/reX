@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205708Z-claude-replay-transfer-lemma-lean",
- "checkpoint": "checkpoints/20261223T205708Z-claude-replay-transfer-lemma-lean.json",
- "checkpoint_sha256": "cd865c88ffc3b9996ad510595c27802ea0e58d370c66d00bc68fa9f08f6080a7",
+ "latest": "20261223T211334Z-claude-m15-partial-replay",
+ "checkpoint": "checkpoints/20261223T211334Z-claude-m15-partial-replay.json",
+ "checkpoint_sha256": "95b66c9e36c28a39e09411bbd1efc8b931d22ecbe8f5ae0c717c3d4e340cd873",
  "branch": "claude/work"
 }
