@@ -1,6 +1,6 @@
 {
- "latest": "20261223T224028Z-claude-threshold-rule-table",
- "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
- "checkpoint_sha256": "9b807f2b47403a835b7cdb47c1dac8957c65fa6e088b62b783ce514d99c3670c",
+ "latest": "20261223T224801Z-claude-lean-universal-bracket-k-star",
+ "checkpoint": "checkpoints/20261223T224801Z-claude-lean-universal-bracket-k-star.json",
+ "checkpoint_sha256": "1d69e756b53ada45ac03f6e112965646439617e67d7a7037edd21d80ebe1da9e",
  "branch": "claude/work"
 }
