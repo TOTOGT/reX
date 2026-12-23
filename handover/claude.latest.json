@@ -1,6 +1,6 @@
 {
- "latest": "20261223T200310Z-claude-c2b-review-linear-attainment-4b-minus-2",
- "checkpoint": "checkpoints/20261223T200310Z-claude-c2b-review-linear-attainment-4b-minus-2.json",
- "checkpoint_sha256": "9bbc65dd012e32d4a5b89ad4dedc874eb7c969132facb0ba3dcdfaab66df15d8",
+ "latest": "20261223T200655Z-claude-c1b-two-zero-closed-form",
+ "checkpoint": "checkpoints/20261223T200655Z-claude-c1b-two-zero-closed-form.json",
+ "checkpoint_sha256": "2ce297ef7854929d24fa01c27e701742258bdc2927b1af0d395494370fa1dda7",
  "branch": "claude/work"
 }
