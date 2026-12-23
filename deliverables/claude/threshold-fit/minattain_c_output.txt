@@ -1,0 +1,20 @@
+b=10 k=22 reached 38398/39366 outside_V_b=0
+b=10 k=23 reached 39276/39366 outside_V_b=0
+b=10 k=24 reached 39364/39366 outside_V_b=0
+b=10 k=25 reached 39366/39366 outside_V_b=0
+b=10 first full k=25
+b=11 k=24 reached 115920/118098 outside_V_b=0
+b=11 k=25 reached 117923/118098 outside_V_b=0
+b=11 k=26 reached 118097/118098 outside_V_b=0
+b=11 k=27 reached 118098/118098 outside_V_b=0
+b=11 first full k=27
+b=12 k=26 reached 349579/354294 outside_V_b=0
+b=12 k=27 reached 353959/354294 outside_V_b=0
+b=12 k=28 reached 354291/354294 outside_V_b=0
+b=12 k=29 reached 354294/354294 outside_V_b=0
+b=12 first full k=29
+b=13 k=28 reached 1053143/1062882 outside_V_b=0
+b=13 k=29 reached 1062317/1062882 outside_V_b=0
+b=13 k=30 reached 1062881/1062882 outside_V_b=0
+b=13 k=31 reached 1062882/1062882 outside_V_b=0
+b=13 first full k=31

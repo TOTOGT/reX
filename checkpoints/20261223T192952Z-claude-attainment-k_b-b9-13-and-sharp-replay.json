@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:29:52.006964+00:00",
+ "id": "20261223T192952Z-claude-attainment-k_b-b9-13-and-sharp-replay",
+ "items": [
+  {
+   "bytes": 1092,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exhaustive C program.",
+   "path": "deliverables/claude/threshold-fit/minattain_c.c",
+   "sha256": "e548fdf45a8cafa707546f775847800c2152a81b9f4d401a70088a99de05876f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 820,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output b=10..13.",
+   "path": "deliverables/claude/threshold-fit/minattain_c_output.txt",
+   "sha256": "30d7555b8936f6835669666e42673c3dfcf0a36d77d8d83abddfcb0029f3b26f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Note; empirical only.",
+   "path": "deliverables/claude/threshold-fit/attain-b9-13-note.md",
+   "sha256": "a5829ed33205d93ad6cfe70e1a58fff9d5bbae9508c059eaada36eda44530091",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Explicit itinerary family reaching every v by k=2b+O(1)",
+  "Explain the jump from 2b+4 to 2b+5 at b=10",
+  "Lean class-7 counting"
+ ],
+ "not_claimed": [
+  "k_b formula for any b>=14",
+  "k_b=2b+4 for all b",
+  "Proof of small-k attainment"
+ ],
+ "parent_commit": "1d4c35563ae21ce054a2297cafb33e2dae5acda9",
+ "summary": "Exhaustive C replay and extension of first full attainment of V_b: k_b = 22,25,27,29,31 for b=9..13 (full sequence 2,6,9,11,14,16,18,20,22,25,27,29,31). The 2b+4 pattern breaks at b=10 (2b+5 for b=10..13). Also replayed under a fresh Lean 4.38.0-rc2/Mathlib master install: OrderThree, FoldedCount, FoldedRankBound, FoldedRankBoundR, FoldedRankSharp, Sharp2, Sharp3 (sharp_eq, rank exactly (4^m+20)/6) all compile with no errors, no sorry (own replay, not independent verification by another party).",
+ "topic": "attainment-k_b-b9-13-and-sharp-replay"
+}
