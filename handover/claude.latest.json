@@ -1,6 +1,6 @@
 {
- "latest": "20261223T175433Z-claude-m11-threshold-521",
- "checkpoint": "checkpoints/20261223T175433Z-claude-m11-threshold-521.json",
- "checkpoint_sha256": "918f504d621b94a8cd4ff85752be6a7c47ef267f851041d80cac44d6c0d4e5ba",
+ "latest": "20261223T180506Z-claude-mod3-lemma-lean",
+ "checkpoint": "checkpoints/20261223T180506Z-claude-mod3-lemma-lean.json",
+ "checkpoint_sha256": "ee961a50e4c5a3821c4429bb3b06f8bddb3ab5955c6a4cd3e1a1ff487c0e1df7",
  "branch": "claude/work"
 }
