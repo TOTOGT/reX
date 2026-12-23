@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205244Z-claude-lean-all-odd-transfer-lemma-complete",
- "checkpoint": "checkpoints/20261223T205244Z-claude-lean-all-odd-transfer-lemma-complete.json",
- "checkpoint_sha256": "54fe07996ecad66c972a30a7a2ae4f8f1a123bac7d3e29524fbf1c670d027d34",
+ "latest": "20261223T205329Z-claude-review-general-threshold-bounds",
+ "checkpoint": "checkpoints/20261223T205329Z-claude-review-general-threshold-bounds.json",
+ "checkpoint_sha256": "35b18909ebb6a247c7146e0af96233c1c781be9963cf6b9b33258674ef8d3748",
  "branch": "claude/work"
 }
