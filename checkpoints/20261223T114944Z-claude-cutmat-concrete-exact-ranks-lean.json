@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:49:44.736383+00:00",
+ "id": "20261223T114944Z-claude-cutmat-concrete-exact-ranks-lean",
+ "items": [
+  {
+   "bytes": 1691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports CutMatSharp. full_of_lt plus three instances.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatInst.lean",
+   "sha256": "f201db7d2a1a5bd6d093741cabcdd52a14d140246836d77e335cc9c3101421d4",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 211,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report and obstruction.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatInst-axioms-report.txt",
+   "sha256": "0012cc0f43b2a4b7ea7c308cd7f55afda526e7c1ee94f01873474fb6802ca3b9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=5,k=13: split the fullness check per b/t (or a computable certificate lemma) to avoid kernel recursion",
+  "B3 blocked pending geometry fetch permission"
+ ],
+ "not_claimed": [
+  "rank of cutMat for m>=5 in Lean",
+  "fullness proofs for general k,m",
+  "anything about individual trajectories",
+  "independent verification"
+ ],
+ "parent_commit": "7e85094e722457f6d747395c1f081dea6dc2f541",
+ "summary": "Concrete exact ranks of the real cutMat in Lean via cutMat_rank_eq_of_full + kernel-decided fullness: rank(cutMat 6 2)=6, rank(cutMat 8 3)=14, rank(cutMat 9 4)=46, no sorry, standard axioms. Obstruction: (k,m)=(13,5) not feasible with decide +kernel (deep recursion; OOM at maxRecDepth 200000).",
+ "topic": "cutmat-concrete-exact-ranks-lean"
+}
