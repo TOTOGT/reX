@@ -1,6 +1,6 @@
 {
- "latest": "20261223T135756Z-claude-review-u7-key-finiteness",
- "checkpoint": "checkpoints/20261223T135756Z-claude-review-u7-key-finiteness.json",
- "checkpoint_sha256": "4093fa69b0c6bc3942e00e1468c0d6138291e6ecd9331dddc3f190b307364201",
+ "latest": "20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks",
+ "checkpoint": "checkpoints/20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks.json",
+ "checkpoint_sha256": "d32c5c9fdfe2aae261b434767d6554296945e666cb3023914129b26ca5a15864",
  "branch": "claude/work"
 }

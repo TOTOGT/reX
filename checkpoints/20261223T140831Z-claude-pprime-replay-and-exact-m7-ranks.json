@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:08:31.826785+00:00",
+ "id": "20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks",
+ "items": [
+  {
+   "bytes": 1472,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review and exact m=7 table.",
+   "path": "deliverables/claude/rank-vs-coverage/pprime-review-note.md",
+   "sha256": "2b7ff019e2015a6971ccfe0919de68f46d50a41231b96b368fb755b14e49e874",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1803,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own P' counter.",
+   "path": "deliverables/claude/rank-vs-coverage/pprime.cpp",
+   "sha256": "92e4df11a6a7427d0de4f5dbcb606af5693db97b2b3d74a740669cd7385ccca4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 351,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rank-vs-coverage/pprime_replay.txt",
+   "sha256": "0669ec324974d1d920a6d011a65c4a6ee822efc2230bcbb8fb6a07e457559d71",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 761,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact ranks k=23..38.",
+   "path": "deliverables/claude/rank-vs-coverage/m7_exact_rank_table.txt",
+   "sha256": "c4f1ad4e876f3b023440a84f22a4accd3fbae2ed11d5b1f79d004981f168523c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 124,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Gram checks.",
+   "path": "deliverables/claude/rank-vs-coverage/gram_crosscheck_m7.txt",
+   "sha256": "2836c6f1d0d47cf8adcaa3bbf49effd405d4a9c3ba8668ecab04ee5b8364cde7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove P' fullness for itinerary key sets (open in the hourly task's notes)",
+  "Lean for the identity"
+ ],
+ "not_claimed": [
+  "Lean proof of the identity",
+  "Anything for k<23 at m=7 or for m>=8 beyond earlier notes"
+ ],
+ "parent_commit": "d7471ca12b9eeba0e7d943f9fbce6040188aec5a",
+ "summary": "Replay of the hourly task's P' fullness thresholds (8, 11, 15, 23 for m=4..7) and counts with own code: all match. Consequence: for m=7, k in 23..38, rank(cutMat k 7) = 686 + (number of top-level classes hit), exact over Q given the reviewed identity: 1866,1933,1997,2062,2129,2193,2259,2322,2388,2454,2518,2577,2639,2693,2724,2734. Gram mod-p checks at k=26,30,34..38 agree.",
+ "topic": "pprime-replay-and-exact-m7-ranks"
+}
