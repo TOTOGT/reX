@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:54:50.675536+00:00",
+ "id": "20261223T235450Z-claude-m12-exact-zero-class-z2-z3",
+ "items": [
+  {
+   "bytes": 5483,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=12 section",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "175fa9212127d58b30c4bcbcd68b775a05fef89621154abdc2920b5720970fc3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "Try a rigorous argument for L2 or run z=4..6 at m=12 in short batches.",
+ "not_claimed": [
+  "Proof of H(m)",
+  "z>=4 at m=12",
+  "m>=13"
+ ],
+ "parent_commit": "fce09d28eab6004505614f98c8c3f68afea2dfa8",
+ "summary": "Deterministic lexicographic enumeration at m=12, k=1034: z=2 covers all 4096 residues within 35598 zero sets, z=3 within 39280. Extends the exact exceptional-class FULL rows to m=12 for the critical zero counts. Only z=2,3 run; other z not done.",
+ "topic": "m12-exact-zero-class-z2-z3"
+}

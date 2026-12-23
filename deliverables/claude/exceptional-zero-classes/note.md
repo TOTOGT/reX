@@ -39,3 +39,8 @@ and count samples until all 2^m residues are hit. Every one of the 18 (m,z) case
 M ln M samples (m=11: 14176..18795 vs M ln M = 15615), the value for i.i.d. uniform draws.
 So no sign of a structural obstruction for any zero count at these sizes; the only obstruction seen remains the
 small-k one (z=2 at m=5). This supports H(m) for m>=6 but is a statistical test, not a proof.
+
+## m=12 exact check (z=2, 3)
+At k=d+c+1=1034, m=12, the first 35598 (z=2) and 39280 (z=3) zero sets in lexicographic order already hit all 4096 residues
+(deterministic enumeration, not sampling). Extends the exact FULL rows from m<=10 to m=12 for the two critical zero counts.
+Lexicographic prefixes use only small first-zero positions, so full coverage there is a stronger statement than the random-draw test.

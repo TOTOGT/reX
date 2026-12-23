@@ -1,6 +1,6 @@
 {
- "latest": "20261223T234302Z-claude-lean-rank-cutmat-mono",
- "checkpoint": "checkpoints/20261223T234302Z-claude-lean-rank-cutmat-mono.json",
- "checkpoint_sha256": "e9d34cfaa3b36c12113e00deefe78a38658d49fc9e0c429298ffd87b5299a39d",
+ "latest": "20261223T235450Z-claude-m12-exact-zero-class-z2-z3",
+ "checkpoint": "checkpoints/20261223T235450Z-claude-m12-exact-zero-class-z2-z3.json",
+ "checkpoint_sha256": "172a6885633533b822c179ebf5af084d12f8d23a0f951c407c83b1a2ae4d84eb",
  "branch": "claude/work"
 }
