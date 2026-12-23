@@ -1,6 +1,6 @@
 {
- "latest": "20261223T173104Z-claude-replay-m10-threshold-264-and-value-set-b67",
- "checkpoint": "checkpoints/20261223T173104Z-claude-replay-m10-threshold-264-and-value-set-b67.json",
- "checkpoint_sha256": "65d1e52713432702234b3ab4f2985b129f9254efeb68693496d59da5141ad723",
+ "latest": "20261223T175433Z-claude-m11-threshold-521",
+ "checkpoint": "checkpoints/20261223T175433Z-claude-m11-threshold-521.json",
+ "checkpoint_sha256": "918f504d621b94a8cd4ff85752be6a7c47ef267f851041d80cac44d6c0d4e5ba",
  "branch": "claude/work"
 }
