@@ -16,3 +16,18 @@ Not claimed: H(m) for any m beyond these runs, any general proof, or independenc
 2. Minimal k for which the z=2 words alone cover Z/2^m (exact enumeration): m=4..10: 9, 15, 22, 34, 54, 80, 115, growing like about 2.5*2^(m/2), while d+c+1 grows like 2^(m-2). For z=3: 8, 11, 13, 18, 23, 30, 36. So beyond m≈7 the problem has exponentially growing slack; the pigeonhole bound C(k,2) >= 2^m only asks k >= about 2^((m+1)/2), and the data sit at about 2.5 times that.
 3. Heuristic for a proof: with u = 2/3 (2-adically small), the z=2 endpoint mod 2^m is -3^b times the bit window [k, k+m) of -(1 - 9u^k + u^z1 + 3u^z2) mod 2^(k+m) (e = floor(r'/2^k)), i.e. a sum of windows of the binary expansions of 3^(-z1), 3^(-z2). A deterministic proof of surjectivity needs an equidistribution/additive-structure statement about these windows; I have no proof and have not found an algebraic shortcut. One-parameter slices do not cover (earlier negative result).
 Not claimed: any proof of H(m) or of the sharp threshold.
+
+## A5 update (2026-12-23 evening): z=2 coverage threshold follows a coupon-collector law
+
+Exact minimal k such that length-k words with exactly two zeros hit every residue mod 2^m
+(m=11 added, `min_k_z2_ext.py`): m=4..11 -> 9, 15, 22, 34, 54, 80, 115, 171.
+Compared with sqrt(2 M ln M), M=2^m: 9.4, 14.9, 23.1, 35.2, 53.3, 79.9, 119.1, 176.7 (within about 4 percent).
+Reading: C(k,2) pairs behave like uniform random draws of Z/2^m, so coverage needs C(k,2) ~ M ln M.
+Required depth is d+c+1 with d=2^(m-2), so slack factor d / sqrt(2 M ln M) grows like 2^(m/2)/sqrt(m).
+
+Weakest sufficient covering lemma (A5, stated, NOT proved):
+  L2(m): the map (z1<z2) -> endpoint of 1^z1 0 1^(z2-z1-1) 0 1^(k-2-z2) mod 2^m is onto Z/2^m for all k >= K2(m),
+  with K2(m) <= 2^(m-2) + c(m) + 1 (true numerically m=6..11; tight at m=6).
+Analogous L_z for z>=3 is easier (z=3 thresholds 8,11,13,18,23,30,36 for m=4..10).
+A deterministic proof needs equidistribution of the pair (3^-z1-type windows); only a heuristic exists.
+Not claimed: any proof of L2; the sharp threshold k*(m)=d+c+1.
