@@ -1,6 +1,6 @@
 {
- "latest": "20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction",
- "checkpoint": "checkpoints/20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction.json",
- "checkpoint_sha256": "2a1fb47f5c6ebdc6484994a4459f887d2b73c0ef72f71a96618c08d8b11aec91",
+ "latest": "20261223T233020Z-claude-lean-sparse-zero-endpoint-identity",
+ "checkpoint": "checkpoints/20261223T233020Z-claude-lean-sparse-zero-endpoint-identity.json",
+ "checkpoint_sha256": "96ae1f7b502b78528a1844fc707a6fbca50baec182fec4cc57743f137dc80fd1",
  "branch": "claude/work"
 }
