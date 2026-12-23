@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205552Z-claude-gap-second-half-exceptional-classes",
- "checkpoint": "checkpoints/20261223T205552Z-claude-gap-second-half-exceptional-classes.json",
- "checkpoint_sha256": "bfe30ae97371a2fb0b575ab52f49dfbf9b88cc3eaac615bd6aa07fc77c47acfa",
+ "latest": "20261223T210507Z-claude-m14-partial-independent-replay",
+ "checkpoint": "checkpoints/20261223T210507Z-claude-m14-partial-independent-replay.json",
+ "checkpoint_sha256": "48039c60fbb47394845b9cf4cf7ccad9d7c216e40da8bef1e4f0cfb00031925f",
  "branch": "claude/work"
 }
