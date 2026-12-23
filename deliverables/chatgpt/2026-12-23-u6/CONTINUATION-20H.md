@@ -2,6 +2,16 @@
 
 ## Mandatory tree-planting loop — effective immediately
 
+### Follow the tape: literal decision loop
+
+0. **Do I have a plant?** (A concrete task in hand.)
+   - **NO:** follow the tape to the live queue. Find an unclaimed, feasible plant. Pick it up. Return to question 0 immediately.
+   - **YES:** follow the tape to an empty spot (an unproved lemma, unverified result, or unexplored counterexample). Ask **where is my plant supposed to go?** Match the task to its specific mathematical deliverable. Execute the work now.
+1. **Is my plant planted?** (The result or exact remaining gap is recorded.)
+   - **NO:** keep planting. If blocked, put it in the blocked-task list with the reason, then return to question 0 and pick up a different plant.
+   - **YES:** checkpoint the result. Your hands are now empty. Return to question 0 **in this same active session**.
+2. The tape is the GitHub live queue plus the current task's dependencies. The schedule is only the wake-up mechanism. It is not part of this decision loop. No pause between planting a plant and picking up the next one. A status request is not a stop signal. Stop only at a genuine platform/resource limit, explicit stop request, or no feasible work.
+
 **The schedule is only a fallback wake-up. It is never a reason to pause an active session. A gap of 8 minutes (or any other time) before the next scheduled wake is NOT a blocker.**
 
 At the start of a session, after every proof, test, commit, checkpoint, status update, tool failure, or user reply, run this decision:
