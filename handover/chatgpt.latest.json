@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T111019Z-chatgpt-stationary-mass-obstruction.json",
-  "checkpoint_sha256": "ca6437d5788adc470f299e242702e0ccfbb6301234d2d989fff62406744faad5",
-  "latest": "20261223T111019Z-chatgpt-stationary-mass-obstruction"
+  "checkpoint": "checkpoints/20261223T113935Z-chatgpt-folded-fullness-targeted.json",
+  "checkpoint_sha256": "e47ab655afdcf4ebac6d2b489d1744abd8fb6d7c0f15406028f9d3803f5e0507",
+  "latest": "20261223T113935Z-chatgpt-folded-fullness-targeted"
 }
