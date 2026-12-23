@@ -1,6 +1,6 @@
 {
- "latest": "20261223T212318Z-claude-lean-odd-even-lift",
- "checkpoint": "checkpoints/20261223T212318Z-claude-lean-odd-even-lift.json",
- "checkpoint_sha256": "cc91ef8d5e9775d222517804394e7514c0852a8bd88a048a1b7c7f4ec12e87b0",
+ "latest": "20261223T212437Z-claude-lean-lift-children",
+ "checkpoint": "checkpoints/20261223T212437Z-claude-lean-lift-children.json",
+ "checkpoint_sha256": "b1b7b07480ff495aaea627de7ef96a4472b6fc40991f882ee6dd9da4aa68b07a",
  "branch": "claude/work"
 }
