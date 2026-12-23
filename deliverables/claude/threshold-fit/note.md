@@ -35,3 +35,7 @@ Hence the below-only class b is complete iff the folded set covers Z/2^m, i.e. i
    k*(m) = 2^(m-2) + b*(m) + 2.
 prediction_table.txt: m=4..9 give 9, 13, 22, 39, 71, 136, equal to the computed thresholds (m=4 now fits too); m=2,3 do not (4 vs 6, 6 vs 8); new predictions (not computed): k*(10)=264, k*(11)=521, k*(12)=1034, k*(13)=2058. The hourly task's Lean bound k*(10) >= 262 is consistent with 264.
 Status: conjecture supported by six computed thresholds (m=4..9), with a hand-provable half (mod 3) and a computed half (value set exactly {v < 3^b, 3 does not divide v} for b=4,5 only; the general statement is not proved, nor is the "+2" step, nor that classes b > b* complete in time). Not claimed: any proof; the m>=10 values are predictions.
+
+## Update 17:15 UTC: value set for b=6,7 and the m=10 test
+Computed (valueset_b67.txt): the below-only value set equals {1<=v<=3^b-1, 3 does not divide v} for b=6 (k=40,46; 486 values) and b=7 (k=36,44; 1458 values), so b=4..7 all confirmed.
+m=10: the prediction k*(10)=264 was made before computing; the hourly task then found witnesses at k=264 and a counting bound at 263, and I replayed both independently (deliverables/claude/m10-replay): k*(10)=264 holds (Full(264,10) by 262144 verified witnesses; not Full(263,10) by the class-6 counting). One out-of-sample success for the conjecture; still not proved.
