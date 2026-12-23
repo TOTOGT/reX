@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:33:22.729347+00:00",
+ "id": "20261223T233322Z-claude-z2-coverage-coupon-collector-law",
+ "items": [
+  {
+   "bytes": 4455,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "A5 update section",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "5d6ac8f0b29155a10542a4b71901e4d0846a736f7c4ab55968415374c909fc61",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 336,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=11 run only; m=12 timed out at 100 s",
+   "path": "deliverables/claude/exceptional-zero-classes/min_k_z2_ext.py",
+   "sha256": "19978bead40d26786be5353685bef478454acbca440860a2aa667a51d4ab7279",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A6: z>=3 classes with the same pair-count argument; try a rigorous counting or 2-adic argument for L2.",
+ "not_claimed": [
+  "Proof of L2",
+  "Sharp threshold k*(m)=d+c+1",
+  "Anything for m>=12 on z=2"
+ ],
+ "parent_commit": "decbdf774fb5fc8d330089408197c17e19605ce2",
+ "summary": "Extended exact two-zero minimal-k data to m=11 (171) and found it tracks sqrt(2 M ln M) within about 4 percent for m=4..11, so slack against the required depth d+c+1 grows like 2^(m/2)/sqrt(m). Stated the weakest sufficient covering lemma L2(m) (onto map for k >= K2(m) <= d+c+1), numerically true m=6..11, not proved.",
+ "topic": "z2-coverage-coupon-collector-law"
+}
