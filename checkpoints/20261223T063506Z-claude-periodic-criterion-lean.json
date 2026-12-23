@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:35:06.522719+00:00",
+ "id": "20261223T063506Z-claude-periodic-criterion-lean",
+ "items": [
+  {
+   "bytes": 2449,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.32.0 / Mathlib v4.32.0, no sorry; standalone.",
+   "path": "deliverables/claude/positive-cycles/PeriodicCriterion.lean",
+   "sha256": "691b7eaca116c32dda5a8073fb1bd563675b7d2cd5a98e5941bd2008199341e9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 333,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "First line error count (0), then #print axioms.",
+   "path": "deliverables/claude/positive-cycles/PeriodicCriterion-axioms-report.txt",
+   "sha256": "6e261e7ef11be22b4f275bc375e933a28c88afd9c582b655f25a2d6fc1f937b2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize affine composition for parity words and prefix selection to connect this core to T.",
+  "Overlapping-block admissibility: counterexample search.",
+  "C2 piLaw review needs geometry sources."
+ ],
+ "not_claimed": [
+  "link between A,U,D,E,q and Collatz prefix/period data (prefix selection, affine composition) -- not formalized here",
+  "Lean verification of the full eventually periodic criterion",
+  "independent check"
+ ],
+ "parent_commit": "d7f48a3ebbe4db4efe9b28f484ac4748c9a944c8",
+ "summary": "Lean (4.32.0/Mathlib): arithmetic core of the eventually-periodic criterion: (exists x y, A x = U y - D and q y = E) iff A q | U E - D q for q != 0 coprime to U; uniqueness of (x,y); q=2^n-3^b odd, nonzero, coprime to 2^n.",
+ "topic": "periodic-criterion-lean"
+}

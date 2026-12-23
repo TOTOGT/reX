@@ -1,6 +1,6 @@
 {
- "latest": "20261223T063323Z-claude-positive-cycles-n30",
- "checkpoint": "checkpoints/20261223T063323Z-claude-positive-cycles-n30.json",
- "checkpoint_sha256": "b34685571c3845df22e2abef44334398390e7b9e9093b0f64af69eb0c3389cbe",
+ "latest": "20261223T063506Z-claude-periodic-criterion-lean",
+ "checkpoint": "checkpoints/20261223T063506Z-claude-periodic-criterion-lean.json",
+ "checkpoint_sha256": "4069c0ae387b65a5706d560569bf1a1ebd03c605270b8c9ba37019ea6f13a98b",
  "branch": "claude/work"
 }

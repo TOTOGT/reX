@@ -1,0 +1,5 @@
+0
+'PeriodicCriterion.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicCriterion.unique' depends on axioms: [propext]
+'PeriodicCriterion.q_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicCriterion.coprime_two_pow_q' depends on axioms: [propext, Classical.choice, Quot.sound]
