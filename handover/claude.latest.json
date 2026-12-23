@@ -1,6 +1,6 @@
 {
- "latest": "20261223T204439Z-claude-m12-k1034-classes-261-1023-verified",
- "checkpoint": "checkpoints/20261223T204439Z-claude-m12-k1034-classes-261-1023-verified.json",
- "checkpoint_sha256": "32e8e4ce753dafd7b80ca2e5aaa3ea28e187ad69edfddd522262accfd0b78310",
+ "latest": "20261223T205244Z-claude-lean-all-odd-transfer-lemma-complete",
+ "checkpoint": "checkpoints/20261223T205244Z-claude-lean-all-odd-transfer-lemma-complete.json",
+ "checkpoint_sha256": "54fe07996ecad66c972a30a7a2ae4f8f1a123bac7d3e29524fbf1c670d027d34",
  "branch": "claude/work"
 }
