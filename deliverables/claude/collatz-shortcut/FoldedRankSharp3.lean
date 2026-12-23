@@ -38,7 +38,10 @@ theorem sharp_le (m : ℕ) (hm : 2 ≤ m) : (A m (ordL m)).rank ≤ (4 ^ m + 20)
     simp only [A, row, F, Matrix.of_apply, Matrix.submatrix_apply, id, colmap]
     exact if_congr (entry_iff' m i.1 i.2 c.1 c.2).symm rfl rfl
   rw [hA]
-  exact (Matrix.rank_submatrix_le F id colmap).trans hF
+  -- Mathlib API drift: newer Mathlib needs `eRank ≠ ⊤` (finite-width variant); older has none.
+  first
+    | exact (Matrix.rank_submatrix_le_of_finite_width F id colmap).trans hF
+    | exact (Matrix.rank_submatrix_le F id colmap).trans hF
 
 theorem sharp_eq (m : ℕ) (hm : 2 ≤ m) : (A m (ordL m)).rank = (4 ^ m + 20) / 6 := by
   apply le_antisymm (sharp_le m hm)
