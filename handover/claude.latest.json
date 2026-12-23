@@ -1,6 +1,6 @@
 {
- "latest": "20261223T202614Z-claude-m12-certificate-independent-replay",
- "checkpoint": "checkpoints/20261223T202614Z-claude-m12-certificate-independent-replay.json",
- "checkpoint_sha256": "3bd80b180aca2bb91a55c38960df88e05ea32e35065912be2f4a03afc07513ec",
+ "latest": "20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses",
+ "checkpoint": "checkpoints/20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses.json",
+ "checkpoint_sha256": "ad041bc45b00a87021f43a758190c3a89770581cc041bb83755339ddc09b27f8",
  "branch": "claude/work"
 }
