@@ -1,6 +1,6 @@
 {
- "latest": "20261223T183649Z-claude-m12-class8-two-zero-coverage",
- "checkpoint": "checkpoints/20261223T183649Z-claude-m12-class8-two-zero-coverage.json",
- "checkpoint_sha256": "45c041be1803eb1ba64aafa6b0cb48c21ec96ecc4a83cb9df08126ee3133aaa4",
+ "latest": "20261223T191209Z-claude-m12-class-sampling-m14-m15-lower",
+ "checkpoint": "checkpoints/20261223T191209Z-claude-m12-class-sampling-m14-m15-lower.json",
+ "checkpoint_sha256": "f07b7be4488f1edfe5f7c58ad6a5d1d28142f6c5c1eada882a6eb6383269cae9",
  "branch": "claude/work"
 }

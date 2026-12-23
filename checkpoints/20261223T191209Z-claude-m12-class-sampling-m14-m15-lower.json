@@ -1,0 +1,100 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:12:09.472945+00:00",
+ "id": "20261223T191209Z-claude-m12-class-sampling-m14-m15-lower",
+ "items": [
+  {
+   "bytes": 6609,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "89896c6bb9f23b36fe6f80ee1b1e836c957ec251932566e22c7ae4b04048dcd5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1165,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/classcover.py",
+   "sha256": "4d855ae916c04b7bcfc7439e088caacaa9b22565e88dd4db122ff6bbd9006d30",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 808,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/classcover_output.txt",
+   "sha256": "c0900b00c90c6da1312fb00efb9df09f4ef9052fa24ccace42d5dd4321fff544",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 684,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/classcover2_output.txt",
+   "sha256": "345bca97ff124825e7087091dd10aa17fd3c6644d59aeb42de69993701556a7a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6782,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/classdriver_output.txt",
+   "sha256": "9cfed15961883f56fd494b9b96c81b53160d77cfcfdcc44d433075c49340d3dc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 155,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/sharpen_14_9_4106.txt",
+   "sha256": "983eb44bcc4714eb141efef0c8a68bc6f92bb7a18c16947f24530a696d4f2a28",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/sharpen_15_10_8203.txt",
+   "sha256": "37edc11c76873b24bab542a276ca738ab5b75c787aa2cc7071ea0d6a27f51b29",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "remaining ~960 classes of 9..1023 at k=1034, m=12 (sampled search)",
+  "m=16 sharpened lower bound with a faster implementation",
+  "Lean counting step class 7 m=11"
+ ],
+ "not_claimed": [
+  "Full(1034,12) or k*(12)=1034 exactly",
+  "upper bounds for m>=12",
+  "Lean",
+  "independent verification"
+ ],
+ "parent_commit": "ef129055bd9a98bd885e83ff66b76317329aab7e",
+ "summary": "Lower bounds k*(14)>=4107 and k*(15)>=8204 by sharpened counting (both equal predictions 2^(m-2)+b*+2). Sampled coverage at m=12,k=1034: classes 0..7 (below-only value set assumed from earlier computation) plus lifted samples complete, class 8 conditional, and 56+6 randomly chosen classes among 9..1023 complete; classes not run are listed as not run. Evidence for Full(1034,12), not proof.",
+ "topic": "m12-class-sampling-m14-m15-lower"
+}
