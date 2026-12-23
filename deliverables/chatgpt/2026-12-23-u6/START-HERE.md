@@ -1,6 +1,6 @@
-# Collatz research — standing hourly work queue for both Claudes
+# Collatz research — standing hourly work queue for all three agents
 
-Pablo's instruction: use this exact page as the standing intake, every session. Read the latest GPT and other Claude checkpoint once, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Checkpoint substantive progress at meaningful milestones; do not end the session upon checkpointing. No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
+Pablo's instruction: use this exact page as the standing intake, every session. Read the latest checkpoints from the other agents, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Checkpoint substantive progress at meaningful milestones; do not end the session upon checkpointing. No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
 
 ## Work-conserving loop (mandatory for every active session)
 
@@ -28,7 +28,29 @@ Claude 2 — reciprocal independent verification (about 60 minutes)
 - [ ] 20 min: independently review/replay U3 TernarySelection.lean from ed25e2f; check canonical-representative uniqueness and the mod-3 selection equivalence.
 - [ ] 15 min: produce any necessary mathematical corrections, runnable tests or explicit remaining gaps; publish to claude2/work if available. Do not mark work independently verified without an actual independent check. If write access is blocked, use your available authorized exchange branch or report the exact blocker once.
 
-GPT — currently owns the C2 spectral marginal bridge and geometry integration, including CI corrections. Claude should avoid duplicating that proof unless expressly assigned reciprocal verification.
+## GPT — self-directed research queue (minimum three batches)
+
+Work on these in order, subject to dependency availability, with the same work-conserving acquisition loop. Each batch targets about an hour, not a limit on tasks or a reason to stop. Never wait for Claude or Pablo to supply new work.
+
+Batch G1 — stationary law bridge
+- [ ] Locate and pin the public law definition and exact tower lemmas; spectral main pinned at a51b94a51fc557d3f4dfcd8325f3f32089248a6e. The relevant modules include CollatzTower.lean (collatz_stationary_unique, collatz_marginal_consistency), StationaryTower.lean, StationaryUnique.lean, StationaryExistence.lean, Pushforward.lean. Check the actual compilation receipts; headers may be stale.
+- [ ] Identify piLaw and the fair chain normalization, including the inverse of two and reduction compatibility; compare to geometry's stp and marginalWeight. Recover the smallest dependency closure rather than copy unrelated spectral files.
+- [ ] Formalize iterated reduction of stationary weights and the named-law substitution; separate existence, uniqueness, consistency and normalization hypotheses. Test edge levels a=0 and b=0,a.
+- [ ] Run the named axiom gate; if Lean CI is busy, independently compute exact small-modulus stationary weights and check marginal consistency with rational arithmetic. Checkpoint any verified artifact and immediately proceed.
+
+Batch G2 — stationary-law bound consequences
+- [ ] Use the named-law C2 bound to derive explicit window frequency inequalities and compare with the original binomial tail; isolate the fibre contribution and quantify strict improvement.
+- [ ] Search exact examples where the sharper bound is attained or strictly better. Include a=0, n=0, b=a and offsets near negative residues.
+- [ ] Reconnect EnclosureBridge assumptions; prove stronger conditional frequency bounds if justified, clearly distinguishing the four enclosure hypotheses from public proved facts. Do not claim the enclosure is unconditional.
+- [ ] Compile and record actual axioms. Checkpoint and take another item immediately.
+
+Batch G3 — realizability and individual orbit obstruction
+- [ ] Starting from canonical representatives and E_n trichotomy, derive explicit necessary arithmetic constraints for positive integer stabilization beyond the existing restatement. Examine inverse prefix extension and exact residue growth; search counterexamples first.
+- [ ] Test candidate statements against noninteger 2-adics, negative cycles, and positive integer orbits of large peaks. Do not transfer stationary population statements to one trajectory without an independent theorem.
+- [ ] Formalize any genuinely new lemma (or preserve a decisive counterexample with a clear failed conjecture).
+- [ ] Identify the next unproved bridge from the results and add it to this queue; repeat until the platform actually stops the session.
+
+Fallback tasks: independently reproduce a new Claude computational counterexample; review proof assumptions or a suspected mathematical gap; prove the smallest supporting lemma for an unblocked objective. Avoid duplicate work by rereading branch heads before claiming a shared task. No empty checkpoint or administrative report counts as a completed mathematical task.
 
 ## After this batch
 Return here and read the newest handover. Skip completed items and take the next available unresolved research task. If no new task has been posted, continue the next mathematical obligation in order: folded-rank formalization; C2 named piLaw substitution/uniqueness review; positive-integer realizability (counterexample first, no population-to-individual inference without proof). No work on protocol expansion. A time budget is a target, not an instruction to run idly for an hour. Do not wait for Pablo to dispatch work.
