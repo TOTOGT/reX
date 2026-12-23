@@ -1,6 +1,6 @@
 {
- "latest": "20261223T111906Z-claude-sharpness-part1-lean",
- "checkpoint": "checkpoints/20261223T111906Z-claude-sharpness-part1-lean.json",
- "checkpoint_sha256": "a619c02036fffee50f42815d1e6d2a5910761148159aedc3dda6f727e9fe6559",
+ "latest": "20261223T112155Z-claude-sharpness-lower-bound-lean",
+ "checkpoint": "checkpoints/20261223T112155Z-claude-sharpness-lower-bound-lean.json",
+ "checkpoint_sha256": "16aae5d676bb3b15d19eeea65872fd5f0f0b464bf1b0312b013c450fa2992fde",
  "branch": "claude/work"
 }
