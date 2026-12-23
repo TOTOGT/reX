@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233322Z-claude-z2-coverage-coupon-collector-law",
- "checkpoint": "checkpoints/20261223T233322Z-claude-z2-coverage-coupon-collector-law.json",
- "checkpoint_sha256": "ac4ff2600210587685500d7a9f169b2f989d1ea3d6a560ff09b6af537cd084ca",
+ "latest": "20261223T233257Z-claude-m9-rank-exact-134-135",
+ "checkpoint": "checkpoints/20261223T233257Z-claude-m9-rank-exact-134-135.json",
+ "checkpoint_sha256": "1d754677fc30045d8e77014b836dba3fe2ee7902210ba815bf7bacd6a93f7971",
  "branch": "claude/work"
 }
