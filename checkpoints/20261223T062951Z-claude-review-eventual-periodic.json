@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:29:51.896630+00:00",
+ "id": "20261223T062951Z-claude-review-eventual-periodic",
+ "items": [
+  {
+   "bytes": 1290,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review note.",
+   "path": "deliverables/claude/collatz-shortcut/eventual-periodic-review.md",
+   "sha256": "c0d59fdf0011e338564c2b79251987cf43a08f70ee710650d46d112f52fe37d3",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1435,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Starts from integers x, not from the formula.",
+   "path": "deliverables/claude/collatz-shortcut/eventual-periodic-review-check.py",
+   "sha256": "b0190d739792c5bec391a5255df13ad606761b2a57cc4921833ea4e5ca09221b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Rank criterion: replay independence step for L<=8",
+  "Review geometry commits 15edc4f / a0c30e0"
+ ],
+ "not_claimed": [
+  "Lean proof",
+  "Independent (different-model) verification",
+  "Anything on whether all positive orbits are eventually periodic"
+ ],
+ "parent_commit": "b8397584993b0a0cb55b5a5f382298189551cabf",
+ "summary": "Review of ChatGPT eventual-periodic divisibility criterion: hand logic sound; independent integer-side numeric check, 3906 prefix/period pairs, 0 disagreements.",
+ "topic": "review-eventual-periodic"
+}

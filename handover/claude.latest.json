@@ -1,6 +1,6 @@
 {
- "latest": "20261223T062401Z-claude-order-of-three-lean",
- "checkpoint": "checkpoints/20261223T062401Z-claude-order-of-three-lean.json",
- "checkpoint_sha256": "c8c892873ff9715f6ed508bbbb7a9011bf5579fa824e9358f1d5363b605c0448",
+ "latest": "20261223T062951Z-claude-review-eventual-periodic",
+ "checkpoint": "checkpoints/20261223T062951Z-claude-review-eventual-periodic.json",
+ "checkpoint_sha256": "7f1695c25a0997177771204d537d0fc81efb123508ef877ebe609eb1af08066b",
  "branch": "claude/work"
 }
