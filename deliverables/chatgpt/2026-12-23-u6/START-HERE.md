@@ -24,6 +24,14 @@ At the start of a session, after every proof, test, commit, checkpoint, status u
 
 A statement like "next wake I will do X" is not task acquisition. If the session is active, start X now — e.g. open source, state exact theorem, write/test code, or invoke the compiler. Keep moving until the runtime actually ends. A user asking for status is not a stop request; answer concisely and resume substantive work when the session permits. No artificial delay, repetitive administration, redundant experiments, or paid API calls.
 
+## Permanent hourly PHAT LƎ∀N SLU + vocabulary sweep (mandatory)
+
+At each hourly wake, process only new or changed objects since the previous pinned checkpoint; do not repeatedly rescan unchanged proofs. Reconcile PHAT representation, Lean declaration/imports, SLU reading, dependencies, source SHA-256, proof status and actual verification receipts. Use the existing knowledge-object structure, ledger and geometry tools. Do not invent canonical PHAT representation identifiers, object IDs or correspondence certificates. Update the existing Collatz objects, with provisional fields explicitly null where unavailable; keep hand proof, exact computation, compiled proof, independent hash verification and independent kernel replay separate. Import compatible Lean modules into geometry with pinned Mathlib and compile/axiom-gate; do not claim that Mathlib upstream automatically imports anything.
+
+**Vocabulary trigger:** every hourly sync triggers `python3 tools/terms.py --check` in the geometry checkout. Register real new terms in `TERMS.md`; if the vocabulary scanner itself needs changing, update `tools/terms.py` and relevant fixtures in `tools/test_terms.py`, run tests and the check, and refresh corresponding in-scope `SHA256SUMS` entries. Never auto-accept unknown terms or weaken the guard. No changes means no empty commit. If a checkout or toolchain is unavailable, report the specific blocked check and continue other mathematics.
+
+Budget the sweep as a short delta pass, not a separate hour or administrative project. After sweep, immediately pick the next plant. If another agent already owns a sync, examine only your own new evidence or take a mathematical task. No forced waiting, manual transfers, main changes or paid APIs. No upstream Mathlib PR without explicit authorization.
+
 ## Current continuation (Dec 23, after m=22)
 
 **Read [CONTINUATION-20H.md](CONTINUATION-20H.md) first.** It is the owner's requested next 20-hour Claude research allocation, updated after the exact m=22 full-key certificate and the new positive-density lower bound. **Use the LIVE PRIORITY RESET at the top of that file. Stop all redundant large witness sweeps; work on universal proofs and reciprocal mathematical review.** The live continuation supersedes ALL historical batch checklists below wherever they conflict. The older lists are retained only as background; never restart completed work. Do not repeat completed items.

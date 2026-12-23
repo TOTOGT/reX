@@ -1,0 +1,150 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T22:08:24.789Z",
+  "id": "20261223T220824Z-chatgpt-m23-phat-sync",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/generate.cpp",
+      "bytes": 4574,
+      "sha256": "6ed6ce70cfdcc39a02ec93e151099342fe628784109fe38f3715b4856632cd48",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/m23.cpp",
+      "bytes": 4125,
+      "sha256": "5d39bf1503c183297708afa0a68a708594cfaa1bae0cc6253218cbbd7be171c0",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/verify.cpp",
+      "bytes": 3047,
+      "sha256": "286f414eb3f4a76479fde3749ea017c4fcd979becb61d4a660b97212478c6827",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/generate-output.txt",
+      "bytes": 217,
+      "sha256": "6280d5b54d6368cdc34529d19db705e55c82809e289dfb0c813719833f7b5c40",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/upper-output.txt",
+      "bytes": 3721,
+      "sha256": "6e6d269dea19178df99a462a630d5db6ea9e5883038900416856c7e8c9989e71",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/verify-output.txt",
+      "bytes": 64,
+      "sha256": "c76893b8bb42fbf399ff1a3010db96646538f0b948a18ce2f0526afd73345c93",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/m23-compiled-certificate.md",
+      "bytes": 3465,
+      "sha256": "b169eb2bd630363f701a68a2b0429109564e15a90dd2119111571e2fe0f0d866",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/SLU-PHAT-collatz-delta.json",
+      "bytes": 17855,
+      "sha256": "4d91aeef0890bfb9d51746d8a26a20e11137769950d7d6997bee1f6ff0b39c23",
+      "status": "draft",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T220824Z-chatgpt-m23-phat-sync/PHAT-LEAN-SLU-SYNC.md",
+      "bytes": 2058,
+      "sha256": "eed0b56f9a2cdbb945aed005084dee8c1fdb35514dd16b3e7a862323f7c9a048",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:0a12cc5220c94167e8506b772f0428f20b820c79",
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78"
+      ],
+      "note": "m23 exact interval upper/lower; sampled replay; provisional PHAT delta and independently hash-verified Claude source receipts, no new kernel replay.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Permanent hourly PHAT Lean SLU and terms.py vocabulary sweep; process deltas only and return to math.",
+    "Claude A1/A3 reported partial completion: remaining c side conditions and closed missing cardinality; continue proof and import closure.",
+    "Next predicted m24=4194321, prioritize universal exceptional-class proofs over redundant big sweeps."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Fresh Lean verification of complete certificate or Claude files",
+    "Canonical PHAT IDs or upstream Mathlib integration"
+  ],
+  "parent_commit": "f55514892068d4230facddd1972d719b6bcf3ac6",
+  "summary": "m23 k*=2097169: transfer 2097133 slopes; 19 exceptions, 147021411 targets, 434 sampled checks; lower 631211 missing. Provisional PHAT delta 10 objects, 7 source/receipt hashes verified; permanent hourly sync and vocabulary guard added. Geometry 0a12cc5220c94167e8506b772f0428f20b820c79",
+  "topic": "m23-phat-sync"
+}
