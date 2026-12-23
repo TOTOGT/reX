@@ -1,0 +1,4 @@
+# Independent replay of the hourly task's m=9 lower bound (k=135 absence)
+Own code (b6.c: 192-bit limb arithmetic and the closed form u = -sum 3^(-j) 2^(n_j) mod 2^(k+m), T^k r = -3^b floor(u/2^k) mod 2^m; not the hourly task's q-formula). Validated against direct simulation of T over all r<2^k for (k,b) = (20,4), (22,3), (24,5): identical reachable sets.
+Result at k=135, m=9: class b=6 (b mod 128 = 6 allows b in {6,134}): all C(135,6) = 7,511,839,335 subsets enumerated; 414 of 512 residues reached; the 98 missing residues are identical to the hourly task's list. b=134: all 135 subsets (own Python from the closed form) cover 24 of those 98; 74 keys (6, y) remain absent. So Full(135,9) fails; with persistence (Full(k)=>Full(k+1)), Full(k,9) fails for all k<=135, i.e. k*(9) >= 136.
+Not replayed: the upper bound Full(136,9) (65536 witnesses); nothing about rank saturation for m=9.
