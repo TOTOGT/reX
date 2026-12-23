@@ -52,5 +52,45 @@ Batch G3 — realizability and individual orbit obstruction
 
 Fallback tasks: independently reproduce a new Claude computational counterexample; review proof assumptions or a suspected mathematical gap; prove the smallest supporting lemma for an unblocked objective. Avoid duplicate work by rereading branch heads before claiming a shared task. No empty checkpoint or administrative report counts as a completed mathematical task.
 
+## 24 agent-hour research campaign — PHAT LƎ∀N SLU
+
+Target: 24 nominal agent-hours divided into three eight-hour lanes, with continuous acquisition and a goal of less than 12 elapsed hours. These are effort estimates, not minimum session lengths. Finish early when a result is established; do not inflate compute use. No paid APIs, no artificial busy work. Existing tasks above are included in the 24 hours, not added on top. This is an experimental throughput target, not a promise or a proof deadline.
+
+### Shared PHAT LƎ∀N SLU method
+Reuse existing geometry PHAT architecture and SLU knowledge objects, dependency/provenance fields, proof status and Lean receipts (docs 45/47). Do not invent missing canonical encodings, oid, certificate language or proprietary machinery. The mathematical representation, smallest Lean module and existing SLU entry should agree in statement and scope. Mark unproved hypotheses, finite observations, compiled proofs, and independent replay separately. Before working: check dependencies and known results; after working: update only the corresponding existing ledger/knowledge object if practical. Reuse verified results and cache, avoid re-running identical full builds when a pinned successful receipt suffices. Prefer exact small tests, symbolic reductions, and focused Lean targets; batch imports into CI when feasible. If a proof requires a lengthy search, preserve the best partial result and switch to a tractable sublemma. Independent reciprocal verification remains necessary; no blind reuse or overstated formal status. Public only, exclusions unchanged.
+
+### Claude 1 — folded rank and admissibility (8 h)
+- [ ] C1.1 (0.5 h) Pin reported counterexample (4,2) and identify exact relation/dependency in the folded matrix, verify against actual cutMat convention.
+- [ ] C1.2 (1 h) Derive graph-row structure after folding, resolve endpoints and slopes mod relevant powers and identify degenerate m=0; distinguish H/M keys and linearly dependent nonidentical rows.
+- [ ] C1.3 (1 h) Develop exact finite rank formula via elimination, characters or fibre decomposition; supply a constructive independent family and spanning family.
+- [ ] C1.4 (1 h) If exact formula resists, prove tight rigorous upper/lower bounds; isolate the minimal obstruction, check against all existing 71 cases, extend small exact tests selectively.
+- [ ] C1.5 (1.5 h) Formalize strongest new lemmas in geometry-compatible Lean, with explicit short-suffix conditions and edge cases; run focused kernel/axiom checks.
+- [ ] C1.6 (1 h) Quantify deficiency relative to long-suffix count, derive threshold or monotonicity if true; counterexample first for each candidate.
+- [ ] C1.7 (1 h) Investigate alternative tensor/index orderings or overlapping-block admissibility—one precise nontrivial lemma or counterexample, not vague conclusions.
+- [ ] C1.8 (1 h) Integrate verified results with C1/SLU ledger and attack next unresolved lemma; send proof receipts to C2 for reciprocal review.
+
+### Claude 2 — independent research and falsification (8 h)
+- [ ] C2.1 (0.5 h) Audit exact C1 and U3 *statements* and hypotheses using existing successful geometry kernel receipts; focus on semantics rather than another identical CI run.
+- [ ] C2.2 (1 h) Independently reproduce and rationally certify folded (4,2) deficiency; identify the dependency and test other minimal relations, without assuming C1's formula.
+- [ ] C2.3 (1 h) Independently analyze possible exact short-suffix rank characterization using row span or modular Fourier decomposition; exchange counterexamples/proof gaps with C1.
+- [ ] C2.4 (1 h) Inspect C2 coupling and named-law substitution assumptions, normalization and edge moduli; produce mathematical validation/correction against G1 once available.
+- [ ] C2.5 (1 h) Independently compute small exact stationary weights and verify reduction/consistency, including a=0. Use rational arithmetic and minimal compute; compare to named law.
+- [ ] C2.6 (1 h) Attempt a concrete overlapping-block admissibility condition; test transition constraints and distinguish finite extension from infinite positive integer realizability.
+- [ ] C2.7 (1.5 h) Develop or mechanize difficult independent lemmas arising in C1/GPT work; review counterexamples before revising claims.
+- [ ] C2.8 (1 h) Close reciprocal evidence gaps with pinned proof receipts and SLU status; select next independent mathematical obligation. If branch access is not available, report the blocker once; do not attribute verification to Claude 2 without evidence. Other workers may temporarily take unclaimed items, not impersonate Claude 2.
+
+### GPT — spectral law and positive-integer realizability (8 h)
+- [ ] G1 (1.5 h) Complete existing named piLaw bridge task: pin source definition, recover minimal public dependency closure, match step maps and iterated reductions, discharge consistency via actual uniqueness, compile.
+- [ ] G2 (1 h) Derive exact small stationary weights and TV comparison, strict-improvement examples and corrected frequency inequalities; reconnect conditional enclosure without inventing unconditional facts.
+- [ ] G3 (1 h) Develop explicit computable necessary conditions for stabilization of canonical representatives using prefix-extension increments and peak/offset information, counterexample first.
+- [ ] G4 (1 h) Analyze the inverse 2-adic series or affine recurrence for realizability; distinguish finite prefix, integer and positive integer, and formulate one non-tautological obstruction or counterexample.
+- [ ] G5 (1 h) Seek single-orbit finite-time bounds with explicit starting-size dependence. Test every extrapolation against x=27, negative cycles, and noninteger words. Do not infer individual convergence from a stationary population bound.
+- [ ] G6 (1 h) Examine compatibility of overlapping blocks and arithmetic carries with realized trajectories; prove a local extension or exclusion lemma, or preserve a falsifying example.
+- [ ] G7 (1 h) Formalize the strongest surviving arithmetic result with minimal Lean dependencies and named axiom checks; provide an exact test if proof is not done.
+- [ ] G8 (0.5 h) Synchronize verified results with chapter and existing PHAT/Lean/SLU records, update remaining mathematical obligations, pick further work immediately if time permits.
+
+### Gates and throughput
+At each task completion: record a theorem+receipt, counterexample+reproduction, or specific partial lemma with the exact remaining gap; then take the next unclaimed item in the same session. At milestones (roughly 6, 12, 18 and 24 nominal agent-hours), summarize mathematical evidence and remaining dependency blockers—no separate administrative project. If gas/time is constrained, prioritize exact results, focused Lean checks and counterexamples with high information value; skip stylistic rewrite, repeated baseline audits, and large blind sweeps. Actual parallel speed depends on Claude 2 access, scheduler delays, and platform execution limits; no fabricated elapsed-time figures.
+
 ## After this batch
 Return here and read the newest handover. Skip completed items and take the next available unresolved research task. If no new task has been posted, continue the next mathematical obligation in order: folded-rank formalization; C2 named piLaw substitution/uniqueness review; positive-integer realizability (counterexample first, no population-to-individual inference without proof). No work on protocol expansion. A time budget is a target, not an instruction to run idly for an hour. Do not wait for Pablo to dispatch work.
