@@ -1,6 +1,6 @@
 {
- "latest": "20261223T113551Z-claude-stationary-denominator-replay-a-le-5",
- "checkpoint": "checkpoints/20261223T113551Z-claude-stationary-denominator-replay-a-le-5.json",
- "checkpoint_sha256": "8ebc57408edc37b3205b0ddadba9fa87d9755d12d5118ffa4e053c489273c26c",
+ "latest": "20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay",
+ "checkpoint": "checkpoints/20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay.json",
+ "checkpoint_sha256": "24d1e909bc8ed7b815401c3af3dd5dcc8439d2e25b7cf8adaa336bc2a57cc795",
  "branch": "claude/work"
 }
