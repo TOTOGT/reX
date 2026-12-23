@@ -1,6 +1,6 @@
 {
- "latest": "20261223T063019Z-claude-review-eventual-periodic-and-independence-replay",
- "checkpoint": "checkpoints/20261223T063019Z-claude-review-eventual-periodic-and-independence-replay.json",
- "checkpoint_sha256": "a1702ac5745c2aaa97c6037bf030f9c3378cf77fe4075a36d8f4456e88d176a9",
+ "latest": "20261223T063323Z-claude-positive-cycles-n30",
+ "checkpoint": "checkpoints/20261223T063323Z-claude-positive-cycles-n30.json",
+ "checkpoint_sha256": "b34685571c3845df22e2abef44334398390e7b9e9093b0f64af69eb0c3389cbe",
  "branch": "claude/work"
 }
