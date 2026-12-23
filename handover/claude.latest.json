@@ -1,6 +1,6 @@
 {
- "latest": "20261223T183649Z-claude-m12-class8-two-zero-coverage",
- "checkpoint": "checkpoints/20261223T183649Z-claude-m12-class8-two-zero-coverage.json",
- "checkpoint_sha256": "45c041be1803eb1ba64aafa6b0cb48c21ec96ecc4a83cb9df08126ee3133aaa4",
+ "latest": "20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound",
+ "checkpoint": "checkpoints/20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound.json",
+ "checkpoint_sha256": "a2a75c317560be3f1654cb117c42918c93b32bf330cffc702e3150bf04292105",
  "branch": "claude/work"
 }
