@@ -27,3 +27,6 @@ Consistency: full S gives P' = full level m-1 set and rank_m = rank_{m-1} + 2^(2
 Full m=8 key set: 10926. Remove the 65 keys of class a = 3^5 mod 256 shown absent at k=70 (m8-replay-note.md): rank 10925 (recrank_m8.py; c = 8191 because exactly the top-level class (5,126) is empty, and P' is the full level-7 set). The rank is monotone in S, so rank(cutMat k 8) <= 10925 for every k <= 70 whether or not the other keys are present. With rank(cutMat k 8) = 10926 for k >= 71 (CutMatWit8, Lean), the rank saturation threshold for m=8 is exactly 71 (= the coverage threshold; no gap at m=8, unlike m=6,7). This is the "prediction" of the earlier m=8 note, now derived rather than guessed.
 
 Not claimed: Lean proof of the identity; the empirical top-level law for other (m,k) beyond what the identity gives; the m=8 threshold beyond the stated conditions.
+
+## Addendum: tests on all rankcov.cpp key sets (dumpkeys.cpp = same DP, prints the keys; recrank_dump.py)
+Recursive rank equals the rankcov mod-p Gram rank in every one of the 15 recorded cases: m=5 k=10,11,12,13 (154,164,173,174); m=6 k=17..22 (597,627,656,679,686,686); m=7 k=36,37,38,39 (2693,2724,2734,2734). Since the Gram values were only lower bounds over Q (mod p), the identity (if its proof is accepted) turns those into exact ranks, including the deficiencies below saturation.

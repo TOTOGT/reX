@@ -1,6 +1,6 @@
 {
- "latest": "20261223T133853Z-claude-recursive-rank-identity-m8-saturation",
- "checkpoint": "checkpoints/20261223T133853Z-claude-recursive-rank-identity-m8-saturation.json",
- "checkpoint_sha256": "f8d383806dabcc28400dfa8697cda0043518d4d01888633b1e8161cd0bd5e8a0",
+ "latest": "20261223T133953Z-claude-recrank-identity-tests-m5-m7",
+ "checkpoint": "checkpoints/20261223T133953Z-claude-recrank-identity-tests-m5-m7.json",
+ "checkpoint_sha256": "0baff847e0443fd4708c00e1b43f2d99e337dd687921276922e7be1def239f11",
  "branch": "claude/work"
 }
