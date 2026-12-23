@@ -1,0 +1,24 @@
+m  obs  predA  ratio  match
+5 13 13 1.688 ok
+6 22 22 2.531 ok
+7 39 38 1.266 DIFF +1
+8 71 71 1.898 ok
+9 136 136 2.848 ok
+10 264 264 1.424 ok
+11 521 521 2.136 ok
+12 1034 1033 1.068 DIFF +1
+13 2058 2058 1.602 ok
+14 4107 4107 2.403 ok
+15 8204 8203 1.201 DIFF +1
+16 16396 16396 1.802 ok
+17 32781 32781 2.703 ok
+18 65549 65549 1.352 ok
+predictions (unverified):
+19 131086 2.027 (rule reliable only if ratio>=1.3 per 14 data points)
+20 262158 1.014 ratio<1.3: rule may be low by 1
+21 524303 1.52 (rule reliable only if ratio>=1.3 per 14 data points)
+22 1048592 2.281 (rule reliable only if ratio>=1.3 per 14 data points)
+23 2097168 1.14 ratio<1.3: rule may be low by 1
+24 4194321 1.711 (rule reliable only if ratio>=1.3 per 14 data points)
+25 8388626 2.566 (rule reliable only if ratio>=1.3 per 14 data points)
+26 16777234 1.283 ratio<1.3: rule may be low by 1

@@ -1,6 +1,6 @@
 {
- "latest": "20261223T223934Z-claude-review-m17-upper-sample",
- "checkpoint": "checkpoints/20261223T223934Z-claude-review-m17-upper-sample.json",
- "checkpoint_sha256": "51e7a5030fe9e7ffbc334dc11184b9dd1dcda8ad82216d5a54ef12a81dbb54b2",
+ "latest": "20261223T224028Z-claude-threshold-rule-table",
+ "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
+ "checkpoint_sha256": "9b807f2b47403a835b7cdb47c1dac8957c65fa6e088b62b783ce514d99c3670c",
  "branch": "claude/work"
 }
