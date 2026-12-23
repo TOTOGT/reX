@@ -1,6 +1,6 @@
 {
- "latest": "20261223T102607Z-claude-sharp-vs-tail-exact",
- "checkpoint": "checkpoints/20261223T102607Z-claude-sharp-vs-tail-exact.json",
- "checkpoint_sha256": "24b18b9ac71fc198c0d24bd61707e7609e8c75d93fcfdcc7b4cc9078060089bf",
+ "latest": "20261223T102634Z-claude-stationary-marginal-consistency-exact",
+ "checkpoint": "checkpoints/20261223T102634Z-claude-stationary-marginal-consistency-exact.json",
+ "checkpoint_sha256": "ffc86e203f10e7dfd79d23f07d00c0ac4606c49a9e1ef8b269841bbff4922749",
  "branch": "claude/work"
 }
