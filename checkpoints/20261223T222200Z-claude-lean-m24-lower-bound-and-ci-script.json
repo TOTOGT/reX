@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:22:00.337685+00:00",
+ "id": "20261223T222200Z-claude-lean-m24-lower-bound-and-ci-script",
+ "items": [
+  {
+   "bytes": 3616,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed form and m=24 instance.",
+   "path": "deliverables/claude/collatz-shortcut/CountClosed.lean",
+   "sha256": "29c6689971c8d7aeff1c2837bf863ace2f788fb321072e77dcd071a235b210c6",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1022,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Build script, run piecewise here, not end to end.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "72d37174f4bab0548e178a424c4dcd3b9a0b8a5fbdbea133090690933578cd19",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1696,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Candidate assessment.",
+   "path": "deliverables/claude/collatz-shortcut/m24-lean-note.md",
+   "sha256": "f081f7d47843f5c59fec1259d942ce4f34137440e2f3e5ff94ff7181a02b3bf4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: closed form for M<P<2M so the counting criterion covers the whole density set"
+ ],
+ "not_claimed": [
+  "k*(24)=4194321 (lower bound only)",
+  "Case M<P<2M closed form",
+  "Density theorem",
+  "Upper bound for m=24",
+  "Independent replay of ChatGPT certificates m>=18"
+ ],
+ "parent_commit": "b1ce1a18ad793d09ed7e5256235f660c481ecf6b",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: CountClosed.card_missing (for 3^b<=2^m, number of residues mod 2^m missed by V_b is 2^m - 2*3^(b-1)), CountClosed.lower_closed (closed-form criterion for Full failing at d+b+1) and CountClosed.m24_lower: Full(2^22+16, 24) fails, so k*(24) >= 4194321 = d+c+1, matching ChatGPT's prediction. Upper side of m=24 is not a Lean candidate at this scale (exceptional classes are tens of millions of residues). Added ci-build.sh (dependency-ordered build plus axiom printing) and m24-lean-note.md.",
+ "topic": "lean-m24-lower-bound-and-ci-script"
+}
