@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205451Z-claude-repair-allodd-suffix-merge",
- "checkpoint": "checkpoints/20261223T205451Z-claude-repair-allodd-suffix-merge.json",
- "checkpoint_sha256": "d48abc4ebb3d1472ef5189abe486dcf4c6d6b94f5d48f253c02caece8d4eb544",
+ "latest": "20261223T205708Z-claude-replay-transfer-lemma-lean",
+ "checkpoint": "checkpoints/20261223T205708Z-claude-replay-transfer-lemma-lean.json",
+ "checkpoint_sha256": "cd865c88ffc3b9996ad510595c27802ea0e58d370c66d00bc68fa9f08f6080a7",
  "branch": "claude/work"
 }
