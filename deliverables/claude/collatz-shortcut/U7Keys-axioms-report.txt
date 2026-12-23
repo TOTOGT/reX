@@ -1,0 +1,4 @@
+'TwoPrimRoot.exists_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+0 errors; no sorry (Lean 4.38.0-rc2, Mathlib master)
+'U7Keys.key_occurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'U7Keys.key_occurs_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
