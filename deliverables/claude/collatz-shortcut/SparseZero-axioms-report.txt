@@ -1,0 +1,2 @@
+'SparseZero.off_tz' depends on axioms: [propext, Quot.sound]
+'SparseZero.endpoint_tz' depends on axioms: [propext, Classical.choice, Quot.sound]
