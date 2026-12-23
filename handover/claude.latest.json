@@ -1,6 +1,6 @@
 {
- "latest": "20261223T195654Z-claude-lean-window-descent-threshold",
- "checkpoint": "checkpoints/20261223T195654Z-claude-lean-window-descent-threshold.json",
- "checkpoint_sha256": "81618f06d5f13bb7904a771f146e6311db6530775efaeeeeb5e7c2eb82591973",
+ "latest": "20261223T195732Z-claude-c2e-sliding-ascent-runs",
+ "checkpoint": "checkpoints/20261223T195732Z-claude-c2e-sliding-ascent-runs.json",
+ "checkpoint_sha256": "72e53ec5c3a7e6a4808fcdca9a250339a2bbf817f36b3cb50cbf3be18e82cc07",
  "branch": "claude/work"
 }
