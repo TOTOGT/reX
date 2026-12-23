@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:19:25.327573+00:00",
+ "id": "20261223T131925Z-claude-m8-coverage-threshold-replay",
+ "items": [
+  {
+   "bytes": 1218,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own exhaustive enumeration.",
+   "path": "deliverables/claude/rank-vs-coverage/absent70.cpp",
+   "sha256": "ae73e7e8742502f67ed90ffb66a0113f4ec265559df50828c77a04d64e73e210",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 389,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rank-vs-coverage/absent70_output.txt",
+   "sha256": "c19b4b4daa4e910326f3d6cc892a47ddb1a80de5b284784e216024e5c0e23c59",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1374,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay note.",
+   "path": "deliverables/claude/rank-vs-coverage/m8-replay-note.md",
+   "sha256": "d4b78559eb84bf6b591bf676b73b6560c0a5faf9808ca5519dd9c486ff0b5882",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1229,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Now includes m=8 table.",
+   "path": "deliverables/claude/cutmat-witness-review/wit_check.py",
+   "sha256": "8cc0251c4d89074d24d3fcf6092b6de7217bbdde21b5a38b10952a1551dd2ca1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Gram-rank at m=8 would need the key set at k=69..71 (hourly task's witness tables give it for k=71 only)",
+  "Dependency of missing rows (m=6 k=21, m=7 k=38)"
+ ],
+ "not_claimed": [
+  "Lean verification of CutMatWit8",
+  "Rank saturation threshold for m=8",
+  "Rank equality for k>=71 beyond what the Lean files claim"
+ ],
+ "parent_commit": "dcd10393a9c229458db58fa04cb8a2833c9d31ff",
+ "summary": "Independent replay of the hourly task's m=8 key-coverage threshold k*(8)=71: all 16384 witnesses of CutMatWit8 (k=71) verify in my own Python; at k=70 an exhaustive 128-bit enumeration of all 12,103,014 five-odd-step itineraries plus the 70 sixty-nine-odd-step ones leaves exactly 65 absent keys in class 5, including (5,3),(5,6),(5,9),(5,15). Hence Full(70,8) fails and Full(71,8) holds, so the coverage threshold is exactly 71. Rank saturation threshold for m=8 not computed (capacity bound: >= 69).",
+ "topic": "m8-coverage-threshold-replay"
+}

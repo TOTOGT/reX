@@ -1,9 +1,10 @@
 """Independent check of the witness tables in CutMatWit5/6/7.lean (my own Python, plain integers).
 For (k,m): table w[b][t] for b<ordL m, t<2^m must satisfy 0<=w<2^k, T^k(w) = t mod 2^m, 3^(odd count) = 3^b mod 2^m."""
 import re,sys
+CASES=[(13,5,"CutMatWit5.lean"),(22,6,"CutMatWit6.lean"),(39,7,"CutMatWit7.lean"),(71,8,"CutMatWit8.lean")]
 def ordL(L): return 2**(L-2) if L>=3 else L
 def T(x): return x//2 if x%2==0 else (3*x+1)//2
-for k,m,f in [(13,5,'CutMatWit5.lean'),(22,6,'CutMatWit6.lean'),(39,7,'CutMatWit7.lean')]:
+for k,m,f in CASES:
     s=open(f).read()
     lists=re.findall(r'def (\w+) : List ℤ := \[([^\]]*)\]',s)
     print(f,"lists:",[(n,len(v.split(','))) for n,v in lists][:6],"... total",len(lists))

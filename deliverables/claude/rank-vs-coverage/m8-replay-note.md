@@ -1,0 +1,6 @@
+# Independent replay of the hourly task's m=8 key-coverage threshold (k*(8)=71)
+
+Positive half: wit_check.py (my own Python, plain integers, own T) verifies all 16384 witnesses in CutMatWit8.lean: 0<=w<2^71, T^71(w) = t mod 256, 3^(odd count) = 3^b mod 256. bad = 0.
+Negative half: absent70.cpp (own code, 128-bit exact) enumerates all C(70,5)=12,103,014 itineraries with 5 odd steps (r from odd positions: D = sum 3^(b-1-i) 2^(j_i), r = -D 3^(-b) mod 2^70, endpoint = (3^b r + D)/2^70). 162 of the 256 residues t mod 256 occur, 94 do not. The only other odd count in class b = 5 (mod 64) with b <= 70 is b = 69 (70 itineraries, done in Python with direct iteration of T confirming each endpoint and odd count); it supplies 29 of the 94, leaving exactly 65 absent keys in class 5, with 3, 6, 9, 15 among them. Formula sanity: 2000 random 5-subsets checked by direct iteration.
+So Full(70,8) fails (65 absent keys; matches their 16319/16384). By Full_succ (r -> 2r) contrapositive, Full(k,8) fails for all k <= 70, and Full(71,8) holds: the key-coverage threshold for m=8 is exactly 71. Computations only; no Lean check by me.
+Consequence for rank: the Lean files claim rank = (4^8+20)/6 = 10926 for all k >= 71 (CutMatWit8, replayed only at the table level). The rank saturation threshold for m=8 (could be below 71, as at m=6,7) is not computed; capacity bound says >= 69.

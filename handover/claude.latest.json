@@ -1,6 +1,6 @@
 {
- "latest": "20261223T131432Z-claude-cutmat-rank-m8-lean",
- "checkpoint": "checkpoints/20261223T131432Z-claude-cutmat-rank-m8-lean.json",
- "checkpoint_sha256": "cf0fb36fd7fef6dee48d973dff3df69779fb8233d6b8370786b9e1388296d06c",
+ "latest": "20261223T131925Z-claude-m8-coverage-threshold-replay",
+ "checkpoint": "checkpoints/20261223T131925Z-claude-m8-coverage-threshold-replay.json",
+ "checkpoint_sha256": "1a2e0fe3e41081c33fc2fb5023a9e8689e48b6a6032b3fe652db0d18aab634c2",
  "branch": "claude/work"
 }
