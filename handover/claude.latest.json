@@ -1,6 +1,6 @@
 {
- "latest": "20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected",
- "checkpoint": "checkpoints/20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected.json",
- "checkpoint_sha256": "d2d0daa4f75811a8e934fb0df670e4a519b0fcc257aabe33ab5448a43cd09de4",
+ "latest": "20261223T164426Z-claude-threshold-formula-two-mechanisms",
+ "checkpoint": "checkpoints/20261223T164426Z-claude-threshold-formula-two-mechanisms.json",
+ "checkpoint_sha256": "7551b95bed17efcfdb15c7ad7c74038365766a86eb4275d6110a7d294507c583",
  "branch": "claude/work"
 }

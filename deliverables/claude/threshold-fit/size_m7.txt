@@ -1,0 +1,7 @@
+m=7 class b=5 k=33: b reaches 124, b+32 reaches 0, union 124 of 128
+m=7 class b=5 k=34: b reaches 124, b+32 reaches 0, union 124 of 128
+m=7 class b=5 k=35: b reaches 124, b+32 reaches 0, union 124 of 128
+m=7 class b=5 k=36: b reaches 124, b+32 reaches 0, union 124 of 128
+m=7 class b=5 k=37: b reaches 124, b+32 reaches 1, union 124 of 128
+m=7 class b=5 k=38: b reaches 124, b+32 reaches 36, union 125 of 128
+m=7 class b=5 k=39: b reaches 124, b+32 reaches 128, union 128 of 128
