@@ -1,6 +1,6 @@
 {
- "latest": "20261223T225620Z-claude-lean-asymptotic-k-star",
- "checkpoint": "checkpoints/20261223T225620Z-claude-lean-asymptotic-k-star.json",
- "checkpoint_sha256": "9706ec04580e5832201bfc18851adf7379f98768a962b50b340aaa81db1dd4ba",
+ "latest": "20261223T224919Z-claude-threshold-rule-B",
+ "checkpoint": "checkpoints/20261223T224919Z-claude-threshold-rule-B.json",
+ "checkpoint_sha256": "ab33d1ae7e74e161307ce8031ce78c9cb927f2b46dc60dcc0c578fe3334f9b1e",
  "branch": "claude/work"
 }
