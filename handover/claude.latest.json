@@ -1,6 +1,6 @@
 {
- "latest": "20261223T213026Z-claude-lean-linear-attainment-theorem",
- "checkpoint": "checkpoints/20261223T213026Z-claude-lean-linear-attainment-theorem.json",
- "checkpoint_sha256": "49350ae6599b799d060d41494364bb08fc401091fd74730a8dfdff22e936f3d2",
+ "latest": "20261223T213317Z-claude-replay-sharp-eq-and-attain",
+ "checkpoint": "checkpoints/20261223T213317Z-claude-replay-sharp-eq-and-attain.json",
+ "checkpoint_sha256": "bb107534973648c7d5e96c6920688342f5d3d32107acea231b589bff0a9dd509",
  "branch": "claude/work"
 }
