@@ -1,0 +1,29 @@
+# Exact recursive rank of a folded key set, and the m=8 rank saturation threshold
+
+Status: hand proof of the identity below (not formalized in Lean, not independently reviewed), tested by computation; consequences for m=8 are conditional on that proof and on the exhaustive absence enumeration (absent70.cpp, my own code, replayed only by me).
+
+## Setting
+Q = 2^m, H = {3^b mod Q}. A key is (a,t), a in H, t in Z_Q. Its row is the 0/1 vector of the graph {(x, ax+t)} in Z_Q x Z_Q. For a set S of keys, rank_m(S) = dimension of the span of its rows (= rank(cutMat k m) when S is the key set at level k, by CutMatExact). Rank over Q = rank over C.
+
+## Identity
+Let h = Q/2. Put c(S) = #{(a, t mod h) : (a,t) in S} and P'(S) = {(a mod h, t mod h) : (a,t) in S and (a,t+h) in S, t < h} (a set of keys at level m-1). Then
+
+    rank_m(S) = c(S) + rank_{m-1}(P'(S)),     rank_0 = 1 on the single key (1,0).
+
+## Proof
+Apply the DFT on Z_Q x Z_Q to the columns (an invertible change of basis, rank unchanged). The column indexed (u,xi) becomes the function on S: (a,t) -> 1[u = -a*xi mod Q] * e(xi t/Q). So rank_m(S) = dim of the span of these functions on S.
+1. xi even (including 0): the function depends only on (a mod h, t mod h), and as (u,xi) varies these are exactly the level m-1 column functions. So this span V1 consists of g o pi, pi: S -> S' = image in level m-1, g in the level m-1 column space W; dim V1 = rank_{m-1}(S').
+2. xi odd: the function is supported on the single fibre a = -u/xi, and is a character with e(xi(t+h)/Q) = -e(xi t/Q). The odd characters span all antiperiodic functions on Z_Q (dimension h). So V0 = sum over a of {f on T_a = {t : (a,t) in S} : f(t+h) = -f(t) whenever both t, t+h in T_a}, and dim V0 = c(S).
+3. V0 intersect V1. If f = g o pi in V0 then at a paired point (both t and t+h present in fibre a) f(t) = f(t+h) (same image) and f(t+h) = -f(t), so f = 0 there, hence g = 0 on the image point. Conversely any g in W with g = 0 on P' gives g o pi in V0 (paired points get 0, unpaired points are unconstrained). So V0 intersect V1 is isomorphic to {g in W|_{S'} : g|_{P'} = 0}, of dimension rank_{m-1}(S') - rank_{m-1}(P') (the restriction of W to rows P' is the column space of the submatrix with rows P').
+4. dim(V0 + V1) = c + rank(S') - (rank(S') - rank(P')) = c + rank_{m-1}(P'). QED.
+
+Consistency: full S gives P' = full level m-1 set and rank_m = rank_{m-1} + 2^(2m-3), i.e. (4^m+20)/6.
+
+## Tests (recrank.py, recrank_real.py)
+- Against direct exact rank (mod prime 2147483629) of the 0/1 matrices on random key subsets, m=1..5, densities 0.05..1: 0 mismatches. Full sets give 2,6,14,46,174 for m=1..5 (formula for m>=2).
+- Real key sets (all r<2^k enumerated), agreement with the rankcov.cpp Gram ranks: m=5 k=12 -> 173, k=13 -> 174; m=6 k=20 -> 679, k=21 -> 686, k=22 -> 686.
+
+## Consequence for m=8
+Full m=8 key set: 10926. Remove the 65 keys of class a = 3^5 mod 256 shown absent at k=70 (m8-replay-note.md): rank 10925 (recrank_m8.py; c = 8191 because exactly the top-level class (5,126) is empty, and P' is the full level-7 set). The rank is monotone in S, so rank(cutMat k 8) <= 10925 for every k <= 70 whether or not the other keys are present. With rank(cutMat k 8) = 10926 for k >= 71 (CutMatWit8, Lean), the rank saturation threshold for m=8 is exactly 71 (= the coverage threshold; no gap at m=8, unlike m=6,7). This is the "prediction" of the earlier m=8 note, now derived rather than guessed.
+
+Not claimed: Lean proof of the identity; the empirical top-level law for other (m,k) beyond what the identity gives; the m=8 threshold beyond the stated conditions.

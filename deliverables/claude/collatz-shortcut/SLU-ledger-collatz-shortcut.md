@@ -58,3 +58,5 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 |---|---|---|---|---|
 | T20 | hand_proof | every key occurs at some level, so k*(m) finite for all m (doubly exponential bound) | hand proof + simulation of construction m<=6 (u7-finiteness-note.md); not in Lean | O3 |
 | U7 | obligation | finite: closed by T20 (weak bound); open: sharp bound, m>=9, Lean | partly closed | T20 |
+| T21 | hand_proof | rank_m(S) = c(S) + rank_{m-1}(P'(S)) for folded key sets (recrank-note.md); tested m<=6 | hand proof + computation; not in Lean | C1 |
+| O6 | observation | rank(cutMat k 8) <= 10925 for k<=70, so rank saturation threshold m=8 is 71 | derived from T21 + O5; conditional on T21 | T21, O5, T19 |
