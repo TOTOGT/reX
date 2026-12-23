@@ -1,6 +1,6 @@
 {
- "latest": "20261223T163316Z-claude-class-c-lower-bound-lean",
- "checkpoint": "checkpoints/20261223T163316Z-claude-class-c-lower-bound-lean.json",
- "checkpoint_sha256": "3a2530c92c74ef9e219e0b6230752834b33c6e407c0a26c0ea8862f583467172",
+ "latest": "20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected",
+ "checkpoint": "checkpoints/20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected.json",
+ "checkpoint_sha256": "d2d0daa4f75811a8e934fb0df670e4a519b0fcc257aabe33ab5448a43cd09de4",
  "branch": "claude/work"
 }
