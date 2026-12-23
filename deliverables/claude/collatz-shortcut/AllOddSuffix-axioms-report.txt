@@ -1,5 +1,11 @@
+<<<<<<< HEAD
 'AllOddSuffix.Tn_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AllOddSuffix.allodd_run_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AllOddSuffix.exists_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AllOddSuffix.mul_pow3_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
 Lean 4.37.1, Mathlib master (lake update 2026-12-23); no sorry; deprecation warning for if_neg only.
+=======
+AllOddSuffix compiled on Lean 4.32.0 / Mathlib (imports ShortcutSelection).
+'AllOddSuffix.Tn_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOddSuffix.par_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]
+>>>>>>> origin/claude/work

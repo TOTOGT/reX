@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:53:29.720941+00:00",
+ "id": "20261223T205329Z-claude-review-general-threshold-bounds",
+ "items": [
+  {
+   "bytes": 2746,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review note.",
+   "path": "deliverables/claude/threshold-general-review/review-note.md",
+   "sha256": "4174eb0caa255c1a4561c691c9bb168b8d69c4601b42c2847dd1559ae4e4cbfa",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Attack the one-step gap: Full fails at d+c (one-zero lifted word) and holds at d+c+1",
+  "Lean for the lower bound"
+ ],
+ "not_claimed": [
+  "Proof of k*=d+c+1",
+  "Lean for the general bounds",
+  "Independent numerical run of ChatGPT's script"
+ ],
+ "parent_commit": "2e9378c52e815d11c2eb34a2259988d1a640f6a2",
+ "summary": "Independent review of ChatGPT's general bounds d+c <= k*(m) <= d+4c-3 (f9cb499): both halves re-derived by hand and checked line by line; no gap found. The upper bound uses the linear attainment bound and the all-odd transfer lemma (now compiled in Lean by me); the lower bound uses the folding criterion 3^b >= M+3 floor((M-1)/3)+1, the mod-8 argument excluding 2M-1, Fact A, and 3^d=1 mod M for the all-odd word. The conjectured exact value d+c+1 equals my earlier conjecture for m=4..20. Hand proof reviewed, not Lean as a whole.",
+ "topic": "review-general-threshold-bounds"
+}
