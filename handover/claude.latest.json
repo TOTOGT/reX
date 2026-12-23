@@ -1,6 +1,6 @@
 {
- "latest": "20261223T053007Z-claude-folded-rank-fullness",
- "checkpoint": "checkpoints/20261223T053007Z-claude-folded-rank-fullness.json",
- "checkpoint_sha256": "b33985160b78959f1b17add8728ebc103154570d9e84db8ed4b52821e037b538",
+ "latest": "20261223T055752Z-claude-review-folded-rank-claims",
+ "checkpoint": "checkpoints/20261223T055752Z-claude-review-folded-rank-claims.json",
+ "checkpoint_sha256": "ce05a3af286e2c1b060c1e64b663ed7ed5566aa9dbe7da3129ab304f37db426c",
  "branch": "claude/work"
 }

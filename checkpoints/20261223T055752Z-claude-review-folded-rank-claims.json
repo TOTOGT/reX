@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T05:57:52.795141+00:00",
+ "id": "20261223T055752Z-claude-review-folded-rank-claims",
+ "items": [
+  {
+   "bytes": 1100,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scope of what was and was not checked.",
+   "path": "deliverables/claude/collatz-shortcut/review-of-folded-rank-claims.md",
+   "sha256": "dcfab99478e45123332359b95786f556669697d8a8183c113277e85bdbe024b4",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 786,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Float-rank recomputation of the full-family rank.",
+   "path": "deliverables/claude/collatz-shortcut/review-of-folded-rank-claims-check.py",
+   "sha256": "b45cbcc81f777ac0f6f8cefafccc0df64b89bfcbdde1c4bc24f382157a35616d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Replay the criterion's independence step of chi_t numerically for L<=8.",
+  "Formalize the counting identity (4^m+20)/6 in Lean as a standalone lemma."
+ ],
+ "not_claimed": [
+  "Independent verification",
+  "Replay of the Fourier criterion proof",
+  "m>=8",
+  "Lean"
+ ],
+ "parent_commit": "8a399fbbe9479c1d6e59909a6372cd60db9c779a",
+ "summary": "Cross-check of the three folded-rank commits: full-family ranks m=2..7 equal (4^m+20)/6 by a different rank method; bound holds on my earlier table. Proof of the criterion not replayed; same-model review, not independent verification.",
+ "topic": "review-folded-rank-claims"
+}
