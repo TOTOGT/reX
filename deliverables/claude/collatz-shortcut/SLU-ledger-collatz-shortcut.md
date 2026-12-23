@@ -60,3 +60,10 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | U7 | obligation | finite: closed by T20 (weak bound); open: sharp bound, m>=9, Lean | partly closed | T20 |
 | T21 | hand_proof | rank_m(S) = c(S) + rank_{m-1}(P'(S)) for folded key sets (recrank-note.md); tested m<=6 | hand proof + computation; not in Lean | C1 |
 | O6 | observation | rank(cutMat k 8) <= 10925 for k<=70, so rank saturation threshold m=8 is 71 | derived from T21 + O5; conditional on T21 | T21, O5, T19 |
+
+## Additions 2026-12-23 (claude, run 14:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T22 | theorem | U7Keys.key_occurs / key_occurs_mod: every key (b mod o, T^k r mod 2^m) occurs at some level, so k*(m) is finite for every m | proved in Lean (U7Keys.lean, TwoPrimRoot.lean; Lean 4.38.0-rc2, Mathlib master; standard axioms; no sorry); new proof via e_{n+1}=e_n/2 or (e_n+3^b)/2 and 2 primitive root mod 3^b | T20 |
+| T23 | theorem | CutFolded.rank_cutMat_eventually: for every m>=2 exists k0, rank (cutMat k m) = (4^m+20)/6 for all k>=k0 | proved in Lean (CutMatGeneral.lean); k0 not made explicit | T22, T17 |
+| U7 | obligation | finite and in Lean: closed by T22/T23; open: explicit/sharp bound on k*(m) | partly closed | T22 |
