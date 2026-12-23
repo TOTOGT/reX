@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T17:12:01.391307+00:00",
+ "id": "20261223T171201Z-claude-m10-note-conjecture-link",
+ "items": [
+  {
+   "bytes": 2315,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "adds the relation to the parallel conjecture (predicted 264, computed 264)",
+   "path": "deliverables/claude/m10-upper/m10-threshold-note.md",
+   "sha256": "f1913e4276ff645cd4b091448186363942ba4e0ac5717920350a9b59d117a1a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1266,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "run log with stop reason",
+   "path": "deliverables/claude/run-log/20261223T162554Z.md",
+   "sha256": "b580f775bda1d8ac44e198b5b811145150138a61bd2b4abf0ca22dbdce6cc523",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=11: C bignum witness search near k=521",
+  "Lean statement of the class-6 counting argument"
+ ],
+ "not_claimed": [
+  "Any m>=11 value",
+  "Proof of the conjecture"
+ ],
+ "parent_commit": "8cb94da6f7e5959bbdaa4f2967829bc6169945b2",
+ "summary": "The computed k*(10)=264 agrees with the parallel conjecture k*(m)=2^(m-2)+b*(m)+2, which predicted it beforehand. One data point, no proof. k*(11)=521 prediction untested.",
+ "topic": "m10-note-conjecture-link"
+}

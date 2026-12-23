@@ -1,6 +1,6 @@
 {
- "latest": "20261223T171116Z-claude-threshold-m10",
- "checkpoint": "checkpoints/20261223T171116Z-claude-threshold-m10.json",
- "checkpoint_sha256": "1941b5dbb30ec03e345175bb786fe54f0b4b72f5101956b1053be47888a2067c",
+ "latest": "20261223T171201Z-claude-m10-note-conjecture-link",
+ "checkpoint": "checkpoints/20261223T171201Z-claude-m10-note-conjecture-link.json",
+ "checkpoint_sha256": "1864be7d19dd4863cad4f526ff204ff38f6e40d639edeecb9478d3c4234c2e41",
  "branch": "claude/work"
 }
