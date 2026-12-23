@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:52:48.090196+00:00",
+ "id": "20261223T065248Z-claude-folded-fullness-k31",
+ "items": [
+  {
+   "bytes": 1152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness.c",
+   "sha256": "aadb171e50dc65d5e3c28b5c9349fc10220aa6949d7104e506dfeefa11a74c93",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2340,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-c-output.txt",
+   "sha256": "5de5e7b350dec9a5d17d919a50d38a87d602f060c3cf23bcb04498f5632c114a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 755,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-c-note.md",
+   "sha256": "df62ed1df77e88b6f79d9f29d932b7d6f6151f40c0f7bc9d9bb630e1ca359b06",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Finiteness of k*(m): constructive reachability argument or counterexample (a key unreachable for all k) via structure of rare s classes.",
+  "Overlapping-block admissibility counterexample search.",
+  "Lean: rank <= key count (Haar route) still open; toolchain works via elan+Mathlib cache."
+ ],
+ "not_claimed": [
+  "k*(7), k*(8) values",
+  "finiteness of k*(m)",
+  "independent check"
+ ],
+ "parent_commit": "9f16136eddecd087225eaec1ded544a0702403f9",
+ "summary": "Exact C enumeration of folded key sets to k=31, m<=8: thresholds 8,9,13,22 for m=3..6 reproduced; m=7 has 3302/4096 keys and m=8 6368/16384 at k=31 (not full).",
+ "topic": "folded-fullness-k31"
+}
