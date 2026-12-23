@@ -1,0 +1,1 @@
+m=13 k=2057 class 8 (odd counts [8, 2056]): |V_8 mod 8192|=4374, one-zero image 1858, missing 2973, first [0, 3, 6, 9, 12, 15, 18, 24]

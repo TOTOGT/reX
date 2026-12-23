@@ -1,0 +1,10 @@
+s=2046 b=2046 zeros=12 targeted=8192 found=8192 remaining=0 attempts=92002
+s=2047 b=2047 zeros=11 targeted=8192 found=8192 remaining=0 attempts=73328
+s=0 b=2048 zeros=10 targeted=8191 found=8191 remaining=0 attempts=67567
+s=1 b=2049 zeros=9 targeted=8190 found=8190 remaining=0 attempts=78969
+s=2 b=2050 zeros=8 targeted=8186 found=8186 remaining=0 attempts=101402
+ok True
+
+real	4m31.166s
+user	4m30.819s
+sys	0m0.000s

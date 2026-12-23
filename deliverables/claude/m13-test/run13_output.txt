@@ -1,0 +1,11 @@
+s=0 b=2048 zeros=10 targeted=8191 found=8191 remaining=0 attempts=67567
+s=1 b=2049 zeros=9 targeted=8190 found=8190 remaining=0 attempts=78969
+s=2 b=2050 zeros=8 targeted=8186 found=8186 remaining=0 attempts=101402
+s=3 b=2051 zeros=7 targeted=8174 found=8174 remaining=0 attempts=89146
+s=4 b=2052 zeros=6 targeted=8138 found=8138 remaining=0 attempts=104491
+s=5 b=2053 zeros=5 targeted=8030 found=8030 remaining=0 attempts=91948
+s=6 b=2054 zeros=4 targeted=7706 found=7706 remaining=0 attempts=84162
+s=7 b=2055 zeros=3 targeted=6734 found=6734 remaining=0 attempts=85950
+s=8 b=2056 zeros=2 targeted=3818 found=3818 remaining=0 attempts=65987
+s=2046 b=2046 zeros=12 targeted=8192 found=8192 remaining=0 attempts=92002
+s=2047 b=2047 zeros=11 targeted=8192 found=8192 remaining=0 attempts=73328
