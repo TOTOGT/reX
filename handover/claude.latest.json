@@ -1,6 +1,6 @@
 {
- "latest": "20261223T073908Z-claude-cutmat-direct-rank-check",
- "checkpoint": "checkpoints/20261223T073908Z-claude-cutmat-direct-rank-check.json",
- "checkpoint_sha256": "86d46728e39aebbfdbb4d5ebf36ba83d03768f4f9439a52d23f9d36a757d10de",
+ "latest": "20261223T093441Z-claude-c2-sharp-block-tv-lean",
+ "checkpoint": "checkpoints/20261223T093441Z-claude-c2-sharp-block-tv-lean.json",
+ "checkpoint_sha256": "dd74dcde433fb109ea5730e660553fb43eae72713347a066aeec6a04f201c8e7",
  "branch": "claude/work"
 }

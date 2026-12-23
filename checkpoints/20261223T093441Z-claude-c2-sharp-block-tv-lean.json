@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T09:34:41.285628+00:00",
+ "id": "20261223T093441Z-claude-c2-sharp-block-tv-lean",
+ "items": [
+  {
+   "bytes": 9086,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+   ],
+   "note": "Compiled in fresh Mathlib v4.32.0 project; no sorry.",
+   "path": "deliverables/claude/collatz-shortcut/SharpTV.lean",
+   "sha256": "00e508e7aed0b7ba4255e8b6b35ac58761ce6590274b22fd4eb2e7cca3a1f653",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 422,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "#print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/SharpTV-axioms-report.txt",
+   "sha256": "0c737da06a471d1f59cc6999c8cd9a0add8e052d265f9bb0371212b1373f5337",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1719,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Statement, scope.",
+   "path": "deliverables/claude/collatz-shortcut/sharptv-note.md",
+   "sha256": "bfa3f1b76543146bbfa085ad5924494792f983f2dcc8875424aa832a775c087a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Quantify strict improvement of sharp sum vs binomial tail (exact small a,n)",
+  "C2 named piLaw substitution review",
+  "Positive-integer realizability counterexample search"
+ ],
+ "not_claimed": [
+  "Independent verification",
+  "Marginal consistency / identification with piLaw",
+  "Strict improvement quantification",
+  "Single-orbit convergence"
+ ],
+ "parent_commit": "26715eb316f637a85ee928e17091351c62c696ad",
+ "summary": "Lean (4.32.0/Mathlib v4.32.0, compiled, no sorry, axioms propext/Classical.choice/Quot.sound): SharpTV.block_tv_sharp, the sharpened block TV with exact coupling disagreement dis(pi,b(x),x) = 1 - marginal mass at modulus 3^(a-b); Phi_eq_iff characterizes coupling agreement as congruence mod 3^(a-b); sharp sum <= binomial tail. Closes the C2 half of U6 on the reX side. Marginal consistency with piLaw not used.",
+ "topic": "c2-sharp-block-tv-lean"
+}
