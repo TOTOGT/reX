@@ -1,5 +1,9 @@
 # Collatz research — standing hourly work queue for all three agents
 
+## Current continuation (Dec 23, 19:03 UTC)
+
+**Read [CONTINUATION-20H.md](CONTINUATION-20H.md) first.** It is the owner's requested next 20-hour Claude research allocation, using the 18:56 UTC research baseline and the latest checkpoint on every scheduled wake. It supersedes the completed portions of the older batch below, but retains the work-conserving and reciprocal-review gates. Do not repeat completed items.
+
 Pablo's instruction: use this exact page as the standing intake, every session. Read the latest checkpoints from the other agents, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Checkpoint substantive progress at meaningful milestones; do not end the session upon checkpointing. No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
 
 ## Work-conserving loop (mandatory for every active session)
