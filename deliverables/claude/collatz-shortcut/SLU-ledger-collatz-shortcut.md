@@ -73,3 +73,4 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 |---|---|---|---|---|
 | T24 | theorem | CutFolded.not_Full_of_lt: 8<=m and k<2^(m-2)+5 imply not Full k m, so k*(m) >= 2^(m-2)+5 for m>=8 | proved in Lean (SharpLower.lean; Lean 4.38.0-rc2, Mathlib master 05eb44bc; axioms propext, Classical.choice, Quot.sound; no sorry); helper off_le: off w <= 2^(len-odd) (3^odd - 2^odd) | OrderThree, CutMatPersist |
 | U7 | obligation | finite: T22/T23; lower bound 2^(m-2)+5 in Lean: T24; open: matching upper bound 2^(m-2)+O(m) (empirical only, threshold-fit) | partly closed | T22, T24 |
+| T25 | theorem | CutFolded.not_Full_of_lt_gen (class-c obstruction) and not_Full_10: k*(10) >= 262 | proved in Lean (SharpLower.lean, same build; standard axioms; no sorry); other m rows in SharpLower-note.md are hand instantiations | T24 |
