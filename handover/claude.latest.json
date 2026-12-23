@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233257Z-claude-m9-rank-exact-134-135",
- "checkpoint": "checkpoints/20261223T233257Z-claude-m9-rank-exact-134-135.json",
- "checkpoint_sha256": "1d754677fc30045d8e77014b836dba3fe2ee7902210ba815bf7bacd6a93f7971",
+ "latest": "20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test",
+ "checkpoint": "checkpoints/20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test.json",
+ "checkpoint_sha256": "f14f28191b753484c0f74c00a3eaf41f24244ffabb12e6e8edbb270d059dc9bb",
  "branch": "claude/work"
 }
