@@ -1,6 +1,6 @@
 {
- "latest": "20261223T063752Z-claude-periodic-link-lean",
- "checkpoint": "checkpoints/20261223T063752Z-claude-periodic-link-lean.json",
- "checkpoint_sha256": "ef139dd9c1dc58688eb72f820c7c8a3bd97266fc8e61cb140de821a235750a53",
+ "latest": "20261223T063957Z-claude-periodic-return-lean",
+ "checkpoint": "checkpoints/20261223T063957Z-claude-periodic-return-lean.json",
+ "checkpoint_sha256": "8ff5a7a0b2a0880f639736b5fb754c39f26fb45ca34346e068ed5a3d0ddb2cb2",
  "branch": "claude/work"
 }

@@ -175,5 +175,65 @@ theorem eventually_periodic_iff (u w : List Bool) (hw : w ≠ []) :
 
 end ParityAffine
 
+namespace ParityAffine
+
+/-- Parity word of length `n` of the orbit of `x`. -/
+def word : ℕ → ℤ → List Bool
+  | 0, _ => []
+  | n + 1, x => decide (x % 2 = 1) :: word n (T x)
+
+theorem length_word : ∀ n x, (word n x).length = n
+  | 0, _ => rfl
+  | n + 1, x => by simp [word, length_word n]
+
+theorem follows_word : ∀ n x, follows (word n x) x (T^[n] x)
+  | 0, x => by simp [word, follows]
+  | n + 1, x => by
+    refine ⟨?_, ?_⟩
+    · by_cases h : x % 2 = 1
+      · simp [word, h]
+      · have h0 : x % 2 = 0 := by omega
+        simp [word, h, h0]
+    · simpa [word, Function.iterate_succ] using follows_word n (T x)
+
+theorem word_eq : ∀ n (x z : ℤ), (∀ i, (T^[i] x) % 2 = (T^[i] z) % 2) → word n x = word n z
+  | 0, _, _, _ => rfl
+  | n + 1, x, z, h => by
+    have h0 : x % 2 = z % 2 := by simpa using h 0
+    have h1 : word n (T x) = word n (T z) :=
+      word_eq n (T x) (T z) (fun i => by simpa [Function.iterate_succ] using h (i + 1))
+    simp [word, h0, h1]
+
+/-- Two integers with the same infinite parity sequence are equal (2-adic argument). -/
+theorem eq_of_same_parities (x z : ℤ) (h : ∀ i, (T^[i] x) % 2 = (T^[i] z) % 2) : x = z := by
+  have key : ∀ n : ℕ, (2 : ℤ) ^ n ∣ x - z := by
+    intro n
+    have hx := (follows_iff _ _ _).1 (follows_word n x)
+    have hz := (follows_iff _ _ _).1 (follows_word n z)
+    rw [word_eq n x z h, length_word] at hx
+    rw [length_word] at hz
+    have hd : 3 ^ bb (word n z) * (x - z) = 2 ^ n * (T^[n] x - T^[n] z) := by
+      linear_combination hx - hz
+    have hdv : (2 : ℤ) ^ n ∣ 3 ^ bb (word n z) * (x - z) := ⟨_, hd⟩
+    have hc : IsCoprime ((2 : ℤ) ^ n) (3 ^ bb (word n z)) := by
+      have : IsCoprime (2 : ℤ) 3 := ⟨-1, 1, by norm_num⟩
+      exact (this.pow_left).pow_right
+    exact hc.dvd_of_dvd_mul_left hdv
+  by_contra hne
+  have hne' : x - z ≠ 0 := sub_ne_zero.2 hne
+  have hd := Int.natAbs_dvd_natAbs.2 (key (x - z).natAbs)
+  rw [Int.natAbs_pow] at hd
+  have h1 := Nat.le_of_dvd (Int.natAbs_pos.2 hne') (by simpa using hd)
+  have h2 := Nat.lt_two_pow_self (n := (x - z).natAbs)
+  omega
+
+/-- If the parity sequence of `y` is periodic with period `p`, then `T^[p] y = y`. -/
+theorem return_of_periodic_parities (y : ℤ) (p : ℕ)
+    (h : ∀ i, (T^[i] (T^[p] y)) % 2 = (T^[i] y) % 2) : T^[p] y = y :=
+  eq_of_same_parities _ _ h
+
+end ParityAffine
+
 #print axioms ParityAffine.follows_iff
 #print axioms ParityAffine.eventually_periodic_iff
+#print axioms ParityAffine.return_of_periodic_parities
