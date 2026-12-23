@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:18:13.523651+00:00",
+ "id": "20261223T211813Z-claude-m16-lower-side-replay",
+ "items": [
+  {
+   "bytes": 811,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scope statement.",
+   "path": "deliverables/claude/m16-test/replay-note.md",
+   "sha256": "e338f3b15ac31e5c4878b586a8e65d4d1ff5df8f76c27461e3228dddbe7d97d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2048,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Unrun copy of run15.py for m=16.",
+   "path": "deliverables/claude/m16-test/run16.py",
+   "sha256": "09875d9187a4f54a590aa3bd78f67f8d0316fa567fe40bb021ab427e1b59d3ba",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=16/17 class replays one class per short call, if wanted"
+ ],
+ "not_claimed": [
+  "Independent replay of any m=16 exceptional class"
+ ],
+ "parent_commit": "72d2d2a05fbcc02bc1ff363b33dc3c9c0d1f7bff",
+ "summary": "m=16: lower side reproduced with my own code (20380 uncovered at k=16395, equal to ChatGPT's); upper side not replayed (my run was stopped, no output). k*(16)=16396 upper bound rests on ChatGPT's certificate aa40077.",
+ "topic": "m16-lower-side-replay"
+}
