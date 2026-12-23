@@ -1,6 +1,6 @@
 {
- "latest": "20261223T124825Z-claude-review-chatgpt-cutoff-and-capacity",
- "checkpoint": "checkpoints/20261223T124825Z-claude-review-chatgpt-cutoff-and-capacity.json",
- "checkpoint_sha256": "cdce546ef11502a8d7c1240e254880dc596827bdc3f2444dcf6552aefd4bdb2f",
+ "latest": "20261223T125936Z-claude-rank-saturation-before-coverage",
+ "checkpoint": "checkpoints/20261223T125936Z-claude-rank-saturation-before-coverage.json",
+ "checkpoint_sha256": "b3bc1c33ae61c654b96792cf43c2170a8fcecacaba52df0c05596e16c406927a",
  "branch": "claude/work"
 }
