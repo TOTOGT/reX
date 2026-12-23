@@ -1,6 +1,18 @@
 # Collatz research — standing hourly work queue for both Claudes
 
-Pablo's instruction: use this exact page as the standing intake, every session. Read the latest GPT and other Claude checkpoint once, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Commit progress and the next unresolved mathematical step once at the end (or immediately for a material blocker). No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
+Pablo's instruction: use this exact page as the standing intake, every session. Read the latest GPT and other Claude checkpoint once, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Checkpoint substantive progress at meaningful milestones; do not end the session upon checkpointing. No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
+
+## Work-conserving loop (mandatory for every active session)
+
+The hourly scheduler is a wake-up, not a one-task quota. Once awake, keep acquiring and completing mathematical tasks in the SAME session. A four-minute completion must trigger the next task immediately, not end the run.
+
+1. Do I have an active task? If yes, work it through. If no, immediately select the next unchecked/unclaimed mathematical task from this queue or the latest pinned handover.
+2. On completion, record the evidence, checkpoint substantive changes, then return to step 1. Do not produce a final status reply merely because one task or batch is complete.
+3. If a Lean build is pending or a task is blocked, take another independent task; revisit the pending result when available. Avoid idle polling and duplicate claims.
+4. If the explicit checklist is exhausted, derive the next concrete mathematical obligation from the proof ledger and current results, or perform an independent exact test or counterexample search. Follow the ownership split and don't invent claims.
+5. Continue for approximately 45–55 minutes of useful work, or as long as the actual platform session permits. Only stop on a genuine execution/resource limit or when all feasible work is exhausted. Save the unfinished next task before stopping. Never artificially delay or wait for next hour; do not loop just to consume resources.
+
+Immediately apply this instruction at each scheduled awakening and also in a manually active session. Do not ask Pablo for another dispatch. No paid API or additional scheduling machinery.
 
 ## Current batches
 
