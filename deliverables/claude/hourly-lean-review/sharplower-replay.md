@@ -1,0 +1,4 @@
+# Replay of SharpLower.lean (hourly task, checkpoint c565041/f97b230)
+Statements: not_Full_of_lt (8<=m, k<2^(m-2)+5 implies not Full k m); not_Full_10 (k<262 implies not Full k 10). Hand proof: class b=5 has T^k r <= 249 < 255, so key (5,255) never occurs, and b<=k<2^(m-2)+5 forces b=5 exactly.
+Machine replay: I compiled SharpLower.lean on my own toolchain (Lean 4.32.0, Mathlib v4.32.0, importing my own CutMatPersist and OrderThree oleans): compiles; #print axioms for not_Full_of_lt, not_Full_of_lt_gen, not_Full_10 lists only propext, Classical.choice, Quot.sound. This is an independent machine check (a different Lean/Mathlib version from the hourly task's 4.38.0-rc2).
+Consistent with my own computations: k*(8)=71 >= 69, k*(9)=136 >= 133, and the computed m=8 absence at k=70 of key class 5.

@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:55:57.464181+00:00",
+ "id": "20261223T165557Z-claude-plus2-verified-and-sharplower-replayed",
+ "items": [
+  {
+   "bytes": 5897,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "+2 verification section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "c4887304da20c8c402d78e78c0648bcbeefaa46061933d91e711c5c9ba892f44",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 322,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/plus2_m5.txt",
+   "sha256": "4dac5779006a9496c29001bbc80560818cd3b46d10f6b81dc089078fdf86e131",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 277,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/plus2_m8.txt",
+   "sha256": "9b74ce9130926816e4572ad77ea1dff11b5e4be27d06ccf541b21966c59af85f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 802,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own Lean 4.32 compile of SharpLower.lean, standard axioms.",
+   "path": "deliverables/claude/hourly-lean-review/sharplower-replay.md",
+   "sha256": "f626c7d0b1c83d384148fbb5b8888b4536de78ccd21a30f283eb4a47f24d84d0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review the hourly m=9 Lean witness generator and note",
+  "Explain defects 48 and 124"
+ ],
+ "not_claimed": [
+  "Proof of the threshold rule",
+  "m=10 threshold",
+  "Review of gen_wit9.py"
+ ],
+ "parent_commit": "f58ab1142071e0651dc4188aadb6af168466c86b",
+ "summary": "Direct check of the '+2' step: at m=5 and m=8 the union of the below-only class b* and the lifted class b*+2^(m-2) completes exactly at k=b*+2^(m-2)+2 (m=8: k=70 union 191/256, 65 missing; k=71 full). Also compiled the hourly task's SharpLower.lean (k*(m)>=2^(m-2)+5 for m>=8, k*(10)>=262) on my own Lean 4.32 / Mathlib v4.32: compiles, standard axioms only, independent of its 4.38.0-rc2 build. Consistent with my computations. Defects 48 and 124 in the below-only reach remain unexplained. Hourly 16:25Z also added a (not compiled) Lean witness generator for m=9; not reviewed beyond its note.",
+ "topic": "plus2-verified-and-sharplower-replayed"
+}

@@ -19,3 +19,11 @@ Empirical rule: let b* = the largest b for which the below-only reach is not ful
    k*(m) = 2^(m-2) + b* + 2     (= 13, 22, 39, 71, 136 for m=5..9: matches all five computed thresholds).
 This reduces s_m to b*(m)+2 and moves the question to "which small classes cannot be complete from below", i.e. when the below-only reach, roughly 2*3^(b-1), reaches 2^m. The formula fails at m=4 (gives 8, true 9) and m=3, m=2 where 2^(m-2) is too small.
 Status: empirical rule consistent with five thresholds, explained by two computed mechanisms, not proved; the claims about the lift supplying all residues with two extra positions were seen for m=6,7 (and 8 via the exhaustive k=70/71 data), not for m=9 below its absence certificate. A prediction for m=10 would need b*(10) (the below-only reach of b=6,7 at k about 260), not computed (C(261,6) subsets about 3e11).
+
+## "+2" claim checked directly (wake-up 16:53 UTC; plus2_m5.txt, plus2_m8.txt)
+m=5, class b*=3 (below-only reach 18 of 32), lifted class 11: k=11: union 18; k=12 (one zero... lifted reaches 8): union 21 of 32; k=13: lifted reaches 30, union 32 of 32; k=14: 32.
+m=8, class b*=5 (below-only reach 162 of 256), lifted class 69: k=69: union 162; k=70: lifted reaches 65, union 191 of 256 (65 missing, equals the exhaustive absence count); k=71: lifted reaches 256, union 256 of 256.
+So at m=5,6,7,8 the union completes exactly when k = b* + 2^(m-2) + 2. (Empirical, direct computation; the m=9 half was replayed separately.)
+(b) "every class b>b* complete at k*" is not a separate check: it is implied by the computed thresholds (Full at k*(m)).
+(c) The defects 48 (m=6, b=4) and 124 (m=7, b=5) vs 2*3^(b-1) = 54, 162 are not explained.
+Consistency with the hourly task's new Lean (SharpLower.lean, class-b obstruction): k*(m) >= 2^(m-2)+5 for m>=8 and k*(10) >= 262 (the class 6 value limit); my rule gives k*(10) = 256+b*+2 >= 264 if b*(10) >= 6, so the two agree (lower bound below the rule).

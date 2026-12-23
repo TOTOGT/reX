@@ -1,0 +1,5 @@
+m=5 class b=3 k=10: b reaches 18, b+8 reaches 0, union 18 of 32
+m=5 class b=3 k=11: b reaches 18, b+8 reaches 1, union 18 of 32
+m=5 class b=3 k=12: b reaches 18, b+8 reaches 8, union 21 of 32
+m=5 class b=3 k=13: b reaches 18, b+8 reaches 30, union 32 of 32
+m=5 class b=3 k=14: b reaches 18, b+8 reaches 32, union 32 of 32
