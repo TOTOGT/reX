@@ -1,6 +1,6 @@
 {
- "latest": "20261223T113314Z-claude-stationary-law-replay-a-le-4",
- "checkpoint": "checkpoints/20261223T113314Z-claude-stationary-law-replay-a-le-4.json",
- "checkpoint_sha256": "52f7afb6daf5529141b6b7b427f65fc835994cd91da0470883e1266696653f06",
+ "latest": "20261223T113551Z-claude-stationary-denominator-replay-a-le-5",
+ "checkpoint": "checkpoints/20261223T113551Z-claude-stationary-denominator-replay-a-le-5.json",
+ "checkpoint_sha256": "8ebc57408edc37b3205b0ddadba9fa87d9755d12d5118ffa4e053c489273c26c",
  "branch": "claude/work"
 }
