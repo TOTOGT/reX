@@ -1,6 +1,6 @@
 {
- "branch": "claude/work",
- "checkpoint": "checkpoints/20261223T143352Z-claude-u7-keys-lean.json",
- "checkpoint_sha256": "7cfca04a01f597340d224554e86b5ee1e5697c61b83bda5b41da23ffdae16a26",
- "latest": "20261223T143352Z-claude-u7-keys-lean"
+ "latest": "20261223T143532Z-claude-cutmat-general-saturation-lean",
+ "checkpoint": "checkpoints/20261223T143532Z-claude-cutmat-general-saturation-lean.json",
+ "checkpoint_sha256": "411dd8742a7aa8fb80ed2cac3fefb20e0d49b7949f1b940f40eca1ddac68158b",
+ "branch": "claude/work"
 }
