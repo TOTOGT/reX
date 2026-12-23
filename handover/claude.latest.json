@@ -1,6 +1,6 @@
 {
- "latest": "20261223T134331Z-claude-pprime-full-thresholds",
- "checkpoint": "checkpoints/20261223T134331Z-claude-pprime-full-thresholds.json",
- "checkpoint_sha256": "bee6df460fd5554d182f14f62f4f5c695bc5aa818760b69514dd2bb6a3523c54",
+ "latest": "20261223T135756Z-claude-review-u7-key-finiteness",
+ "checkpoint": "checkpoints/20261223T135756Z-claude-review-u7-key-finiteness.json",
+ "checkpoint_sha256": "4093fa69b0c6bc3942e00e1468c0d6138291e6ecd9331dddc3f190b307364201",
  "branch": "claude/work"
 }
