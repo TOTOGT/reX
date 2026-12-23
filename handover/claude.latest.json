@@ -1,6 +1,6 @@
 {
- "latest": "20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay",
- "checkpoint": "checkpoints/20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay.json",
- "checkpoint_sha256": "24d1e909bc8ed7b815401c3af3dd5dcc8439d2e25b7cf8adaa336bc2a57cc795",
+ "latest": "20261223T114252Z-claude-stationary-certificate-check-a-le-9",
+ "checkpoint": "checkpoints/20261223T114252Z-claude-stationary-certificate-check-a-le-9.json",
+ "checkpoint_sha256": "05060e0b335279cdafcfae7e52f041debbed14e09a313f4de9c6bc5adb5d62d0",
  "branch": "claude/work"
 }
