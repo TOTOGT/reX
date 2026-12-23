@@ -1,0 +1,10 @@
+b=2: odd-lift image = S_b exactly (|S_b|=2), even-lift = x2^-1 mod 9, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=3: odd-lift image = S_b exactly (|S_b|=6), even-lift = x2^-1 mod 27, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=4: odd-lift image = S_b exactly (|S_b|=18), even-lift = x2^-1 mod 81, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=5: odd-lift image = S_b exactly (|S_b|=54), even-lift = x2^-1 mod 243, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=6: odd-lift image = S_b exactly (|S_b|=162), even-lift = x2^-1 mod 729, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=7: odd-lift image = S_b exactly (|S_b|=486), even-lift = x2^-1 mod 2187, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=8: odd-lift image = S_b exactly (|S_b|=1458), even-lift = x2^-1 mod 6561, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=9: odd-lift image = S_b exactly (|S_b|=4374), even-lift = x2^-1 mod 19683, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=10: odd-lift image = S_b exactly (|S_b|=13122), even-lift = x2^-1 mod 59049, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
+b=11: odd-lift image = S_b exactly (|S_b|=39366), even-lift = x2^-1 mod 177147, four-shift cover OK, exponents {1: 1, 2: 0, 4: 1, 5: 2, 7: 3, 8: 0}
