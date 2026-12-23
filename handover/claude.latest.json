@@ -1,6 +1,6 @@
 {
- "latest": "20261223T102634Z-claude-stationary-marginal-consistency-exact",
- "checkpoint": "checkpoints/20261223T102634Z-claude-stationary-marginal-consistency-exact.json",
- "checkpoint_sha256": "ffc86e203f10e7dfd79d23f07d00c0ac4606c49a9e1ef8b269841bbff4922749",
+ "latest": "20261223T110457Z-claude-sharpness-plan",
+ "checkpoint": "checkpoints/20261223T110457Z-claude-sharpness-plan.json",
+ "checkpoint_sha256": "1cfb870923b8694297b067b3b34ca8ee599dc28c90b9551afb71ac3b94502b76",
  "branch": "claude/work"
 }
