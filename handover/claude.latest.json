@@ -1,6 +1,6 @@
 {
- "latest": "20261223T112334Z-claude-sharpness-exact-rank-lean",
- "checkpoint": "checkpoints/20261223T112334Z-claude-sharpness-exact-rank-lean.json",
- "checkpoint_sha256": "a87920ff2cb5b67a5bc25fe37a8aefb96a1dc698dab71f59d9bf3b72a333105f",
+ "latest": "20261223T113314Z-claude-stationary-law-replay-a-le-4",
+ "checkpoint": "checkpoints/20261223T113314Z-claude-stationary-law-replay-a-le-4.json",
+ "checkpoint_sha256": "52f7afb6daf5529141b6b7b427f65fc835994cd91da0470883e1266696653f06",
  "branch": "claude/work"
 }
