@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T033802Z-chatgpt-geometry-collatz.json",
-  "checkpoint_sha256": "29c362c67a0c5146e4cc72fe00a56e0dc47adbfc3b73cd51fdff036f76cdeafc",
-  "latest": "20261223T033802Z-chatgpt-geometry-collatz"
+  "checkpoint": "checkpoints/20261223T040045Z-chatgpt-c2-kernel.json",
+  "checkpoint_sha256": "cf70f676a7770edca53b65fea936f351394e5d00e548a5389f445b415c69eb12",
+  "latest": "20261223T040045Z-chatgpt-c2-kernel"
 }
