@@ -1,6 +1,6 @@
 {
- "latest": "20261223T211813Z-claude-m16-lower-side-replay",
- "checkpoint": "checkpoints/20261223T211813Z-claude-m16-lower-side-replay.json",
- "checkpoint_sha256": "330eab069bdf66ce0e0aaaaec07d52c46a18e1133b3d369ec3cb21cb14bfd96b",
+ "latest": "20261223T211949Z-claude-lean-four-shift-cover",
+ "checkpoint": "checkpoints/20261223T211949Z-claude-lean-four-shift-cover.json",
+ "checkpoint_sha256": "c682434c948b0ba83533bf005ba81393a2b3e8372f88ac79ab0c036aa7555f12",
  "branch": "claude/work"
 }
