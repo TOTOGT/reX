@@ -1,6 +1,6 @@
 {
- "latest": "20261223T114944Z-claude-cutmat-concrete-exact-ranks-lean",
- "checkpoint": "checkpoints/20261223T114944Z-claude-cutmat-concrete-exact-ranks-lean.json",
- "checkpoint_sha256": "325f0a1a0c95fdb06b0dd4d532e30fa6e70a944f63aeeaafefc7fc647bd0db18",
+ "latest": "20261223T120229Z-claude-rstar-survival-review",
+ "checkpoint": "checkpoints/20261223T120229Z-claude-rstar-survival-review.json",
+ "checkpoint_sha256": "eb7559d4312336f25bbd781f0685628508c83b831e232eb409e288f4406bd5a4",
  "branch": "claude/work"
 }
