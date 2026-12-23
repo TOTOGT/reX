@@ -1,6 +1,6 @@
 {
- "latest": "20261223T073841Z-claude-cutmat-exact-folded-identification",
- "checkpoint": "checkpoints/20261223T073841Z-claude-cutmat-exact-folded-identification.json",
- "checkpoint_sha256": "2cdc34082fcb0914369cf19c2f64d4fc914bc9931c6e1dea0fc4616df290c860",
+ "latest": "20261223T073908Z-claude-cutmat-direct-rank-check",
+ "checkpoint": "checkpoints/20261223T073908Z-claude-cutmat-direct-rank-check.json",
+ "checkpoint_sha256": "86d46728e39aebbfdbb4d5ebf36ba83d03768f4f9439a52d23f9d36a757d10de",
  "branch": "claude/work"
 }

@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T07:39:08.903864+00:00",
+ "id": "20261223T073908Z-claude-cutmat-direct-rank-check",
+ "items": [
+  {
+   "bytes": 1479,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Builds cutMat from itin directly, compares with folded rows.",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-direct-rank-check.py",
+   "sha256": "0a43a4ab94ed7a890d1fc3f42afa2d74de49dc5f76b9b2a11d448b39456074c0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 346,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "24 rows, all OK.",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-direct-rank-output.txt",
+   "sha256": "845a17e7f81f3311f638e552f324c6233ad4886037bdb31a88f16fbf7ee73903",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Sharpness in Lean: full family <3> x Z/2^m gives rank = (4^m+20)/6 (needs orthogonality of Haar keys)",
+  "C2 named piLaw substitution review (RamanujanJordan sources are outside reX)",
+  "Positive-integer realizability counterexample search"
+ ],
+ "not_claimed": [
+  "Rank over Q (computed mod prime)",
+  "Sharpness for general k,m",
+  "Independent verification"
+ ],
+ "parent_commit": "00ca9d79ef461ad63fff9de51c00f07226c21e91",
+ "summary": "Exact direct check (rank mod p=2147483629 of the active rows of the actual cut matrix built from itineraries) for m=2,3,4, k=1..8: equals folded-row rank in all 24 cases, never exceeds (4^m+20)/6, and attains it (m=2 at k=5, m=3 at k=7, m=4 at k=8). Consistent with the compiled identity cutMat_rank_eq and bound cutMat_rank_le. Finite computation, rank modulo a prime (not over Q).",
+ "topic": "cutmat-direct-rank-check"
+}
