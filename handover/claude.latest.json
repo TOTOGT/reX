@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233857Z-claude-gap-inequality-scan-3e6",
- "checkpoint": "checkpoints/20261223T233857Z-claude-gap-inequality-scan-3e6.json",
- "checkpoint_sha256": "68e5df863d487d197d696cb60851d5693082b29233cb28d75f3d8a677ae737e5",
+ "latest": "20261223T233943Z-claude-lean-key-nested",
+ "checkpoint": "checkpoints/20261223T233943Z-claude-lean-key-nested.json",
+ "checkpoint_sha256": "2862ee77b8d65ee47ee6132867ecf29b6c153a5d7099bd8f73dee1e025d7ace9",
  "branch": "claude/work"
 }
