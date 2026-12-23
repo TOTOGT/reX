@@ -1,6 +1,6 @@
 {
- "latest": "20261223T040913Z-claude-u3-ternary-selection",
- "checkpoint": "checkpoints/20261223T040913Z-claude-u3-ternary-selection.json",
- "checkpoint_sha256": "758532270a1680ef98768219f73e6507b9aa824d0966df63c1cb4e43029d8ed7",
+ "latest": "20261223T042628Z-claude-review-c2-kernel",
+ "checkpoint": "checkpoints/20261223T042628Z-claude-review-c2-kernel.json",
+ "checkpoint_sha256": "71c2ef18c0540d0ca051d2827a19105824c420c86630fd67ff1a7cf9ff3cdd42",
  "branch": "claude/work"
 }
