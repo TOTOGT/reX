@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:55:52.168199+00:00",
+ "id": "20261223T205552Z-claude-gap-second-half-exceptional-classes",
+ "items": [
+  {
+   "bytes": 890,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exceptional class counts.",
+   "path": "deliverables/claude/gap-first-half/exceptional.py",
+   "sha256": "557762e80bd3b0d8e84cdd64e6014e80dfb8241fcccc603baaafeae83cb9cb63",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1477,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output m=4..17.",
+   "path": "deliverables/claude/gap-first-half/exceptional_output.txt",
+   "sha256": "10357e7ad1e605498213c68d79334d609040f00242151b01d78b09a24fb832f4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3036,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Second-half section.",
+   "path": "deliverables/claude/gap-first-half/note.md",
+   "sha256": "dac3cebfed7573db73ef5f3e57b1247302b077e06a5f824bcafe1628354c44fb",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=14 certificate at k=4107 (13 classes, chunks)"
+ ],
+ "not_claimed": [
+  "Coverage proof for exceptional classes for general m"
+ ],
+ "parent_commit": "aafbbf76cd236a88b71fff84050ef27881c0263c",
+ "summary": "At k=d+c+1 the slope classes not covered by attainment+transfer are exactly: all low slopes s<c (lifted words with c+1-s zeros, 2..c+1) and a few top slopes; counts for m=4..17 are 4,5,7,8,8,9,9,10,11,11,13,14,14,15 and m=12 reproduces ChatGPT's 11. This reduces the second half of the one-step gap to a finite structured family of about m classes per m. Not a proof of coverage.",
+ "topic": "gap-second-half-exceptional-classes"
+}

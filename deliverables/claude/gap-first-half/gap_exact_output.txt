@@ -1,0 +1,13 @@
+m=4 c=4 b=3 k=d+c=8 |V_b mod M|=14 one-zero image=7 uncovered=2
+m=5 c=4 b=3 k=d+c=12 |V_b mod M|=18 one-zero image=8 uncovered=11
+m=6 c=5 b=4 k=d+c=21 |V_b mod M|=48 one-zero image=20 uncovered=9
+m=7 c=6 b=5 k=d+c=38 |V_b mod M|=124 one-zero image=36 uncovered=3
+m=8 c=6 b=5 k=d+c=70 |V_b mod M|=162 one-zero image=65 uncovered=65
+m=9 c=7 b=6 k=d+c=135 |V_b mod M|=414 one-zero image=125 uncovered=74
+m=10 c=7 b=6 k=d+c=263 |V_b mod M|=486 one-zero image=232 uncovered=428
+m=11 c=8 b=7 k=d+c=520 |V_b mod M|=1412 one-zero image=450 uncovered=488
+m=12 c=9 b=8 k=d+c=1033 |V_b mod M|=3552 one-zero image=932 uncovered=428
+m=13 c=9 b=8 k=d+c=2057 |V_b mod M|=4374 one-zero image=1858 uncovered=2973
+m=14 c=10 b=9 k=d+c=4106 |V_b mod M|=12022 one-zero image=3604 uncovered=3422
+m=15 c=11 b=10 k=d+c=8203 |V_b mod M|=30606 one-zero image=7210 uncovered=1709
+m=16 c=11 b=10 k=d+c=16395 |V_b mod M|=39366 one-zero image=14489 uncovered=20380
