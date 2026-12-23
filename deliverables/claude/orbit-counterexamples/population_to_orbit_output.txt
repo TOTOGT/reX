@@ -1,0 +1,48 @@
+a=1 L=32: max TV=0.5729 at x=239231; min TV=0.0208 at x=3072; odd-frac max=0.9062 at x=159487, min=0.1875 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048545
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048317
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1038011
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 923828
+   smallest x with |oddfrac-1/2|>0.05: 16; count: 623830
+   smallest x with |oddfrac-1/2|>0.1: 27; count: 224936
+   smallest x with |oddfrac-1/2|>0.2: 27; count: 22853
+a=1 L=64: max TV=0.4792 at x=104303; min TV=0.0365 at x=786432; odd-frac max=0.7656 at x=924907, min=0.3438 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048575
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048559
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1047827
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 999817
+   smallest x with |oddfrac-1/2|>0.05: 27; count: 477810
+   smallest x with |oddfrac-1/2|>0.1: 27; count: 87612
+   smallest x with |oddfrac-1/2|>0.2: 12591; count: 629
+a=1 L=128: max TV=0.4401 at x=810815; min TV=0.1849 at x=786432; odd-frac max=0.7031 at x=480481, min=0.4219 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048576
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048576
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1048574
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 1029300
+   smallest x with |oddfrac-1/2|>0.05: 327; count: 157033
+   smallest x with |oddfrac-1/2|>0.1: 3711; count: 9051
+   smallest x with |oddfrac-1/2|>0.2: 480481; count: 1
+a=2 L=32: max TV=0.7778 at x=1; min TV=0.1458 at x=156288; odd-frac max=0.9062 at x=159487, min=0.1875 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048576
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048576
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1047887
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 1026326
+   smallest x with |oddfrac-1/2|>0.05: 16; count: 623830
+   smallest x with |oddfrac-1/2|>0.1: 27; count: 224936
+   smallest x with |oddfrac-1/2|>0.2: 27; count: 22853
+a=2 L=64: max TV=0.7778 at x=1; min TV=0.2743 at x=647040; odd-frac max=0.7656 at x=924907, min=0.3438 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048576
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048576
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1048576
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 1048524
+   smallest x with |oddfrac-1/2|>0.05: 27; count: 477810
+   smallest x with |oddfrac-1/2|>0.1: 27; count: 87612
+   smallest x with |oddfrac-1/2|>0.2: 12591; count: 629
+a=2 L=128: max TV=0.7778 at x=1; min TV=0.3915 at x=534744; odd-frac max=0.7031 at x=480481, min=0.4219 at x=1048576
+   smallest x with TV>0.05: 1; count of x<2^20 with TV>0.05: 1048576
+   smallest x with TV>0.1: 1; count of x<2^20 with TV>0.1: 1048576
+   smallest x with TV>0.2: 1; count of x<2^20 with TV>0.2: 1048576
+   smallest x with TV>0.3: 1; count of x<2^20 with TV>0.3: 1048576
+   smallest x with |oddfrac-1/2|>0.05: 327; count: 157033
+   smallest x with |oddfrac-1/2|>0.1: 3711; count: 9051
+   smallest x with |oddfrac-1/2|>0.2: 480481; count: 1

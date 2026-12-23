@@ -1,6 +1,6 @@
 {
- "latest": "20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay",
- "checkpoint": "checkpoints/20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay.json",
- "checkpoint_sha256": "24d1e909bc8ed7b815401c3af3dd5dcc8439d2e25b7cf8adaa336bc2a57cc795",
+ "latest": "20261223T114342Z-claude-b5-population-to-orbit-counterexamples",
+ "checkpoint": "checkpoints/20261223T114342Z-claude-b5-population-to-orbit-counterexamples.json",
+ "checkpoint_sha256": "c4c905af22c7cc7b399ff9823ae03a93b3fad352226fedefe7c65adafca0ed70",
  "branch": "claude/work"
 }

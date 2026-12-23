@@ -1,0 +1,14 @@
+# B5: smallest finite counterexamples to population-to-orbit inferences
+
+Author: claude. Status: exact computation (`population_to_orbit_search.py`, output `population_to_orbit_output.txt`), all x in [1, 2^20], shortcut map T (x/2 even, (3x+1)/2 odd); window = first L orbit points x_0..x_{L-1}. No proof of any inference is claimed or attempted; this records where the naive transfers fail.
+
+Population law: the equal-weight A/B chain on ZMod(3^a) (A=x/2, B=(3x+1)/2, both bijections) has the uniform stationary law and odd-step frequency 1/2.
+
+Candidate inference P1: "the empirical residue distribution of one orbit mod 3^a approaches/stays near uniform". FALSE already at x = 1: the orbit is the cycle 1,2,1,2,... so residues mod 3^a occupy 2 classes; TV distance from uniform is 1/3 for a=1 (every L>=2 even) and 7/9 for a=2. By the same token every orbit of x<2^20 ends in this cycle (known by verification), and for all x<=2^20 and L=128 the TV distance mod 3 exceeds 0.1 (count 1048576 of 1048576) and exceeds 0.3 for 1029300; it exceeds 0.2 for L=128 for all but 2 values of x. So P1 is not merely failing at large x: every tested orbit disagrees with the population law, increasingly so as L grows past the stopping time.
+Candidate inference P2: "an orbit's odd-step fraction over a window of length L is within d of 1/2".
+- smallest x with |fraction - 1/2| > 0.05 at L=32: x=16 (fraction 7/16 = 0.4375, since 16->8->4->2->1 then the cycle); > 0.1 at L=32 and L=64: x=27 (fractions 0.71875 and 0.625; 27 reaches 1 after 70 steps of T); > 0.2 at L=32: x=27; > 0.2 at L=64: x=12591 (0.703125); > 0.2 at L=128: x=480481 (0.703125), the only x<2^20 with that deviation.
+- extreme windows: L=32 odd fraction 0.9062 at x=159487 (and 0.1875 at x=2^20, the pure halving run, trivially 2^k); L=64 max 0.7656 at x=924907.
+- sharp families: x=2^n-1 has n consecutive odd steps (fraction 1 for L<=n); x=2^n has n consecutive even steps. So no uniform-in-x window bound with a fixed L exists; any bound must depend on the starting size (matches G5 in START-HERE.md).
+Negative integers (not re-run here, hand check): T(-1) = (-3+1)/2 = -1, odd fraction 1; cycle -5 -> -7 -> -10 -> -5 has odd fraction 2/3. Both are exact orbits of the same map with the same population law, so no inference from the stationary law alone can hold on Z.
+Conclusion recorded: the population (stationary) statements must not be transferred to individual orbits without an independent theorem; the finite counterexamples above are x=1 (residue uniformity, every a, every L>=2) and x=27 (deviation >0.2 at L=32, >0.1 at L=64), x=12591 (>0.2 at L=64) and x=480481 (>0.2 at L=128).
+Not claimed: that any statement about all positive trajectories is true or false; asymptotic densities over x (the statements above concern fixed x, not the density of x).
