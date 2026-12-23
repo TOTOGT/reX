@@ -1,0 +1,87 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T17:06:56.915202+00:00",
+ "id": "20261223T170656Z-claude-threshold-conjecture-explained-mod3-value-set",
+ "items": [
+  {
+   "bytes": 8022,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Conjecture, hand mod-3 fact, computed value set.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "d79ab58959e081925adfbbd78c7bcc28386d9a0c6f78b3ff1b30e578de4a5a43",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 547,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Value-set check.",
+   "path": "deliverables/claude/threshold-fit/maxval.py",
+   "sha256": "93bac08b50ad49c7194fdb657c5ea7a9000841c169ba26fb0d488b8b1985185a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 666,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/maxval_output.txt",
+   "sha256": "c7da63a9bab3d88fd0e173ca468d38223851a956ec8851f828161186344df424",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1041,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Missed residues.",
+   "path": "deliverables/claude/threshold-fit/missed_below.txt",
+   "sha256": "156f310b1b9b3a291b3013fd144423e51a4ab51b0b62d189bcc57ea0344f45b7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 353,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Formula table; m>=10 are predictions.",
+   "path": "deliverables/claude/threshold-fit/prediction_table.txt",
+   "sha256": "e957dd6dbcae60dd31d1375c516779acb8bbfc782ac691090c22f88fe7a2728d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 558,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Reading review.",
+   "path": "deliverables/claude/hourly-lean-review/wit9-review.md",
+   "sha256": "7f567cdfa8c331c759cd9b1196911b834c34583a953e4622a29bee0611c64d74",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Verify the value-set statement for b=6,7 by enumeration",
+  "Test prediction k*(10)=264 partially: class 6 below-only is incomplete at k=263? (needs lifted-class enumeration)"
+ ],
+ "not_claimed": [
+  "Proof of the formula",
+  "Computed values for m>=10",
+  "General value-set statement beyond b=4,5"
+ ],
+ "parent_commit": "55cfcbe8fc1b40ab0e4d27a86282d467d08e8481",
+ "summary": "Explained the below-only reach: T^k r is never divisible by 3 for b>=1 (hand), and for b=4,5 the value set is exactly {1<=v<=3^b-1, 3 does not divide v} (computed), so reach = this set folded mod 2^m; this explains 2,6,18,54,162 and the defects 48 and 124. Hence conjecture k*(m)=2^(m-2)+b*(m)+2 with b*(m) the largest b failing 3^b >= 2^m+3*floor((2^m-1)/3)+1; matches computed thresholds for m=4..9 (9,13,22,39,71,136); predictions k*(10)=264, k*(11)=521 (not computed; consistent with the hourly Lean bound k*(10)>=262). Not proved. Reviewed the hourly CutMatWit9 note: honest, not compiled, no overclaim. No new ChatGPT commit after cf7e8b3; hourly 16:25Z log still no end line.",
+ "topic": "threshold-conjecture-explained-mod3-value-set"
+}

@@ -1,6 +1,6 @@
 {
- "latest": "20261223T165557Z-claude-plus2-verified-and-sharplower-replayed",
- "checkpoint": "checkpoints/20261223T165557Z-claude-plus2-verified-and-sharplower-replayed.json",
- "checkpoint_sha256": "f3fbf0baadcfed7db3f31447dab1e3bdbda8b33e735e91c27be819995cb9cf7d",
+ "latest": "20261223T170656Z-claude-threshold-conjecture-explained-mod3-value-set",
+ "checkpoint": "checkpoints/20261223T170656Z-claude-threshold-conjecture-explained-mod3-value-set.json",
+ "checkpoint_sha256": "c22c3d2fd3dadd3f775315e396753e25dd832b9c117e9138dbb33de874932c90",
  "branch": "claude/work"
 }
