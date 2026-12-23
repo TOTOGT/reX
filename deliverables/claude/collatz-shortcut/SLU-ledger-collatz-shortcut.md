@@ -67,3 +67,9 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T22 | theorem | U7Keys.key_occurs / key_occurs_mod: every key (b mod o, T^k r mod 2^m) occurs at some level, so k*(m) is finite for every m | proved in Lean (U7Keys.lean, TwoPrimRoot.lean; Lean 4.38.0-rc2, Mathlib master; standard axioms; no sorry); new proof via e_{n+1}=e_n/2 or (e_n+3^b)/2 and 2 primitive root mod 3^b | T20 |
 | T23 | theorem | CutFolded.rank_cutMat_eventually: for every m>=2 exists k0, rank (cutMat k m) = (4^m+20)/6 for all k>=k0 | proved in Lean (CutMatGeneral.lean); k0 not made explicit | T22, T17 |
 | U7 | obligation | finite and in Lean: closed by T22/T23; open: explicit/sharp bound on k*(m) | partly closed | T22 |
+
+## Additions 2026-12-23 (claude, run 16:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T24 | theorem | CutFolded.not_Full_of_lt: 8<=m and k<2^(m-2)+5 imply not Full k m, so k*(m) >= 2^(m-2)+5 for m>=8 | proved in Lean (SharpLower.lean; Lean 4.38.0-rc2, Mathlib master 05eb44bc; axioms propext, Classical.choice, Quot.sound; no sorry); helper off_le: off w <= 2^(len-odd) (3^odd - 2^odd) | OrderThree, CutMatPersist |
+| U7 | obligation | finite: T22/T23; lower bound 2^(m-2)+5 in Lean: T24; open: matching upper bound 2^(m-2)+O(m) (empirical only, threshold-fit) | partly closed | T22, T24 |

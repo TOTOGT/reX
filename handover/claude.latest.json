@@ -1,6 +1,6 @@
 {
- "latest": "20261223T162507Z-claude-threshold-sequence-empirical-fit",
- "checkpoint": "checkpoints/20261223T162507Z-claude-threshold-sequence-empirical-fit.json",
- "checkpoint_sha256": "d37c7cb4a74ccb28248d570b2f6528841cdd3e32ff5f93bb39c22372adb32b34",
+ "latest": "20261223T163216Z-claude-sharp-lower-bound-lean",
+ "checkpoint": "checkpoints/20261223T163216Z-claude-sharp-lower-bound-lean.json",
+ "checkpoint_sha256": "f675e750798295ef15d30590b78c02bb0aa6894728193f971c88c8af4853e5b5",
  "branch": "claude/work"
 }
