@@ -1,6 +1,6 @@
 {
- "latest": "20261223T144839Z-claude-pprime-swap-correction",
- "checkpoint": "checkpoints/20261223T144839Z-claude-pprime-swap-correction.json",
- "checkpoint_sha256": "547a8c076cd55e7566947f79702ebda9308d23e770b38e1f705b4daf671c1728",
+ "latest": "20261223T145902Z-claude-review-hourly-lean-u7-cutmatgeneral",
+ "checkpoint": "checkpoints/20261223T145902Z-claude-review-hourly-lean-u7-cutmatgeneral.json",
+ "checkpoint_sha256": "ac8ced55d3a4a4ffc614ce51c32c2870ec391c6ac0edd866db1d8a9424c531e1",
  "branch": "claude/work"
 }
