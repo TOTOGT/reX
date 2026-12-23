@@ -1,6 +1,6 @@
 {
- "latest": "20261223T192952Z-claude-attainment-k_b-b9-13-and-sharp-replay",
- "checkpoint": "checkpoints/20261223T192952Z-claude-attainment-k_b-b9-13-and-sharp-replay.json",
- "checkpoint_sha256": "53a577a9fb53720dee15ab71bb74e60bbe5d317031793f1e7cd4dcae0b6b4914",
+ "latest": "20261223T193541Z-claude-b8-value-set-replay-via-persistence",
+ "checkpoint": "checkpoints/20261223T193541Z-claude-b8-value-set-replay-via-persistence.json",
+ "checkpoint_sha256": "8543b3210380b5b21b5be287aa4e7f029032fad5a4e43f491ade086ed5862bea",
  "branch": "claude/work"
 }
