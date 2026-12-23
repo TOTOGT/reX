@@ -1,0 +1,56 @@
+m=6 d=16 c=5 k=22 a=k_c=14 exceptional z range [2,8]
+  z= 2 words=231 tried=227 exact residues=64/64 FULL
+  z= 3 words=1540 tried=261 exact residues=64/64 FULL
+  z= 4 words=7315 tried=334 exact residues=64/64 FULL
+  z= 5 words=26334 tried=304 exact residues=64/64 FULL
+  z= 6 words=74613 tried=307 exact residues=64/64 FULL
+  z= 7 words=170544 tried=275 exact residues=64/64 FULL
+  z= 8 words=319770 tried=293 sampled residues=64/64 FULL
+  z= 9 words=497420 tried=285 sampled residues=64/64 FULL
+  z=10 words=646646 tried=301 sampled residues=64/64 FULL
+m=7 d=32 c=6 k=39 a=k_c=16 exceptional z range [2,9]
+  z= 2 words=741 tried=545 exact residues=128/128 FULL
+  z= 3 words=9139 tried=666 exact residues=128/128 FULL
+  z= 4 words=82251 tried=528 exact residues=128/128 FULL
+  z= 5 words=575757 tried=578 sampled residues=128/128 FULL
+  z= 6 words=3262623 tried=607 sampled residues=128/128 FULL
+  z= 7 words=15380937 tried=943 sampled residues=128/128 FULL
+  z= 8 words=61523748 tried=593 sampled residues=128/128 FULL
+  z= 9 words=211915132 tried=415 sampled residues=128/128 FULL
+  z=10 words=635745396 tried=780 sampled residues=128/128 FULL
+  z=11 words=1676056044 tried=1042 sampled residues=128/128 FULL
+m=8 d=64 c=6 k=71 a=k_c=16 exceptional z range [2,9]
+  z= 2 words=2485 tried=1198 exact residues=256/256 FULL
+  z= 3 words=57155 tried=1195 exact residues=256/256 FULL
+  z= 4 words=971635 tried=1664 sampled residues=256/256 FULL
+  z= 5 words=13019909 tried=1692 sampled residues=256/256 FULL
+  z= 6 words=143218999 tried=1561 sampled residues=256/256 FULL
+  z= 7 words=1329890705 tried=2088 sampled residues=256/256 FULL
+  z= 8 words=10639125640 tried=1429 sampled residues=256/256 FULL
+  z= 9 words=74473879480 tried=1931 sampled residues=256/256 FULL
+  z=10 words=461738052776 tried=1441 sampled residues=256/256 FULL
+  z=11 words=>1e12 tried=1299 sampled residues=256/256 FULL
+m=9 d=128 c=7 k=136 a=k_c=18 exceptional z range [2,10]
+  z= 2 words=9180 tried=2738 exact residues=512/512 FULL
+  z= 3 words=410040 tried=3349 sampled residues=512/512 FULL
+  z= 4 words=13633830 tried=2979 sampled residues=512/512 FULL
+  z= 5 words=359933112 tried=3091 sampled residues=512/512 FULL
+  z= 6 words=7858539612 tried=2861 sampled residues=512/512 FULL
+  z= 7 words=145944307080 tried=2872 sampled residues=512/512 FULL
+  z= 8 words=>1e12 tried=3857 sampled residues=512/512 FULL
+  z= 9 words=>1e12 tried=3066 sampled residues=512/512 FULL
+  z=10 words=>1e12 tried=3135 sampled residues=512/512 FULL
+  z=11 words=>1e12 tried=2804 sampled residues=512/512 FULL
+  z=12 words=>1e12 tried=3374 sampled residues=512/512 FULL
+m=10 d=256 c=7 k=264 a=k_c=18 exceptional z range [2,10]
+  z= 2 words=34716 tried=7376 exact residues=1024/1024 FULL
+  z= 3 words=3031864 tried=8080 sampled residues=1024/1024 FULL
+  z= 4 words=197829126 tried=8479 sampled residues=1024/1024 FULL
+  z= 5 words=10287114552 tried=6678 sampled residues=1024/1024 FULL
+  z= 6 words=444060444828 tried=7942 sampled residues=1024/1024 FULL
+  z= 7 words=>1e12 tried=8663 sampled residues=1024/1024 FULL
+  z= 8 words=>1e12 tried=5595 sampled residues=1024/1024 FULL
+  z= 9 words=>1e12 tried=6935 sampled residues=1024/1024 FULL
+  z=10 words=>1e12 tried=8445 sampled residues=1024/1024 FULL
+  z=11 words=>1e12 tried=6121 sampled residues=1024/1024 FULL
+  z=12 words=>1e12 tried=6285 sampled residues=1024/1024 FULL
