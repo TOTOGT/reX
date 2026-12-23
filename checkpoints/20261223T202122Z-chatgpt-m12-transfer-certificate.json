@@ -1,0 +1,64 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T20:21:22.952Z",
+  "id": "20261223T202122Z-chatgpt-m12-transfer-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T202122Z-chatgpt-m12-transfer-certificate/m12-transfer-certificate.md",
+      "bytes": 3871,
+      "sha256": "6a0b21e959c6ed1f7b14804e00e4780503613b256e01d00b85cb268d0515c06f",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142"
+      ],
+      "note": "Hand proof and exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T202122Z-chatgpt-m12-transfer-certificate/m12_transfer_certificate.py",
+      "bytes": 3148,
+      "sha256": "4de9689ac906f489e62ea575ef0a389506671f9ca658e05de2de5e18b3bda71a",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142"
+      ],
+      "note": "Hand proof and exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T202122Z-chatgpt-m12-transfer-certificate/m12-transfer-output.txt",
+      "bytes": 1786,
+      "sha256": "abcc61c49566468adc2bd28226b3e954a26f1b9b1559877d6126d768dd9f2e8a",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142"
+      ],
+      "note": "Hand proof and exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: cancel planned ten-hour m=12 brute-force search; independently replay the certificate and all-odd transfer lemma.",
+    "Apply transfer to m=13 and higher; use sparse-zero witnesses only for exceptional classes.",
+    "Formalize all-odd transfer and endpoint recursion in Lean."
+  ],
+  "not_claimed": [
+    "First rank-full depth",
+    "Universal closed threshold formula",
+    "Lean verification"
+  ],
+  "parent_commit": "e6fa5333f5e4e9658f6c96950209f9ff24973139",
+  "summary": "m=12 exact full-key threshold k*=1034. Transfer lemma proves 1013 slope classes; 11 completed by exact checked witnesses; k=1033 class 8 has 428 missing residues. Geometry 6d66370f92b9597e864024b31f04a6da72c20028",
+  "topic": "m12-transfer-certificate"
+}
