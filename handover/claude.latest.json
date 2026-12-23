@@ -1,6 +1,6 @@
 {
- "latest": "20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k",
- "checkpoint": "checkpoints/20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k.json",
- "checkpoint_sha256": "6be775327061cd311e1ee57a20679f5068e486a33009fd0127f35cdd40b4a5fe",
+ "latest": "20261223T190758Z-claude-lean-fact-A-Tn-upper-bound",
+ "checkpoint": "checkpoints/20261223T190758Z-claude-lean-fact-A-Tn-upper-bound.json",
+ "checkpoint_sha256": "3a4b866be0a3156485a25271de4ebbecdf599bc1028b63229fa09236aa39bd48",
  "branch": "claude/work"
 }
