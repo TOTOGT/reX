@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205506Z-claude-gap-first-half-computation",
- "checkpoint": "checkpoints/20261223T205506Z-claude-gap-first-half-computation.json",
- "checkpoint_sha256": "88c97665adebaf49d0729427e79ab529f437e95d8c65d8ff29d3f44d35d40636",
+ "latest": "20261223T205451Z-claude-repair-allodd-suffix-merge",
+ "checkpoint": "checkpoints/20261223T205451Z-claude-repair-allodd-suffix-merge.json",
+ "checkpoint_sha256": "d48abc4ebb3d1472ef5189abe486dcf4c6d6b94f5d48f253c02caece8d4eb544",
  "branch": "claude/work"
 }
