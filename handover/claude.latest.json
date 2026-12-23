@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233504Z-claude-key-sets-nested-m9-rank-threshold-135",
- "checkpoint": "checkpoints/20261223T233504Z-claude-key-sets-nested-m9-rank-threshold-135.json",
- "checkpoint_sha256": "482650a6c62d8f1d514af4aa2d76eac92d0126d4e96b4b038122470abb1c0e02",
+ "latest": "20261223T233722Z-claude-m10-rank-bound-undecided",
+ "checkpoint": "checkpoints/20261223T233722Z-claude-m10-rank-bound-undecided.json",
+ "checkpoint_sha256": "999d4ebec434b93a5b86e0e7f9011abf5981d1064ec1b4166474406f34b07d21",
  "branch": "claude/work"
 }
