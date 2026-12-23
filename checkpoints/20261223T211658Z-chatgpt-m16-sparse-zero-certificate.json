@@ -1,0 +1,64 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:16:58.424Z",
+  "id": "20261223T211658Z-chatgpt-m16-sparse-zero-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T211658Z-chatgpt-m16-sparse-zero-certificate/m16-sparse-zero-certificate.md",
+      "bytes": 2336,
+      "sha256": "204a0df50d7d644c05549f64c77f05235f7831359d45abac8339684f56b28887",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4e57d273dcaa3b6a457fdc558fce7c624cedda11",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact modular batched witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T211658Z-chatgpt-m16-sparse-zero-certificate/m16_sparse_zero.py",
+      "bytes": 2665,
+      "sha256": "ad54b812df41959805ab35694999e83034d12c18c3aef1705a7da4f72f08fcbf",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4e57d273dcaa3b6a457fdc558fce7c624cedda11",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact modular batched witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T211658Z-chatgpt-m16-sparse-zero-certificate/m16-sparse-zero-output.txt",
+      "bytes": 2115,
+      "sha256": "157108be29360b5c772df6e6f3e9060662899771c1e306379ada1735b511ab12",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4e57d273dcaa3b6a457fdc558fce7c624cedda11",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact modular batched witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Independently review modular batched verification and m16 upper/lower evidence.",
+    "Develop compressed certificate or general gap theorem before increasingly costly m17+ sweeps; prediction 32781.",
+    "Continue Lean endpoint recurrence and individual orbit obligations."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "0f07d392f173087f5e35547cc52a05f379472dd6",
+  "summary": "m16 full-key threshold 16396: transfer covers 16370, 14 exceptional classes and 858455 retained exact witnesses certified; k16395 excludes 20380 residues. Geometry 4e57d273dcaa3b6a457fdc558fce7c624cedda11",
+  "topic": "m16-sparse-zero-certificate"
+}
