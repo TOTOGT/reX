@@ -1,0 +1,164 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:55:33.350Z",
+  "id": "20261223T215533Z-chatgpt-m22-density-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/generate.cpp",
+      "bytes": 3218,
+      "sha256": "44b77d74bd904ec50ba2f8421b54a85853decea54eb79985ad1a9815688d2bfa",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/m22.cpp",
+      "bytes": 3636,
+      "sha256": "242813fa0244acd22b1ac9ada940ce5a2ef2f5286bca0f522878daff96fd0b11",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/verify.cpp",
+      "bytes": 2452,
+      "sha256": "9cae8943374e6fead831b2649f54971550fdf1fce46343d58b1beb3b9129c5f1",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/generate-output.txt",
+      "bytes": 187,
+      "sha256": "dd612d5c8327727843c743281c4d1c130d899263fd200aa2642f929c7f618b0b",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/upper-output.txt",
+      "bytes": 3507,
+      "sha256": "d1a08f08c5f32020f7c95394f314b6071be6d2bdb4d9225e59b54fdc87542f26",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/verify-output.txt",
+      "bytes": 64,
+      "sha256": "2085c2c198998297d8078b2e4c168293e8d16b6b856c917be0c914f16ff04e3c",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/m22-compiled-certificate.md",
+      "bytes": 4045,
+      "sha256": "96955bb982853410213c384b2d53b34b9591dc70ad5bab23db76020c41ef485f",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/lower-density.md",
+      "bytes": 2791,
+      "sha256": "8552628fc1e782c7399e4f1ef6c90bac445adca09b45755e5c609a42f7589b05",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/lower-density-check.py",
+      "bytes": 578,
+      "sha256": "f786847b321f141652b2e75dfcb602df6e39d9184b8ccba5fc7ab29a28d48d1f",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/lower-density-output.txt",
+      "bytes": 48,
+      "sha256": "bc3a3217efa4eedc47d9f8b8dfbc7352807bc6da664d6286098e326929ad1d1e",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768"
+      ],
+      "note": "Exact m22 interval coverage, counting lower bound, 688 direct sampled checks; density hand proof; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: review and formalize exact missing-count formula and sufficient lower criterion L>d+c; density argument is separate hand proof.",
+    "Continue universal exceptional-class proof, especially lower side outside counting condition and two-zero cover.",
+    "m23 prediction 2097169; use resource-aware proof/certificate, no duplicate big sweeps."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate or density theorem",
+    "Density of true conjecture"
+  ],
+  "parent_commit": "51031bdd8a21f79e2ffdfa9b7b8f482ca6ec4c2b",
+  "summary": "m22 full-key threshold 1048592: 1048558 transferred slopes, 18 exceptions, 70910725 targets, 688 direct checks. Lower by counting 153289 omissions minimum. New hand proof: counting establishes stronger lower bound for a set of levels with density log_3(15/8)~57.2%. Geometry b0a2d55ec17c3d9d27b1c9dcca7b6d41e0558b78",
+  "topic": "m22-density-certificate"
+}

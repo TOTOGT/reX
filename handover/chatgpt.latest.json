@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T214906Z-chatgpt-m21-gmp-certificate.json",
-  "checkpoint_sha256": "5b6a5d29147a7a6023a44b13a254418bd26cb168caa82ed45581209263fccb48",
-  "latest": "20261223T214906Z-chatgpt-m21-gmp-certificate"
+  "checkpoint": "checkpoints/20261223T215533Z-chatgpt-m22-density-certificate.json",
+  "checkpoint_sha256": "d577bffbdaa6bac199b874c7fab3ff3afa2408dcd17a973dd73c2385b045e068",
+  "latest": "20261223T215533Z-chatgpt-m22-density-certificate"
 }
