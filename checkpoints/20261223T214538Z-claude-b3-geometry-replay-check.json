@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:45:38.779314+00:00",
+ "id": "20261223T214538Z-claude-b3-geometry-replay-check",
+ "items": [
+  {
+   "bytes": 1156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hashes and full diff of the one differing file",
+   "path": "deliverables/claude/geometry-replay/replay-note.md",
+   "sha256": "aeef4bb8ceb93cd026124db794c33805004f2166daf3dda314abcdbecd97ad93",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m17/m18 review: lower side (gap_exact) and witness sample"
+ ],
+ "not_claimed": [
+  "Lean compile of the geometry copies"
+ ],
+ "parent_commit": "92a03ffb8838cf7e6b1d48c790298aa890bdf240",
+ "summary": "Content comparison (sha256, diff) of geometry chatgpt/collatz-chapter-rex Orthogenesis/Collatz/{OrderThree,FoldedCount,FoldedRankBound}.lean against the reX versions: OrderThree and FoldedCount byte-identical; FoldedRankBound differs only in two import lines (module path) and two trailing #print axioms lines. Nothing committed to geometry.",
+ "topic": "b3-geometry-replay-check"
+}

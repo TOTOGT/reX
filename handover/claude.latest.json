@@ -1,6 +1,6 @@
 {
- "latest": "20261223T213317Z-claude-replay-sharp-eq-and-attain",
- "checkpoint": "checkpoints/20261223T213317Z-claude-replay-sharp-eq-and-attain.json",
- "checkpoint_sha256": "bb107534973648c7d5e96c6920688342f5d3d32107acea231b589bff0a9dd509",
+ "latest": "20261223T214538Z-claude-b3-geometry-replay-check",
+ "checkpoint": "checkpoints/20261223T214538Z-claude-b3-geometry-replay-check.json",
+ "checkpoint_sha256": "4cec6515bdcd290f17da4447c1b0dad0adb046e570dd234f222659f5aefc3c99",
  "branch": "claude/work"
 }
