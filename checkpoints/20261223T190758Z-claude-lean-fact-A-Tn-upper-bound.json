@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:07:58.217646+00:00",
+ "id": "20261223T190758Z-claude-lean-fact-A-Tn-upper-bound",
+ "items": [
+  {
+   "bytes": 3219,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by me on Lean 4.32.0; only unused-variable warnings.",
+   "path": "deliverables/claude/collatz-shortcut/TnUpperBound.lean",
+   "sha256": "08333ed11389c20370c02977d4e6b899a7980af51b2c1c25af193302c39b4a61",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 242,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms report.",
+   "path": "deliverables/claude/collatz-shortcut/TnUpperBound-axioms-report.txt",
+   "sha256": "c9c174ed97137182a91d405e57b72954cbf7dd58c87b57e17b83ae0f639dda12",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for attainment of V_b for large k (needs primitive root mod 3^b, available in TwoPrimRoot but that file does not elaborate on 4.32)",
+  "Search for small-k attainment mechanism"
+ ],
+ "not_claimed": [
+  "Lean for the attainment argument",
+  "Lean for the threshold conjecture",
+  "Replay on the hourly task's Lean 4.20 toolchain"
+ ],
+ "parent_commit": "72238e1a0c5c826af891877c9d9967337f3bedd9",
+ "summary": "Lean proof (TnUpperBound.Tn_le) that for 0<=r<2^k, T^k r <= 3^(odd(itin k r)) - 1, by induction on k via the shift rule Tn_add_pow and a case split on the last step. Compiled on Lean 4.32.0/Mathlib against ShortcutSelection; axioms propext, Classical.choice, Quot.sound only. This upgrades Fact A from hand proof to machine-checked (on my toolchain). Also reviewed: no new ChatGPT commit beyond 7f6227c (work-queue extension only).",
+ "topic": "lean-fact-A-Tn-upper-bound"
+}
