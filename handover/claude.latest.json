@@ -1,6 +1,6 @@
 {
- "latest": "20261223T213317Z-claude-replay-sharp-eq-and-attain",
- "checkpoint": "checkpoints/20261223T213317Z-claude-replay-sharp-eq-and-attain.json",
- "checkpoint_sha256": "bb107534973648c7d5e96c6920688342f5d3d32107acea231b589bff0a9dd509",
+ "latest": "20261223T214905Z-claude-lean-lower-bound-d-plus-c",
+ "checkpoint": "checkpoints/20261223T214905Z-claude-lean-lower-bound-d-plus-c.json",
+ "checkpoint_sha256": "f368bad142e4b10fc2bd26046920bdbb21fc15afd16eb1a55f1cb9f913c3eb99",
  "branch": "claude/work"
 }

@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:49:05.670149+00:00",
+ "id": "20261223T214905Z-claude-lean-lower-bound-d-plus-c",
+ "items": [
+  {
+   "bytes": 6310,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "lower, key, s_eq, three_pow_d_dvd.",
+   "path": "deliverables/claude/collatz-shortcut/LowerBound.lean",
+   "sha256": "7cacb662f147d967cad5ad63dad3ecfaa94faf5d8cc818425de01f3a0e3fa72d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 168,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/LowerBound-axioms-report.txt",
+   "sha256": "629cd08071b55bf961e147243ca218bae6409ac483a599581eac44b16fea8bdf",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: define Full(k,m) and state d+c<=k*(m) literally; prove persistence Full(k)=>Full(k+1)",
+  "Lean: upper bound d+4c-3 from coverage_gen with a=4c-2 and the top/low classes"
+ ],
+ "not_claimed": [
+  "Full(k,m) definition or its persistence in Lean",
+  "The upper bound d+4c-3 as a Lean statement combining Coverage with exceptional classes",
+  "The exact threshold k*(m)=d+c+1",
+  "Any replay of ChatGPT m=18..20 certificates"
+ ],
+ "parent_commit": "fda2991fb78f7e8feb8abfad784f8b850e9669e0",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: LowerBound.lower. Let m>=3, d=2^(m-2), 1<=b<d and 3^b < 2*2^m. Then at level k=d+b there is a residue w mod 2^m (w=3*floor((2^m-1)/3)) such that no start s<2^k has odd count congruent to b mod d and endpoint congruent to w mod 2^m. So the key (b mod d, w) is missing at level d+b, hence Full(k,m) fails for every k<=d+b by persistence. With b=c-1 (c least with 3^c>=2^(m+1)) this gives d+c <= k*(m), the lower half of ChatGPT's bounds d+c<=k*(m)<=d+4c-3, for every m>=3 for which c-1>=1 and c-1<d. Proof uses Fact A (TnUpperBound), the mod-3 lemma, the all-odd start 2^k-1, the order of 3 mod 2^m (OrderThree), and the mod-8 argument excluding 3^b=2M-1. The persistence step Full(k)=>Full(k+1) is not stated in this file; the formal statement is about the single level d+b.",
+ "topic": "lean-lower-bound-d-plus-c"
+}
