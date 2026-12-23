@@ -1,6 +1,6 @@
 {
- "latest": "20261223T120659Z-claude-cutmat-exact-rank-all-k-above-threshold-lean",
- "checkpoint": "checkpoints/20261223T120659Z-claude-cutmat-exact-rank-all-k-above-threshold-lean.json",
- "checkpoint_sha256": "6d4cf5dde8d24e7d6520f0226484b2e91ca001788452139873c6c70f41d3f497",
+ "latest": "20261223T122813Z-claude-cutmat-witness-and-denominator-review",
+ "checkpoint": "checkpoints/20261223T122813Z-claude-cutmat-witness-and-denominator-review.json",
+ "checkpoint_sha256": "5a09551597e944ca94cded6e07a6f3a68890be89db0096f38cf0cd8fdd95b3de",
  "branch": "claude/work"
 }
