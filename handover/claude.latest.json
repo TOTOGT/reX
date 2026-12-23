@@ -1,6 +1,6 @@
 {
- "latest": "20261223T131925Z-claude-m8-coverage-threshold-replay",
- "checkpoint": "checkpoints/20261223T131925Z-claude-m8-coverage-threshold-replay.json",
- "checkpoint_sha256": "1a2e0fe3e41081c33fc2fb5023a9e8689e48b6a6032b3fe652db0d18aab634c2",
+ "latest": "20261223T133402Z-claude-u7-key-finiteness-construction",
+ "checkpoint": "checkpoints/20261223T133402Z-claude-u7-key-finiteness-construction.json",
+ "checkpoint_sha256": "ff410790de1ae49791227e30c0dbf70bb965af2a22dad3b7ead5ff63583b7dc9",
  "branch": "claude/work"
 }

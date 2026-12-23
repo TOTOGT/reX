@@ -52,3 +52,9 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 |---|---|---|---|---|
 | O5 | observation | k*(8)=71: Full(70,8) fails (65 keys certified absent by exhaustive enumeration of classes b=5,69), Full(71,8) holds | computed (fullness-replay/witness_cert.c, m8-threshold-note.md) | T17 |
 | T19 | theorem | rank_cutMat_71_8: rank (cutMat k 8) = 10926 for all k>=71 | proved in Lean (CutMatWit8.lean, Lean 4.38.0-rc2, Mathlib master 2026-12-23; axioms propext, Classical.choice, Quot.sound; no sorry) | T17, O5 |
+
+## Additions 2026-12-23 (claude, run 13:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T20 | hand_proof | every key occurs at some level, so k*(m) finite for all m (doubly exponential bound) | hand proof + simulation of construction m<=6 (u7-finiteness-note.md); not in Lean | O3 |
+| U7 | obligation | finite: closed by T20 (weak bound); open: sharp bound, m>=9, Lean | partly closed | T20 |
