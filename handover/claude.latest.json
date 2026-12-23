@@ -1,6 +1,6 @@
 {
- "latest": "20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test",
- "checkpoint": "checkpoints/20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test.json",
- "checkpoint_sha256": "f14f28191b753484c0f74c00a3eaf41f24244ffabb12e6e8edbb270d059dc9bb",
+ "latest": "20261223T234302Z-claude-lean-rank-cutmat-mono",
+ "checkpoint": "checkpoints/20261223T234302Z-claude-lean-rank-cutmat-mono.json",
+ "checkpoint_sha256": "e9d34cfaa3b36c12113e00deefe78a38658d49fc9e0c429298ffd87b5299a39d",
  "branch": "claude/work"
 }

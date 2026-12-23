@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:39:43.258982+00:00",
+ "id": "20261223T233943Z-claude-lean-key-nested",
+ "items": [
+  {
+   "bytes": 1173,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/KeyNested.lean",
+   "sha256": "8e8d9d65640b6d5086500465bd31fb8dd026d7a740c93029b18270bc5c01479d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 128,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/KeyNested-axioms-report.txt",
+   "sha256": "467fa79649482c11f93586cd373ed0097c3bceb71ced9dd8b350bf2e88ce3596",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Individual-orbit obstruction (C1-F): test precise itinerary families, counterexample first"
+ ],
+ "not_claimed": [
+  "link to repo's CutFolded definitions",
+  "rank monotonicity in Lean",
+  "independent verification"
+ ],
+ "parent_commit": "72594d51f91f6030d18f572e30bd14133cee3848",
+ "summary": "Lean (4.38.0-rc2, core only, no Mathlib, no sorry): run_succ_two_mul and key_nested: every (odd-step count, T^k r) pair at level k occurs at level k+1 via r -> 2r. Standalone definitions (T, run) written here, NOT yet linked to the repo's cutMat/key definitions, so rank monotonicity in k is still hand-proved only.",
+ "topic": "lean-key-nested"
+}

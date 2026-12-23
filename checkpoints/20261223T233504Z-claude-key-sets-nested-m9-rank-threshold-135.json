@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:35:04.456916+00:00",
+ "id": "20261223T233504Z-claude-key-sets-nested-m9-rank-threshold-135",
+ "items": [
+  {
+   "bytes": 2820,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "2f5e9eecf38ad1dc2fcd9bc168b415d84c340bfb7395f1ae45254acf6580c20c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 749,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/nested.c",
+   "sha256": "be64e5c2478d2f9ce7292a6596692058803e145c90d3ec780779ddce603006fa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6012,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/nested_output.txt",
+   "sha256": "387e2752e353dad7c19716c43a326d515cf19885b5d62d2b3539eb8eaa70dcc9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=10 rank saturation: certify absent keys at k=263 or find where rank drops; or C2-E2 orbit bridge falsification"
+ ],
+ "not_claimed": [
+  "Lean proof of nesting or of recrank identity",
+  "independent verification",
+  "m>=10 rank thresholds"
+ ],
+ "parent_commit": "7e7b68da75ce17c3b80300940eb145872c19e84a",
+ "summary": "Hand proof that key sets K_k are nested in k (r -> 2r), so rank(cutMat k m) is nondecreasing in k; with exact ranks at k=134 (43643) and 135 (43694) the m=9 rank saturation threshold is exactly 135 vs coverage threshold 136. Exhaustive nesting check m=2..7, k<=26.",
+ "topic": "key-sets-nested-m9-rank-threshold-135"
+}
