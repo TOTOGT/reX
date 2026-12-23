@@ -1,6 +1,6 @@
 {
- "latest": "20261223T204635Z-claude-lean-all-odd-suffix",
- "checkpoint": "checkpoints/20261223T204635Z-claude-lean-all-odd-suffix.json",
- "checkpoint_sha256": "20217eb1fb292c2c96698511438e1db7157e9bfc050f205ef05d1e731d625b14",
+ "latest": "20261223T204439Z-claude-m12-k1034-classes-261-1023-verified",
+ "checkpoint": "checkpoints/20261223T204439Z-claude-m12-k1034-classes-261-1023-verified.json",
+ "checkpoint_sha256": "32e8e4ce753dafd7b80ca2e5aaa3ea28e187ad69edfddd522262accfd0b78310",
  "branch": "claude/work"
 }

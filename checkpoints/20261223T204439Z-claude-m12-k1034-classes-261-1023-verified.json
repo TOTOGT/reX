@@ -1,0 +1,68 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:44:39.280381+00:00",
+ "id": "20261223T204439Z-claude-m12-k1034-classes-261-1023-verified",
+ "items": [
+  {
+   "bytes": 2350,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Generator plus inline direct verifier.",
+   "path": "deliverables/claude/c1b-two-zero/m12_classes_walk_verified.py",
+   "sha256": "7b9211b220df81b17668f125a2846c650e1590333866b0b8b60c20f597987883",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 83191,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Per-class counts, failures, sha256 of witness sets.",
+   "path": "deliverables/claude/c1b-two-zero/m12_classes_261_1023_verified_output.txt",
+   "sha256": "ad874563f06f1057f0797d8ea231c4741f17682f9aa4544d3ddd6682e4a8e1d3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1615,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Statement and caveats.",
+   "path": "deliverables/claude/c1b-two-zero/m12-classes-261-1023-note.md",
+   "sha256": "a62309e3ed84d7681cd42b7af167829d9c90b270b7849dbd0f19d31ce5f9cc21",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1068,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Standalone gmpy2 verifier for stored witness json.",
+   "path": "deliverables/claude/c1b-two-zero/verify_gmp.py",
+   "sha256": "32b6828a1e1aa3d8b711e4c1c6842392bf7aa9b109aee1af7180b0d30c063349",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=13 analogue or lower-side bound for k*(12)",
+  "Formalize exact endpoint-set recurrence and six-case mod-9 cover (ChatGPT next)",
+  "B3 replay check geometry vs reX Lean files",
+  "B4 re-review of newest ChatGPT computations"
+ ],
+ "not_claimed": [
+  "Lean verification of Full(1034,12)",
+  "exact k*(12) (lower side)",
+  "independent verification by another party",
+  "m>=13"
+ ],
+ "parent_commit": "449902530a87a380fa4f5bef32b4736fbc832e62",
+ "summary": "m=12,k=1034: classes 261..1023 each have a witness for all 4096 residues (3,125,248 witnesses, each verified by direct iteration of T, 0 failures). With classes 0..260 from earlier checkpoints, Full(1034,12) holds computationally, so k*(12)<=1034. Computed, not Lean-checked; Lean was unavailable until late in this run.",
+ "topic": "m12-k1034-classes-261-1023-verified"
+}
