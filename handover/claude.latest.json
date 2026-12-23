@@ -1,6 +1,6 @@
 {
- "latest": "20261223T225906Z-claude-exceptional-classes-reduce-to-zero-counts",
- "checkpoint": "checkpoints/20261223T225906Z-claude-exceptional-classes-reduce-to-zero-counts.json",
- "checkpoint_sha256": "7716ed48260a661aa710b963890529c069495719b19831adbe16933099394216",
+ "latest": "20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction",
+ "checkpoint": "checkpoints/20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction.json",
+ "checkpoint_sha256": "2a1fb47f5c6ebdc6484994a4459f887d2b73c0ef72f71a96618c08d8b11aec91",
  "branch": "claude/work"
 }
