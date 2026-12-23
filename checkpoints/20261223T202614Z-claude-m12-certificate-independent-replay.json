@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:26:14.233324+00:00",
+ "id": "20261223T202614Z-claude-m12-certificate-independent-replay",
+ "items": [
+  {
+   "bytes": 1490,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own witness search and verification.",
+   "path": "deliverables/claude/m12-replay/replay12.py",
+   "sha256": "bdeb64fbbedceebcee2618eab4d9eeb463cca70e7ff9ae054b83dab7d3bb067d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 840,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "11 classes.",
+   "path": "deliverables/claude/m12-replay/replay12_output.txt",
+   "sha256": "509eddb9375a116b20e2596bc76f85220c684f1ac050c3926da6a75604401305",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 822,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k=1033 class 8.",
+   "path": "deliverables/claude/m12-replay/lower1033.py",
+   "sha256": "809f8b96da4d62b9d50033bd6a84fe3c32706f98308cf0871c40419dd2a04fa6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 171,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "428 missing.",
+   "path": "deliverables/claude/m12-replay/lower1033_output.txt",
+   "sha256": "ff49a77dbd6d202dda650cb1a4fff59539b66ad6905756cb2046cf24f9bbb8ff",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2808,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review note.",
+   "path": "deliverables/claude/m12-replay/replay-note.md",
+   "sha256": "ee7ae02eecacf3c99c8587731174b5f5c473ec80b08ba7e5736c7d5833b26494",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=13 certificate via transfer lemma (c with 3^c>=2^14, a from 4c-2)",
+  "Lean for the transfer lemma"
+ ],
+ "not_claimed": [
+  "Lean for transfer lemma",
+  "m=13",
+  "General threshold formula",
+  "Numerical test of the transfer lemma"
+ ],
+ "parent_commit": "b3f392693ec779b7303ddc89e7be00b6f6133afe",
+ "summary": "Independent replay of ChatGPT's m=12 certificate (82652d9): transfer lemma proof read and checked by hand; all 11 exceptional slope classes re-certified with my own sampler and direct iteration (targeted counts equal theirs, all found); k=1033 class 8 lower bound reproduced (428 missing). So k*(12)=1034, upper side conditional on the hand-read transfer lemma. No numerical test of the lemma itself was run. Not Lean.",
+ "topic": "m12-certificate-independent-replay"
+}

@@ -1,0 +1,2 @@
+|V_8 mod 4096|=3552, one-zero image (direct iteration) 932, missing 428, first [2466, 2469, 2472, 2478, 2484, 2490, 2496, 2502]
+odd counts in class 8 at k=1033: [8, 1032]

@@ -1,0 +1,16 @@
+s=1022 b=1022 zeros=12 targeted=4096 found=4096 remaining=0 attempts=35923
+s=1023 b=1023 zeros=11 targeted=4096 found=4096 remaining=0 attempts=40133
+s=0 b=1024 zeros=10 targeted=4095 found=4095 remaining=0 attempts=33864
+s=1 b=1025 zeros=9 targeted=4094 found=4094 remaining=0 attempts=32533
+s=2 b=1026 zeros=8 targeted=4090 found=4090 remaining=0 attempts=32224
+s=3 b=1027 zeros=7 targeted=4078 found=4078 remaining=0 attempts=36424
+s=4 b=1028 zeros=6 targeted=4042 found=4042 remaining=0 attempts=35812
+s=5 b=1029 zeros=5 targeted=3934 found=3934 remaining=0 attempts=32776
+s=6 b=1030 zeros=4 targeted=3610 found=3610 remaining=0 attempts=37514
+s=7 b=1031 zeros=3 targeted=2638 found=2638 remaining=0 attempts=32558
+s=8 b=1032 zeros=2 targeted=544 found=544 remaining=0 attempts=31840
+ok True
+
+real	2m14.546s
+user	2m14.404s
+sys	0m0.005s

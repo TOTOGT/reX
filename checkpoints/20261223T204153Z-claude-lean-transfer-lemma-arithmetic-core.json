@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:41:53.761669+00:00",
+ "id": "20261223T204153Z-claude-lean-transfer-lemma-arithmetic-core",
+ "items": [
+  {
+   "bytes": 1051,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by me on Lean 4.32.0.",
+   "path": "deliverables/claude/collatz-shortcut/TransferCore.lean",
+   "sha256": "34f020adf4ee5213972f99845b815f38fa46ba7ef849b606b09cdb73d5ba6e6e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 160,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms report.",
+   "path": "deliverables/claude/collatz-shortcut/TransferCore-axioms-report.txt",
+   "sha256": "d01feeeaf2c19e658abbc310c278b604396e74a504075ca4f9bbd6989c995bd8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: all-odd suffix selection and endpoint formula 3^L u - 1",
+  "m=14"
+ ],
+ "not_claimed": [
+  "Lean for the full transfer lemma",
+  "Lean for the endpoint recurrence"
+ ],
+ "parent_commit": "9d794185eec6a08df33434fac31c9570b1ee813c",
+ "summary": "Lean (4.32.0/Mathlib, imports Mathlib only) for the arithmetic core of the all-odd transfer lemma: if 3 does not divide M, 0<M, 2M<=P, every residue class mod M has a representative u in [1,P] with u mod 3 different from any prescribed class. Standard axioms only. This is only the covering step, not the full lemma (the recurrence, the all-odd suffix selection and the bijection u -> 3^L u - 1 are not formalized).",
+ "topic": "lean-transfer-lemma-arithmetic-core"
+}
