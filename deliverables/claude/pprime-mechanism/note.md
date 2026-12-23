@@ -28,3 +28,9 @@ For an itinerary with ones at positions n_1<...<n_b (0-indexed, eps_i = parity o
 Consequence: the key of an itinerary is (b, w) up to the bijection w -> -3^b w, where w = bits k..k+m-1 of u. A P' class needs two itineraries with the same b and windows w, w' with w' - w = h = 2^(m-1) mod 2^m (since -3^{-b} h = h mod 2^m for odd 3^b).
 So P' fullness is the statement: for every b mod 2^(m-2) (up to the reduction) and every w mod h there are two itineraries of length k, same b mod 2^(m-2), whose u-windows differ by exactly 2^(m-1). The window depends on the carry from the low k bits, which is why swaps have no clean difference formula: exchanging a 1 at i with a 0 at j changes u by -3^{-j'}2^j + ... over a re-indexed tail, and the floor is carry-sensitive.
 Status: reformulation only (verified numerically); no proof of P' fullness; swap coverage remains an empirical observation.
+
+## Restricted swap families (wake-up 15:17 UTC; swapcov3.c, parity-vector space, P' sizes exact)
+mode 0 = any 1/0 exchange; mode 1 = move only the HIGHEST one (to any zero position, up or down); mode 2 = move only the LOWEST one. Classes of P' covered (endpoints differ by 2^(m-1), same odd count):
+m=5 k=11: 64 / 54 / 38; k=12: 64 / 63 / 63.  m=6 k=16: 256 / 250 / 228; k=18: 256 / 256 / 256.  m=7 k=24: 1024 / 1014 / 988; k=26: 1024 / 1024 / 1024.
+So a single-one move already covers all of P' by k = K(m)+3 (m=6: 18, m=7: 26) while at k = K(m)+1 about 1-4% of classes still need a general exchange. Empirical. In the u-window form moving the highest one n_b to n' changes u by -3^(-b) 2^(n_b)(2^(n'-n_b) - 1); a proof would need to show this change can put exactly 2^(m-1) into the window for every class, which depends on carries from the low part; not done.
+Not claimed: a proof, or behaviour for m>=8 (not run).

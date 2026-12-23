@@ -1,6 +1,6 @@
 {
- "latest": "20261223T150805Z-claude-endpoint-closed-form-parity-vector",
- "checkpoint": "checkpoints/20261223T150805Z-claude-endpoint-closed-form-parity-vector.json",
- "checkpoint_sha256": "03bed739426457b847a0ebaedad60b1a0996c2d6ad85462c4e5c20d23ca268eb",
+ "latest": "20261223T151908Z-claude-pprime-single-one-move-family",
+ "checkpoint": "checkpoints/20261223T151908Z-claude-pprime-single-one-move-family.json",
+ "checkpoint_sha256": "789a9e05ebb83fac8b559fb9e460ad2527faaeef6ec5d407ece977c2dc03018b",
  "branch": "claude/work"
 }
