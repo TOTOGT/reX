@@ -1,0 +1,50 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:00:49.458034+00:00",
+ "id": "20261223T130049Z-claude-fullness-m8-threshold-71",
+ "items": [
+  {
+   "bytes": 2563,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k*(8)=71: certified-absent keys at k=70 by exhaustive enumeration of classes; all 16384 keys witnessed at k=71; combined with Full_succ. Not Lean.",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "c3e4b331abc9c9a3cbcd77691e0bd6bfd8037e7ee1bb1918ea660cffa1590136",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own witness/certification program.",
+   "path": "deliverables/claude/fullness-replay/witness_cert.c",
+   "sha256": "1356c6e7c4f9f1c60537eb2ccbb6bc10a8233069a4eed3d7180098d8f0f94ecf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1266,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Outputs k=68..71 m=8, k=38,39 m=7.",
+   "path": "deliverables/claude/fullness-replay/witness_cert_output.txt",
+   "sha256": "b55c0baa5cd3c8c582f0ea98531c827b828dde03d9c86d31f01413ddd11556c1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean-check m=8 witness table (16384 keys, k=71) to get rank_cutMat_71_8, if toolchain installs",
+  "U7: bound on k*(m) for general m"
+ ],
+ "not_claimed": [],
+ "parent_commit": "8f6b9d3116e601d391cd493e07ea01c9f495582b",
+ "summary": null,
+ "topic": "fullness-m8-threshold-71"
+}
