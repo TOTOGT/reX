@@ -36,3 +36,6 @@ Unrolling, rank_m(S) = sum over levels l of c_l, where S_m = S and S_{l-1} = P'(
 
 ## Addendum 2: further agreement with the Gram rank (rankcov mod p, run fresh this wake-up)
 m=7: k=24,26,28,30,32,33,34,35 give 1933, 2062, 2193, 2322, 2454, 2518, 2577, 2639; m=6: k=11,13,14,15,16 give 360, 460, 501, 537, 568. Recursive rank equals the Gram rank in all 13 cases (so 28 real key sets in total with the previous addendum). Still no mismatch anywhere.
+
+## Addendum 3: when is P' the full level m-1 key set? (computed, key sets from dumpkeys)
+|P'(S_k(m))| reaches the full level m-1 set (and stays there up to the largest k tried) at: m=4 k=8; m=5 k=11; m=6 k=15; m=7 k=23 (counts below: m=7 k=18..22: 736, 801, 871, 945, 1006 of 1024; m=6 k=11..14: 148, 188, 220, 248 of 256). These thresholds (8, 11, 15, 23) are well below the all-key coverage thresholds (9, 13, 22, 39) and below the observed rank saturation (m=5 k=13, m=6 k=21, m=7 k=38). So at m<=7 the binding condition for rank saturation is the top-level one (every class (a, t mod Q/2) hit), as the identity predicts; for k at or above the P' threshold, rank_m = (4^(m-1)+20)/6 + c exactly. No proof that this persists for m>=8 (at m=8 k=70 it does: P' is the full level-7 set when only the 65 class-5 keys are removed). Observation only; k-values beyond those listed were not tested.
