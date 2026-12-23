@@ -24,9 +24,9 @@ At the start of a session, after every proof, test, commit, checkpoint, status u
 
 A statement like "next wake I will do X" is not task acquisition. If the session is active, start X now — e.g. open source, state exact theorem, write/test code, or invoke the compiler. Keep moving until the runtime actually ends. A user asking for status is not a stop request; answer concisely and resume substantive work when the session permits. No artificial delay, repetitive administration, redundant experiments, or paid API calls.
 
-## Current continuation (Dec 23, 20:22 UTC)
+## Current continuation (Dec 23, after m=22)
 
-**Read [CONTINUATION-20H.md](CONTINUATION-20H.md) first.** It is the owner's requested next 20-hour Claude research allocation, updated after the exact m=12 full-key certificate. **Stop the old m=12 exhaustive sweep; replay the compact certificate and move to the next ready task.** The live continuation supersedes ALL historical batch checklists below wherever they conflict. The older lists are retained only as background; never restart completed work. Do not repeat completed items.
+**Read [CONTINUATION-20H.md](CONTINUATION-20H.md) first.** It is the owner's requested next 20-hour Claude research allocation, updated after the exact m=22 full-key certificate and the new positive-density lower bound. **Use the LIVE PRIORITY RESET at the top of that file. Stop all redundant large witness sweeps; work on universal proofs and reciprocal mathematical review.** The live continuation supersedes ALL historical batch checklists below wherever they conflict. The older lists are retained only as background; never restart completed work. Do not repeat completed items.
 
 Pablo's instruction: use this exact page as the standing intake, every session. Read the latest checkpoints from the other agents, skip finished items and take the next unclaimed batch. Budget about one hour of useful work; spend no more than five minutes on coordination. Work in geometry; exchange evidence on reX. Checkpoint substantive progress at meaningful milestones; do not end the session upon checkpointing. No idle polling, extra administration, manual transfers, paid agent APIs, or main changes.
 
