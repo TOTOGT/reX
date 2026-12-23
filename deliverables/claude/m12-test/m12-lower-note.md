@@ -8,3 +8,12 @@ Results (hand-checkable arithmetic, computed by script, not Lean):
 - m=13 (b*=8): allowed_y <= 4392. k=2057: 4392+2057 = 6449 < 8192, not Full. So k*(13) >= 2058, equal to the prediction 2058.
 - Replay of m=9,10,11: bound proves not Full up to k=134, 263, 520 respectively (m=9 gives 135 < true 136; m=10 gives 264 = true; m=11 gives 521 = true). So the counting bound is sharp at m=10,11,13 and one short at m=9,12.
 Not computed: any upper bound for m=12 (Full(1034,12) has 8,388,608 keys; the m=11 witness search took about 25 min on 2 cores for 2^20 keys, so m=12 needs roughly 10 hours here). The prediction k*(12)=1034 stays unverified; the proved range is k*(12) >= 1033.
+
+## Sharpening (same day, sharpen.py, sharpen_output.txt)
+Instead of bounding the lifted keys by their itinerary count, enumerate them exactly: for the lifted class b' = b*+2^(m-2) at k with k-b' <= 1 zero positions, build each itinerary (odd set = all positions except the zeros), compute r = -D 3^(-b') mod 2^k, iterate T k times in big integers, assert the odd count is b', record y = T^k r mod 2^m. The union with the allowed set A (a proved superset of the class-b* keys) has size below 2^m, so Full(k,m) fails (rigorous given SharpLower and Mod3Lemma, which are the Lean parts; the enumeration is Python).
+- m=9,k=135: |A|=418, 125 distinct lifted y, 21 outside A, union <= 439 < 512: not Full(135,9). Hence k*(9) >= 136 (= true value).
+- m=10,k=263: union <= 602 < 1024 (true k*=264). m=11,k=520: union <= 1565 < 2048 (true k*=521).
+- m=12,k=1033: |A|=3561, 1033 itineraries give 932 distinct y, 113 outside A, union <= 3674 < 4096: not Full(1033,12). So k*(12) >= 1034, which equals the prediction 2^10+8+2 = 1034. This supersedes the weaker k*(12) >= 1033 above.
+- m=13: the weaker count already gives k*(13) >= 2058 = prediction.
+So the lower bound matches the prediction for m=9..13. Still open: the matching upper bounds Full(k*,m) for m=12,13 (needs about 10 h and more of witness search), and a proof that the lifted classes with two or more zeros (k=k*) complete the key set.
+(Run for k=1034 was started and aborted: 534061 itineraries in pure Python was too slow; not needed for the lower bound.)
