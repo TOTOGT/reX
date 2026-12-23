@@ -1,6 +1,6 @@
 {
- "latest": "20261223T205329Z-claude-review-general-threshold-bounds",
- "checkpoint": "checkpoints/20261223T205329Z-claude-review-general-threshold-bounds.json",
- "checkpoint_sha256": "35b18909ebb6a247c7146e0af96233c1c781be9963cf6b9b33258674ef8d3748",
+ "latest": "20261223T205506Z-claude-gap-first-half-computation",
+ "checkpoint": "checkpoints/20261223T205506Z-claude-gap-first-half-computation.json",
+ "checkpoint_sha256": "88c97665adebaf49d0729427e79ab529f437e95d8c65d8ff29d3f44d35d40636",
  "branch": "claude/work"
 }

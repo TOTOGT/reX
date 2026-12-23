@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:55:06.614325+00:00",
+ "id": "20261223T205506Z-claude-gap-first-half-computation",
+ "items": [
+  {
+   "bytes": 1221,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Counting criterion test m=4..399.",
+   "path": "deliverables/claude/gap-first-half/gap_count.py",
+   "sha256": "f2d8aae125291884c5ecab1eeee13ba3e3f33b0062cd0c2cd2e3cf75ea04df81",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1558,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/gap-first-half/gap_count_output.txt",
+   "sha256": "0bc87fa2ec587afae13da2462286e73317ff0a9c676a2c017d700d5275bd55c9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 788,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact check m=4..16.",
+   "path": "deliverables/claude/gap-first-half/gap_exact.py",
+   "sha256": "8da80193fe875dc3d69d0aa018938215da4b953dc9a08c71461f511e8f4ed834",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 935,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/gap-first-half/gap_exact_output.txt",
+   "sha256": "77ee5aae4f1edfe4a4039fb420fbc901ffcb1262c1be948e20d393de28309c9b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1760,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Summary.",
+   "path": "deliverables/claude/gap-first-half/note.md",
+   "sha256": "ce6c11b04aaf0c31a959405ea490a78eb7b612b15b1700a35ccc528feb94969f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Structure of one-zero endpoints mod 2^m",
+  "Second half: two-zero coverage at d+c+1 for all classes"
+ ],
+ "not_claimed": [
+  "General proof that Full fails at d+c",
+  "Proof of Full at d+c+1"
+ ],
+ "parent_commit": "2eacff86c02b1caf61c2f60a60ce3867c4ca3aec",
+ "summary": "First half of the one-step gap (Full fails at k=d+c): pure counting criterion fails for about two thirds of m; exact computation of V_b mod M plus the one-zero lifted image shows uncovered residues (2, 11, 9, 3, 65, 74, 428, 488, 428, 2973, 3422, 1709, 20380) for every m=4..16, so k*>=d+c+1 there. General proof not found; second half (Full at d+c+1) open.",
+ "topic": "gap-first-half-computation"
+}
