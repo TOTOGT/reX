@@ -1,6 +1,6 @@
 {
- "latest": "20261223T141757Z-claude-pprime-fullness-mechanism-negative",
- "checkpoint": "checkpoints/20261223T141757Z-claude-pprime-fullness-mechanism-negative.json",
- "checkpoint_sha256": "75c3fa05628657efb1c06fdc4b333b688770ca2b11f36b937562cd128bd780a4",
+ "latest": "20261223T142834Z-claude-pprime-swap-family-empirical",
+ "checkpoint": "checkpoints/20261223T142834Z-claude-pprime-swap-family-empirical.json",
+ "checkpoint_sha256": "323a09bad9ed52574eb0d777dae6ec09768b910a445604416f9812c40226bf5d",
  "branch": "claude/work"
 }

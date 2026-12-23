@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:28:34.842563+00:00",
+ "id": "20261223T142834Z-claude-pprime-swap-family-empirical",
+ "items": [
+  {
+   "bytes": 3028,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Second mechanism section.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "ef7632b7397c764220d07ae6409b6e91e22c6112e578100e60da51aeedda4c58",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1246,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own exhaustive test at P' granularity.",
+   "path": "deliverables/claude/pprime-mechanism/fam2.py",
+   "sha256": "93e8a772dd92dc2aed545fb6b4e245d5ea5c7507893385751b25527930024519",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 690,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/fam2_output.txt",
+   "sha256": "dd5c4a2ca8fb9a9fc47ad024358244b656b39fbc0a61e214c62d8db3f41bdf79",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1221,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Finer-granularity variant.",
+   "path": "deliverables/claude/pprime-mechanism/fam.py",
+   "sha256": "99149920bf86b3e4630a0ec0cfc99a7b2f0fbd97cfd81f9ead06e957b1d9472d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 500,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/fam_output.txt",
+   "sha256": "defdb55a4de88a2a4d9b8501fb492b3333ed9c95d6f44b540eaea9ab3856cb45",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Derive swap endpoint-difference formula",
+  "Write C test for m=7 k=23",
+  "Read 14:25 run end-of-run reason"
+ ],
+ "not_claimed": [
+  "Any proof of P' fullness",
+  "m=7 coverage by swaps",
+  "Anything about the swap endpoint formula"
+ ],
+ "parent_commit": "707205f5c9c265ff92d9ce2c052c7cf1d3171e1e",
+ "summary": "Second P' mechanism: same-popcount swaps (one 1-bit and one 0-bit exchanged). Exhaustive own test: every P' class is realized by a swap pair at m=5 (k=11,12,13: 64/64) and m=6 (k=15,16,17: 256/256), but not at m=4 k=8 (14/16), and at the finer fibre granularity coverage is incomplete (104/115, 362/388). Empirical candidate only; no proof. Hourly run 14:25Z had no end-of-run reason yet at read time (log showed only start and Lean-toolchain note). No new ChatGPT commit after cf7e8b3.",
+ "topic": "pprime-swap-family-empirical"
+}
