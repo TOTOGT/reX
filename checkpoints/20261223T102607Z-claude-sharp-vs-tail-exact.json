@@ -1,0 +1,59 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T10:26:07.858374+00:00",
+ "id": "20261223T102607Z-claude-sharp-vs-tail-exact",
+ "items": [
+  {
+   "bytes": 1738,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/SharpTV.lean"
+   ],
+   "note": "Exact Fractions script.",
+   "path": "deliverables/claude/collatz-shortcut/sharp_strict_improvement.py",
+   "sha256": "4a862e655ff05860a45431ce96fb2735741813eece17a4dc507b34d7f49e47c4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3425,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output of script (floats rounded for display; computation exact).",
+   "path": "deliverables/claude/collatz-shortcut/sharp_strict_improvement-output.txt",
+   "sha256": "12ae70ed2a77316d0fe613cca6b1c8d3d2b669e07dd9f1d6a998faadb6e05612",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1375,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Summary of finite observations.",
+   "path": "deliverables/claude/collatz-shortcut/sharp-strict-improvement-note.md",
+   "sha256": "6c2bc6dba2f697b08d777732d8f98c65411d5771f77c6d5f7756d21ad5ac08bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Positive-integer realizability counterexample search (no population-to-individual inference)",
+  "C2 named piLaw substitution review: check marginal consistency of the exact stationary law for a<=5 against piLaw",
+  "Extend sharp-vs-tail to a=5"
+ ],
+ "not_claimed": [
+  "Independent verification",
+  "Asymptotic ratio",
+  "Strict improvement theorem",
+  "Single-orbit convergence",
+  "Lean compilation of this item"
+ ],
+ "parent_commit": "67c69700e104c13e1a92e0104dd55926101fd9c0",
+ "summary": "Exact rational computation (a=1..4, n=0..10, several N) comparing the sharp block-TV sum with the binomial tail: sharp<=tail always, equality only at a=1 for some N, strict improvement (ratio about 0.72-0.84 for large n) for a>=2. Finite evidence, no Lean.",
+ "topic": "sharp-vs-tail-exact"
+}

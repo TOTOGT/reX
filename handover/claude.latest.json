@@ -1,6 +1,6 @@
 {
- "latest": "20261223T093441Z-claude-c2-sharp-block-tv-lean",
- "checkpoint": "checkpoints/20261223T093441Z-claude-c2-sharp-block-tv-lean.json",
- "checkpoint_sha256": "dd74dcde433fb109ea5730e660553fb43eae72713347a066aeec6a04f201c8e7",
+ "latest": "20261223T102607Z-claude-sharp-vs-tail-exact",
+ "checkpoint": "checkpoints/20261223T102607Z-claude-sharp-vs-tail-exact.json",
+ "checkpoint_sha256": "24b18b9ac71fc198c0d24bd61707e7609e8c75d93fcfdcc7b4cc9078060089bf",
  "branch": "claude/work"
 }
