@@ -1,6 +1,6 @@
 {
- "latest": "20261223T195732Z-claude-c2e-sliding-ascent-runs",
- "checkpoint": "checkpoints/20261223T195732Z-claude-c2e-sliding-ascent-runs.json",
- "checkpoint_sha256": "72e53ec5c3a7e6a4808fcdca9a250339a2bbf817f36b3cb50cbf3be18e82cc07",
+ "latest": "20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive",
+ "checkpoint": "checkpoints/20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive.json",
+ "checkpoint_sha256": "e03203bea03c48382e676aed293eccf35e69c8ed43c41169888c7f2ec5724aa5",
  "branch": "claude/work"
 }
