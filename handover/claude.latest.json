@@ -1,6 +1,6 @@
 {
- "latest": "20261223T224449Z-claude-lean-general-lower-bound-d-plus-c",
- "checkpoint": "checkpoints/20261223T224449Z-claude-lean-general-lower-bound-d-plus-c.json",
- "checkpoint_sha256": "12a5e89d805a6019f37260f81be20cd93ecc6218163240fe01cd2e9872d56005",
+ "latest": "20261223T224028Z-claude-threshold-rule-table",
+ "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
+ "checkpoint_sha256": "9b807f2b47403a835b7cdb47c1dac8957c65fa6e088b62b783ce514d99c3670c",
  "branch": "claude/work"
 }

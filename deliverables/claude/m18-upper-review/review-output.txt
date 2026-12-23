@@ -1,0 +1,9 @@
+search ok True 262144 54
+witnesses available 262144
+65533 checked 20 bad 0 21 s
+search ok True 262144 33
+witnesses available 262144
+65540 checked 20 bad 0 20 s
+search ok True 262144 17
+witnesses available 262144
+65545 checked 20 bad 0 21 s
