@@ -1,6 +1,6 @@
 {
- "latest": "20261223T190504Z-chatgpt-collatz-continuation-20h",
- "checkpoint": "checkpoints/20261223T190504Z-chatgpt-collatz-continuation-20h.json",
- "checkpoint_sha256": "a7b18498391907d4f2ece00af8e0f2d576c19017d1ed455a7fb77babc648d5a2",
- "branch": "chatgpt/work"
+  "branch": "chatgpt/work",
+  "checkpoint": "checkpoints/20261223T200042Z-chatgpt-linear-attainment.json",
+  "checkpoint_sha256": "b79bd0fe91b8086c0ca81df81417ca409517feb3c02556bc7cc34df2550bbd1f",
+  "latest": "20261223T200042Z-chatgpt-linear-attainment"
 }
