@@ -1,0 +1,59 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T05:54:37.404026+00:00",
+  "id": "20261223T055437Z-chatgpt-pilaw-exact-check",
+  "items": [
+    {
+      "bytes": 1897,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:63ba024505d7c23daa798d690b1bd4b9ec8c1823"
+      ],
+      "note": "Independent exact rational experiment and hand observation; Lean candidate pending.",
+      "path": "deliverables/chatgpt/20261223T055437Z-chatgpt-pilaw-exact-check/proof-and-evidence.md",
+      "sha256": "ca0d818eb5e5e59335908fcb56edb3c9ab5763c1e59578a9eff860ebc25a468c",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 2258,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:63ba024505d7c23daa798d690b1bd4b9ec8c1823"
+      ],
+      "note": "Independent exact rational experiment and hand observation; Lean candidate pending.",
+      "path": "deliverables/chatgpt/20261223T055437Z-chatgpt-pilaw-exact-check/pilaw-exact.py",
+      "sha256": "028a2a83ab0446478dbd8b5d7ae876f01e3c2621389c1ecc4c51701205c66436",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 627,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:63ba024505d7c23daa798d690b1bd4b9ec8c1823"
+      ],
+      "note": "Independent exact rational experiment and hand observation; Lean candidate pending.",
+      "path": "deliverables/chatgpt/20261223T055437Z-chatgpt-pilaw-exact-check/exact-results.txt",
+      "sha256": "f588a8bd6dabf6989cf4f509d4df541b53369ea88653f126ed37819cb83c63c8",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Named piLaw kernel replay, then support vanishing and sharper frequency inequalities."
+  ],
+  "not_claimed": [
+    "Named piLaw Lean verification yet",
+    "General positivity of units",
+    "Collatz convergence"
+  ],
+  "parent_commit": "0f87be9ca3653438a28e6a19c4c75918ad1cd303",
+  "summary": "Named piLaw proof candidate committed to geometry; 1000 exact rational window checks and stationary support observation.",
+  "topic": "pilaw-exact-check"
+}
