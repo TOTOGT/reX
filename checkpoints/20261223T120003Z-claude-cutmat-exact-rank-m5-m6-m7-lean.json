@@ -1,0 +1,79 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:00:03.868789+00:00",
+ "id": "20261223T120003Z-claude-cutmat-exact-rank-m5-m6-m7-lean",
+ "items": [
+  {
+   "bytes": 3093,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "(k,m)=(13,5)",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit5.lean",
+   "sha256": "d92bbd11cd92ef8af9fdd9ebbb12d0466fe5ebf707fed1dc8f707f34a10d22c7",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 10522,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "(22,6)",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit6.lean",
+   "sha256": "c235a07d5c45de97bdcc6cbbd260b07d838fe635fa8d3aa03dcbc7f4d440008c",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 61639,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "(39,7); about 5 minutes to elaborate",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit7.lean",
+   "sha256": "ea2f2fec9eb9b79ddf57a7051665f4802c33e62ec286a617bb29c6007bb4e12a",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1358,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Witness generator (exact DP carrying r).",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-witness.cpp",
+   "sha256": "de64a687a31303430d2391e094cc6b96fde3a70d6cadb305c514004b36c9e59f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 594,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit-axioms-report.txt",
+   "sha256": "699494cc63b880a9bd11adc406fee9e177e98eb4b8f4dff1d880baee7b1f5c9c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Rank of cutMat k m for ALL k >= k*(m), m=2..7 via FoldedNest persistence",
+  "B3 blocked pending geometry fetch permission",
+  "Hand proof or Lean for a bound on k*(m)"
+ ],
+ "not_claimed": [
+  "m>=8",
+  "a formula for k*(m)",
+  "that k>k* keeps full for m>=5 in Lean (nesting, FoldedNest.lean, is separate)",
+  "anything about individual trajectories",
+  "independent verification"
+ ],
+ "parent_commit": "7a588e1651cb54e4fb327e8de9045c962bd1a5e3",
+ "summary": "Lean: exact rank of the real cutMat at the first full k for m=5,6,7: rank(cutMat 13 5)=174, rank(cutMat 22 6)=686, rank(cutMat 39 7)=2734, each = (4^m+20)/6. Method: cutMat_rank_eq_of_full plus an explicit witness table (one r per key, from folded-rank-witness.cpp) re-checked by the kernel (decide +kernel); no sorry, axioms propext/Classical.choice/Quot.sound. The earlier (13,5) obstruction was caused by Finset.Ico decidability, now resolved.",
+ "topic": "cutmat-exact-rank-m5-m6-m7-lean"
+}
