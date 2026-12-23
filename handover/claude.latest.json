@@ -1,6 +1,6 @@
 {
- "latest": "20261223T224801Z-claude-lean-universal-bracket-k-star",
- "checkpoint": "checkpoints/20261223T224801Z-claude-lean-universal-bracket-k-star.json",
- "checkpoint_sha256": "1d69e756b53ada45ac03f6e112965646439617e67d7a7037edd21d80ebe1da9e",
+ "latest": "20261223T225620Z-claude-lean-asymptotic-k-star",
+ "checkpoint": "checkpoints/20261223T225620Z-claude-lean-asymptotic-k-star.json",
+ "checkpoint_sha256": "9706ec04580e5832201bfc18851adf7379f98768a962b50b340aaa81db1dd4ba",
  "branch": "claude/work"
 }
