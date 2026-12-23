@@ -1,6 +1,6 @@
 {
- "latest": "20261223T211949Z-claude-lean-four-shift-cover",
- "checkpoint": "checkpoints/20261223T211949Z-claude-lean-four-shift-cover.json",
- "checkpoint_sha256": "c682434c948b0ba83533bf005ba81393a2b3e8372f88ac79ab0c036aa7555f12",
+ "latest": "20261223T212318Z-claude-lean-odd-even-lift",
+ "checkpoint": "checkpoints/20261223T212318Z-claude-lean-odd-even-lift.json",
+ "checkpoint_sha256": "cc91ef8d5e9775d222517804394e7514c0852a8bd88a048a1b7c7f4ec12e87b0",
  "branch": "claude/work"
 }
