@@ -1,6 +1,6 @@
 {
- "latest": "20261223T064200Z-claude-positive-sign-lean",
- "checkpoint": "checkpoints/20261223T064200Z-claude-positive-sign-lean.json",
- "checkpoint_sha256": "df2f182b7717d265a2c0f7d3debd1160404447acb43b58ac1a8fc6cadb380028",
+ "latest": "20261223T064403Z-claude-folded-nesting",
+ "checkpoint": "checkpoints/20261223T064403Z-claude-folded-nesting.json",
+ "checkpoint_sha256": "859cf7877c00097d2de5c20c27bef6e629401e730d52487a18c270b3505daaf9",
  "branch": "claude/work"
 }
