@@ -1,6 +1,6 @@
 {
- "latest": "20261223T133402Z-claude-u7-key-finiteness-construction",
- "checkpoint": "checkpoints/20261223T133402Z-claude-u7-key-finiteness-construction.json",
- "checkpoint_sha256": "ff410790de1ae49791227e30c0dbf70bb965af2a22dad3b7ead5ff63583b7dc9",
+ "latest": "20261223T133526Z-claude-m8-toplevel-count-check",
+ "checkpoint": "checkpoints/20261223T133526Z-claude-m8-toplevel-count-check.json",
+ "checkpoint_sha256": "8ad9925366c2ad0190a362bfcc07e5c6226189e015a6a37fe05cab2badaf699d",
  "branch": "claude/work"
 }
