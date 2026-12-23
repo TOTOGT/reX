@@ -1,6 +1,6 @@
 {
- "latest": "20261223T232702Z-claude-m9-rank-bound-absent-keys",
- "checkpoint": "checkpoints/20261223T232702Z-claude-m9-rank-bound-absent-keys.json",
- "checkpoint_sha256": "9ca3153e1b02bcd3b4c3f2453d3ecd2b4cd920b7a334080d5514f5491ebd0d40",
+ "latest": "20261223T233257Z-claude-m9-rank-exact-134-135",
+ "checkpoint": "checkpoints/20261223T233257Z-claude-m9-rank-exact-134-135.json",
+ "checkpoint_sha256": "1d754677fc30045d8e77014b836dba3fe2ee7902210ba815bf7bacd6a93f7971",
  "branch": "claude/work"
 }
