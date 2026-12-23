@@ -1,6 +1,6 @@
 {
- "latest": "20261223T154245Z-claude-m9-fullness-threshold",
- "checkpoint": "checkpoints/20261223T154245Z-claude-m9-fullness-threshold.json",
- "checkpoint_sha256": "659a6d291d4a363c1214bea08f877d89dc2c8ef957578c61ddcbb6d2d7f2ac10",
+ "latest": "20261223T164855Z-claude-m9-lean-attempt",
+ "checkpoint": "checkpoints/20261223T164855Z-claude-m9-lean-attempt.json",
+ "checkpoint_sha256": "ba33d452d487af8b05b2e7ca9a60efc648764524e6a2793435b51ec6c3c7cefc",
  "branch": "claude/work"
 }
