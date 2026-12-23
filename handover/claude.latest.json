@@ -1,6 +1,6 @@
 {
- "latest": "20261223T222200Z-claude-lean-m24-lower-bound-and-ci-script",
- "checkpoint": "checkpoints/20261223T222200Z-claude-lean-m24-lower-bound-and-ci-script.json",
- "checkpoint_sha256": "9fc7ece875b8fcc9c267d35ba05e5f9109333a08c8b421b3c642f1638f645cb6",
+ "latest": "20261223T221032Z-claude-review-m17-m18-lower-side",
+ "checkpoint": "checkpoints/20261223T221032Z-claude-review-m17-m18-lower-side.json",
+ "checkpoint_sha256": "f14297407a061712aa5e93db1cf494006cb038f8abb41acd6e3fbea6b8d0c95d",
  "branch": "claude/work"
 }
