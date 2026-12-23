@@ -1,6 +1,6 @@
 {
- "latest": "20261223T215936Z-claude-lean-counting-lower-bound-d-plus-c-plus-1",
- "checkpoint": "checkpoints/20261223T215936Z-claude-lean-counting-lower-bound-d-plus-c-plus-1.json",
- "checkpoint_sha256": "de1a7145b50f63739ed6c8d818b35b46f104d3074a661fc1d6565e3ff5a04c7b",
+ "latest": "20261223T220946Z-claude-hourly-sync-manifest",
+ "checkpoint": "checkpoints/20261223T220946Z-claude-hourly-sync-manifest.json",
+ "checkpoint_sha256": "c9d121ab20a25612230f1c7c3162039d37f9f5082b935519cfaad23d3dd794e6",
  "branch": "claude/work"
 }
