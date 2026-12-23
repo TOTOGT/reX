@@ -6,13 +6,13 @@ set -euo pipefail
 LP=$(lake env printenv LEAN_PATH):/tmp/ol
 mkdir -p /tmp/ol
 for f in ShortcutSelection CutMatFolded AllOddSuffix TnUpperBound OrderThree Mod3Lemma LiftChildren \
-         TransferCore TransferStep TransferLemma Attain Coverage LowerBound Threshold OneZero CountBound CountClosed; do
+         TransferCore TransferStep TransferLemma Attain Coverage LowerBound Threshold OneZero CountBound CountClosed CountClosed2; do
   [ -f "$f.lean" ] || { echo "missing $f.lean"; continue; }
   LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
   if grep -q sorry $f.lean; then echo "SORRY in $f"; exit 1; fi
 done
 for t in Attain.linear_attainment Coverage.coverage_gen LowerBound.lower Threshold.lower_bound \
-         CountBound.count_lower CountClosed.m24_lower; do
+         CountBound.count_lower CountClosed.m24_lower CountClosed2.m22_lower; do
   f=${t%%.*}; (cat $f.lean; echo "#print axioms $t") > /tmp/ax_$f.lean
   LEAN_PATH=$LP lake env lean /tmp/ax_$f.lean | grep axioms
 done
