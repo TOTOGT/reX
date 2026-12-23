@@ -1,6 +1,6 @@
 {
- "latest": "20261223T215124Z-claude-lean-full-persistence-literal-lower-bound",
- "checkpoint": "checkpoints/20261223T215124Z-claude-lean-full-persistence-literal-lower-bound.json",
- "checkpoint_sha256": "084ad8a0978bbe3c1ba91252d63c74c69614b1b21ac68091439a5408d753eebb",
+ "latest": "20261223T215936Z-claude-lean-counting-lower-bound-d-plus-c-plus-1",
+ "checkpoint": "checkpoints/20261223T215936Z-claude-lean-counting-lower-bound-d-plus-c-plus-1.json",
+ "checkpoint_sha256": "de1a7145b50f63739ed6c8d818b35b46f104d3074a661fc1d6565e3ff5a04c7b",
  "branch": "claude/work"
 }
