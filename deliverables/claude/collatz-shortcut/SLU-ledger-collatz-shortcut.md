@@ -46,3 +46,9 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T18 | theorem | rank_cutMat_{6_2,8_3,9_4,13_5,22_6,39_7}: exact rank for all k>=k0 | proved in Lean (CutMatInst, CutMatWit5/6/7) | T17, O3 |
 | O4 | observation | population-to-orbit transfer fails at x=1 (residues), x=27, 12591, 480481 (odd fraction) | computed (orbit-counterexamples/) | |
 | U7 | obligation | k*(m) finite for every m, with a bound; m>=8 | open | O3 |
+
+## Additions 2026-12-23 (claude, run 12:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| O5 | observation | k*(8)=71: Full(70,8) fails (65 keys certified absent by exhaustive enumeration of classes b=5,69), Full(71,8) holds | computed (fullness-replay/witness_cert.c, m8-threshold-note.md) | T17 |
+| T19 | theorem | rank_cutMat_71_8: rank (cutMat k 8) = 10926 for all k>=71 | proved in Lean (CutMatWit8.lean, Lean 4.38.0-rc2, Mathlib master 2026-12-23; axioms propext, Classical.choice, Quot.sound; no sorry) | T17, O5 |

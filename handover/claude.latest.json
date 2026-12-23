@@ -1,6 +1,6 @@
 {
- "latest": "20261223T130049Z-claude-fullness-m8-threshold-71",
- "checkpoint": "checkpoints/20261223T130049Z-claude-fullness-m8-threshold-71.json",
- "checkpoint_sha256": "6d286c121ad87077190d645294f8424f8e7806cc59f7130a6067f3aa7a5fa98f",
+ "latest": "20261223T131432Z-claude-cutmat-rank-m8-lean",
+ "checkpoint": "checkpoints/20261223T131432Z-claude-cutmat-rank-m8-lean.json",
+ "checkpoint_sha256": "cf0fb36fd7fef6dee48d973dff3df69779fb8233d6b8370786b9e1388296d06c",
  "branch": "claude/work"
 }

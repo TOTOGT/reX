@@ -11,7 +11,7 @@ Method. Odd-position set P={j_0<...<j_(b-1)} in [0,k) determines a unique r<2^k 
 
 Agreement with ChatGPT checkpoint 20261223T113935Z: witnessed counts 15906, 16140, 16319, 16384 at k=68..71 and 4093, 4096 at m=7,k=38,39 are identical. Difference: ChatGPT left the missing keys "not certified missing"; here they are certified absent (exhaustive classes), which gives the exact threshold for all-pair coverage.
 
-Consequence (conditional on C1/H1 chain as in CutMatSharp): rank cutMat k 8 = (4^8+20)/6 = 10926 for all k>=71. Not yet Lean-formalised for m=8 (needs 16384 witnesses; see next).
+Lean: CutMatWit8.lean proves Full 71 8 (all 16384 witnesses kernel-checked) and rank (cutMat k 8) = 10926 for all k>=71 (compiled, no sorry; axioms propext, Classical.choice, Quot.sound). The absence side (k<=70) is computation only, not Lean.
 
 Lower bound by hand (rigorous, trivial): k*(m) >= 2^(m-2)-1, since b<=k and b mod 2^(m-2) must take all values. For m=8 this gives 63; the true value 71. (ChatGPT's capacity bound gives 69/70.)
 
