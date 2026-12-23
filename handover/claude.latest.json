@@ -1,6 +1,6 @@
 {
- "latest": "20261223T062109Z-claude-folded-count-lean",
- "checkpoint": "checkpoints/20261223T062109Z-claude-folded-count-lean.json",
- "checkpoint_sha256": "06800ffe45ba587563aba57897f733b0c2a8a4bdd2850c1e2fcc2e4d5f5a5cd8",
+ "latest": "20261223T062401Z-claude-order-of-three-lean",
+ "checkpoint": "checkpoints/20261223T062401Z-claude-order-of-three-lean.json",
+ "checkpoint_sha256": "c8c892873ff9715f6ed508bbbb7a9011bf5579fa824e9358f1d5363b605c0448",
  "branch": "claude/work"
 }
