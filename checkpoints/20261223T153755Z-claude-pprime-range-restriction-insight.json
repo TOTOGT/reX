@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T15:37:55.634327+00:00",
+ "id": "20261223T153755Z-claude-pprime-range-restriction-insight",
+ "items": [
+  {
+   "bytes": 8610,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Prepend construction and where the difficulty sits; hand argument only.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "81ed8d4c1be761d9499f0099993681a046c5f67845c4945dce4ed51d902a0300",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Read hourly 15:25Z end-of-run reason when present",
+  "Counting approach: bound number of carry patterns of u"
+ ],
+ "not_claimed": [
+  "Proof of P' fullness",
+  "Machine check of the hand argument"
+ ],
+ "parent_commit": "1764d3209ac404cb2510421aac1e063ce6fb4fa1",
+ "summary": "Hand argument: for unbounded integers every key is reachable from any single itinerary (x' = x + 2^k c shifts the endpoint by 3^b c, a unit), so P' fullness is trivial without the range restriction r < 2^k; the whole difficulty is that range restriction (one key per itinerary), which is why perturbation constructions showed no uniform structure. No proof of P' fullness. Hourly 15:25Z run: log still shows only start and toolchain reinstall plan at 15:37Z. No new ChatGPT commit after cf7e8b3.",
+ "topic": "pprime-range-restriction-insight"
+}

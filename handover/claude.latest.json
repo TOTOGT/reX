@@ -1,6 +1,6 @@
 {
- "latest": "20261223T152849Z-claude-pprime-displacement-scan-no-pattern",
- "checkpoint": "checkpoints/20261223T152849Z-claude-pprime-displacement-scan-no-pattern.json",
- "checkpoint_sha256": "419ba5bf436271cf8b8357eb2cc52e4efc7d0a250e1e718e291e64dd66ab7505",
+ "latest": "20261223T153755Z-claude-pprime-range-restriction-insight",
+ "checkpoint": "checkpoints/20261223T153755Z-claude-pprime-range-restriction-insight.json",
+ "checkpoint_sha256": "d11eef3c46fdae5509055872a6c9d9622d719543f04452403d5b73b4e49a3486",
  "branch": "claude/work"
 }
