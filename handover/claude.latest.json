@@ -1,6 +1,6 @@
 {
- "latest": "20261223T182924Z-claude-m12-lower-bound-1034",
- "checkpoint": "checkpoints/20261223T182924Z-claude-m12-lower-bound-1034.json",
- "checkpoint_sha256": "76d385ec6ad05629e68d760f58af42f28dd14e31385cbc0acc01c9656ced12e7",
+ "latest": "20261223T183551Z-claude-replay-m11-threshold-521",
+ "checkpoint": "checkpoints/20261223T183551Z-claude-replay-m11-threshold-521.json",
+ "checkpoint_sha256": "080ca49e3c3bcd302f6812f1b47d9ce8bbb48f99afc518231860bb111a9d05dc",
  "branch": "claude/work"
 }
