@@ -1,6 +1,6 @@
 {
- "latest": "20261223T130049Z-claude-fullness-m8-threshold-71",
- "checkpoint": "checkpoints/20261223T130049Z-claude-fullness-m8-threshold-71.json",
- "checkpoint_sha256": "6d286c121ad87077190d645294f8424f8e7806cc59f7130a6067f3aa7a5fa98f",
+ "latest": "20261223T130912Z-claude-missing-keys-structure",
+ "checkpoint": "checkpoints/20261223T130912Z-claude-missing-keys-structure.json",
+ "checkpoint_sha256": "f4b294e6ddb32d59e7aae1eb0c2396c427dfb8163a8e0792f934cafdeb5ad6e1",
  "branch": "claude/work"
 }

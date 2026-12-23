@@ -19,3 +19,9 @@ Findings:
 - With the persistence lemma (CutMatPersist.Full_succ) for coverage only; persistence of rank saturation itself follows from the same r -> 2r injection (key sets only grow), so rank is nondecreasing in k and equals the target for all larger k.
 - Consistent with ChatGPT's capacity obstruction: m=7 rank saturation needs k >= 36; observed 38.
 Not claimed: exact rational ranks below saturation; thresholds for m=8; Lean verification of any of this (computations only).
+
+## Where the missing keys sit (missing.cpp, missing_structure.txt)
+- Every missing key at the saturation points has a LOW odd-count class: m=6, k=21: nine missing keys, all b=4 (and all with t divisible by 3); m=7, k=38: three missing, all b=5 (t=117, 123, 126, all divisible by 3).
+- For k=34..37 at m=7 the missing keys lie only in b classes 1..5; for smaller k the high classes (b near 30..31 mod 32, i.e. almost all odd steps) also appear. So the late-filling keys are the extreme classes (few odd steps, small endpoint, capacity-limited), as in ChatGPT's capacity obstruction.
+- "t divisible by 3" is NOT a general pattern (k=36, m=7: 80 of 163; k=20, m=6: 33 of 53). It holds at the two saturation points only.
+- Why the last few missing rows are redundant (in the span of the others) is NOT explained here; rank = target already forces it, and I have not found a structural proof. Open.
