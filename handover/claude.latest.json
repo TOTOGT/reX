@@ -1,6 +1,6 @@
 {
- "latest": "20261223T134105Z-claude-recrank-levels-law-explained",
- "checkpoint": "checkpoints/20261223T134105Z-claude-recrank-levels-law-explained.json",
- "checkpoint_sha256": "a3b1a1918cc57dc027570d79f54873b665e342fcaf92106910177c721840d067",
+ "latest": "20261223T134250Z-claude-recrank-identity-more-tests",
+ "checkpoint": "checkpoints/20261223T134250Z-claude-recrank-identity-more-tests.json",
+ "checkpoint_sha256": "b1e8fc1ad0d5ee4493a7ec0539235f8e93fd4c535ef62d50c0d89861d46a5ee5",
  "branch": "claude/work"
 }
