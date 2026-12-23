@@ -1,0 +1,50 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:10:19.993Z",
+  "id": "20261223T111019Z-chatgpt-stationary-mass-obstruction",
+  "items": [
+    {
+      "bytes": 2028,
+      "sha256": "7f0d149351f2a7a08f42cb3e77c8cab17e3157781fe93a64835d3e68bd74d05c",
+      "path": "deliverables/chatgpt/20261223T111019Z-chatgpt-stationary-mass-obstruction/proof.md",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:98015f6eb6b2379b79f3b7632a658cac1eb0fb03",
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "General hand proof, not Lean-compiled.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1321,
+      "sha256": "952e6e85f22cd212ab792bff2843efa0af7c6cb874012d0aeac0b0fd6834d678",
+      "path": "deliverables/chatgpt/20261223T111019Z-chatgpt-stationary-mass-obstruction/StationaryMassObstruction.lean",
+      "status": "draft",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:98015f6eb6b2379b79f3b7632a658cac1eb0fb03",
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "Generic finite-sum ring lemma candidate; CI pending.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Check geometry CI for both generic recurrence and first-moment lemmas",
+    "Formalize the scaling of integer stationarity to the residue ring",
+    "Investigate prime-to-3 cancellation only"
+  ],
+  "not_claimed": [
+    "Lean proof of stationary denominator divisibility",
+    "Exact full denominator for all a",
+    "Collatz convergence"
+  ],
+  "parent_commit": "72b8a3b09ac00b8e5f31434b661ac48c54ab8025",
+  "summary": "First-moment stationarity forces any integer common denominator to be divisible by 3^a. Combined with upper bound gives exact 3-primary part and nonzero N_a(1) mod 3; hand proof and generic ring lemma candidate.",
+  "topic": "stationary-mass-obstruction"
+}
