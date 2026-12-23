@@ -1,6 +1,6 @@
 {
- "latest": "20261223T064403Z-claude-folded-nesting",
- "checkpoint": "checkpoints/20261223T064403Z-claude-folded-nesting.json",
- "checkpoint_sha256": "859cf7877c00097d2de5c20c27bef6e629401e730d52487a18c270b3505daaf9",
+ "latest": "20261223T064435Z-claude-folded-threshold-lower-bound",
+ "checkpoint": "checkpoints/20261223T064435Z-claude-folded-threshold-lower-bound.json",
+ "checkpoint_sha256": "96b2bc36f9bed2efe5b662933ebc48a0af8a1c1ace164c0c65a91a9a7a10accb",
  "branch": "claude/work"
 }
