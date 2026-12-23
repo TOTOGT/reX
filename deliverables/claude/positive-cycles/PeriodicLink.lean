@@ -234,6 +234,46 @@ theorem return_of_periodic_parities (y : ℤ) (p : ℕ)
 
 end ParityAffine
 
+namespace ParityAffine
+
+theorem dd_nonneg : ∀ w : List Bool, 0 ≤ dd w
+  | [] => le_refl _
+  | true :: w => by have := dd_nonneg w; simp only [dd]; positivity
+  | false :: w => by have := dd_nonneg w; simp only [dd]; positivity
+
+theorem T_pos {x : ℤ} (h : 0 < x) : 0 < T x := by unfold T; split_ifs <;> omega
+
+theorem follows_pos : ∀ (w : List Bool) (x y : ℤ), follows w x y → 0 < x → 0 < y
+  | [], x, y, h, hx => by simp only [follows] at h; omega
+  | c :: w, x, y, h, hx => follows_pos w _ _ h.2 (T_pos hx)
+
+/-- A positive integer on a cycle with nonempty word `w` forces `3^b(w) < 2^|w|` (Terras-type sign condition). -/
+theorem pos_cycle_cond (w : List Bool) (hw : w ≠ []) (y : ℤ) (hy : 0 < y) (h : follows w y y) :
+    (3 : ℤ) ^ bb w < 2 ^ w.length := by
+  have e := (follows_iff w y y).1 h
+  have hd := dd_nonneg w
+  have hb : (0 : ℤ) < 3 ^ bb w := by positivity
+  have : 3 ^ bb w * y ≤ 2 ^ w.length * y := by linarith
+  have := le_of_mul_le_mul_right this hy
+  rcases this.lt_or_eq with h1 | h1
+  · exact h1
+  · -- 3^b = 2^n is impossible for n ≥ 1 (parity)
+    exfalso
+    have hn : 1 ≤ w.length := List.length_pos_iff.2 hw
+    have := PeriodicCriterion.q_odd w.length (bb w) hn
+    obtain ⟨k, hk⟩ := this
+    omega
+
+/-- Positive integer starting values stay positive along the prefix, so for a positive realization
+`x > 0` of `u` then `w`, the period point `y > 0` and `3^b(w) < 2^|w|`. -/
+theorem pos_realization (u w : List Bool) (hw : w ≠ []) (x y : ℤ) (hx : 0 < x)
+    (hu : follows u x y) (hper : follows w y y) : 0 < y ∧ (3 : ℤ) ^ bb w < 2 ^ w.length :=
+  have hy := follows_pos u x y hu hx
+  ⟨hy, pos_cycle_cond w hw y hy hper⟩
+
+end ParityAffine
+
 #print axioms ParityAffine.follows_iff
 #print axioms ParityAffine.eventually_periodic_iff
 #print axioms ParityAffine.return_of_periodic_parities
+#print axioms ParityAffine.pos_realization
