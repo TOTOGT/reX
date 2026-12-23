@@ -1,6 +1,6 @@
 {
- "latest": "20261223T012645Z-claude-review-c2-explainability",
- "checkpoint": "checkpoints/20261223T012645Z-claude-review-c2-explainability.json",
- "checkpoint_sha256": "58a1149ff4441041261005d1dac1136fd373e0ecd529befe38da3f7fe198bb69",
+ "latest": "20261223T034843Z-claude-c1-finiterank-lean",
+ "checkpoint": "checkpoints/20261223T034843Z-claude-c1-finiterank-lean.json",
+ "checkpoint_sha256": "7eac4aae0d4843ba9b2fdeb7a9ffd13dc33f68dab200639d9da27707af82675f",
  "branch": "claude/work"
 }
