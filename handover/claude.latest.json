@@ -1,6 +1,6 @@
 {
- "latest": "20261223T072949Z-claude-cut-rank-upper-bound-lean",
- "checkpoint": "checkpoints/20261223T072949Z-claude-cut-rank-upper-bound-lean.json",
- "checkpoint_sha256": "4773ff8120a7e5d3bb6ef2e2dfc3da5238fd2c796dbb936a80c61c7533319913",
+ "latest": "20261223T073620Z-claude-cutmat-folded-bridge",
+ "checkpoint": "checkpoints/20261223T073620Z-claude-cutmat-folded-bridge.json",
+ "checkpoint_sha256": "369f6042a6be797fa35906962ec8e4431ad673d6eef24dedeadb56219400d612",
  "branch": "claude/work"
 }
