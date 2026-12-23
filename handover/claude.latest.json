@@ -1,6 +1,6 @@
 {
- "latest": "20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive",
- "checkpoint": "checkpoints/20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive.json",
- "checkpoint_sha256": "e03203bea03c48382e676aed293eccf35e69c8ed43c41169888c7f2ec5724aa5",
+ "latest": "20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate",
+ "checkpoint": "checkpoints/20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate.json",
+ "checkpoint_sha256": "f336364881779a584eecd5d7f330782de3734d3c00755a090f31b06ea4e7666d",
  "branch": "claude/work"
 }

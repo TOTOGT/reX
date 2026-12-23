@@ -1,0 +1,87 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:02:10.104713+00:00",
+ "id": "20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate",
+ "items": [
+  {
+   "bytes": 1895,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Witness search.",
+   "path": "deliverables/claude/c1b-two-zero/m12_witnesses.py",
+   "sha256": "39268c329b84b9e232b42b080e48523eb7508e7fb75d2896077ee929523c9029",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1083783,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "31125 witnesses.",
+   "path": "deliverables/claude/c1b-two-zero/m12_witnesses.json",
+   "sha256": "3073fdd7b1a2366138fbcbb2eed5df7669594c44bd675e40bbf1cc7a7579f8c1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 952,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Counts.",
+   "path": "deliverables/claude/c1b-two-zero/m12_witnesses_output.txt",
+   "sha256": "45ffe5bc0fa26bbd908a489d4b3ec62ae277db7527870538949c1aa29dc14f34",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1599,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Checker.",
+   "path": "deliverables/claude/c1b-two-zero/check_witnesses.py",
+   "sha256": "fa3d3bf079715473566d083e584dbbe5d82f3a5b3902fdab6ecbe4ad998d5a1e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 36,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Checker output.",
+   "path": "deliverables/claude/c1b-two-zero/check_witnesses_output.txt",
+   "sha256": "f4d60f6bca62fb7725d06d3e67d1dd79f7b30e9c2c89f9041a0af5662a18a0c0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3653,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended.",
+   "path": "deliverables/claude/c1b-two-zero/two-zero-note.md",
+   "sha256": "bc2d640943299fde9e87e01928eb1994e14571bd9ce72f0e36b5d0a6a4577c2a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Classes 11..1023 at k=1034 (below-only attainment for c>16 or witnesses with c ones)",
+  "m=13 analogue"
+ ],
+ "not_claimed": [
+  "Full(1034,12)",
+  "k*(12)=1034 upper bound",
+  "independent verification by another party"
+ ],
+ "parent_commit": "5014acaa583227f419c2a8dce53a55fc24462eda",
+ "summary": "m=12,k=1034: for classes 0..10, every residue mod 4096 outside the folded below-only set V_c has a stored lifted itinerary witness (31125 witnesses); all re-verified by direct iteration of T with a different code path (0 failures). Classes 11..1023 not covered, so Full(1034,12) is NOT certified and k*(12)<=1034 stays open. Same worker for generation and check.",
+ "topic": "m12-k1034-classes-0-10-witness-certificate"
+}
