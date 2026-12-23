@@ -1,0 +1,8 @@
+b=1: D=1, ceil(log2 D)=0, proved bound k<=max(L,b)+2*3^(b-1)-1 = 2, worst construction k = 2, true first full k_b known: 2
+b=2: D=5, ceil(log2 D)=3, proved bound k<=max(L,b)+2*3^(b-1)-1 = 8, worst construction k = 8, true first full k_b known: 6
+b=3: D=19, ceil(log2 D)=5, proved bound k<=max(L,b)+2*3^(b-1)-1 = 22, worst construction k = 22, true first full k_b known: 9
+b=4: D=65, ceil(log2 D)=7, proved bound k<=max(L,b)+2*3^(b-1)-1 = 60, worst construction k = 60, true first full k_b known: 11
+b=5: D=211, ceil(log2 D)=8, proved bound k<=max(L,b)+2*3^(b-1)-1 = 169, worst construction k = 169, true first full k_b known: 14
+b=6: D=665, ceil(log2 D)=10, proved bound k<=max(L,b)+2*3^(b-1)-1 = 495, worst construction k = 495, true first full k_b known: 16
+b=7: D=2059, ceil(log2 D)=12, proved bound k<=max(L,b)+2*3^(b-1)-1 = 1469, worst construction k = 1469, true first full k_b known: 18
+b=8: D=6305, ceil(log2 D)=13, proved bound k<=max(L,b)+2*3^(b-1)-1 = 4386, worst construction k = 4386, true first full k_b known: 20

@@ -1,6 +1,6 @@
 {
- "latest": "20261223T193541Z-claude-b8-value-set-replay-via-persistence",
- "checkpoint": "checkpoints/20261223T193541Z-claude-b8-value-set-replay-via-persistence.json",
- "checkpoint_sha256": "8543b3210380b5b21b5be287aa4e7f029032fad5a4e43f491ade086ed5862bea",
+ "latest": "20261223T194522Z-claude-c1a-explicit-attainment-bound",
+ "checkpoint": "checkpoints/20261223T194522Z-claude-c1a-explicit-attainment-bound.json",
+ "checkpoint_sha256": "802867c2a24093e3b70b657b178dcdb1054ee481bc1a70f5017d26decdf9ac89",
  "branch": "claude/work"
 }
