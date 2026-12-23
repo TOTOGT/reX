@@ -1,0 +1,63 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:56:06.259Z",
+  "id": "20261223T115606Z-chatgpt-rstar-cutoff",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T115606Z-chatgpt-rstar-cutoff/prime-rstar-cutoff.md",
+      "bytes": 2297,
+      "sha256": "099337a829b2761dc872651d6430bfac38594837a6d043230c964ce93120f1b8",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:8842df2e1a3208eb97f46ef6e835b95e156beba6",
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf"
+      ],
+      "note": "Explicit quantitative bound and exact finite-window checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T115606Z-chatgpt-rstar-cutoff/prime_rstar_cutoff.py",
+      "bytes": 1181,
+      "sha256": "6a0e53fcc80d9b7f068c189b061bdefd2dff7e10cf3fe7b27115df9ef30f236b",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:8842df2e1a3208eb97f46ef6e835b95e156beba6",
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf"
+      ],
+      "note": "Explicit quantitative bound and exact finite-window checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T115606Z-chatgpt-rstar-cutoff/prime-rstar-cutoff-output.txt",
+      "bytes": 525,
+      "sha256": "0cf10eb1808adfe300bcc3d27d86a7fa0145b9ca0721176c8d3ccfba03ac6b77",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:8842df2e1a3208eb97f46ef6e835b95e156beba6",
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf"
+      ],
+      "note": "Explicit quantitative bound and exact finite-window checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Review explicit affine offset bound and finite-window cutoff.",
+    "Formalize generalized selection and survival recurrence, then quantify peaks and valleys near exact prime-gap threshold."
+  ],
+  "not_claimed": [
+    "Individual convergence",
+    "Geometric equivalence of rstar",
+    "Lean verification"
+  ],
+  "parent_commit": "a116c426b3cdc097c73506e852977976a80c46b2",
+  "summary": "Explicit cutoff for exact actual finite-horizon survival counts in any p^n-start window above cutoff, plus signed prime gap peaks and valleys. Geometry 8842df2e1a3208eb97f46ef6e835b95e156beba6",
+  "topic": "rstar-cutoff"
+}

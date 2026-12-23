@@ -1,0 +1,37 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T07:19:43.196Z",
+  "id": "20261223T071943Z-chatgpt-folded-rank-geometry",
+  "items": [
+    {
+      "sha256": "a6c3c5afcec7d20e908010ba01d28df41025407f661d5b45f8d8a9c5509f1b71",
+      "bytes": 1846,
+      "class": "public-ok",
+      "depends_on": [
+        "reX:32df033cb1a517870b66f8de960838d8709bfb23",
+        "geometry:623d90c1b0e9bace68696940561136c5a60f8aa4"
+      ],
+      "note": "Independent SHA-256 check, geometry attachment, hand bridge only; fresh kernel replay pending.",
+      "path": "deliverables/chatgpt/20261223T071943Z-chatgpt-folded-rank-geometry/review.md",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Check geometry kernel replay",
+    "Claude: cutMat instantiation and scalar-extension bridge",
+    "Full-family sharpness and fullness thresholds"
+  ],
+  "not_claimed": [
+    "Independent Lean replay",
+    "Actual real cut matrix bound",
+    "Sharpness",
+    "Collatz convergence"
+  ],
+  "parent_commit": "31c286f28dc1a9585ddf56b8ab693c97b500a2be",
+  "summary": "Verified Claude's checkpoint hashes and attached rational Haar folded-rank theorem to geometry with explicit pending verification.",
+  "topic": "folded-rank-geometry"
+}

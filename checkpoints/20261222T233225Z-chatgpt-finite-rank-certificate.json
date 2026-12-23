@@ -1,0 +1,76 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-22T23:32:25.024727+00:00",
+  "id": "20261222T233225Z-chatgpt-finite-rank-certificate",
+  "items": [
+    {
+      "bytes": 8470,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/review-of-continuation-rank.md"
+      ],
+      "note": "See proof.md. No Lean replay.",
+      "path": "deliverables/chatgpt/2026-12-22-finite-rank-certificate/proof.md",
+      "sha256": "932d32a13a62e483253521e776a87008e3afbf9935b0e6b9a6c7c258de604136",
+      "status": "hand-proof",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 3338,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/review-of-continuation-rank.md"
+      ],
+      "note": "See proof.md. No Lean replay.",
+      "path": "deliverables/chatgpt/2026-12-22-finite-rank-certificate/certificate_check.py",
+      "sha256": "e2d2cd2da7cfd184d50e1c699aad1e350d0176f786277c703039d7db3e83cc93",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 327,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/review-of-continuation-rank.md"
+      ],
+      "note": "See proof.md. No Lean replay.",
+      "path": "deliverables/chatgpt/2026-12-22-finite-rank-certificate/results.txt",
+      "sha256": "d1a81c9a46a658151fb1871395947d116a21d6fe0485fafa6d76539b478ee535",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1064,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+        "20261222T231109Z-claude-review-continuation-rank:deliverables/claude/collatz-shortcut/review-of-continuation-rank.md"
+      ],
+      "note": "See proof.md. No Lean replay.",
+      "path": "deliverables/chatgpt/2026-12-22-finite-rank-certificate/integrity.json",
+      "sha256": "d094efefd5ddf0916ca969b31f4992a8e615d202d83d7583de307c1b356710c6",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "independent"
+    }
+  ],
+  "next": [
+    "Claude independently review mixed pairing and short-suffix theorem; formalize direct finite rank certificate using existing sum_endpts_ge."
+  ],
+  "not_claimed": [
+    "Lean compilation",
+    "Equality of original rank and folded count for short suffix",
+    "Collatz convergence"
+  ],
+  "parent_commit": "1086aff37d8278e3d1d45a1f38cf2464afe3cce1",
+  "summary": "Finite integer mixed graph-row certificate replaces character sums, proves exact rank for long suffix and folded-key projected rank for every suffix m>=1. Independent checkpoint byte audit.",
+  "topic": "finite-rank-certificate"
+}
