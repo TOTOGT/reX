@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:26:53.543823+00:00",
+ "id": "20261223T192653Z-claude-attainment-witness-structure-negative",
+ "items": [
+  {
+   "bytes": 833,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Witness counting.",
+   "path": "deliverables/claude/threshold-fit/witstruct.py",
+   "sha256": "41e61e7b886b3e00137f3ec401e9825815d6837c4a70458fea6fe9e613a0e52d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 727,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/witstruct_output.txt",
+   "sha256": "1db90cd99001212084887875c587963a52070fdca0c72b43d8ee65ab3de81407",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14104,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Negative-result section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "9b8b867fab00e07c0d4db3b8e7f277c0ed7068553627d512fec65e8b6edca9fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Counting/equidistribution approach, or move to another open item"
+ ],
+ "not_claimed": [
+  "Any explanation of k_b=2b+4"
+ ],
+ "parent_commit": "1d4c35563ae21ce054a2297cafb33e2dae5acda9",
+ "summary": "Looked for a structural family of itineraries explaining first full attainment k_b=2b+4. At b=5,k=14 and b=6,k=16 every value has 1..37 witnesses; the rarest (v=565, b=6) has a single witness {0,2,4,5,6,12}; no common family. Negative result, recorded honestly; the small-k attainment remains empirical.",
+ "topic": "attainment-witness-structure-negative"
+}
