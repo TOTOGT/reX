@@ -1,0 +1,2 @@
+CutFolded.not_Full_of_lt, not_Full_of_lt_gen, not_Full_10 depend on axioms: [propext, Classical.choice, Quot.sound]
+Lean 4.38.0-rc2, Mathlib master 05eb44bc (2026-12-23); lake build SharpLower; no sorry

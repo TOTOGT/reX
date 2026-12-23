@@ -1,0 +1,6 @@
+m=6 class b=4 k=17: b reaches 48, b+16 reaches 0, union 48 of 64
+m=6 class b=4 k=18: b reaches 48, b+16 reaches 0, union 48 of 64
+m=6 class b=4 k=19: b reaches 48, b+16 reaches 0, union 48 of 64
+m=6 class b=4 k=20: b reaches 48, b+16 reaches 1, union 48 of 64
+m=6 class b=4 k=21: b reaches 48, b+16 reaches 20, union 55 of 64
+m=6 class b=4 k=22: b reaches 48, b+16 reaches 64, union 64 of 64
