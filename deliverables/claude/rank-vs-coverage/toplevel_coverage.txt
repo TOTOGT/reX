@@ -1,0 +1,10 @@
+m=5 k=11: top-level (s,t mod H) pairs missing: 10 of 128 k=11 m=5 keys=219/256 
+m=5 k=12: top-level (s,t mod H) pairs missing: 1 of 128 k=12 m=5 keys=244/256 
+m=5 k=13: top-level (s,t mod H) pairs missing: 0 of 128 k=13 m=5 keys=256/256 
+m=6 k=19: top-level (s,t mod H) pairs missing: 30 of 512 k=19 m=6 keys=910/1024 
+m=6 k=20: top-level (s,t mod H) pairs missing: 7 of 512 k=20 m=6 keys=971/1024 
+m=6 k=21: top-level (s,t mod H) pairs missing: 0 of 512 k=21 m=6 keys=1015/1024 
+m=7 k=35: top-level (s,t mod H) pairs missing: 95 of 2048 k=35 m=7 keys=3815/4096 
+m=7 k=36: top-level (s,t mod H) pairs missing: 41 of 2048 k=36 m=7 keys=3933/4096 
+m=7 k=37: top-level (s,t mod H) pairs missing: 10 of 2048 k=37 m=7 keys=4036/4096 
+m=7 k=38: top-level (s,t mod H) pairs missing: 0 of 2048 k=38 m=7 keys=4093/4096 
