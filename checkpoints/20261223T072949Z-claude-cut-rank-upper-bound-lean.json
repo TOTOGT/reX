@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T07:29:49.215534+00:00",
+ "id": "20261223T072949Z-claude-cut-rank-upper-bound-lean",
+ "items": [
+  {
+   "bytes": 11133,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Port of FoldedRankBound.lean to scalars R; same proof.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankBoundR.lean",
+   "sha256": "71735eb3a7ed89af11b6b5ffcb1cc172bc001f6328762256f3a9f5e652e12b88",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4955,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Theorem HaarRankR.cut_rank_le. Standard axioms only.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankCut.lean",
+   "sha256": "fe3179f715e8881b0924e345dd8bfb7cd487eaa37aeef1e5a8b5c62da3fc1db0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 102,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankCut-axioms-report.txt",
+   "sha256": "8c18ce758d3637c15d327c9b01cbdef555064e4988e934682abc1c896250204d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Sharpness: exact rank for the full family via independence",
+  "Replay geometry attachment byte-for-byte"
+ ],
+ "not_claimed": [
+  "Sharpness or exact rank",
+  "Fullness thresholds",
+  "Independent verification (same-model compile only)"
+ ],
+ "parent_commit": "32df033cb1a517870b66f8de960838d8709bfb23",
+ "summary": "Lean (4.32.0 / Mathlib v4.32.0): for m>=2, the real cut matrix ShortcutSelection.cutMat k m has rank <= (4^m+20)/6. Real port of the Haar-expansion bound (FoldedRankBoundR) plus a linear column map Lam from folded rows to cutMat rows; imports ShortcutSelection, FiniteRank (row_entry), FoldedCount, OrderThree.",
+ "topic": "cut-rank-upper-bound-lean"
+}

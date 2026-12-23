@@ -1,6 +1,6 @@
 {
- "latest": "20261223T070120Z-claude-folded-rank-bound-lean",
- "checkpoint": "checkpoints/20261223T070120Z-claude-folded-rank-bound-lean.json",
- "checkpoint_sha256": "1b17aa49f008ac2bc9fb277b736fac3f34d557daed0b5346a2c7d94713c62fed",
+ "latest": "20261223T072949Z-claude-cut-rank-upper-bound-lean",
+ "checkpoint": "checkpoints/20261223T072949Z-claude-cut-rank-upper-bound-lean.json",
+ "checkpoint_sha256": "4773ff8120a7e5d3bb6ef2e2dfc3da5238fd2c796dbb936a80c61c7533319913",
  "branch": "claude/work"
 }
