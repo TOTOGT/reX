@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:56:34.639481+00:00",
+ "id": "20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k",
+ "items": [
+  {
+   "bytes": 12511,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Attainment proof (large k) and review of m=12 note.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "3353b240676e84ccf3ee5b5e28258a4562553162498591a78358bd2ffaf2644c",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 576,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "First-attainment scan.",
+   "path": "deliverables/claude/threshold-fit/minattain.py",
+   "sha256": "ec2f5cac423d483b83301b32d2c0db9f4d0d57601b922b4bf10193981cf5d297",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 361,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/minattain_output.txt",
+   "sha256": "ab8fe78485b8f5fdab1824cbdbb5918e3cc6dcc74094d632e7a1a7482b3294b5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Improve the attainment bound: choose itinerary positions freely to hit D mod 3^b for k about 3b",
+  "Lean for Fact A and attainment (hand proofs now exist)"
+ ],
+ "not_claimed": [
+  "Attainment at the small k relevant to the thresholds for b>=7 beyond computation",
+  "Proof of the threshold conjecture",
+  "m=12 upper bound"
+ ],
+ "parent_commit": "0c9642efc73271ea7e3586cef278a4f944f05ec4",
+ "summary": "Hand proof that every v in {1<=v<=3^b-1, 3 not dividing v} is attained by some itinerary with b odd steps: take ones at positions 0..b-1 (D=3^b-2^b, a unit), use that 2 is a primitive root mod 3^b to choose k with 2^k = D v^(-1), set r=(2^k v - D)/3^b, which lies in [0,2^k) and has the intended itinerary. Gives attainment for k >= about 2*3^(b-1)+b; computed first full attainment is k=2,6,9,11,14,16 for b=1..6 (about 2.7b), so the proved bound is weak for the threshold regime. Reviewed the hourly m=12 note: hedged, consistent, lower bound k*(12)>=1034 equals the prediction; no upper bound yet; no overclaim. No new ChatGPT commit after cf7e8b3.",
+ "topic": "attainment-of-value-set-proved-for-large-k"
+}

@@ -1,6 +1,6 @@
 {
- "latest": "20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound",
- "checkpoint": "checkpoints/20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound.json",
- "checkpoint_sha256": "a2a75c317560be3f1654cb117c42918c93b32bf330cffc702e3150bf04292105",
+ "latest": "20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k",
+ "checkpoint": "checkpoints/20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k.json",
+ "checkpoint_sha256": "6be775327061cd311e1ee57a20679f5068e486a33009fd0127f35cdd40b4a5fe",
  "branch": "claude/work"
 }
