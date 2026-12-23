@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:54:09.730059+00:00",
+ "id": "20261223T205409Z-claude-lean-allodd-suffix",
+ "items": [
+  {
+   "bytes": 2928,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.37.1 + Mathlib master.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix.lean",
+   "sha256": "75ad36e07186256955bc6e4a5a8c1455e4178c8225513f13f3beb20959aee979",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 452,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom audit.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix-axioms-report.txt",
+   "sha256": "ea08211bd84a9cc90c46e14ac76cba0b8c4e378e65ac4e848f8a8ae48073c2be",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: shift rule (r+2^a e endpoint = t + P e) and assembly of transfer lemma using TransferCore.cover + AllOddSuffix",
+  "m=14",
+  "B3 blocked by web permission (PROVENANCE_REQUIRED), retry when permission can be answered"
+ ],
+ "not_claimed": [
+  "full transfer lemma",
+  "independent verification",
+  "shift rule",
+  "recurrence E[a,c]"
+ ],
+ "parent_commit": "8a6726ae79d6f0b0a1018041159ce8a9423cc7bd",
+ "summary": "Lean (compiled, no sorry, standard axioms): endpoint formula T^L(2^L u - 1) = 3^L u - 1 with every step odd; existence of suffix start e with 2^L | t + P e + 1 for odd P; cancellation of 3^L mod M for IsCoprime 3 M. Complements TransferCore.cover. Recurrence E[a,c], the shift rule and the final assembly of the transfer lemma are not formalized.",
+ "topic": "lean-allodd-suffix"
+}
