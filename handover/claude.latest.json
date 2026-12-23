@@ -1,6 +1,6 @@
 {
- "latest": "20261223T143352Z-claude-u7-keys-lean",
+ "branch": "claude/work",
  "checkpoint": "checkpoints/20261223T143352Z-claude-u7-keys-lean.json",
  "checkpoint_sha256": "7cfca04a01f597340d224554e86b5ee1e5697c61b83bda5b41da23ffdae16a26",
- "branch": "claude/work"
+ "latest": "20261223T143352Z-claude-u7-keys-lean"
 }

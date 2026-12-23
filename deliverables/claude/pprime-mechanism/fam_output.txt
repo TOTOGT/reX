@@ -1,0 +1,10 @@
+m=4 k=8: P' classes (b mod o,t mod h) = 32 of 32
+classes covered by a distance-2 pair: 24 of 32
+m=5 k=11: P' classes (b mod o,t mod h) = 115 of 128
+classes covered by a distance-2 pair: 104 of 115
+m=5 k=13: P' classes (b mod o,t mod h) = 128 of 128
+classes covered by a distance-2 pair: 127 of 128
+m=6 k=16: P' classes (b mod o,t mod h) = 388 of 512
+classes covered by a distance-2 pair: 362 of 388
+m=6 k=17: P' classes (b mod o,t mod h) = 424 of 512
+classes covered by a distance-2 pair: 405 of 424
