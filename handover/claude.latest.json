@@ -1,6 +1,6 @@
 {
- "latest": "20261223T191209Z-claude-m12-class-sampling-m14-m15-lower",
- "checkpoint": "checkpoints/20261223T191209Z-claude-m12-class-sampling-m14-m15-lower.json",
- "checkpoint_sha256": "f07b7be4488f1edfe5f7c58ad6a5d1d28142f6c5c1eada882a6eb6383269cae9",
+ "latest": "20261223T191738Z-claude-attainment-first-k-b7-b8",
+ "checkpoint": "checkpoints/20261223T191738Z-claude-attainment-first-k-b7-b8.json",
+ "checkpoint_sha256": "3dd6ba1527ff97184288397433cc0d3d1d862ea7c4600c9ce7654a7012ac972c",
  "branch": "claude/work"
 }
