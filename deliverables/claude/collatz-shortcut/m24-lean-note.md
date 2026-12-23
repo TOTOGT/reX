@@ -8,3 +8,5 @@ Upper side: not a Lean candidate at this scale. The unconditional part is in Lea
 
 Not claimed: k*(24) = 4194321 (lower bound only), any independent replay of ChatGPT's certificates for m>=18, or a general proof of the threshold formula.
 ci-build.sh builds the modules in dependency order and prints axioms for the headline theorems.
+
+Update (M < P < 2M): CountClosed2.card_missing2 proves #Missing = (M-1)/3 + M/3 - P/3 + 1 when 2^m < 3^b < 2*2^m (the missed residues are exactly the multiples of 3 in [P-M, M)), and CountClosed2.lower_closed2 turns that into the Full failure at d+b+1. Instance CountClosed2.m22_lower: Full(2^20+15, 22) fails, so k*(22) >= 1048592 = d+c+1, matching ChatGPT's m=22 value. Together with CountClosed this makes the counting criterion a Lean theorem for the whole range 3^b < 2*2^m; the remaining open part of the density claim is the equidistribution argument (that the criterion holds for a set of m of density log_3(15/8)).

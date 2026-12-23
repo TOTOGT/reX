@@ -1,6 +1,6 @@
 {
- "latest": "20261223T221032Z-claude-review-m17-m18-lower-side",
- "checkpoint": "checkpoints/20261223T221032Z-claude-review-m17-m18-lower-side.json",
- "checkpoint_sha256": "f14297407a061712aa5e93db1cf494006cb038f8abb41acd6e3fbea6b8d0c95d",
+ "latest": "20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M",
+ "checkpoint": "checkpoints/20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M.json",
+ "checkpoint_sha256": "1d84821bb70b5046e14c52e0269dadd44fbba5b9349710ba77df4a18f4c05db9",
  "branch": "claude/work"
 }
