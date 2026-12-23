@@ -1,0 +1,8 @@
+L=1 size=1 rank=1 min_sv=1.0000 AA*=H*I:True antiperiodic:True
+L=2 size=2 rank=2 min_sv=1.4142 AA*=H*I:True antiperiodic:True
+L=3 size=4 rank=4 min_sv=2.0000 AA*=H*I:True antiperiodic:True
+L=4 size=8 rank=8 min_sv=2.8284 AA*=H*I:True antiperiodic:True
+L=5 size=16 rank=16 min_sv=4.0000 AA*=H*I:True antiperiodic:True
+L=6 size=32 rank=32 min_sv=5.6569 AA*=H*I:True antiperiodic:True
+L=7 size=64 rank=64 min_sv=8.0000 AA*=H*I:True antiperiodic:True
+L=8 size=128 rank=128 min_sv=11.3137 AA*=H*I:True antiperiodic:True

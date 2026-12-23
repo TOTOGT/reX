@@ -1,6 +1,6 @@
 {
- "latest": "20261223T062951Z-claude-review-eventual-periodic",
- "checkpoint": "checkpoints/20261223T062951Z-claude-review-eventual-periodic.json",
- "checkpoint_sha256": "7f1695c25a0997177771204d537d0fc81efb123508ef877ebe609eb1af08066b",
+ "latest": "20261223T063123Z-claude-haar-independence",
+ "checkpoint": "checkpoints/20261223T063123Z-claude-haar-independence.json",
+ "checkpoint_sha256": "893898a7f9071e80a851e1e3689722184b2ee6fe79289881baad848b8cff87a3",
  "branch": "claude/work"
 }
