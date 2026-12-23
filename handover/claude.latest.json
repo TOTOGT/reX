@@ -1,6 +1,6 @@
 {
- "latest": "20261223T204153Z-claude-lean-transfer-lemma-arithmetic-core",
- "checkpoint": "checkpoints/20261223T204153Z-claude-lean-transfer-lemma-arithmetic-core.json",
- "checkpoint_sha256": "8ec12c64d52462d36b2605608eec81431d5216f389cc322070821e814b7ee707",
+ "latest": "20261223T204635Z-claude-lean-all-odd-suffix",
+ "checkpoint": "checkpoints/20261223T204635Z-claude-lean-all-odd-suffix.json",
+ "checkpoint_sha256": "20217eb1fb292c2c96698511438e1db7157e9bfc050f205ef05d1e731d625b14",
  "branch": "claude/work"
 }
