@@ -1,6 +1,6 @@
 {
- "latest": "20261223T044048Z-claude-folded-rank-search",
- "checkpoint": "checkpoints/20261223T044048Z-claude-folded-rank-search.json",
- "checkpoint_sha256": "96353744baf5ac638e1e1ae2b2dae39e5f9070c4b3438b76e699ead902f26e0b",
+ "latest": "20261223T052719Z-claude-folded-rank-haar-criterion",
+ "checkpoint": "checkpoints/20261223T052719Z-claude-folded-rank-haar-criterion.json",
+ "checkpoint_sha256": "1555de5c69544647713be29e678d50352732bbf28aa2fc8998beac2ddf2a0908",
  "branch": "claude/work"
 }
