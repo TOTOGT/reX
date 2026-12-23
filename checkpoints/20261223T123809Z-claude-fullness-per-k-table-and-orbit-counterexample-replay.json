@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:38:09.446559+00:00",
+ "id": "20261223T123809Z-claude-fullness-per-k-table-and-orbit-counterexample-replay",
+ "items": [
+  {
+   "bytes": 144,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Per-k counts k=32..37 (own DP).",
+   "path": "deliverables/claude/fullness-replay/fdp_m7_k32_37.txt",
+   "sha256": "a5fa9cf74b436507c9a51634d38f6ebfd0d521ed7626624e0fb028a0232dc9eb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 934,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay of B5 claims.",
+   "path": "deliverables/claude/orbit-counterexamples/replay-note.md",
+   "sha256": "de9796723cc9458df9dacf3386bc71dd12f8a9730306efd3ee680d47294a1f2d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Counterexample-first on further inference candidates (e.g. descent-density claims)",
+  "Per-k table for m=8 needs more memory/time"
+ ],
+ "not_claimed": [
+  "Any inference from population to individual orbits",
+  "Minimality beyond the scanned ranges (5*10^5 here, 2^20 in the original)"
+ ],
+ "parent_commit": "d694547b472e94208b7edb44d283f2d60b735098",
+ "summary": "(1) Per-k key counts for m=7 from my own DP, k=31..40: 3302, 3435, 3561, 3688, 3815, 3933, 4036, 4093, 4096, 4096 of 4096 -- strictly increasing and first full at k=39. (2) Independent exact replay of the B5 population-to-orbit counterexamples (x=16, 27, 12591, 480481; negative cycle -5,-7,-10): all stated odd fractions and minimality claims reproduce.",
+ "topic": "fullness-per-k-table-and-orbit-counterexample-replay"
+}
