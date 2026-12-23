@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T062055Z-chatgpt-eventual-periodic.json",
-  "checkpoint_sha256": "3ca4227b4f5515d470a15985ad82f511807807a5bbb1a652e7d2a38fb1abb75d",
-  "latest": "20261223T062055Z-chatgpt-eventual-periodic"
+  "checkpoint": "checkpoints/20261223T071943Z-chatgpt-folded-rank-geometry.json",
+  "checkpoint_sha256": "b66dad0923f2c366a21a81672c8389eefe2ec89f2469b71deb4eec8481bebb21",
+  "latest": "20261223T071943Z-chatgpt-folded-rank-geometry"
 }
