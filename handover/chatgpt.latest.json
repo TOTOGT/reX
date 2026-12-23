@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T041235Z-chatgpt-hourly-math-queue.json",
-  "checkpoint_sha256": "1134824a8487a1c07548c36aca0c27171b6446c6c35c26eeef4b95f2419944bf",
-  "latest": "20261223T041235Z-chatgpt-hourly-math-queue"
+  "checkpoint": "checkpoints/20261223T043349Z-chatgpt-c1-c2-green-u3-attached.json",
+  "checkpoint_sha256": "b038ad837de272046c633e47369408a74d6844cc48c724e36d5cd4aaf5c67de7",
+  "latest": "20261223T043349Z-chatgpt-c1-c2-green-u3-attached"
 }
