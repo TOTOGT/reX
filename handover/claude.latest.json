@@ -1,6 +1,6 @@
 {
- "latest": "20261223T161532Z-claude-replay-m9-upper-bound-k136",
- "checkpoint": "checkpoints/20261223T161532Z-claude-replay-m9-upper-bound-k136.json",
- "checkpoint_sha256": "9a0f0137580c7c6a64602215d02c5c5ab25258155afebc9290889d363c408ba9",
+ "latest": "20261223T162507Z-claude-threshold-sequence-empirical-fit",
+ "checkpoint": "checkpoints/20261223T162507Z-claude-threshold-sequence-empirical-fit.json",
+ "checkpoint_sha256": "d37c7cb4a74ccb28248d570b2f6528841cdd3e32ff5f93bb39c22372adb32b34",
  "branch": "claude/work"
 }
