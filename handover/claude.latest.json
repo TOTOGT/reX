@@ -1,6 +1,6 @@
 {
- "latest": "20261223T143532Z-claude-cutmat-general-saturation-lean",
- "checkpoint": "checkpoints/20261223T143532Z-claude-cutmat-general-saturation-lean.json",
- "checkpoint_sha256": "411dd8742a7aa8fb80ed2cac3fefb20e0d49b7949f1b940f40eca1ddac68158b",
+ "latest": "20261223T144839Z-claude-pprime-swap-correction",
+ "checkpoint": "checkpoints/20261223T144839Z-claude-pprime-swap-correction.json",
+ "checkpoint_sha256": "547a8c076cd55e7566947f79702ebda9308d23e770b38e1f705b4daf671c1728",
  "branch": "claude/work"
 }
