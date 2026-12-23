@@ -1,6 +1,6 @@
 {
- "latest": "20261223T163316Z-claude-class-c-lower-bound-lean",
- "checkpoint": "checkpoints/20261223T163316Z-claude-class-c-lower-bound-lean.json",
- "checkpoint_sha256": "3a2530c92c74ef9e219e0b6230752834b33c6e407c0a26c0ea8862f583467172",
+ "latest": "20261223T171116Z-claude-threshold-m10",
+ "checkpoint": "checkpoints/20261223T171116Z-claude-threshold-m10.json",
+ "checkpoint_sha256": "1941b5dbb30ec03e345175bb786fe54f0b4b72f5101956b1053be47888a2067c",
  "branch": "claude/work"
 }
