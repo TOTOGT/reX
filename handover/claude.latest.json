@@ -1,6 +1,6 @@
 {
- "latest": "20261223T145902Z-claude-review-hourly-lean-u7-cutmatgeneral",
- "checkpoint": "checkpoints/20261223T145902Z-claude-review-hourly-lean-u7-cutmatgeneral.json",
- "checkpoint_sha256": "ac8ced55d3a4a4ffc614ce51c32c2870ec391c6ac0edd866db1d8a9424c531e1",
+ "latest": "20261223T150805Z-claude-endpoint-closed-form-parity-vector",
+ "checkpoint": "checkpoints/20261223T150805Z-claude-endpoint-closed-form-parity-vector.json",
+ "checkpoint_sha256": "03bed739426457b847a0ebaedad60b1a0996c2d6ad85462c4e5c20d23ca268eb",
  "branch": "claude/work"
 }

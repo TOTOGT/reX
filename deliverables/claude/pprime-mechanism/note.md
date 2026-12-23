@@ -20,3 +20,11 @@ fam.py, fam2.py and swapcov.c swapped binary digits of r and used popcount(r) as
 Corrected test (swapcov2.c): swaps in PARITY-VECTOR space (eps bit i = parity of T^i r, endpoint tabulated by eps), P' sizes now match exactly. Results (P' classes covered by a 1/0 exchange pair with endpoints differing by 2^(m-1)):
 m=4 k=7 12/13, k=8 16/16; m=5 k=10 51/62, k=11 64/64; m=6 k=14 241/248, k=15 255/256, k=16 256/256; m=7 k=22 971/1006, k=23 1020/1024, k=24 1024/1024.
 So the swap family covers P' once k is about one above the P' threshold K(m) (m=6: 16 vs 15, m=7: 24 vs 23; m=4,5: exact). Empirical only; no endpoint formula and no proof; m=8 not run (the m=8 k=31 C job overflowed 64-bit and was killed).
+
+## Closed form for the endpoint (wake-up 15:07 UTC; verified by formula.py, 0 mismatches: m=5 k=11, m=6 k=12, m=4 k=13, all itineraries)
+For an itinerary with ones at positions n_1<...<n_b (0-indexed, eps_i = parity of T^i r), r in [0,2^k):
+  u = -sum_{j=1..b} 3^(-j) * 2^(n_j)  (mod 2^(k+m)),  r = u mod 2^k,  T^k r = -3^b * floor(u / 2^k)  (mod 2^m).
+(Derivation: T^k r = (3^b r + S)/2^k with S = sum 3^(b-j) 2^(n_j); r is the unique residue mod 2^k with 3^b r = -S; lifting to mod 2^(k+m) gives u, and the top m bits w of u satisfy T^k r = -3^b w mod 2^m.)
+Consequence: the key of an itinerary is (b, w) up to the bijection w -> -3^b w, where w = bits k..k+m-1 of u. A P' class needs two itineraries with the same b and windows w, w' with w' - w = h = 2^(m-1) mod 2^m (since -3^{-b} h = h mod 2^m for odd 3^b).
+So P' fullness is the statement: for every b mod 2^(m-2) (up to the reduction) and every w mod h there are two itineraries of length k, same b mod 2^(m-2), whose u-windows differ by exactly 2^(m-1). The window depends on the carry from the low k bits, which is why swaps have no clean difference formula: exchanging a 1 at i with a 0 at j changes u by -3^{-j'}2^j + ... over a re-indexed tail, and the floor is carry-sensitive.
+Status: reformulation only (verified numerically); no proof of P' fullness; swap coverage remains an empirical observation.
