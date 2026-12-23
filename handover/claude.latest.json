@@ -1,6 +1,6 @@
 {
- "latest": "20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M",
- "checkpoint": "checkpoints/20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M.json",
- "checkpoint_sha256": "1d84821bb70b5046e14c52e0269dadd44fbba5b9349710ba77df4a18f4c05db9",
+ "latest": "20261223T224449Z-claude-lean-general-lower-bound-d-plus-c",
+ "checkpoint": "checkpoints/20261223T224449Z-claude-lean-general-lower-bound-d-plus-c.json",
+ "checkpoint_sha256": "12a5e89d805a6019f37260f81be20cd93ecc6218163240fe01cd2e9872d56005",
  "branch": "claude/work"
 }
