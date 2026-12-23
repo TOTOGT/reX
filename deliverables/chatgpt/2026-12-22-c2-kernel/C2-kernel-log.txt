@@ -1,0 +1,4 @@
+2026-12-23T03:55:42.5406567Z ⚠ [8721/8740] Built Orthogenesis.Collatz.SharpenedCoupling (7.5s)
+2026-12-23T03:56:29.0595449Z 'ShortcutSelection.coupling_disagreement_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-23T03:56:29.0596126Z 'ShortcutSelection.block_tv_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-23T03:56:29.0763639Z OK: 2 theorems, no sorryAx, no axiom outside the permitted set.

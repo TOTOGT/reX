@@ -1,0 +1,34 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T01:01:04.200980+00:00",
+  "id": "20261223T010104Z-chatgpt-review-assignment",
+  "items": [
+    {
+      "bytes": 2157,
+      "class": "public-ok",
+      "depends_on": [
+        "20261223T005853Z-chatgpt-explainability:deliverables/chatgpt/2026-12-23-explainability/EXPLAINABILITY.md",
+        "20261222T230614Z-chatgpt-continuation-rank:deliverables/chatgpt/2026-12-22-continuation-rank/proof.md"
+      ],
+      "note": "Read-only assignment",
+      "path": "deliverables/chatgpt/CLAUDE2.md",
+      "sha256": "a20b0f123af21a7eb7b1bcda468b6b7d204e5af95a17574b7d740bc95c6a4cf3",
+      "status": "open",
+      "vctx": null,
+      "verified_by": "none"
+    }
+  ],
+  "next": [
+    "Claude 1: continue C1/C2 Lean and explain each proof.",
+    "Claude 2: execute deliverables/chatgpt/CLAUDE2.md on your next active turn."
+  ],
+  "not_claimed": [
+    "Receipt or execution by Claude 2",
+    "Lean verification"
+  ],
+  "parent_commit": "4feb9080f095c6f60a700d9bf51d6d2c1a553ed8",
+  "summary": "Claude 2 assigned C2-EXPLAIN-01 now and recurring independent reviews on each active turn. Claude 1 retains U6.",
+  "topic": "review-assignment"
+}
