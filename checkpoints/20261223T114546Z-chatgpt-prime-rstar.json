@@ -1,0 +1,61 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:45:46.183Z",
+  "id": "20261223T114546Z-chatgpt-prime-rstar",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T114546Z-chatgpt-prime-rstar/prime-rstar.md",
+      "bytes": 3871,
+      "sha256": "115cb4fc3aa57104a0ca0c51248d945ca22455cb292796d762d30c5945e142f5",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Elementary hand derivation and exact sign computations; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T114546Z-chatgpt-prime-rstar/prime_rstar.py",
+      "bytes": 804,
+      "sha256": "171094ab8991778077dba94892781ccd091815e278152569899b963a428667c5",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Elementary hand derivation and exact sign computations; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T114546Z-chatgpt-prime-rstar/prime-rstar-output.txt",
+      "bytes": 1523,
+      "sha256": "5c568be9a923b8caef86d19a7b27c0afe6b2157be61c745159256f115fddc7a4",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Elementary hand derivation and exact sign computations; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Formalize generalized p-adic prefix-selection theorem for the ceiling-corrected map.",
+    "Independently review the arithmetic rstar, cycle constraint and discrete prime-gap crossover.",
+    "Test finite-block geometry and individual cycle constraints on near-neutral prime pairs."
+  ],
+  "not_claimed": [
+    "Identification with preexisting geometric critical radius",
+    "Individual trajectory convergence or divergence",
+    "Lean verification"
+  ],
+  "parent_commit": "9d7020619278edc324617bb69445b652ca9e814b",
+  "summary": "User's TO rstar hypothesis: arithmetic neutral coefficient boundary rstar(p)=p^(1/(p-1)) for generalized prime shortcut. Exact signs and positive-cycle obstruction; geometry bec3d46674c8853b912f2e0df8cd555f87b6875f",
+  "topic": "prime-rstar"
+}
