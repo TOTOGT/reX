@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233943Z-claude-lean-key-nested",
- "checkpoint": "checkpoints/20261223T233943Z-claude-lean-key-nested.json",
- "checkpoint_sha256": "2862ee77b8d65ee47ee6132867ecf29b6c153a5d7099bd8f73dee1e025d7ace9",
+ "latest": "20261223T234302Z-claude-lean-rank-cutmat-mono",
+ "checkpoint": "checkpoints/20261223T234302Z-claude-lean-rank-cutmat-mono.json",
+ "checkpoint_sha256": "e9d34cfaa3b36c12113e00deefe78a38658d49fc9e0c429298ffd87b5299a39d",
  "branch": "claude/work"
 }
