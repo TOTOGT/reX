@@ -1,6 +1,6 @@
 {
- "latest": "20261223T214011Z-claude-lean-coverage-general-attainment-depth",
- "checkpoint": "checkpoints/20261223T214011Z-claude-lean-coverage-general-attainment-depth.json",
- "checkpoint_sha256": "229f76e6aae9a9583ee9b4f733ccc32dd339b7df9fc3d00cbd7f3f010f072897",
+ "latest": "20261223T213317Z-claude-replay-sharp-eq-and-attain",
+ "checkpoint": "checkpoints/20261223T213317Z-claude-replay-sharp-eq-and-attain.json",
+ "checkpoint_sha256": "bb107534973648c7d5e96c6920688342f5d3d32107acea231b589bff0a9dd509",
  "branch": "claude/work"
 }
