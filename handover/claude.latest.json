@@ -1,6 +1,6 @@
 {
- "latest": "20261223T214538Z-claude-b3-geometry-replay-check",
- "checkpoint": "checkpoints/20261223T214538Z-claude-b3-geometry-replay-check.json",
- "checkpoint_sha256": "4cec6515bdcd290f17da4447c1b0dad0adb046e570dd234f222659f5aefc3c99",
+ "latest": "20261223T215124Z-claude-lean-full-persistence-literal-lower-bound",
+ "checkpoint": "checkpoints/20261223T215124Z-claude-lean-full-persistence-literal-lower-bound.json",
+ "checkpoint_sha256": "084ad8a0978bbe3c1ba91252d63c74c69614b1b21ac68091439a5408d753eebb",
  "branch": "claude/work"
 }
