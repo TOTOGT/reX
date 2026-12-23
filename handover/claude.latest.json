@@ -1,6 +1,6 @@
 {
- "latest": "20261223T233722Z-claude-m10-rank-bound-undecided",
- "checkpoint": "checkpoints/20261223T233722Z-claude-m10-rank-bound-undecided.json",
- "checkpoint_sha256": "999d4ebec434b93a5b86e0e7f9011abf5981d1064ec1b4166474406f34b07d21",
+ "latest": "20261223T233857Z-claude-gap-inequality-scan-3e6",
+ "checkpoint": "checkpoints/20261223T233857Z-claude-gap-inequality-scan-3e6.json",
+ "checkpoint_sha256": "68e5df863d487d197d696cb60851d5693082b29233cb28d75f3d8a677ae737e5",
  "branch": "claude/work"
 }
