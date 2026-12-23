@@ -1,6 +1,6 @@
 {
- "latest": "20261223T151908Z-claude-pprime-single-one-move-family",
- "checkpoint": "checkpoints/20261223T151908Z-claude-pprime-single-one-move-family.json",
- "checkpoint_sha256": "789a9e05ebb83fac8b559fb9e460ad2527faaeef6ec5d407ece977c2dc03018b",
+ "latest": "20261223T154245Z-claude-m9-fullness-threshold",
+ "checkpoint": "checkpoints/20261223T154245Z-claude-m9-fullness-threshold.json",
+ "checkpoint_sha256": "659a6d291d4a363c1214bea08f877d89dc2c8ef957578c61ddcbb6d2d7f2ac10",
  "branch": "claude/work"
 }
