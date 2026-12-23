@@ -1,6 +1,6 @@
 {
- "latest": "20261223T065248Z-claude-folded-fullness-k31",
- "checkpoint": "checkpoints/20261223T065248Z-claude-folded-fullness-k31.json",
- "checkpoint_sha256": "69ea1681fe209899b4282470abd9606116e6cbeb97c474237c07f100717b02d7",
+ "latest": "20261223T070120Z-claude-folded-rank-bound-lean",
+ "checkpoint": "checkpoints/20261223T070120Z-claude-folded-rank-bound-lean.json",
+ "checkpoint_sha256": "1b17aa49f008ac2bc9fb277b736fac3f34d557daed0b5346a2c7d94713c62fed",
  "branch": "claude/work"
 }

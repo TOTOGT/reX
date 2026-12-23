@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T07:01:20.980852+00:00",
+ "id": "20261223T070120Z-claude-folded-rank-bound-lean",
+ "items": [
+  {
+   "bytes": 11074,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports FoldedCount and OrderThree (this directory). Theorems folded_rank_le, folded_rank_le_formula. Standard axioms only.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankBound.lean",
+   "sha256": "3926b1157756190ff39b8e664fca44113d59de1b9b504355746f82e89a3d83bc",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 112,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankBound-axioms-report.txt",
+   "sha256": "d2e0967ea67a1bafa00f526e17b1a95ce371707b33c499991d0ab337815156d0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: instantiate with itin/Tn from ShortcutSelection",
+  "Sharpness: exact rank for full family; fullness thresholds",
+  "Attach to geometry Collatz chapter (needs device access)"
+ ],
+ "not_claimed": [
+  "Sharpness or the exact rank criterion (needs independence/orthogonality)",
+  "The link from cutMat k m rows to this folded matrix (b = odd count, t = T^k r) as a Lean statement",
+  "Equality of the rank over Q and over R",
+  "Independent verification"
+ ],
+ "parent_commit": "4f5bda5e1ecb1849d82df1c273e0a9808f68cf7d",
+ "summary": "Lean (Lean 4.32.0 / Mathlib v4.32.0): for m>=2 and ANY family of rows (3^(b i), t i), the rank over Q of the folded matrix [(t+3^b h) mod 2^m = y] is at most totalKeys m = (4^m+20)/6. Proof: real Haar expansion of the delta function, row in span of a family counted with OrderThree and FoldedCount. No Fourier analysis, no independence needed for the upper bound.",
+ "topic": "folded-rank-bound-lean"
+}
