@@ -1,10 +1,10 @@
 import Mathlib
-import CutMatSharp
+import CutMatPersist
 
 /-!
 Concrete exact ranks of the real `cutMat k m` at the first full k (fullness decided in the kernel):
-`rank (cutMat 6 2) = 6`, `rank (cutMat 8 3) = 14`, `rank (cutMat 9 4) = 46`.
-Obstruction: (k,m) = (13,5) fails with `decide +kernel` (kernel deep recursion; with maxRecDepth 200000 the process is killed for memory at ~8 GB). Not attempted by other means.
+`Full 6 2`, `Full 8 3`, `Full 9 4`, hence for all k at least k0: rank (cutMat k 2) = 6, rank (cutMat k 3) = 14, rank (cutMat k 4) = 46.
+(m=5..7: see CutMatWit5/6/7.lean.)
 -/
 
 namespace CutFolded
@@ -22,16 +22,25 @@ lemma full_of_lt (k m : ℕ) (hm : 2 ≤ m)
   refine ⟨r, hr, ht, ?_⟩
   rw [hb, ← Sharp.orderOf_eq_ordL m (by omega), pow_mod_orderOf]
 
-theorem rank_cutMat_6_2 : (cutMat 6 2).rank = 6 := by
-  have := cutMat_rank_eq_of_full 6 2 (by norm_num) (full_of_lt 6 2 (by norm_num) (by decide +kernel))
+theorem full_6_2 : Full 6 2 := full_of_lt 6 2 (by norm_num) (by decide +kernel)
+
+theorem rank_cutMat_6_2 : ∀ k ≥ 6, (cutMat k 2).rank = 6 := by
+  intro k hk
+  have := rank_cutMat_of_full_le (by norm_num) full_6_2 k hk
   simpa using this
 
-theorem rank_cutMat_8_3 : (cutMat 8 3).rank = 14 := by
-  have := cutMat_rank_eq_of_full 8 3 (by norm_num) (full_of_lt 8 3 (by norm_num) (by decide +kernel))
+theorem full_8_3 : Full 8 3 := full_of_lt 8 3 (by norm_num) (by decide +kernel)
+
+theorem rank_cutMat_8_3 : ∀ k ≥ 8, (cutMat k 3).rank = 14 := by
+  intro k hk
+  have := rank_cutMat_of_full_le (by norm_num) full_8_3 k hk
   simpa using this
 
-theorem rank_cutMat_9_4 : (cutMat 9 4).rank = 46 := by
-  have := cutMat_rank_eq_of_full 9 4 (by norm_num) (full_of_lt 9 4 (by norm_num) (by decide +kernel))
+theorem full_9_4 : Full 9 4 := full_of_lt 9 4 (by norm_num) (by decide +kernel)
+
+theorem rank_cutMat_9_4 : ∀ k ≥ 9, (cutMat k 4).rank = 46 := by
+  intro k hk
+  have := rank_cutMat_of_full_le (by norm_num) full_9_4 k hk
   simpa using this
 
 end CutFolded

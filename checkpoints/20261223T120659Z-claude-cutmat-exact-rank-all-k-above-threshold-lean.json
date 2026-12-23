@@ -1,0 +1,90 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:06:59.294951+00:00",
+ "id": "20261223T120659Z-claude-cutmat-exact-rank-all-k-above-threshold-lean",
+ "items": [
+  {
+   "bytes": 1861,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Full, Full_succ, Full_mono, rank_cutMat_of_full_le.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatPersist.lean",
+   "sha256": "225e26499348e9fcd28d87b8a68b76bd9f1b0174fbd9466f38e2ac2116cc319d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1807,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=2,3,4, all k>=k0.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatInst.lean",
+   "sha256": "81493fef6a16262601e1a931383a771f2da3e3a1ac818446539da118de3196de",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3192,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=5, all k>=13.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit5.lean",
+   "sha256": "f67d35469cd1d1c9e088ed1e37600f0dd46f7eacf6ed5de9675eaa4b17240bd5",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 10621,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=6, all k>=22.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit6.lean",
+   "sha256": "9bc09d2df2f69cea9956e06ca808c96302d5fb26b1a3dd57bf0ea048a7d97bd9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 61738,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=7, all k>=39; about 5 minutes to elaborate.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit7.lean",
+   "sha256": "f93f2dfbf412ce782526607f8b2f4c25c776976855aa158aeb6488b0ad743259",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 368,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatPersist-axioms-report.txt",
+   "sha256": "44760ed6d7236bedebcd632731eca243f80894e95a9dd1c8acf16e2416b39327",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Hand-proof or Lean for an upper bound on k*(m), or an obstruction",
+  "B3 blocked pending geometry fetch permission",
+  "Update SLU ledger rows for the new Lean files"
+ ],
+ "not_claimed": [
+  "any m>=8",
+  "a closed formula or upper bound for k*(m)",
+  "that fullness is attained for every m",
+  "anything about individual trajectories",
+  "independent verification"
+ ],
+ "parent_commit": "df148851e7a9acf91a72be2b14c76b5961f6ad24",
+ "summary": "Lean: persistence of fullness (CutMatPersist.lean: Full_succ via r -> 2r, using Tn (k+1) (2r) = Tn k r and unchanged odd count) and, with the kernel-checked fullness at the first full k, exact ranks for ALL k >= k0: rank_R(cutMat k m) = (4^m+20)/6 for m=2 (k>=6), 3 (k>=8), 4 (k>=9), 5 (k>=13), 6 (k>=22), 7 (k>=39). Each theorem compiled, no sorry, axioms propext/Classical.choice/Quot.sound. This supersedes the earlier statements for single k in CutMatInst/CutMatWit5-7 (same files, strengthened).",
+ "topic": "cutmat-exact-rank-all-k-above-threshold-lean"
+}

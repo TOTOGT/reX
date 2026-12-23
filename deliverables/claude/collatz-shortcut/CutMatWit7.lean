@@ -1,9 +1,9 @@
 import Mathlib
-import CutMatSharp
+import CutMatPersist
 
 /-!
 Concrete exact ranks of the real `cutMat k m` from an explicit witness table (checked in the kernel by `decide +kernel`):
-`rank (cutMat 13 5) = 174`, `rank (cutMat 22 6) = 686`, `rank (cutMat 39 7) = 2734`.
+`Full 13 5`, `Full 22 6`, `Full 39 7`, hence rank (cutMat k m) = (4^m+20)/6 for all k >= 13, 22, 39 respectively.
 Witnesses were produced by `folded-rank-witness.cpp` (exact DP carrying r); the Lean kernel re-checks every one:
 r < 2^k, T^k r = t (mod 2^m), and 3^(odd (itin k r)) = 3^b in ZMod (2^m).
 -/
@@ -118,12 +118,15 @@ theorem P7_all : ∀ b < 32, ∀ t < 128, P7 b t := by
   · exact P7_b30
   · exact P7_b31
 
-theorem rank_cutMat_39_7 : (cutMat 39 7).rank = 2734 := by
-  have := cutMat_rank_eq_of_full 39 7 (by norm_num) (full_of_wit 39 7 (by norm_num)
+theorem full_39_7 : Full 39 7 := full_of_wit 39 7 (by norm_num)
     (fun b t => wit_39_7.getD (b * 128 + t) 0) (by
       intro b hb t ht
       have hb' : b < 32 := by simpa [Sharp.ordL] using hb
-      exact P7_all b hb' t (by simpa using ht)))
+      exact P7_all b hb' t (by simpa using ht))
+
+theorem rank_cutMat_39_7 : ∀ k ≥ 39, (cutMat k 7).rank = 2734 := by
+  intro k hk
+  have := rank_cutMat_of_full_le (by norm_num) full_39_7 k hk
   simpa using this
 
 end CutFolded
