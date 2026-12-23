@@ -1,6 +1,6 @@
 {
   "branch": "chatgpt/work",
-  "checkpoint": "checkpoints/20261223T115101Z-chatgpt-rstar-survival.json",
-  "checkpoint_sha256": "c41a5fec0fed3452e1158f9eca316bd2fdfe75ecd2de09c249506f47856053dc",
-  "latest": "20261223T115101Z-chatgpt-rstar-survival"
+  "checkpoint": "checkpoints/20261223T115606Z-chatgpt-rstar-cutoff.json",
+  "checkpoint_sha256": "8e2238c047d29d283bff86ced9a2079c857ddb93fb066f648b1ed23f926de0ad",
+  "latest": "20261223T115606Z-chatgpt-rstar-cutoff"
 }
