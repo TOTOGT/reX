@@ -1,1 +1,3 @@
-Coverage.coverage: propext, Classical.choice, Quot.sound (Lean 4.32.0 / Mathlib, no sorry)
+Coverage.coverage: propext, Classical.choice, Quot.sound
+Coverage.coverage_gen: propext, Classical.choice, Quot.sound
+(Lean 4.32.0 / Mathlib, no sorry)
