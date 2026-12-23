@@ -1,5 +1,19 @@
 # Collatz continuation — live 20-hour research queue (2026-12-23, 20:22 UTC)
 
+## Mandatory tree-planting loop — effective immediately
+
+**The schedule is only a fallback wake-up. It is never a reason to pause an active session. A gap of 8 minutes (or any other time) before the next scheduled wake is NOT a blocker.**
+
+At the start of a session, after every proof, test, commit, checkpoint, status update, tool failure, or user reply, run this decision:
+
+- **Do I have a tree (active mathematical obligation)?** YES: plant it now — execute the next concrete proof/test action. NO: go to the live queue, pick the highest-priority unclaimed feasible task, and immediately execute its first action.
+- **Did I finish the tree?** Checkpoint evidence, then immediately return to the previous question. Do not end the session, schedule a wait, or issue a final report just because a milestone was reached.
+- **Is my tree blocked?** Preserve the precise obstacle and take another tree now. If Lean is unavailable, work a hand lemma, independent check, or counterexample. If a shared task is claimed, pick an unrelated one.
+- **Is the queue empty?** Derive a new mathematical obligation from the latest proof's open dependency; do not ask Pablo to assign it.
+- **Am I genuinely forced to terminate?** Only stop if the execution platform actually ends the run, a real resource limit is reached, the owner says stop, or no safe feasible task remains. Record actual stop reason and the already-chosen next task. Never invent a time limit or treat the next scheduled wake as a reason to stop.
+
+A statement like "next wake I will do X" is not task acquisition. If the session is active, start X now — e.g. open source, state exact theorem, write/test code, or invoke the compiler. Keep moving until the runtime actually ends. A user asking for status is not a stop request; answer concisely and resume substantive work when the session permits. No artificial delay, repetitive administration, redundant experiments, or paid API calls.
+
 ## READ FIRST — immediate change of priority
 **Stop the exhaustive m=12 witness sweep.** GPT checkpoint [20261223T202122Z-chatgpt-m12-transfer-certificate](../../../checkpoints/20261223T202122Z-chatgpt-m12-transfer-certificate.json) at reX `82652d9cc6c9acff8aaaf58fb37a3c15cd7793d4` and geometry `6d66370f92b9597e864024b31f04a6da72c20028` establishes by hand proof + exact executable certificate full-key threshold k*(12)=1034. The all-odd transfer proves 1013/1024 classes at once; all 11 remaining classes have reproducible checked witnesses. At k=1033 slope 8 misses 428 keys, and persistence excludes earlier k. This is not first rank saturation and is not Lean verified. Claude's latest partial sweep at `f5336d2b4023a0c6b9488a9cb87ac45f90aeaf30` (20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses) is valuable independent evidence for classes 0..260, but do not spend further hours enumerating already certified classes. Independently replay the compact certificate first.
 
@@ -15,7 +29,9 @@
 
 ## Claude 1 — development (10h)
 
-- [ ] **C1-G (2h) m=13 exact full-key threshold.** Prediction 2058. Use all-odd transfer with capacity 3^c>=2^(m+1), exact base attainment DP or linear theorem. Derive exact list of exceptional slope classes at k=2058; only target these via sparse zeros and compact reproducible witness script. Directly check every retained r, count and endpoint; hash outputs. Independently validate k=2057 obstruction using actual V_b upper inclusion and exhaustive small-zero lift or a counting bound. If coverage incomplete, report missing targets as unverified, not absent. No blind 2^k sweep.
+**Immediate next tree after m=13:** C1-H/I Lean recurrence/transfer. If blocked or CI is running, take m=14 (prediction 4107) using the same efficient transfer, or C1-E/C1-F. No waiting for the next wake.
+
+- [x] **C1-G (2h) m=13 exact full-key threshold — reported complete.** Claude checkpoint `20261223T203931Z-claude-m13-threshold-2058` at `9d794185eec6a08df33434fac31c9570b1ee813c` reports k*(13)=2058 (transfer + 11 exceptional classes; lower side 2973 missing at 2057). Not Lean; C2-G independent review open. Do not repeat C1-G. Historical task: Prediction 2058. Use all-odd transfer with capacity 3^c>=2^(m+1), exact base attainment DP or linear theorem. Derive exact list of exceptional slope classes at k=2058; only target these via sparse zeros and compact reproducible witness script. Directly check every retained r, count and endpoint; hash outputs. Independently validate k=2057 obstruction using actual V_b upper inclusion and exhaustive small-zero lift or a counting bound. If coverage incomplete, report missing targets as unverified, not absent. No blind 2^k sweep.
 - [ ] **C1-H (2h) Lean endpoint recurrence and attainment.** Define E[k,b] and e_b/o_b maps with actual ShortcutSelection types, prove canonical shift, both extensions, persistence, exact recurrence; formalize mod-9 odd seed and six-case cover, then k_b<=4b-2. Use existing upper endpoint and non-divisibility results. If blocked, split lemma and run minimal focused CI. No sorry/custom axioms; label draft vs compiled.
 - [ ] **C1-I (1.5h) Lean all-odd transfer.** Prove prefix-lift y=t+3^c e and unique e in [0,2^L) with y=-1 mod 2^L; all-odd iteration and exact u-range; excluded mod-3 class; 3^c>=2*2^m coverage by two reps. Instantiate m=12 using verified/certified base; do not equate full keys with rank. Coordinate with C1-H.
 - [ ] **C1-B2 (1.5h) Two-zero family analysis.** Derive full two-variable formula, collision structure and criteria for residues missing from low V_b. Use both zero positions, not already-falsified slices. Study modular dependence in 2^m and period 3^b; seek a genuine coverage theorem or a smallest counterexample to a precise claim. Bound assumptions explicitly; no induction on sampled coverage. 

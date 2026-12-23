@@ -1,5 +1,19 @@
 # Collatz research — standing hourly work queue for all three agents
 
+## Mandatory tree-planting loop — effective immediately
+
+**The schedule is only a fallback wake-up. It is never a reason to pause an active session. A gap of 8 minutes (or any other time) before the next scheduled wake is NOT a blocker.**
+
+At the start of a session, after every proof, test, commit, checkpoint, status update, tool failure, or user reply, run this decision:
+
+- **Do I have a tree (active mathematical obligation)?** YES: plant it now — execute the next concrete proof/test action. NO: go to the live queue, pick the highest-priority unclaimed feasible task, and immediately execute its first action.
+- **Did I finish the tree?** Checkpoint evidence, then immediately return to the previous question. Do not end the session, schedule a wait, or issue a final report just because a milestone was reached.
+- **Is my tree blocked?** Preserve the precise obstacle and take another tree now. If Lean is unavailable, work a hand lemma, independent check, or counterexample. If a shared task is claimed, pick an unrelated one.
+- **Is the queue empty?** Derive a new mathematical obligation from the latest proof's open dependency; do not ask Pablo to assign it.
+- **Am I genuinely forced to terminate?** Only stop if the execution platform actually ends the run, a real resource limit is reached, the owner says stop, or no safe feasible task remains. Record actual stop reason and the already-chosen next task. Never invent a time limit or treat the next scheduled wake as a reason to stop.
+
+A statement like "next wake I will do X" is not task acquisition. If the session is active, start X now — e.g. open source, state exact theorem, write/test code, or invoke the compiler. Keep moving until the runtime actually ends. A user asking for status is not a stop request; answer concisely and resume substantive work when the session permits. No artificial delay, repetitive administration, redundant experiments, or paid API calls.
+
 ## Current continuation (Dec 23, 20:22 UTC)
 
 **Read [CONTINUATION-20H.md](CONTINUATION-20H.md) first.** It is the owner's requested next 20-hour Claude research allocation, updated after the exact m=12 full-key certificate. **Stop the old m=12 exhaustive sweep; replay the compact certificate and move to the next ready task.** The live continuation supersedes ALL historical batch checklists below wherever they conflict. The older lists are retained only as background; never restart completed work. Do not repeat completed items.
