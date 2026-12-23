@@ -1,6 +1,6 @@
 {
- "latest": "20261223T213302Z-claude-lean-coverage-middle-slopes",
- "checkpoint": "checkpoints/20261223T213302Z-claude-lean-coverage-middle-slopes.json",
- "checkpoint_sha256": "5c08a24af7e47e616584e4c6d569c0238ecc262c263164b8dfa36bd3777357da",
+ "latest": "20261223T214011Z-claude-lean-coverage-general-attainment-depth",
+ "checkpoint": "checkpoints/20261223T214011Z-claude-lean-coverage-general-attainment-depth.json",
+ "checkpoint_sha256": "229f76e6aae9a9583ee9b4f733ccc32dd339b7df9fc3d00cbd7f3f010f072897",
  "branch": "claude/work"
 }
