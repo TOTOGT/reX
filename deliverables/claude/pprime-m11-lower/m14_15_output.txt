@@ -1,0 +1,3 @@
+m 14 largest k in [2^(m-3),2^(m-3)+40) with counting-nonfull: 2058 => K(m) >= 2059 ; excess over 2^(m-3): 11
+m 15 largest k in [2^(m-3),2^(m-3)+40) with counting-nonfull: 4107 => K(m) >= 4108 ; excess over 2^(m-3): 12
+m 16 largest k in [2^(m-3),2^(m-3)+40) with counting-nonfull: 8203 => K(m) >= 8204 ; excess over 2^(m-3): 12

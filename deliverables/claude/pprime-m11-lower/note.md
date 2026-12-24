@@ -19,3 +19,4 @@ Link (Label7Link.lean): CutFolded.not_pfull_11_264 states the failure of exactly
 Persistence (Label7Persist.lean): CutFolded.not_pfull_11_le, all k<=264, via keysAt_mono and PpN_mono.
 m=12 (Label8.lean): which_label.py shows label 8 is the label the counting bound uses at m=12 (k=521: b=8 gives <=1513 pair classes, b=520 gives <=521, total 2034 < 2048) and label 8 again at m=13 (k=1033). CutFolded.not_pfull_12_le proves in Lean that the P' hypothesis fails for all k<=521 at m=12, i.e. K(12)>=522. Exact K(12) unknown (upper bound not computed).
 m=13 (Label9.lean): CutFolded.not_pfull_13_le, all k<=1033 (label 8: 830 + 1033 < 4096), Lean, K(13)>=1034 on the P' route.
+Further counting lower bounds (m14_15.py, m14_15_output.txt; Python, same argument, valid since k < 2^(m-2); not Lean): K(14)>=2059, K(15)>=4108, K(16)>=8204 (excess over 2^(m-3): 11, 12, 12). Lean covers m=11,12,13 only.
