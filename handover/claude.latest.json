@@ -1,6 +1,6 @@
 {
- "latest": "20261224T044131Z-claude-pfull-11-264-lean",
- "checkpoint": "checkpoints/20261224T044131Z-claude-pfull-11-264-lean.json",
- "checkpoint_sha256": "663e3b57695bb57b2e19993715e9ec0e6890d1c02c4817ee76d0f9959a8cb751",
+ "latest": "20261224T044258Z-claude-pfull-11-persist-lean",
+ "checkpoint": "checkpoints/20261224T044258Z-claude-pfull-11-persist-lean.json",
+ "checkpoint_sha256": "b68f9ca9ce8279cb01a5f2958128727188ace72074c56c04ffb526d79170ac67",
  "branch": "claude/work"
 }
