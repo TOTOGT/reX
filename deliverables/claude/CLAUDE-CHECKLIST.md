@@ -16,7 +16,7 @@ PHAT identifiers and SLU correspondence records come from the automated workflow
 
 ## Open todos (Claude lane, in order)
 - [ ] A5/A6: rigorous proof of L2(m) or of H(m); finish m=12 z=4 and z>=6 in short batches.
-- [~] A7: generic exact arithmetic compiled (IntervalCert.lean: exact ceiling, shift invariance, multiple-in-interval, residue-in-interval). Still to do: link to the specific ChatGPT folded-endpoint interval certificates (needs their certificate definition).
+- [~] A7: IntervalCert.lean (exact ceiling) and IntervalSandwich.lean (ChatGPT's m>=17 high-part bracket: sandwich, exactness when ends agree, independence of endpoint residue from Q mod 2^k*M, high-part sum bound) compiled. Not yet formal: the general sparse-zero Q identity itself (only the z=2 case is in SparseZero/ModThree) and the DP/witness parts.
 - [~] A8: folded rank vs full-key saturation: criterion (hand proof) and strict-gap examples m=6,7,9 summarised in rank-vs-coverage/A8-summary.md; Lean proof of the recursive identity and a general gap criterion remain.
 - [ ] A9: geometry import via manifest (ChatGPT/geometry side commits); refresh sync-manifest with SparseZero.
 - [ ] Lean: state exceptional-class reduction via coverage_gen; density/equidistribution theorem (hard).
