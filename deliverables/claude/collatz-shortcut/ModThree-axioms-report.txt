@@ -1,0 +1,3 @@
+'ModThree.endpoint_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.endpoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModThree.endpoint_tz_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

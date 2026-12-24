@@ -65,3 +65,10 @@ for FULL; they cannot show failure. z=8..16 not run at m=12.
 3. Near-end zeros (both zeros in the last J positions) turn the map into j -> floor(g 3^j / 2^j) mod 2^m, g = 3^(-k) mod 2^(m+J):
    algebraic but it is the 3x dynamic itself; no constructive inverse found. One-parameter slices do not cover (earlier negative result).
 4. Status: no constructive covering mechanism, no proof of L2. The identity in item 1 is new and a better handle for A4/A5 (and a faster evaluator).
+
+## Update: the mod-3^n endpoint identity is now PROVED in Lean (ModThree.lean)
+`ModThree.endpoint_residue`: for 0 <= r < 2^k with n = odd(itin k r): 0 <= Tn k r < 3^n and 3^n | 2^k * Tn k r - off(itin k r).
+`ModThree.endpoint_unique`: two integers in [0,3^n) satisfying the congruence coincide (gcd(2^k,3^n)=1).
+`ModThree.endpoint_tz_residue`: specialisation to the word 1^a 0 1^b 0 1^c, with off given by `SparseZero.off_tz`.
+Hence E = (D * 2^(-k)) mod 3^n for every start r<2^k. No sorry; axioms propext, Classical.choice, Quot.sound; single-machine compile.
+Status of the covering lemma L2 is unchanged: open.
