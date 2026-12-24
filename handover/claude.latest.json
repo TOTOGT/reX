@@ -1,6 +1,6 @@
 {
- "latest": "20261224T094100Z-claude-certificate-arith-lean",
- "checkpoint": "checkpoints/20261224T094100Z-claude-certificate-arith-lean.json",
- "checkpoint_sha256": "0f991644320a8ee87345e314e0f3931248ca6310cb4ac278c1e2be48a6270248",
+ "latest": "20261224T094150Z-claude-divthree-lean",
+ "checkpoint": "checkpoints/20261224T094150Z-claude-divthree-lean.json",
+ "checkpoint_sha256": "96afc73993c63c0eb5ab0cdc2d01c5d2d1f89bd243212524a8ebf0ef4a6c0f06",
  "branch": "claude/work"
 }
