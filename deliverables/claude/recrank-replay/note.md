@@ -6,3 +6,5 @@ recrank_check.py (written fresh this run) compares the recursion with the direct
 
 Result: 236 random key subsets (m=1..5, 60 per m for m<=4 and 25 for m=5, densities 0.05..1.0), recursion = float rank = both mod-p ranks in all 236; 0 mismatches. Full key sets give 2, 6, 14, 46, 174 for m=1..5, matching (4^m+20)/6 for m>=2.
 Limits: random subsets, not itinerary key sets; m<=5; mod-p ranks are lower bounds over Q (agreement with float rank and the formula makes an accidental coincidence unlikely but is not a proof). This tests the identity; it does not prove it and is not a Lean formalization.
+
+Addendum m=6 (recrank_m6.py, float SVD rank only, no mod-p): 21 random key subsets (densities 0.1..1.0) of the 1024 level-6 keys, recursion = float rank in all 21; full set 686 = (4^6+20)/6. Float rank is a numerical rank, not exact.

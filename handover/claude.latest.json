@@ -1,6 +1,6 @@
 {
- "latest": "20261224T015615Z-claude-recrank-identity-random-test",
- "checkpoint": "checkpoints/20261224T015615Z-claude-recrank-identity-random-test.json",
- "checkpoint_sha256": "648e89072b061a068a94606a6fa37766fb395a39e83c700a06ba493df81eb947",
+ "latest": "20261224T015647Z-claude-recrank-identity-m6-float",
+ "checkpoint": "checkpoints/20261224T015647Z-claude-recrank-identity-m6-float.json",
+ "checkpoint_sha256": "34f4482a7f6e47024cba7bb777075cbfb057f2b73aad73ec22596092e5af27eb",
  "branch": "claude/work"
 }
