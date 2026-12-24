@@ -1,6 +1,6 @@
 {
- "latest": "20261223T234302Z-claude-lean-rank-cutmat-mono",
- "checkpoint": "checkpoints/20261223T234302Z-claude-lean-rank-cutmat-mono.json",
- "checkpoint_sha256": "e9d34cfaa3b36c12113e00deefe78a38658d49fc9e0c429298ffd87b5299a39d",
+ "latest": "20261224T001433Z-claude-claude-lane-checklist-update",
+ "checkpoint": "checkpoints/20261224T001433Z-claude-claude-lane-checklist-update.json",
+ "checkpoint_sha256": "847179166034d71f1f1605df784f4dd53ec7e7525ddf7638a70726caa6f4da9f",
  "branch": "claude/work"
 }

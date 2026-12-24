@@ -31,3 +31,20 @@ Weakest sufficient covering lemma (A5, stated, NOT proved):
 Analogous L_z for z>=3 is easier (z=3 thresholds 8,11,13,18,23,30,36 for m=4..10).
 A deterministic proof needs equidistribution of the pair (3^-z1-type windows); only a heuristic exists.
 Not claimed: any proof of L2; the sharp threshold k*(m)=d+c+1.
+
+## A6 update: endpoints of random zero sets behave like uniform draws, for every zero count tested
+
+`random_z_cover.py` (seed 1): at k=d+c+1 for m=9,10,11, sample random z-subsets for z in {2,3,4,5,8,16}
+and count samples until all 2^m residues are hit. Every one of the 18 (m,z) cases covered within 1.0 to 1.4 times
+M ln M samples (m=11: 14176..18795 vs M ln M = 15615), the value for i.i.d. uniform draws.
+So no sign of a structural obstruction for any zero count at these sizes; the only obstruction seen remains the
+small-k one (z=2 at m=5). This supports H(m) for m>=6 but is a statistical test, not a proof.
+
+## m=12 exact check (z=2, 3)
+At k=d+c+1=1034, m=12, the first 35598 (z=2) and 39280 (z=3) zero sets in lexicographic order already hit all 4096 residues
+(deterministic enumeration, not sampling). Extends the exact FULL rows from m<=10 to m=12 for the two critical zero counts.
+Lexicographic prefixes use only small first-zero positions, so full coverage there is a stronger statement than the random-draw test.
+
+## m=12 z=4,5 (prefix batches, 140 s cap)
+z=4: first 45000 lexicographic zero sets hit 4095/4096 residues (one missing; prefix only, NOT a failure, later zero sets untested).
+z=5: first 33713 hit all 4096. z=6 not finished (timeout). Together with the z=2,3 rows this leaves z=4 and z>=6 open at m=12.
