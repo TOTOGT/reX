@@ -1,0 +1,111 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T05:37:11.837440+00:00",
+ "id": "20261224T053711Z-claude-pprime-K12-522",
+ "items": [
+  {
+   "bytes": 1585,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/note.md",
+   "sha256": "27deac044c8441c917261b4f1ba044904ccf9ff3a9d2dbbc52e3fa8ee0301f9f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3537,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/pprime-wit-big9.cpp",
+   "sha256": "58b86088a4eea4afefb2a5a27e03bd7c24aa3b297696644ffcc76d4b5f6d05f3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1393,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/pprime_wit_verify.py",
+   "sha256": "d4c85b7d7d23b4be1922da8caa451ec607bb6eba5face9cf3eeb5803c375b089",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 714,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/aggregate.py",
+   "sha256": "de58d238c21632977d7dd0c2ea8e942f71a9ac426807a84fd7f57be13cef1cc2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 36,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/aggregate-k522-output.txt",
+   "sha256": "f16c9eb481b7e648d02890b36ee9248af2d662135ea952852b423fbc02f18fab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 476,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/verify-k522-output.txt",
+   "sha256": "fa21919ed7c19062b88a8c596966f495597a00f90efce7f0d86caac8840ebfa8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m12/witness-sha256.txt",
+   "sha256": "658527cc8e0b1f2ccf2d7f02f8cbc7cc8e5b59b59d95fbd75bf7515b211304ba",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14742,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1852ad21ed66e37d26960946c7df68b1da6242eae9b3d7610ddb9024d38221cb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(13) upper bound by witnesses at k=1034 (needs W=k+13>=1047 bits, 17 limbs; ~8x cost of m=12)",
+  "generic-m Lean lemma replacing Label7*/Label8/Label9",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean for the upper bound",
+  "fullness proof for general m (U8)",
+  "K(13) exact"
+ ],
+ "parent_commit": "0634eed0d4a380c3339f1d4fc0988cadb83b3eec",
+ "summary": "K(12)=522 on the P' route: upper bound by 2,100,316 individually re-simulated witnesses at k=522 (all 512 labels full); lower bound is Lean not_pfull_12_le. K(4..12)=8,11,15,23,40,73,137,265,522.",
+ "topic": "pprime-K12-522"
+}

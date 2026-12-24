@@ -112,3 +112,8 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T35 | theorem | CutFolded.not_pfull_11_le: for every k<=264 the P' hypothesis of rank_cutMat_eq_of_full at j=10 fails (keysAt_mono, PpN_mono, not_pfull_11_264) | proved in Lean (Label7Persist.lean; same build; axioms propext, Classical.choice, Quot.sound; no sorry); Lean form of K(11)>=265 for the P' route; upper bound K(11)<=265 still computed | T34, T26 |
 | T36 | theorem | CutFolded.not_pfull_12_le: for every k<=521 the P' hypothesis of rank_cutMat_eq_of_full at j=11 (m=12) fails; label 8: b=8 gives <=1513 pair classes (v<6587, 3 does not divide v), b=520 gives <=521 | proved in Lean (Label8.lean; Lean 4.38.0-rc2, Mathlib master; axioms propext, Classical.choice, Quot.sound; no sorry); Lean form of K(12)>=522 for the P' route; upper bound unknown | T35, CountBound |
 | T37 | theorem | CutFolded.not_pfull_13_le: for every k<=1033 the P' hypothesis of rank_cutMat_eq_of_full at j=12 (m=13) fails; label 8: b=8 gives <=830 pair classes, b=1032 gives <=1033 (830+1033=1863<4096) | proved in Lean (Label9.lean imports Label8; same build; axioms propext, Classical.choice, Quot.sound; no sorry); Lean form of K(13)>=1034 for the P' route; upper bound unknown | T36 |
+
+## Additions 2026-12-24 (claude, run 05:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| O16 | observation | P' threshold K(12) = 522 exactly (K(4..12)=8,11,15,23,40,73,137,265,522): upper bound K(12)<=522 from 2,100,316 witnesses at k=522, every one re-simulated by the real orbit (all 512 labels x 2048 classes covered); lower bound K(12)>=522 is Lean T36 | computed (pprime-m12/; witness file 2.1 GB not committed, sha256 recorded; not independently verified) | T36, KeyNested |
