@@ -44,3 +44,7 @@ small-k one (z=2 at m=5). This supports H(m) for m>=6 but is a statistical test,
 At k=d+c+1=1034, m=12, the first 35598 (z=2) and 39280 (z=3) zero sets in lexicographic order already hit all 4096 residues
 (deterministic enumeration, not sampling). Extends the exact FULL rows from m<=10 to m=12 for the two critical zero counts.
 Lexicographic prefixes use only small first-zero positions, so full coverage there is a stronger statement than the random-draw test.
+
+## m=12 z=4,5 (prefix batches, 140 s cap)
+z=4: first 45000 lexicographic zero sets hit 4095/4096 residues (one missing; prefix only, NOT a failure, later zero sets untested).
+z=5: first 33713 hit all 4096. z=6 not finished (timeout). Together with the z=2,3 rows this leaves z=4 and z>=6 open at m=12.
