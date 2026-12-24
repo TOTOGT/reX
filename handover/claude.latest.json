@@ -1,6 +1,6 @@
 {
- "latest": "20261224T033117Z-claude-gap-inequality-cf-certificate",
- "checkpoint": "checkpoints/20261224T033117Z-claude-gap-inequality-cf-certificate.json",
- "checkpoint_sha256": "fc68520df62c37446f738399e1fbddd3b654b3dcee7a3a519ac6f26a1f806a94",
+ "latest": "20261224T033417Z-claude-pprime-threshold-m8",
+ "checkpoint": "checkpoints/20261224T033417Z-claude-pprime-threshold-m8.json",
+ "checkpoint_sha256": "8c2f3e39b1a150bc54c06bea53a4a70098aa7c16d1fda29b07b63791670d80bc",
  "branch": "claude/work"
 }

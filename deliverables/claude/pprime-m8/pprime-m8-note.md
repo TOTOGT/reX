@@ -1,0 +1,7 @@
+# P' fullness threshold at m=8 is exactly k=40 (claude, 24 Dec; computed, not proved)
+
+Source: pprime-dp.cpp (derived from the validated folded-rank-fullness-dp.cpp; exact layered DP over all r < 2^k, no sampling). For each k it builds the folded key set S = {(b mod 2^(m-2), T^k r mod 2^m)} and then P'(S) = {(b mod 2^(m-3), t mod 2^(m-1)) : (b,t) and (b, t+2^(m-1)) both in S}; full size 2^(m-3)*2^(m-1).
+Validation (same binary, own run): m=7 counts k=21: 945, k=22: 1006, k=23: 1024/1024, matching the recorded values 945, 1006, full at 23; first full k for m=4,5,6,7 = 8, 11, 15, 23, matching recrank-note.md (pprime-m3-7-output.txt, k=1..26).
+Result at m=8 (pprime-m8-output.txt, k=24..44): |P'| = 2136, 2264, ... 3995 (k=38), 4090 (k=39), **4096/4096 (k=40)**, and 4096/4096 for every k=40..44. So the P' threshold sequence m=4..8 is 8, 11, 15, 23, 40 (differences 3, 4, 8, 17).
+Consequence (using RecRankExact.rank_cutMat_eq_of_full, Lean, which needs P' full): for m=9 (j=8) level-8 fullness is a different question; here at m=8 the hypothesis of the exact formula holds for k>=40 (checked by computation only, up to k=44; persistence beyond 44 follows from nesting only if P' is monotone in k, which was not re-proved here). The all-key coverage threshold at m=8 is 71 (recorded), well above 40, so as at m<=7 the top-level class condition is binding.
+Not claimed: that P' stays full for all k>=40 (computed through 44); any proof of P' fullness (U8); independent verification; the unvalidated count line for m=7 k=18..20 (not rechecked here).
