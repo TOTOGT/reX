@@ -1,0 +1,6 @@
+m 4 k 8 (d+c=8) Full: False unattained keys: 7 with beta=c-1=3: [9, 12, 15]
+m 4 k 9 (d+c=8) Full: True unattained keys: 0 with beta=c-1=3: []
+m 5 k 12 (d+c=12) Full: False unattained keys: 12 with beta=c-1=3: [0, 3, 6, 9, 12, 15, 21, 24]
+m 5 k 13 (d+c=12) Full: True unattained keys: 0 with beta=c-1=3: []
+m 6 k 21 (d+c=21) Full: False unattained keys: 9 with beta=c-1=4: [18, 27, 33, 39, 45, 48, 57, 60]
+m 6 k 22 (d+c=21) Full: True unattained keys: 0 with beta=c-1=4: []

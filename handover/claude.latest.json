@@ -1,6 +1,6 @@
 {
- "latest": "20261224T084605Z-claude-complement-levels-one-zero",
- "checkpoint": "checkpoints/20261224T084605Z-claude-complement-levels-one-zero.json",
- "checkpoint_sha256": "becb668bac41e2df9248cd76f31db55e31660d7c89357420e297b01faed6f520",
+ "latest": "20261224T084852Z-claude-zerosum-brute-sanity",
+ "checkpoint": "checkpoints/20261224T084852Z-claude-zerosum-brute-sanity.json",
+ "checkpoint_sha256": "0a32a298209d79823fea6dd1e106442c1d8fae0443f6835fe761a3761e27c6d8",
  "branch": "claude/work"
 }
