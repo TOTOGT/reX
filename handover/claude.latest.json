@@ -1,6 +1,6 @@
 {
- "latest": "20261224T024622Z-claude-recrank-exact-lean",
- "checkpoint": "checkpoints/20261224T024622Z-claude-recrank-exact-lean.json",
- "checkpoint_sha256": "9e7e944148bd08ec09fabc1257e2cb572421ce010a192ca811f7662fc162ea31",
+ "latest": "20261224T030039Z-claude-recrank-m5-saturation-lean",
+ "checkpoint": "checkpoints/20261224T030039Z-claude-recrank-m5-saturation-lean.json",
+ "checkpoint_sha256": "ae0dfd8cf91237ec647e98f918af1e6584bc3eb6ad3c7a8b0b0b60972fe13041",
  "branch": "claude/work"
 }
