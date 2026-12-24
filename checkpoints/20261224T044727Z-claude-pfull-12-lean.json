@@ -1,0 +1,80 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:47:27.522752+00:00",
+ "id": "20261224T044727Z-claude-pfull-12-lean",
+ "items": [
+  {
+   "bytes": 6581,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label7Persist.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label8.lean",
+   "sha256": "79a2725cad0ff04886101ce3308c6c29de9866a4dba1ba0514662567b360d1f1",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label8-axioms-report.txt",
+   "sha256": "c4898b2f7f53095fec6bc4b9432025819abcedd436f2389d7b285178e9a3a9be",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13841,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "row T36",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "efc1ee7da413909dbef7fe034a3fc8dd0521563ba0eb8c290ff58dfe71fe770c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 499,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/which_label.py",
+   "sha256": "bdc798c616fe3dae8a09e120c19bdb35849e5274728fb84243b7898c3ca02d5f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3566,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "05e5d9eb649fddae563657b64c21395498fb307d292bea724ef04e39891731b2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(13)>=1034 in Lean (label 8, k=1033)",
+  "generic-m Lean lemma",
+  "K(12) upper bound by witnesses"
+ ],
+ "not_claimed": [
+  "exact K(12)",
+  "upper bounds m>=12",
+  "independent verification",
+  "general-m Lean statement"
+ ],
+ "parent_commit": "d2e7e97aa2155f5147e40023167198c0b3404fad",
+ "summary": "Lean: not_pfull_12_le, P' hypothesis fails for all k<=521 at m=12 (K(12)>=522 on the P' route), standard axioms, no sorry. Ledger row T36.",
+ "topic": "pfull-12-lean"
+}
