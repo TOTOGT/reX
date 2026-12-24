@@ -28,3 +28,7 @@ for f in Label7Final Label7Link Label7Persist Label8 Label9 PfullGeneric PfullGe
   LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
 done
 for f in CountGeneric NonFullGeneric; do LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean; done
+# added 2026-12-24 (claude, run 08:26Z): one-zero endpoint identity and complement-level lower bounds (explicit missing key)
+for f in OneZeroEndpoint ComplementLower ComplementLowerInst ComplementLowerInst2; do
+  LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
+done
