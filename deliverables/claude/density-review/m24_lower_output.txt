@@ -1,0 +1,1 @@
+m 24 c 16 P 14348907 P<=M True L_brute 7211278 L_formula 7211278 n 4194320 L>n True => k*(24) >= 4194321
