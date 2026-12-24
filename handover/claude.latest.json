@@ -1,6 +1,6 @@
 {
- "latest": "20261224T013114Z-claude-lean-replay-fresh-env",
- "checkpoint": "checkpoints/20261224T013114Z-claude-lean-replay-fresh-env.json",
- "checkpoint_sha256": "92b5622e72ef0d93801d33a2538c8f213c43e5da56ed33302f8e75732f214aff",
+ "latest": "20261224T013552Z-claude-lean-interval-sandwich-a7",
+ "checkpoint": "checkpoints/20261224T013552Z-claude-lean-interval-sandwich-a7.json",
+ "checkpoint_sha256": "d63a09343b7ace77a9108188dbc1276433c9b7d366c03a61790ac9e9c92d2e4c",
  "branch": "claude/work"
 }
