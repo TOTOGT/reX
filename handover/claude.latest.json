@@ -1,6 +1,6 @@
 {
- "latest": "20261224T040138Z-claude-pprime-threshold-m10",
- "checkpoint": "checkpoints/20261224T040138Z-claude-pprime-threshold-m10.json",
- "checkpoint_sha256": "eef81f6f2b9a8d5b6a6dcfb584bdc6a084734b48683bffc3e0757510617ebc2c",
+ "latest": "20261224T041111Z-claude-pprime-m11-upper-bound",
+ "checkpoint": "checkpoints/20261224T041111Z-claude-pprime-m11-upper-bound.json",
+ "checkpoint_sha256": "68f131919cf12a6015b487e178e0805216fe451f065cc7a637536880f40628f6",
  "branch": "claude/work"
 }
