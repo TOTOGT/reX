@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:24:57.558090+00:00",
+ "id": "20261224T092457Z-claude-complement-levels-final",
+ "items": [
+  {
+   "bytes": 8818,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Final: Lean m=20 attempt documented (aborted, not claimed); wording fixes (9 of 9 complement levels).",
+   "path": "deliverables/claude/complement-levels/note.md",
+   "sha256": "675c096499449a9e7fbc15264254adb2e84e9b8c3bba64e89283c103d999e2a7",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2582,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Chunked generator, tested at m=17 (compiles, 43 s).",
+   "path": "deliverables/claude/complement-levels/gen_lean_instances_chunked.py",
+   "sha256": "4e3c1322c8a23376fdfb670534b7861a8ab8453b346cf83beae7cb59c17e6bae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1959,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Run log with final stop reason.",
+   "path": "deliverables/claude/run-log/20261224T082608Z.md",
+   "sha256": "ec0f6dd5a349914e8a9a67d3f5338865be62da58231247d9a8f15d4292fda279",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Deterministic proof that Mis is not contained in E1 at complement levels (equidistribution of windows of 3^(-j); open)",
+  "Lean m=20 via a cheaper per-j check (incremental division by 3 with proved recurrence)",
+  "U8: P' fullness proof (open)"
+ ],
+ "not_claimed": [
+  "Lean for m=20 and 23",
+  "universal statement",
+  "independent verification"
+ ],
+ "parent_commit": "69a8320e2b09711650d620c0619695b92a32951f",
+ "summary": "Final wording of the complement-levels note; chunked Lean instance generator; the m=20 Lean build was aborted (memory/time) and nothing is claimed for it.",
+ "topic": "complement-levels-final"
+}
