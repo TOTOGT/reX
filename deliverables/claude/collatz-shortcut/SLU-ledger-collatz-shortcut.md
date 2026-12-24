@@ -82,7 +82,7 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T26 | theorem | CutFolded.rank_cutMat_mono: rank (cutMat k m) <= rank (cutMat (k+1) m); rank_cutMat_mono_le | proved in Lean (CutMatMono.lean; Lean 4.38.0-rc2, Mathlib master; standard axioms; no sorry); row-submatrix via (r,w) -> (2r, false::w) | ShortcutSelection |
 | O8 | observation | m=9 exact ranks: rank (cutMat 135 9) = 43694, rank (cutMat 134 9) = 43643; rank saturation threshold 135 (coverage threshold 136) | computed (rank-vs-coverage/m9-rank-note.md); uses recrank identity (hand proof) + exhaustive absence enumeration; monotonicity from T26 | T21, T26, O3 |
 | O9 | observation | m=10: 222 keys certified absent at k=263 do not lower the rank bound; m=10 rank saturation threshold <=264, undecided | computed (m10-rank-note.md) | T21 |
-| O10 | observation | window-descent gap inequality 2^b(2^L-3^b) > 3^b-2^b holds for all b <= 3,000,000 (min delta_b = 2^-23.36); general b open (needs effective bound |b log2 3 - L| > ~2^-b, not sourced) | computed (c2e-window-descent/gap_delta_scan.py) | |
+| O10 | observation | window-descent gap inequality 2^b(2^L-3^b) > 3^b-2^b holds for all b <= 3,000,000 (min delta_b = 2^-23.36); certified by continued fractions for all 2<=b<~10^60214 (c2e-window-descent/gap_cf_certificate.py, not independently verified); general b open (needs effective bound |b log2 3 - L| > ~2^-b, not sourced) | computed (c2e-window-descent/gap_delta_scan.py) | |
 
 ## Additions 2026-12-24 (claude, run 21:25 local)
 | id | kind | name | status | depends on |
