@@ -1,0 +1,23 @@
+m=4 c=4 P/M=1.6875 L_brute=2 L_formula=2 n=8 L>n=False
+m=5 c=4 P/M=0.8438 L_brute=14 L_formula=14 n=12 L>n=True
+m=6 c=5 P/M=1.2656 L_brute=16 L_formula=16 n=21 L>n=False
+m=7 c=6 P/M=1.8984 L_brute=4 L_formula=4 n=38 L>n=False
+m=8 c=6 P/M=0.9492 L_brute=94 L_formula=94 n=70 L>n=True
+m=9 c=7 P/M=1.4238 L_brute=98 L_formula=98 n=135 L>n=False
+m=10 c=7 P/M=0.7119 L_brute=538 L_formula=538 n=263 L>n=True
+m=11 c=8 P/M=1.0679 L_brute=636 L_formula=636 n=520 L>n=True
+m=12 c=9 P/M=1.6018 L_brute=544 L_formula=544 n=1033 L>n=False
+m=13 c=9 P/M=0.8009 L_brute=3818 L_formula=3818 n=2057 L>n=True
+m=14 c=10 P/M=1.2014 L_brute=4362 L_formula=4362 n=4106 L>n=True
+m=15 c=11 P/M=1.8020 L_brute=2162 L_formula=2162 n=8203 L>n=False
+m=16 c=11 P/M=0.9010 L_brute=26170 L_formula=26170 n=16395 L>n=True
+m=17 c=12 P/M=1.3515 L_brute=28332 L_formula=28332 n=32780 L>n=False
+m=18 c=12 P/M=0.6758 L_brute=144046 L_formula=144046 n=65548 L>n=True
+m=19 c=13 P/M=1.0136 L_brute=172378 L_formula=172378 n=131085 L>n=True
+m=20 c=14 P/M=1.5205 L_brute=167610 L_formula=167610 n=262158 L>n=False
+m=21 c=14 P/M=0.7602 L_brute=1034270 L_formula=1034270 n=524302 L>n=True
+m=22 c=15 P/M=1.1403 L_brute=1201880 L_formula=1201880 n=1048591 L>n=True
+brute vs formula mismatches m=4..22: 0
+m=22: L-n = 153289
+favourable m in 4..10000: 5720 of 9997 0.5721716514954487 ; log_3(15/8) = 0.5721842600035548
+count with frac((m+1)alpha)>log_3(8/5): 5720 ; indices where L>n and the rotation test disagree: 0

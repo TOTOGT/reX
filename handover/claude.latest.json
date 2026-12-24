@@ -1,6 +1,6 @@
 {
- "latest": "20261224T033417Z-claude-pprime-threshold-m8",
- "checkpoint": "checkpoints/20261224T033417Z-claude-pprime-threshold-m8.json",
- "checkpoint_sha256": "8c2f3e39b1a150bc54c06bea53a4a70098aa7c16d1fda29b07b63791670d80bc",
+ "latest": "20261224T033529Z-claude-density-note-review",
+ "checkpoint": "checkpoints/20261224T033529Z-claude-density-note-review.json",
+ "checkpoint_sha256": "0e8d15b307dd5f0fdfb113df20514fe534f7ccb72c815742dec052fcd55515fe",
  "branch": "claude/work"
 }
