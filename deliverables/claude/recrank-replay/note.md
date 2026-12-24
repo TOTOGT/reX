@@ -14,3 +14,6 @@ Keys (3^b mod 2^m, T^k r mod 2^m) enumerated directly over all r < 2^k, T = shor
 
 ## Addendum: m=7 (recrank_m7.py, recrank_m7_output.txt)
 Key sets for m=7, k=26,33,36,37,38 taken from the existing rank-vs-coverage/dumpkeys.cpp (not my code; it was compiled and run as is); the graph matrix and its float rank (4096-key level, 16384 columns) and the recursion are my own code. Recursion = float rank in all five: 2062, 2518, 2693, 2724, 2734, equal to the earlier Gram values recorded in recrank-note.md. Float rank, no proof.
+
+## Addendum: P' thresholds replayed (pprime_thresholds.py, pprime_thresholds_output.txt)
+|P'(S_k(m))| recomputed with my own P' code on key sets from the existing dumpkeys.cpp: first k with P' equal to the full level m-1 key set is m=4 k=8, m=5 k=11, m=6 k=15, m=7 k=23, and it stays full for the larger k listed (up to 10, 13, 17, 25). The intermediate counts match the recorded ones (m=7 k=18..22: 736, 801, 871, 945, 1006; m=6 k=11..14: 148, 188, 220, 248). Agreement with the earlier note, computation only.

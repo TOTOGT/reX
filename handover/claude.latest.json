@@ -1,6 +1,6 @@
 {
- "latest": "20261224T020148Z-claude-recrank-identity-m7-keysets",
- "checkpoint": "checkpoints/20261224T020148Z-claude-recrank-identity-m7-keysets.json",
- "checkpoint_sha256": "8eeda88c231073e3b014ff47fef6cd364a347b9df903b1318cf99e83f20fde02",
+ "latest": "20261224T020211Z-claude-pprime-threshold-replay",
+ "checkpoint": "checkpoints/20261224T020211Z-claude-pprime-threshold-replay.json",
+ "checkpoint_sha256": "a22c5e6194bfed43f8fd2758324036333048c940d1544b0f6de1e9cc8f036b5b",
  "branch": "claude/work"
 }
