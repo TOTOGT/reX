@@ -1,6 +1,6 @@
 {
- "latest": "20261224T033958Z-claude-m22-m23-consistency-checks",
- "checkpoint": "checkpoints/20261224T033958Z-claude-m22-m23-consistency-checks.json",
- "checkpoint_sha256": "e901e05623a5165f04b191656630bb71693fb111c1505f1812e67671cd98ba1d",
+ "latest": "20261224T034104Z-claude-pprime-last-missing-fibre",
+ "checkpoint": "checkpoints/20261224T034104Z-claude-pprime-last-missing-fibre.json",
+ "checkpoint_sha256": "7edfb3f1cfe26144e9e2d2a9d3608df65bd8e1be4696fd42e0e99c0fac447928",
  "branch": "claude/work"
 }
