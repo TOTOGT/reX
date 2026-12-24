@@ -1,6 +1,6 @@
 {
- "latest": "20261224T033743Z-claude-density-count-lean",
- "checkpoint": "checkpoints/20261224T033743Z-claude-density-count-lean.json",
- "checkpoint_sha256": "c1d59920896692623c35a0fb96e2fbce325fa973f51104be2c47910f61fc56b7",
+ "latest": "20261224T033932Z-claude-gap-inequality-lean-1501",
+ "checkpoint": "checkpoints/20261224T033932Z-claude-gap-inequality-lean-1501.json",
+ "checkpoint_sha256": "170f88a43596313954ff66767ab947011db5af32c77da3568eafe0396b0762ab",
  "branch": "claude/work"
 }
