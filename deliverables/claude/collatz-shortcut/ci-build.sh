@@ -16,3 +16,4 @@ for t in Attain.linear_attainment Coverage.coverage_gen LowerBound.lower Thresho
   f=${t%%.*}; (cat $f.lean; echo "#print axioms $t") > /tmp/ax_$f.lean
   LEAN_PATH=$LP lake env lean /tmp/ax_$f.lean | grep axioms
 done
+# added 2026-12-23: build order SparseZero (needs ShortcutSelection), then ModThree (needs TnUpperBound, SparseZero)
