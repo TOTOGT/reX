@@ -75,3 +75,11 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | U7 | obligation | finite: T22/T23; lower bound 2^(m-2)+5 in Lean: T24; open: matching upper bound 2^(m-2)+O(m) (empirical only, threshold-fit) | partly closed | T22, T24 |
 | T25 | theorem | CutFolded.not_Full_of_lt_gen (class-c obstruction) and not_Full_10: k*(10) >= 262 | proved in Lean (SharpLower.lean, same build; standard axioms; no sorry); other m rows in SharpLower-note.md are hand instantiations | T24 |
 | O7 | observation | k*(10)=264: Full(264,10) by verified witnesses (random search, all 262144 keys), not Full(263,10) by counting (741+263<1024, uses SharpLower Tn_lt_of_count) | computed + hand counting (m10-upper/m10-threshold-note.md); not Lean | T24, T17 |
+
+## Additions 2026-12-23 (claude, run 23:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T26 | theorem | CutFolded.rank_cutMat_mono: rank (cutMat k m) <= rank (cutMat (k+1) m); rank_cutMat_mono_le | proved in Lean (CutMatMono.lean; Lean 4.38.0-rc2, Mathlib master; standard axioms; no sorry); row-submatrix via (r,w) -> (2r, false::w) | ShortcutSelection |
+| O8 | observation | m=9 exact ranks: rank (cutMat 135 9) = 43694, rank (cutMat 134 9) = 43643; rank saturation threshold 135 (coverage threshold 136) | computed (rank-vs-coverage/m9-rank-note.md); uses recrank identity (hand proof) + exhaustive absence enumeration; monotonicity from T26 | T21, T26, O3 |
+| O9 | observation | m=10: 222 keys certified absent at k=263 do not lower the rank bound; m=10 rank saturation threshold <=264, undecided | computed (m10-rank-note.md) | T21 |
+| O10 | observation | window-descent gap inequality 2^b(2^L-3^b) > 3^b-2^b holds for all b <= 3,000,000 (min delta_b = 2^-23.36); general b open (needs effective bound |b log2 3 - L| > ~2^-b, not sourced) | computed (c2e-window-descent/gap_delta_scan.py) | |
