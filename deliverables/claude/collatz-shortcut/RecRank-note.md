@@ -21,3 +21,9 @@ Consequence: every top-level class (a, t mod 2^j) that no start r reaches lowers
 Numerical sanity (check_bridge_bound.py, own code, float rank of the actual matrix): m=3,4,5, k=2..11 (29 cases), 0 violations; the bound is attained at saturation (m=3 k>=7: 14, m=4 k>=8: 46, m=5 k=10: 154).
 Not proved: that the classes missing in the data are exactly the missing top-level ones for all (m,k) (that is the lower bound / P' saturation), nor any statement about k*(m) for m>=11.
 Build order for the two new modules: ShortcutSelection, FoldedCount, OrderThree, FoldedRankBound, CutMatFolded, CutMatExact, RecRank, RecRankBridge (each `lake env lean -o`, Lean 4.38.0-rc2, Mathlib master).
+
+## Addendum 2: exact statements (RecRankExact.lean)
+- `RecRank.real_span_finrank`: for g : Y -> X surjective between finite types and any set F of Q-valued functions on X, the real span of the transported vectors (v o g, cast to R) has finrank equal to the Q-span of F (uses Mathlib's `linearIndependent_algebraMap_comp_iff`).
+- `CutFolded.rank_cutMat_eq_rk`: rank (cutMat k m) = rk (2^m) (keysAt k m), for ALL k, m (equality, not only <=). So the real cut rank is the rational rank of the key set.
+- `CutFolded.rank_cutMat_eq_of_full` (j >= 2): if the pair set P' of keysAt k (j+1) contains every key (3^b, t), t in Z_{2^j}, then rank (cutMat k (j+1)) = #classes(a, t mod 2^j) + (4^j+20)/6 exactly. Uses Sharp.sharp_eq (FoldedRankSharp3) for the lower bound at level j and RecRank for the identity.
+Compiled with Lean 4.38.0-rc2 + Mathlib master, no sorry, axioms propext, Classical.choice, Quot.sound (RecRankExact-axioms-report.txt). The hypothesis "P' full" is checked by computation only (thresholds m=4..7: k = 8, 11, 15, 23 per pprime-review-note.md); proving it for itinerary key sets remains open (U8). Build order extra: FoldedRankSharp, FoldedRankSharp2, FoldedRankBoundR, FoldedRankSharp3, then RecRankExact (after RecRankBridge).
