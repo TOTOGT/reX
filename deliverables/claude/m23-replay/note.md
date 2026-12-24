@@ -18,3 +18,6 @@ Status / limits: computed + replay. The replay of their code is NOT an independe
 
 ## A7 partial: Lean IntervalCeil.lean (compiled, no sorry; Lean 4.38.0-rc2, Mathlib master; axioms propext, Classical.choice, Quot.sound)
 `interval_ceil`: for naturals S,P>0, S*lo <= X < S*(lo+E) and cdiv lo P = cdiv (lo+E) P, then cdiv X (S*P) = cdiv lo P (cdiv = ceiling division). This is exactly the certification step "ceilings of the two interval ends agree" used with S=2^(k-g), P=2^g. Not formalized: the bound X < S*(lo+E) from the floored sum (E = 1+sum 3^h), the table recurrence, the actual endpoint residue identity, or any link to the C++ code. So A7 is partial.
+
+## A7 update: Certificate.lean (self-contained; compiled, no sorry; axioms propext, Classical.choice, Quot.sound)
+Adds `fsum_le`, `wsum_lt`, `interval_of_sum` (X = C + sum w_h A_h, lo = C/S + sum w_h (A_h/S), E = 1 + sum w_h gives S*lo <= X < S*(lo+E)) and the combined `certified_ceil`: if ceil(lo/P) = ceil((lo+E)/P) then ceil(X/(S*P)) = ceil(lo/P). With w_h = 3^h this is exactly the arithmetic of the m=23 upper certificate's interval step (A_h are the table values 2^j Y_j). Still NOT formalized: that A_h and C are the right table values (recurrence, endpoint identity, residue = (3^B mod M)*ceil mod M, the 2^128 fit), and the program itself. FlooredSum.lean and IntervalCeil.lean are the two parts.

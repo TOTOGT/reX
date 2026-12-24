@@ -1,6 +1,6 @@
 {
- "latest": "20261224T094021Z-claude-interval-ceil-lean",
- "checkpoint": "checkpoints/20261224T094021Z-claude-interval-ceil-lean.json",
- "checkpoint_sha256": "fc9a73c1904c4e20a1a092c34db87ab9023135efe20d96b9e4a0afa74f7c1168",
+ "latest": "20261224T094100Z-claude-certificate-arith-lean",
+ "checkpoint": "checkpoints/20261224T094100Z-claude-certificate-arith-lean.json",
+ "checkpoint_sha256": "0f991644320a8ee87345e314e0f3931248ca6310cb4ac278c1e2be48a6270248",
  "branch": "claude/work"
 }
