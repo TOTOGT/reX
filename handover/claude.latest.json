@@ -1,6 +1,6 @@
 {
- "latest": "20261224T072736Z-claude-pprime-brute-m4-7",
- "checkpoint": "checkpoints/20261224T072736Z-claude-pprime-brute-m4-7.json",
- "checkpoint_sha256": "6c4a763647a46ae70246d4ca582404f3d7f541451f6696804f482389b51628f6",
+ "latest": "20261224T072812Z-claude-pprime-grouping-resolved",
+ "checkpoint": "checkpoints/20261224T072812Z-claude-pprime-grouping-resolved.json",
+ "checkpoint_sha256": "e1fc66198c28feb1aaac1108d5bcad33fbed19990b243cf9c7ceb1c649bcd8fb",
  "branch": "claude/work"
 }
