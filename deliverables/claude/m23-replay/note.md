@@ -27,3 +27,11 @@ Adds `fsum_le`, `wsum_lt`, `interval_of_sum` (X = C + sum w_h A_h, lo = C/S + su
 
 ## A1 side conditions: CDef.lean (compiled, no sorry; axioms propext, Classical.choice, Quot.sound)
 `cdef m = Nat.find (exists j, 2*2^m <= 3^j)`; `cdef_spec`, `cdef_min`, `cdef_pos` (c >= 1), `cdef_bounds` (3^(c-1) < 2*2^m <= 3^c), `cdef_unique` (c is the unique j >= 1 with 3^(j-1) < 2^(m+1) <= 3^j); instances `cdef 4 = 4`, `cdef 12 = 9`, `cdef 23 = 16` by norm_num. This is the c in k*(m) = 2^(m-2) + c + 1 and in the transfer hypothesis 2*2^m <= 3^c of Coverage.coverage. It does not connect to the ShortcutSelection development (standalone definition; not imported there).
+
+## A1 + A2 assembled in Lean: ConnectC.lean, UpperFull.lean, Sandwich.lean (compiled, no sorry; axioms propext, Classical.choice, Quot.sound)
+Built against the existing modules of collatz-shortcut (Threshold, Coverage, Attain, TransferLemma, LowerBound ...) recompiled in this session (Lean 4.38.0-rc2, Mathlib master) plus CDef.lean.
+- ConnectC.full_ge_d_add_c: for m >= 4, Full k m implies 2^(m-2) + cdef m <= k (side conditions of Threshold.lower_bound proved: cdef m >= 2, cdef m - 1 < 2^(m-2) via 3^d >= 8d for d >= 4, 3^(c-1) < 2*2^m).
+- UpperFull.full_upper: for 1 <= c <= 2^(m-2) and 2*2^m <= 3^c, Full (2^(m-2) + 4c - 3) m (every slope class beta < d: b = beta if beta >= c, else b = beta + d, then Coverage.coverage with z = k - b >= 3c-2). full_upper_cdef: c = cdef m (needs cdef m <= d, true for m >= 4).
+- Sandwich.sandwich / threshold_exists: for m >= 4 the least k0 with Full k0 m exists and d + c <= k0 <= d + 4c - 3.
+The hypothesis c <= d is real: for tiny m (e.g. m = 3, c = 3 > d = 2) the b = beta + d choice has b < c and this argument does not apply; m >= 4 is what is claimed.
+This is the unconditional sandwich k*(m) in [d+c, d+4c-3] in Lean. The sharper lower bound d+c+1 (counting) and the exact thresholds remain as in CountBound/computation. Full here is the key-coverage predicate, not rank saturation.

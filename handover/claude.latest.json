@@ -1,6 +1,6 @@
 {
- "latest": "20261224T094226Z-claude-cdef-lean",
- "checkpoint": "checkpoints/20261224T094226Z-claude-cdef-lean.json",
- "checkpoint_sha256": "80d70cb0987f0db2e6a6793650bde0e2a46df703b0bab52f8c4bd39a0a279414",
+ "latest": "20261224T094613Z-claude-sandwich-lean",
+ "checkpoint": "checkpoints/20261224T094613Z-claude-sandwich-lean.json",
+ "checkpoint_sha256": "85d2f403bb0848db9aa63a79ecde4473c0b6ba3f2579e4f304d9d4d73a92713b",
  "branch": "claude/work"
 }
