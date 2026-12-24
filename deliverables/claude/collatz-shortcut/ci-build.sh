@@ -27,3 +27,4 @@ done
 for f in Label7Final Label7Link Label7Persist Label8 Label9 PfullGeneric PfullGenericInst; do
   LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
 done
+for f in CountGeneric NonFullGeneric; do LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean; done

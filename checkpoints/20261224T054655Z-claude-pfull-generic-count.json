@@ -1,0 +1,84 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T05:46:55.004827+00:00",
+ "id": "20261224T054655Z-claude-pfull-generic-count",
+ "items": [
+  {
+   "bytes": 6672,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/PfullGeneric.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/CountGeneric.lean",
+   "sha256": "7e9e68aae91d542c738f647ebb1d5635bc2cf72e95b2055b9c006589b8c73655",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4273,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/CountGeneric.lean",
+    "deliverables/claude/collatz-shortcut/Label7Persist.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric.lean",
+   "sha256": "103ee974fc851adac9c18a1e8dd09ff38c8f68f9f4d825df90073a90000d294d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 440,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric-axioms-report.txt",
+   "sha256": "5c1e85c2488c216dd92f832429bb4276b60db95182b0d0f07f8daefbf13fb739",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2213,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "4a8e28810fc1b870dc1fcd52f1e0da7ef5e6fb26e996baaf97a2f876a4f18054",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16577,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "f8388418eabcf0ea2f55be8da263ffd314f3a5d4e2640b3166b7c61040b811f8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "pairing bound for fibre k-1 (<= k/2 classes) to cover m=15,16 in Lean",
+  "K(13) upper bound by witnesses at k=1034 (17 limbs, long)",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "m>=15 in Lean (needs the k/2 pairing bound for the fibre k-1)",
+  "upper bounds / exact thresholds in Lean",
+  "U8 fullness proof",
+  "independent verification",
+  "statements match prose only by inspection of the instances"
+ ],
+ "parent_commit": "cbf2b7294cf797fa1f587726edbfdbc004026ca4",
+ "summary": "Lean: single generic theorem not_pfull_gen_le for the P' non-fullness counting bound (any level j, depth k, label l); reproduces m=11,12,13 (T35-T37) without per-m proofs and proves NEW m=14: P' not full for all k<=2058 (K(14)>=2059). Fresh Lean 4.38.0-rc2 + Mathlib build, standard axioms, no sorry.",
+ "topic": "pfull-generic-count"
+}

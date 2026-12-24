@@ -1,6 +1,6 @@
 {
- "latest": "20261224T054425Z-claude-pfull-generic-link",
- "checkpoint": "checkpoints/20261224T054425Z-claude-pfull-generic-link.json",
- "checkpoint_sha256": "09a423625d7ef9ca5ce7605c9ef2ba4ee446c26dbf461410284be58468ac486d",
+ "latest": "20261224T054655Z-claude-pfull-generic-count",
+ "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+ "checkpoint_sha256": "c774b3a307ba07b8f29ff5110d37a7aa66164125d0e57929c8130f6d5a21938d",
  "branch": "claude/work"
 }
