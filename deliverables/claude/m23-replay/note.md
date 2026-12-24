@@ -35,3 +35,9 @@ Built against the existing modules of collatz-shortcut (Threshold, Coverage, Att
 - Sandwich.sandwich / threshold_exists: for m >= 4 the least k0 with Full k0 m exists and d + c <= k0 <= d + 4c - 3.
 The hypothesis c <= d is real: for tiny m (e.g. m = 3, c = 3 > d = 2) the b = beta + d choice has b < c and this argument does not apply; m >= 4 is what is claimed.
 This is the unconditional sandwich k*(m) in [d+c, d+4c-3] in Lean. The sharper lower bound d+c+1 (counting) and the exact thresholds remain as in CountBound/computation. Full here is the key-coverage predicate, not rank saturation.
+
+## A3: CountLevels.lean (compiled, no sorry; axioms propext, Classical.choice, Quot.sound)
+Bridge `card_missing`: CountBound.Missing m b (integer residues) has the same cardinality as the naturals not in DensityCount.hit (2^m) (3^b). Then two Lean theorems for the counting lower bound k*(m) >= d + b + 1 (b = c - 1):
+- `counting_lower_le`: 3^b <= 2^m and d+b+1 < 2^m - 2*3^(b-1)  gives  not Full (d+b+1) m.
+- `counting_lower_gt`: 2^m < 3^b < 2*2^m and d+b+1 < (2^m-1)/3 + 2^m/3 + 1 - 3^(b-1)  gives  not Full (d+b+1) m.
+Instances by norm_num: m = 5 (b=3, d+b+1 = 12, so k*(5) >= 13, matching the recorded threshold 13) and m = 22 (b = 14, d+b+1 = 2^20+15, so k*(22) >= 2^20+16 = 1048592, matching ChatGPT's recorded m22 value). This closes the "exact closed form for L" part of ChatGPT's A3 inside Lean (the premises of CountBound.count_lower, i.e. endpoint restriction and persistence, are as in CountBound; the density statement for infinitely many levels is still a hand proof).
