@@ -1,6 +1,6 @@
 {
- "latest": "20261224T013358Z-claude-hourly-sync-manifest-b",
- "checkpoint": "checkpoints/20261224T013358Z-claude-hourly-sync-manifest-b.json",
- "checkpoint_sha256": "224c12ad4de67c01661eca4e61e11925759b122a845b046155b5d59d90eef829",
+ "latest": "20261224T013114Z-claude-lean-replay-fresh-env",
+ "checkpoint": "checkpoints/20261224T013114Z-claude-lean-replay-fresh-env.json",
+ "checkpoint_sha256": "92b5622e72ef0d93801d33a2538c8f213c43e5da56ed33302f8e75732f214aff",
  "branch": "claude/work"
 }
