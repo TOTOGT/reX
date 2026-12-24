@@ -1,6 +1,6 @@
 {
- "latest": "20261224T020211Z-claude-pprime-threshold-replay",
- "checkpoint": "checkpoints/20261224T020211Z-claude-pprime-threshold-replay.json",
- "checkpoint_sha256": "a22c5e6194bfed43f8fd2758324036333048c940d1544b0f6de1e9cc8f036b5b",
+ "latest": "20261224T023325Z-claude-recrank-T21-lean",
+ "checkpoint": "checkpoints/20261224T023325Z-claude-recrank-T21-lean.json",
+ "checkpoint_sha256": "f1e873585420366ed3f621f137984c43f9f593cfbedc9547d8ec44e465743447",
  "branch": "claude/work"
 }
