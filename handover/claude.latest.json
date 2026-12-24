@@ -1,6 +1,6 @@
 {
- "latest": "20261224T092457Z-claude-complement-levels-final",
- "checkpoint": "checkpoints/20261224T092457Z-claude-complement-levels-final.json",
- "checkpoint_sha256": "93be4b8246432f00674d513c41cbdc9bb646c9993089454f6478caa4cb002df8",
+ "latest": "20261224T093825Z-claude-m23-replay",
+ "checkpoint": "checkpoints/20261224T093825Z-claude-m23-replay.json",
+ "checkpoint_sha256": "729203f5a1b583d82189cd32184d884d356de24d1e229b259eb1579cfaa64c9f",
  "branch": "claude/work"
 }
