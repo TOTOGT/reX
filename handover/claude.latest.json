@@ -1,6 +1,6 @@
 {
- "latest": "20261224T093825Z-claude-m23-replay",
- "checkpoint": "checkpoints/20261224T093825Z-claude-m23-replay.json",
- "checkpoint_sha256": "729203f5a1b583d82189cd32184d884d356de24d1e229b259eb1579cfaa64c9f",
+ "latest": "20261224T093922Z-claude-m23-recurrence-review",
+ "checkpoint": "checkpoints/20261224T093922Z-claude-m23-recurrence-review.json",
+ "checkpoint_sha256": "ee658eee90c4fa358138d5c1bd322deac66ebfe79cc0ec476c58fc71a6d7322a",
  "branch": "claude/work"
 }
