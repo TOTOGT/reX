@@ -1,6 +1,6 @@
 {
- "latest": "20261224T012614Z-claude-lean-mod-3n-endpoint-identity",
- "checkpoint": "checkpoints/20261224T012614Z-claude-lean-mod-3n-endpoint-identity.json",
- "checkpoint_sha256": "778c941dbc5a5a00116a27155f6349e49e6d9b4a3a811b6fb45236bd602cae97",
+ "latest": "20261224T012212Z-claude-m10-k263-exact-rank",
+ "checkpoint": "checkpoints/20261224T012212Z-claude-m10-k263-exact-rank.json",
+ "checkpoint_sha256": "25fc1d710bda6ce33999cbc4aa954157b4e62f648deab2f6004c417e4fffa2e7",
  "branch": "claude/work"
 }
