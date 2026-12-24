@@ -11,3 +11,6 @@ Addendum m=6 (recrank_m6.py, float SVD rank only, no mod-p): 21 random key subse
 
 ## Addendum: real itinerary key sets (recrank_real.py, recrank_real_output.txt)
 Keys (3^b mod 2^m, T^k r mod 2^m) enumerated directly over all r < 2^k, T = shortcut map, own code. 30 cases: m=3 k=2..8, m=4 k=3..10, m=5 k=6..13, m=6 k=10..16. In all 30, recursion = float rank of the graph matrix. In the 11 cases with m<=4, k<=8 the rank of the ACTUAL cut matrix (rows (r, itin_k r), columns (h, q), entry 1 iff itin_{k+m}(r + 2^k h) = p ++ q, built from itineraries with no folding) also equals the recursion value, so the folded-key reduction (CutMatExact) is exercised end to end there. Saturation observed at m=3 k=7, m=4 k=8, m=5 k=13 (rank = (4^m+20)/6); m=6 k=11,13,14,15,16 give 360, 460, 501, 537, 568, equal to the earlier Gram values. Float ranks (numerical), small parameters only; no proof.
+
+## Addendum: m=7 (recrank_m7.py, recrank_m7_output.txt)
+Key sets for m=7, k=26,33,36,37,38 taken from the existing rank-vs-coverage/dumpkeys.cpp (not my code; it was compiled and run as is); the graph matrix and its float rank (4096-key level, 16384 columns) and the recursion are my own code. Recursion = float rank in all five: 2062, 2518, 2693, 2724, 2734, equal to the earlier Gram values recorded in recrank-note.md. Float rank, no proof.
