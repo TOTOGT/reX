@@ -1,6 +1,6 @@
 {
- "latest": "20261224T023325Z-claude-recrank-T21-lean",
- "checkpoint": "checkpoints/20261224T023325Z-claude-recrank-T21-lean.json",
- "checkpoint_sha256": "f1e873585420366ed3f621f137984c43f9f593cfbedc9547d8ec44e465743447",
+ "latest": "20261224T024315Z-claude-recrank-bridge-lean",
+ "checkpoint": "checkpoints/20261224T024315Z-claude-recrank-bridge-lean.json",
+ "checkpoint_sha256": "d31392addf064d5c12a7e916ce1d99d2f5a771094736fec8a50a446199e93c33",
  "branch": "claude/work"
 }

@@ -83,3 +83,10 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | O8 | observation | m=9 exact ranks: rank (cutMat 135 9) = 43694, rank (cutMat 134 9) = 43643; rank saturation threshold 135 (coverage threshold 136) | computed (rank-vs-coverage/m9-rank-note.md); uses recrank identity (hand proof) + exhaustive absence enumeration; monotonicity from T26 | T21, T26, O3 |
 | O9 | observation | m=10: 222 keys certified absent at k=263 do not lower the rank bound; m=10 rank saturation threshold <=264, undecided | computed (m10-rank-note.md) | T21 |
 | O10 | observation | window-descent gap inequality 2^b(2^L-3^b) > 3^b-2^b holds for all b <= 3,000,000 (min delta_b = 2^-23.36); general b open (needs effective bound |b log2 3 - L| > ~2^-b, not sourced) | computed (c2e-window-descent/gap_delta_scan.py) | |
+
+## Additions 2026-12-24 (claude, run 21:25 local)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| T27 | theorem | RecRank.recrank / recrank_pow2: rk_{2h}(S) = #{(a, t mod h)} + rk_h(P'(S)) for every finite key set S in Z_{2h}^2 (h = 2^j: no hypothesis; arbitrary a); real test-functional proof | proved in Lean (RecRank.lean; Lean 4.38.0-rc2, Mathlib master; axioms propext, Classical.choice, Quot.sound; no sorry); closes the "hand proof" status of T21 (statement matches T21 with rk over Q of the 0/1 graph rows) | |
+| T28 | theorem | CutFolded.rank_cutMat_le_classes: for j >= 2, rank (cutMat k (j+1)) <= #classes (a, t mod 2^j) of the level-k keys + (4^j+20)/6 | proved in Lean (RecRankBridge.lean; same build; standard axioms; no sorry); numerically sanity-checked m=3..5 | T27, C1, T-folded-rank-bound, CutMatExact |
+| U8 | obligation | O6/O8/O9 equality statements: lower bounds (witnesses) and absent-key enumerations remain computed, not Lean; P' saturation for itinerary key sets open | open | T28 |

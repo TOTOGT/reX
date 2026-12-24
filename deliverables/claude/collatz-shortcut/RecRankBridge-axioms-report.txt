@@ -1,0 +1,4 @@
+'CutFolded.rank_cutMat_le_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_le_rk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rk_le_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecRank.recrankN' depends on axioms: [propext, Classical.choice, Quot.sound]

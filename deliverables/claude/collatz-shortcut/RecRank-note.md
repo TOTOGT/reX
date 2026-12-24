@@ -13,3 +13,11 @@ Proof used (real, no characters; differs from the DFT proof of recrank-note.md).
 Numerical sanity check of the statement with arbitrary a: recrank-replay/check_pow2_allkeys.py, 240 random key sets, Q = 2,4,8,16, 0 mismatches (float rank).
 
 Consequence (conditional only on identifying rk with rank(cutMat) via CutMatExact, which is in Lean): O6, O8, O9 of the ledger no longer rest on a hand proof of T21.
+
+## Addendum: bridge to the real cut matrix (RecRankBridge.lean)
+`CutFolded.rank_cutMat_le_classes (k j) (hj : 2 <= j) : (cutMat k (j+1)).rank <= (clsN (2^(j+1)) (2^j) _ (keysAt k (j+1))).card + (4^j+20)/6`, compiled, no sorry, axioms propext, Classical.choice, Quot.sound (RecRankBridge-axioms-report.txt). Here keysAt k m = {(3^odd(itin k r), T^k r) in ZMod(2^m)^2 : 0 <= r < 2^k} and the card counts the classes (a, t mod 2^j).
+Steps (all in Lean): cutMat_rank_eq (CutMatExact) -> rank_le_rk (the real rank of the folded rows is at most the Q-rank of the key set: choose a Q-basis of the key row space, push it through the Q->R transport Phi, every folded row is a Q-combination) -> recrankN (T21, modulus 2^(j+1) = 2*2^j) -> rk_le_formula (the level-j keys (a mod 2^j, t mod 2^j) have a a power of 3, so their Q-rank is <= card HaarRank.fam j = (4^j+20)/6, FoldedRankBound).
+Consequence: every top-level class (a, t mod 2^j) that no start r reaches lowers the rank bound by one; (4^(j+1)+20)/6 - (4^j+20)/6 = 2^(2j-1) is the number of classes of the full key set. Together with cutMat_rank_eq this is the Lean-checked upper-bound half of O6 (m=8, k<=70: 8191 classes, bound 8191+2734 = 10925), O8 and O9; the equality statements there still need the (computed) enumeration of absent keys and the Lean witnesses for the lower bounds.
+Numerical sanity (check_bridge_bound.py, own code, float rank of the actual matrix): m=3,4,5, k=2..11 (29 cases), 0 violations; the bound is attained at saturation (m=3 k>=7: 14, m=4 k>=8: 46, m=5 k=10: 154).
+Not proved: that the classes missing in the data are exactly the missing top-level ones for all (m,k) (that is the lower bound / P' saturation), nor any statement about k*(m) for m>=11.
+Build order for the two new modules: ShortcutSelection, FoldedCount, OrderThree, FoldedRankBound, CutMatFolded, CutMatExact, RecRank, RecRankBridge (each `lake env lean -o`, Lean 4.38.0-rc2, Mathlib master).
