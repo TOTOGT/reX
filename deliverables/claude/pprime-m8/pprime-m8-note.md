@@ -34,3 +34,10 @@ Not claimed: persistence beyond k=73 is by nesting only; any proof of fullness f
 
 ## Validation of the restricted DP against the full DP (m=8)
 pprime-m9-tail.cpp takes an optional modulus exponent MM. At MM=8 (k=38 and 39, BL=EL=7, so labels 0..7 are exact; files pprime-m8-restricted-validation-k38/k39.txt) it reproduces the full-DP per-label counts exactly: k=38: label 4 has 116/128 (full DP: 12 missing, all b ≡ 4), label 5 has 39/128 (full DP: 89 missing, b ≡ 5), all other labels 0..7 128/128; k=39: label 5 has 122/128 (full DP: 6 missing, b ≡ 5), others full. The MM=9 outputs above (k=72, k=73) were produced by the same code (MM defaulting to 9; a later printf fix does not change the counts: the k=72 output is reproduced byte for byte). So the restricted DP is cross-checked against the unrestricted DP at m=8; no cross-check at m=9 itself.
+
+## m=10: rigorous lower bound K(10) >= 137 (pprime-tail128.cpp, 128-bit states; exact for the labels listed)
+Same restricted exact DP at MM=10 (modulus 1024, P' labels b mod 128, t mod 512 so 512 classes per label; the order of 3 mod 1024 is 256 and real b <= k < 256, so pairs need the same real b; label l gets real b = l and l+128 for k >= 128+l). With BL=8, EL=4 a label is exact when every real fibre of it is inside the restriction (output files list only exact labels):
+- k=135: labels 3..8 exact: 3:512 4:512 5:512 6:79 7:512 8:512 (of 512);
+- k=136: labels 4..8 exact: 4:512 5:512 **6:511** 7:512 8:512;
+- k=137: labels 5..8 exact: all 512/512.
+So P'(S_136) at m=10 is NOT full (label 6, fibres b=6 and b'=134 with 2 even steps, misses 1 of 512 classes), and by nesting not full for any k <= 136: **K(10) >= 137**. At k=137 the exact labels 5..8 are full; labels 0..4 (b' = 128..132 with 9..5 even steps) and labels 9..127 were NOT computed here, so K(10) = 137 is not established (the m=9 pattern 73 = 64+9 and m=8 pattern 40 = 32+8 suggests 137 = 128+9, a numerological guess, not claimed). The 128-bit program was validated against the full DP at m=8 (k=38, 39, same per-label counts as the 64-bit one); no check at m=10 itself.

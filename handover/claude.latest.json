@@ -1,6 +1,6 @@
 {
- "latest": "20261224T034704Z-claude-restricted-dp-validation",
- "checkpoint": "checkpoints/20261224T034704Z-claude-restricted-dp-validation.json",
- "checkpoint_sha256": "d2ee102dcd03aa7ebc97655d90c80103bb77f3c4074d588dbc741516f8799a37",
+ "latest": "20261224T035721Z-claude-pprime-m10-lower-bound",
+ "checkpoint": "checkpoints/20261224T035721Z-claude-pprime-m10-lower-bound.json",
+ "checkpoint_sha256": "96d2ef4b0f404fd2cb7537189f97bcdcda6fe8890dec611a5f7781ff93b0502a",
  "branch": "claude/work"
 }
