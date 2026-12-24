@@ -1,6 +1,6 @@
 {
- "latest": "20261224T034104Z-claude-pprime-last-missing-fibre",
- "checkpoint": "checkpoints/20261224T034104Z-claude-pprime-last-missing-fibre.json",
- "checkpoint_sha256": "7edfb3f1cfe26144e9e2d2a9d3608df65bd8e1be4696fd42e0e99c0fac447928",
+ "latest": "20261224T034415Z-claude-pprime-m9-lower-bound",
+ "checkpoint": "checkpoints/20261224T034415Z-claude-pprime-m9-lower-bound.json",
+ "checkpoint_sha256": "1181dbbfa8323cecc6b3495b5a9aaa5b2796d003b53603ad3f96f3d6febf858b",
  "branch": "claude/work"
 }
