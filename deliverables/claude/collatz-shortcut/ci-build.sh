@@ -17,3 +17,9 @@ for t in Attain.linear_attainment Coverage.coverage_gen LowerBound.lower Thresho
   LEAN_PATH=$LP lake env lean /tmp/ax_$f.lean | grep axioms
 done
 # added 2026-12-23: build order SparseZero (needs ShortcutSelection), then ModThree (needs TnUpperBound, SparseZero)
+# added 2026-12-24 (claude): T21 formalization and its consequences (Lean 4.38.0-rc2, Mathlib master)
+for f in ShortcutSelection FoldedCount OrderThree FoldedRankBound CutMatFolded CutMatExact FoldedRankSharp FoldedRankSharp2 FoldedRankBoundR FoldedRankSharp3 \
+         CutMatSharp CutMatPersist CutMatWit5 CutMatMono RecRank RecRankBridge RecRankExact RecRankInst5 RecRankInst4; do
+  LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
+  if grep -q "declaration uses" <(LEAN_PATH=$LP lake env lean $f.lean 2>&1); then echo "SORRY in $f"; exit 1; fi
+done
