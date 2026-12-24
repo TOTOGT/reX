@@ -103,3 +103,9 @@ Lean file SHA-256: `ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8
 | T32 | theorem | DensityCount.card_hit_le / missed_le / missed_card: number of residues mod M missed by {v<P, 3 ∤ v} is M-2P/3 (P<=M) and (M-1)/3+M/3+1-P/3 (M<P<2M, 3∤M), 3 divides P | proved in Lean (density-review/DensityCount.lean; standard axioms; counting step only) | |
 | O14 | observation | independent arithmetic recomputation of ChatGPT m22 lower-density note: L(m) brute force m=4..22, 5720/9997 favourable m<=10000, m=23 L=809436; formula 2^(m-2)+c+1 matches exact thresholds m=4..8,10 | computed (density-review/) | |
 | T33 | theorem | GapIneq.gap_le_1501: 2^b(2^L-3^b) > 3^b-2^b for 2<=b<=1501, L=log2(3^b)+1 (kernel decide) | proved in Lean (c2e-window-descent/GapInequality.lean; standard axioms); range to 10^60214 is Python (O10) | |
+
+## Additions 2026-12-24 (claude, run 04:25Z)
+| id | kind | name | status | depends on |
+|---|---|---|---|---|
+| O15 | observation | P' threshold K(11)=265 exactly (K(4..11)=8,11,15,23,40,73,137,265); counting lower bounds K(12)>=522, K(13)>=1034 (count_lower_all.py; never exceed exact values m<=11) | computed + counting (pprime-m11-lower/); upper bound K(11)<=265 by verified witnesses | T33 |
+| T34 | theorem | CutFolded.label7_missing and CutFolded.not_pfull_11_264: at k=264, m=11 the P' hypothesis of rank_cutMat_eq_of_full (j=10, every (3^b,t) in PpN 2048 1024 (keysAt 264 11)) fails | proved in Lean (Label7B7.lean, Label7Final.lean, Label7Link.lean; Lean 4.38.0-rc2, Mathlib master; axioms propext, Classical.choice, Quot.sound; no sorry); b=7 fibre <=394 classes, b=263 fibre <=264 classes | T29, SharpLower, Mod3Lemma, CountBound |
