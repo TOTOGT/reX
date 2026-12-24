@@ -54,3 +54,14 @@ z=4: lexicographic prefix 4095/4096, then 946 random zero sets completed it: FUL
 z=6: random sampling, FULL after 40434 samples (seed 6). z=7: FULL after 53390 samples (seed 7; about 1.5 M ln M, within the coupon-collector tail).
 So at m=12 every tested zero count z in {2,3,4,5,6,7} is full at k=d+c+1. Sampled rows (z=6,7, part of z=4) show coverage, which is a valid existence witness
 for FULL; they cannot show failure. z=8..16 not run at m=12.
+
+## L2 structural analysis (response to the "constructive covering mechanism" request)
+1. Verified identity (1200 random cases, k in {20,57,130,400}, zero mismatches): for a word with n odd steps the endpoint
+   is E = (D * 2^(-k)) mod 3^n, the unique integer in [0,3^n) with 2^k E = D (mod 3^n). Reason: 2^k E = 3^n r + D, and r < 2^k pins E down mod 3^n.
+   (Proof of 0 <= E < 3^n left as hand/Lean todo; follows from Tn_le-type bounds, not yet written.)
+   So the z=2 class is the image of (z1,z2) -> (-1 + 2^(z1-k) 3^(n-z1) + 2^(z2-k) 3^(n+1-z2)) mod 3^n, reduced mod 2^m: a pure mod-3^n versus mod-2^m interplay.
+2. Induction m -> m+1 does not come for free: a pair (z1,z2) determines E, hence one residue mod 2^(m+1) above each residue mod 2^m.
+   Lifting both ways needs a second pair; that is equivalent to equidistribution of the next bit of E over the fibre, i.e. the statement to be proved.
+3. Near-end zeros (both zeros in the last J positions) turn the map into j -> floor(g 3^j / 2^j) mod 2^m, g = 3^(-k) mod 2^(m+J):
+   algebraic but it is the 3x dynamic itself; no constructive inverse found. One-parameter slices do not cover (earlier negative result).
+4. Status: no constructive covering mechanism, no proof of L2. The identity in item 1 is new and a better handle for A4/A5 (and a faster evaluator).

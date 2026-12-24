@@ -1,6 +1,6 @@
 {
- "latest": "20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full",
- "checkpoint": "checkpoints/20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full.json",
- "checkpoint_sha256": "152cf9aabd05fd4d6bf406e7cac6cddeac0ab4acadaa6e0444466f7055880ef7",
+ "latest": "20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity",
+ "checkpoint": "checkpoints/20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity.json",
+ "checkpoint_sha256": "b3816f1acaa9ae6a3ee6d1de0d907c14c16e656a983d8751b9878cac08a58774",
  "branch": "claude/work"
 }
