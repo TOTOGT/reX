@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:04:48.455452+00:00",
+ "id": "20261224T030448Z-claude-recrank-m4-saturation-lean",
+ "items": [
+  {
+   "bytes": 4017,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/RecRankExact.lean"
+   ],
+   "note": "lake env lean, Lean 4.38.0-rc2 + Mathlib, no error, no sorry; standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/RecRankInst4.lean",
+   "sha256": "b296804a7812fe41df8f966c901d468d1b874868761d0df96dfb1840ba5bb9c2",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 268,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/RecRankInst4-axioms-report.txt",
+   "sha256": "33538e30a973571dec5306d4dc8a49cd4bbe4597e2572f741b406dd6bd6e4c1e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 7400,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum 4",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "d9d55e7e050be95a2fe2bac25af1775743d8c5b95f119ce339217b597f7323a2",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 10106,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "T31 appended",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "4599ccced3dc3539b409398e7c05c605c307949b389eac548afe8481e72a8bbe",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "faster Lean enumeration (e.g. witness lists instead of image dedup) for m>=5 instances"
+ ],
+ "not_claimed": [
+  "m=5 k=11 exact rank in Lean was attempted and abandoned (kernel too slow)",
+  "P' fullness for itinerary key sets in general not proved",
+  "no independent review"
+ ],
+ "parent_commit": "43d5c89c65cac49fbcf1fe319388df2d753be1b1",
+ "summary": "Lean (compiled, no sorry): m=4 rank saturation threshold is exactly 8 (rank 46 for k>=8, <=42 for k<=7), one below the fullness threshold 9, via the exact P'-full formula and kernel decide. Ledger T31.",
+ "topic": "recrank-m4-saturation-lean"
+}
