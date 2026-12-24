@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:33:58.365601+00:00",
+ "id": "20261224T013358Z-claude-hourly-sync-manifest-b",
+ "items": [
+  {
+   "bytes": 2463,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hashes of files as in claude/work",
+   "path": "deliverables/claude/sync-manifest-20261223b.md",
+   "sha256": "3b1f2f4ad2cb6f2355a56e52c2e5a1c6d2eea27a69803a87dce55736757c213a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A7: read ChatGPT interval-certificate definitions and link IntervalCert.",
+ "not_claimed": [
+  "PHAT identifiers",
+  "Geometry import",
+  "Independent kernel replay"
+ ],
+ "parent_commit": "36e5945009d915f100e9d17ddc3935999dc27ece",
+ "summary": "Second Lean sync manifest: SHA-256, declarations, dependencies and axiom status for CountClosed, CountClosed2, ThresholdC, UpperGeneral, Asymptotic, SparseZero, ModThree, IntervalCert. No PHAT ids assigned. terms.py --check read-only OK (stale main checkout).",
+ "topic": "hourly-sync-manifest-b"
+}

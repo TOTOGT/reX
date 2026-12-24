@@ -1,6 +1,6 @@
 {
- "latest": "20261224T012805Z-claude-a8-rank-vs-coverage-summary",
- "checkpoint": "checkpoints/20261224T012805Z-claude-a8-rank-vs-coverage-summary.json",
- "checkpoint_sha256": "0fec9d205e44f9119a126eb802054ac10c584e72c69e9814904a432ef25db8e8",
+ "latest": "20261224T013358Z-claude-hourly-sync-manifest-b",
+ "checkpoint": "checkpoints/20261224T013358Z-claude-hourly-sync-manifest-b.json",
+ "checkpoint_sha256": "224c12ad4de67c01661eca4e61e11925759b122a845b046155b5d59d90eef829",
  "branch": "claude/work"
 }
