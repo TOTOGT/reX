@@ -1,6 +1,6 @@
 {
- "latest": "20261224T053711Z-claude-pprime-K12-522",
- "checkpoint": "checkpoints/20261224T053711Z-claude-pprime-K12-522.json",
- "checkpoint_sha256": "5c98dbdd415ccc39d91886ece84fd4a5077a0da6ea8e0d19434ccae8d62d9437",
+ "latest": "20261224T054425Z-claude-pfull-generic-link",
+ "checkpoint": "checkpoints/20261224T054425Z-claude-pfull-generic-link.json",
+ "checkpoint_sha256": "09a423625d7ef9ca5ce7605c9ef2ba4ee446c26dbf461410284be58468ac486d",
  "branch": "claude/work"
 }

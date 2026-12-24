@@ -23,3 +23,7 @@ for f in ShortcutSelection FoldedCount OrderThree FoldedRankBound CutMatFolded C
   LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
   if grep -q "declaration uses" <(LEAN_PATH=$LP lake env lean $f.lean 2>&1); then echo "SORRY in $f"; exit 1; fi
 done
+# added 2026-12-24 (claude, run 05:25Z): generic P' non-fullness link; needs Label9 (for the instance check)
+for f in Label7Final Label7Link Label7Persist Label8 Label9 PfullGeneric PfullGenericInst; do
+  LEAN_PATH=$LP lake env lean -o /tmp/ol/$f.olean $f.lean
+done
