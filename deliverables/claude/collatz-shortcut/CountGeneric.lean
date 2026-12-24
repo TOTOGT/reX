@@ -63,12 +63,40 @@ lemma mod_split (M x t : ℤ) (hM : 0 < M) (ht0 : 0 ≤ t) (ht1 : t < M) (hx : x
   · left; rw [h] at hdec; linarith
   · right; rw [h] at hdec; linarith
 
+/-- residues mod `2^(j+1)` of the endpoints of the one-even-step fibre -/
+noncomputable def endRes (j k : ℕ) : Finset ℕ := (S1 k).image (fun s => (Tn k s % 2 ^ (j + 1)).toNat)
+
+noncomputable def pairRes (j k : ℕ) : Finset ℕ :=
+  (Finset.range (2 ^ j)).filter (fun t => t ∈ endRes j k ∧ t + 2 ^ j ∈ endRes j k)
+
+lemma endRes_card (j k : ℕ) : (endRes j k).card ≤ k := le_trans Finset.card_image_le (S1_card k)
+
+lemma pairRes_card (j k : ℕ) : 2 * (pairRes j k).card ≤ k := by
+  classical
+  have hdis : Disjoint (pairRes j k) ((pairRes j k).image (fun t => t + 2 ^ j)) := by
+    rw [Finset.disjoint_left]
+    intro x hx hx'
+    obtain ⟨y, hy, rfl⟩ := Finset.mem_image.mp hx'
+    have := Finset.mem_range.mp (Finset.mem_filter.mp hy).1
+    have := Finset.mem_range.mp (Finset.mem_filter.mp hx).1
+    omega
+  have hsub : pairRes j k ∪ (pairRes j k).image (fun t => t + 2 ^ j) ⊆ endRes j k := by
+    intro x hx
+    rcases Finset.mem_union.mp hx with h | h
+    · exact (Finset.mem_filter.mp h).2.1
+    · obtain ⟨y, hy, rfl⟩ := Finset.mem_image.mp h
+      exact (Finset.mem_filter.mp hy).2.2
+  have h1 := Finset.card_le_card hsub
+  rw [Finset.card_union_of_disjoint hdis, Finset.card_image_of_injective _ (fun a b h => by simpa using h)] at h1
+  have := endRes_card j k
+  omega
+
 theorem pair_in {j k b l Bd : ℕ} (hb1 : 1 ≤ b) (hBd : 3 ^ b * 2 ^ b + 3 ^ b ≤ Bd * 2 ^ b) (hBd2 : Bd ≤ 2 * 2 ^ (j + 1))
     (hfib : ∀ n ≤ k, 3 ^ n % 2 ^ j = 3 ^ l % 2 ^ j → n = b ∨ n + 1 = k) {t : ℕ} (ht : t < 2 ^ j)
     {r r' : ℤ} (h0 : 0 ≤ r) (h1 : r < 2 ^ k) (h0' : 0 ≤ r') (h1' : r' < 2 ^ k)
     (hl : 3 ^ odd (itin k r) % 2 ^ j = 3 ^ l % 2 ^ j) (hodd : odd (itin k r') = odd (itin k r))
-    (e1 : Tn k r % 2 ^ j = (t : ℤ)) (e2 : Tn k r % 2 ^ (j + 1) = (t : ℤ)) (e3 : Tn k r' % 2 ^ (j + 1) = (t : ℤ) + 2 ^ j) :
-    t ∈ classesG j Bd ∪ (S1 k).image (fun s => (Tn k s % 2 ^ j).toNat) := by
+    (e2 : Tn k r % 2 ^ (j + 1) = (t : ℤ)) (e3 : Tn k r' % 2 ^ (j + 1) = (t : ℤ) + 2 ^ j) :
+    t ∈ classesG j Bd ∪ pairRes j k := by
   have hle : odd (itin k r) ≤ k := by simpa [itin_length] using odd_le' (itin k r)
   rcases hfib _ hle hl with hb | hb
   · apply Finset.mem_union_left
@@ -87,23 +115,29 @@ theorem pair_in {j k b l Bd : ℕ} (hb1 : 1 ≤ b) (hBd : 3 ^ b * 2 ^ b + 3 ^ b 
   · apply Finset.mem_union_right
     have hr : r ∈ S1 k := by
       simp only [S1, Finset.mem_filter, Finset.mem_Ico]; exact ⟨⟨h0, h1⟩, by omega⟩
-    simp only [Finset.mem_image]
-    exact ⟨r, hr, by rw [e1]; simp⟩
+    have hr' : r' ∈ S1 k := by
+      simp only [S1, Finset.mem_filter, Finset.mem_Ico]; exact ⟨⟨h0', h1'⟩, by omega⟩
+    unfold pairRes
+    rw [Finset.mem_filter]
+    refine ⟨Finset.mem_range.mpr ht, ?_, ?_⟩
+    · unfold endRes; simp only [Finset.mem_image]; exact ⟨r, hr, by rw [e2]; simp⟩
+    · unfold endRes; simp only [Finset.mem_image]
+      refine ⟨r', hr', ?_⟩
+      rw [e3, show ((t : ℤ) + 2 ^ j) = ((t + 2 ^ j : ℕ) : ℤ) by push_cast; ring, Int.toNat_natCast]
 
 theorem missing_gen (j k b l Bd : ℕ) (hb1 : 1 ≤ b) (hBd : 3 ^ b * 2 ^ b + 3 ^ b ≤ Bd * 2 ^ b)
     (hBd2 : Bd ≤ 2 * 2 ^ (j + 1))
     (hfib : ∀ n ≤ k, 3 ^ n % 2 ^ j = 3 ^ l % 2 ^ j → n = b ∨ n + 1 = k)
-    (hcount : (classesG j Bd).card + k < 2 ^ j) :
+    (hcount : (classesG j Bd).card + k / 2 < 2 ^ j) :
     ∃ t : ℤ, 0 ≤ t ∧ t < 2 ^ j ∧ ∀ r r' : ℤ, 0 ≤ r → r < 2 ^ k → 0 ≤ r' → r' < 2 ^ k →
       3 ^ odd (itin k r) % 2 ^ j = 3 ^ l % 2 ^ j → odd (itin k r') = odd (itin k r) →
       Tn k r % 2 ^ j = t → Tn k r' % 2 ^ j = t → Tn k r % 2 ^ (j + 1) = Tn k r' % 2 ^ (j + 1) := by
   classical
-  have hB : ((S1 k).image (fun s => (Tn k s % 2 ^ j).toNat)).card ≤ k :=
-    le_trans Finset.card_image_le (S1_card k)
-  have hU : (classesG j Bd ∪ (S1 k).image (fun s => (Tn k s % 2 ^ j).toNat)).card < (Finset.range (2 ^ j)).card := by
-    have := Finset.card_union_le (classesG j Bd) ((S1 k).image (fun s => (Tn k s % 2 ^ j).toNat))
+  have hB : (pairRes j k).card ≤ k / 2 := by have := pairRes_card j k; omega
+  have hU : (classesG j Bd ∪ pairRes j k).card < (Finset.range (2 ^ j)).card := by
+    have := Finset.card_union_le (classesG j Bd) (pairRes j k)
     simp only [Finset.card_range]; omega
-  obtain ⟨t, ht, htU⟩ : ∃ t ∈ Finset.range (2 ^ j), t ∉ classesG j Bd ∪ (S1 k).image (fun s => (Tn k s % 2 ^ j).toNat) := by
+  obtain ⟨t, ht, htU⟩ : ∃ t ∈ Finset.range (2 ^ j), t ∉ classesG j Bd ∪ pairRes j k := by
     by_contra h
     push Not at h
     exact absurd (Finset.card_le_card (fun t ht => h t ht)) (by omega)
@@ -119,8 +153,8 @@ theorem missing_gen (j k b l Bd : ℕ) (hb1 : 1 ≤ b) (hBd : 3 ^ b * 2 ^ b + 3 
   have hlt : 3 ^ odd (itin k r') % 2 ^ j = 3 ^ l % 2 ^ j := by rw [hodd]; exact hl
   rcases hx with hx | hx <;> rcases hy with hy | hy
   · exact hne (by rw [hx, hy])
-  · exact htU (pair_in hb1 hBd hBd2 hfib htlt h0 h1 h0' h1' hl hodd e1 hx hy)
-  · exact htU (pair_in hb1 hBd hBd2 hfib htlt h0' h1' h0 h1 hlt hodd.symm e3 hy hx)
+  · exact htU (pair_in hb1 hBd hBd2 hfib htlt h0 h1 h0' h1' hl hodd hx hy)
+  · exact htU (pair_in hb1 hBd hBd2 hfib htlt h0' h1' h0 h1 hlt hodd.symm hy hx)
   · exact hne (by rw [hx, hy])
 
 end CutFolded

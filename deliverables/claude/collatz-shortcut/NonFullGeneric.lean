@@ -7,7 +7,7 @@ import Label7Persist
 
 `not_pfull_gen_le`: for level `j`, depth `k`, label `l`, small odd count `b >= 1` with endpoint bound `Bd`, if 3 has order
 `> k` mod `2^(j+1)` (checked by `ord`), the only odd counts `n <= k` with `3^n = 3^l (mod 2^j)` are `b` and `k-1`, and
-`#classesG j Bd + k < 2^j`, then for every `k' <= k` the P' hypothesis of `rank_cutMat_eq_of_full` at level `j` fails.
+`#classesG j Bd + k/2 < 2^j`, then for every `k' <= k` the P' hypothesis of `rank_cutMat_eq_of_full` at level `j` fails.
 -/
 
 set_option maxRecDepth 100000
@@ -35,7 +35,7 @@ theorem not_pfull_gen_le (j k l b Bd : ℕ) (hb1 : 1 ≤ b) (hBd : 3 ^ b * 2 ^ b
     (hBd2 : Bd ≤ 2 * 2 ^ (j + 1))
     (ord : ∀ d < k + 1, 0 < d → 3 ^ d % 2 ^ (j + 1) ≠ 1)
     (hfib : ∀ n ≤ k, 3 ^ n % 2 ^ j = 3 ^ l % 2 ^ j → n = b ∨ n + 1 = k)
-    (hcount : (classesG j Bd).card + k < 2 ^ j) {k' : ℕ} (hk : k' ≤ k) :
+    (hcount : (classesG j Bd).card + k / 2 < 2 ^ j) {k' : ℕ} (hk : k' ≤ k) :
     ¬ (∀ (b : ℕ) (t : ZMod (2 ^ j)),
       ((3 : ZMod (2 ^ j)) ^ b, t) ∈ PpN (2 ^ (j + 1)) (2 ^ j) (pow_dvd_pow 2 (Nat.le_succ j)) (keysAt k' (j + 1))) := by
   intro hfull
@@ -68,7 +68,21 @@ theorem not_pfull_14_gen {k' : ℕ} (hk : k' ≤ 2058) : ¬ (∀ (b : ℕ) (t : 
   not_pfull_gen_le 13 2058 9 9 19722 (by norm_num) (by norm_num) (by norm_num)
     (by decide +kernel) (by decide +kernel) (by decide +kernel) hk
 
+/-- m = 15 (j = 14), k = 4107, label 10: NEW in Lean, K(15) >= 4108 on the P' route (needs the k/2 pairing bound) -/
+theorem not_pfull_15_gen {k' : ℕ} (hk : k' ≤ 4107) : ¬ (∀ (b : ℕ) (t : ZMod (2 ^ 14)),
+      ((3 : ZMod (2 ^ 14)) ^ b, t) ∈ PpN (2 ^ (14 + 1)) (2 ^ 14) (pow_dvd_pow 2 (Nat.le_succ 14)) (keysAt k' (14 + 1))) :=
+  not_pfull_gen_le 14 4107 10 10 59107 (by norm_num) (by norm_num) (by norm_num)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) hk
+
+/-- m = 16 (j = 15), k = 8203, label 10: NEW in Lean, K(16) >= 8204 on the P' route -/
+theorem not_pfull_16_gen {k' : ℕ} (hk : k' ≤ 8203) : ¬ (∀ (b : ℕ) (t : ZMod (2 ^ 15)),
+      ((3 : ZMod (2 ^ 15)) ^ b, t) ∈ PpN (2 ^ (15 + 1)) (2 ^ 15) (pow_dvd_pow 2 (Nat.le_succ 15)) (keysAt k' (15 + 1))) :=
+  not_pfull_gen_le 15 8203 10 10 59107 (by norm_num) (by norm_num) (by norm_num)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) hk
+
 end CutFolded
+#print axioms CutFolded.not_pfull_15_gen
+#print axioms CutFolded.not_pfull_16_gen
 #print axioms CutFolded.not_pfull_gen_le
 #print axioms CutFolded.not_pfull_11_gen
 #print axioms CutFolded.not_pfull_12_gen
