@@ -22,7 +22,7 @@ int main(int argc,char**argv){
   // 3^{-1} mod 2^W via Newton on bigs: use inverse of 3 = (2^W*2+1)/3 style: compute by iterating x=x*(2-3x)
   auto mul=[&](const Big&x,const Big&y){Big r;memset(&r,0,sizeof r);for(int i=0;i<L;i++){u128 c=0;for(int j=0;i+j<L;j++){c+=(u128)x.a[i]*y.a[j]+r.a[i+j];r.a[i+j]=(u64)c;c>>=64;}}maskW(r,W);return r;};
   Big inv;memset(&inv,0,sizeof inv);inv.a[0]=1; Big three;memset(&three,0,sizeof three);three.a[0]=3; Big two;memset(&two,0,sizeof two);two.a[0]=2;
-  for(int it=0;it<10;it++){Big t=mul(three,inv); t=neg(t,W); t=add(t,two); maskW(t,W); inv=mul(inv,t);}
+  for(int it=0;it<12;it++){Big t=mul(three,inv); t=neg(t,W); t=add(t,two); maskW(t,W); inv=mul(inv,t);}
   Big chk=mul(three,inv); if(chk.a[0]!=1){fprintf(stderr,"inverse failed\n");return 1;}
   std::vector<Big> ip(K+2); memset(&ip[0],0,sizeof(Big)); ip[0].a[0]=1; for(int j=1;j<=K+1;j++)ip[j]=mul(ip[j-1],inv);
   std::vector<std::vector<Big>> T(K+2,std::vector<Big>(K)); for(int j=1;j<=K;j++)for(int n=0;n<K;n++){T[j][n]=shl(ip[j],n);maskW(T[j][n],W);}
