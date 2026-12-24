@@ -1,6 +1,6 @@
 {
- "latest": "20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity",
- "checkpoint": "checkpoints/20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity.json",
- "checkpoint_sha256": "b3816f1acaa9ae6a3ee6d1de0d907c14c16e656a983d8751b9878cac08a58774",
+ "latest": "20261224T012212Z-claude-m10-k263-exact-rank",
+ "checkpoint": "checkpoints/20261224T012212Z-claude-m10-k263-exact-rank.json",
+ "checkpoint_sha256": "25fc1d710bda6ce33999cbc4aa954157b4e62f648deab2f6004c417e4fffa2e7",
  "branch": "claude/work"
 }
