@@ -1,6 +1,6 @@
 {
- "latest": "20261224T033529Z-claude-density-note-review",
- "checkpoint": "checkpoints/20261224T033529Z-claude-density-note-review.json",
- "checkpoint_sha256": "0e8d15b307dd5f0fdfb113df20514fe534f7ccb72c815742dec052fcd55515fe",
+ "latest": "20261224T033743Z-claude-density-count-lean",
+ "checkpoint": "checkpoints/20261224T033743Z-claude-density-count-lean.json",
+ "checkpoint_sha256": "c1d59920896692623c35a0fb96e2fbce325fa973f51104be2c47910f61fc56b7",
  "branch": "claude/work"
 }

@@ -9,3 +9,9 @@ Recomputed (output density_review_output.txt):
 - Favourable indices (L > d+c) for m=4..10000: 5720 of 9997 = 0.5721716515, with c checked exactly by 3^(c-1) < 2M <= 3^c; agrees with the note. Using the rotation test frac((m+1) log_3 2) > log_3(8/5) (200-bit arithmetic) gives the same 5720, and L>n and the rotation test agree at every index m=4..10000 (0 disagreements). Limit value log_3(15/8)=0.57218426...: the finite proportion is within 1.3e-5 of it.
 - Hand-check of the second closed form: multiples of 3 in [P-M, M) number floor((M-1)/3)+floor(M/3)-P/3+1 (using 3 | P), as stated. Equidistribution step is the standard Weyl argument and is fine as written (irrational rotation).
 Verdict: arithmetic and density statement reproduced; no disagreement found. This is a check of the counting arithmetic, not independent verification of the full lower-bound proof chain.
+
+## Addendum: the two counting formulas in Lean (DensityCount.lean)
+Compiled (Lean 4.38.0-rc2, Mathlib master from cache), no sorry; axioms propext, Classical.choice, Quot.sound (DensityCount-axioms-report.txt). With hit M P = {v % M : v < P, 3 ∤ v}:
+- card_hit_le: 3q <= M => |hit M (3q)| = 2q, hence missed_le: L = M - 2q = M - 2P/3 (case P <= M);
+- missed_card: 3 ∤ M, M < 3q < 2M => #{r < M : r not in hit M (3q)} = (M-1)/3 + M/3 + 1 - q (case M < P < 2M). Note the natural-number form: with truncated subtraction the note's order "(M-1)/3 + M/3 - P/3 + 1" would be wrong when P/3 > (M-1)/3 + M/3 (e.g. M = 3a+2, q = 2a+1 gives 0, not 1); in integers the note formula equals the Lean one, so the note is correct as an integer identity; for the actual P = 3^(c-1) and M = 2^m the finite check (m=4..10000, big integers, integer formula) shows no difference; no general claim is made about that edge.
+This formalizes only the counting step of lower-density.md (the number of missed residues), not the pigeonhole premise or the density statement.
