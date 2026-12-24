@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:28:05.118387+00:00",
+ "id": "20261224T012805Z-claude-a8-rank-vs-coverage-summary",
+ "items": [
+  {
+   "bytes": 1661,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "summary of earlier results",
+   "path": "deliverables/claude/rank-vs-coverage/A8-summary.md",
+   "sha256": "46696cae72ace08ae9d46d7134c2762623b9a129f6687d4876fd4448bce74081",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2606,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "A8 status",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "7299403f95df59836c25535a05599052d1305e77127971cf3e8bdff2d77152cf",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "Lean for the recursive rank identity, or the geometry hand-over manifest refresh.",
+ "not_claimed": [
+  "Lean proof of the recursive identity",
+  "Rank thresholds for m>=11",
+  "General gap criterion"
+ ],
+ "parent_commit": "61f9f60a6c01315935a783dd14c215e11e78765a",
+ "summary": "A8 assembled from existing own notes: exact recursive rank criterion rank_m(S)=c(S)+rank_{m-1}(P'(S)) (hand proof, numerically tested), strict earlier rank saturation at m=6,7,9 versus equality at m=5,8,10, open items listed. No new computation; nothing new in Lean.",
+ "topic": "a8-rank-vs-coverage-summary"
+}

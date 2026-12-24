@@ -1,6 +1,6 @@
 {
- "latest": "20261224T012742Z-claude-lean-interval-certificate-arithmetic",
- "checkpoint": "checkpoints/20261224T012742Z-claude-lean-interval-certificate-arithmetic.json",
- "checkpoint_sha256": "231591a85e605c89d0a20cc14e042b6be7b49048efaf79b344d7572b494d65d0",
+ "latest": "20261224T012805Z-claude-a8-rank-vs-coverage-summary",
+ "checkpoint": "checkpoints/20261224T012805Z-claude-a8-rank-vs-coverage-summary.json",
+ "checkpoint_sha256": "0fec9d205e44f9119a126eb802054ac10c584e72c69e9814904a432ef25db8e8",
  "branch": "claude/work"
 }
