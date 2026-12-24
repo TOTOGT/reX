@@ -48,3 +48,9 @@ Lexicographic prefixes use only small first-zero positions, so full coverage the
 ## m=12 z=4,5 (prefix batches, 140 s cap)
 z=4: first 45000 lexicographic zero sets hit 4095/4096 residues (one missing; prefix only, NOT a failure, later zero sets untested).
 z=5: first 33713 hit all 4096. z=6 not finished (timeout). Together with the z=2,3 rows this leaves z=4 and z>=6 open at m=12.
+
+## m=12 completion for z=4,6,7 (k=1034)
+z=4: lexicographic prefix 4095/4096, then 946 random zero sets completed it: FULL.
+z=6: random sampling, FULL after 40434 samples (seed 6). z=7: FULL after 53390 samples (seed 7; about 1.5 M ln M, within the coupon-collector tail).
+So at m=12 every tested zero count z in {2,3,4,5,6,7} is full at k=d+c+1. Sampled rows (z=6,7, part of z=4) show coverage, which is a valid existence witness
+for FULL; they cannot show failure. z=8..16 not run at m=12.

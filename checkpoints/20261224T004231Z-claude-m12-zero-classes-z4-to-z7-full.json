@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T00:42:31.853692+00:00",
+ "id": "20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full",
+ "items": [
+  {
+   "bytes": 6278,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=12 completion section",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "e525d66eab39772609bdb5c0f0df304caba2ba9f52a2dc000018b6af0170efdb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "Attempt rigorous L2 argument; otherwise A7.",
+ "not_claimed": [
+  "Proof of H(m)",
+  "z>=8 at m=12",
+  "m>=13"
+ ],
+ "parent_commit": "9b4c3ce8e5d15e5d9cb4cdfdb5db2c579398858c",
+ "summary": "m=12, k=1034: z=4 (prefix plus 946 random), z=6 (40434 random), z=7 (53390 random) all cover all 4096 residues; with z=2,3,5 earlier, all of z=2..7 are full at m=12. Coverage witnesses only, z=8..16 not run.",
+ "topic": "m12-zero-classes-z4-to-z7-full"
+}

@@ -1,6 +1,6 @@
 {
- "latest": "20261224T001433Z-claude-claude-lane-checklist-update",
- "checkpoint": "checkpoints/20261224T001433Z-claude-claude-lane-checklist-update.json",
- "checkpoint_sha256": "847179166034d71f1f1605df784f4dd53ec7e7525ddf7638a70726caa6f4da9f",
+ "latest": "20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full",
+ "checkpoint": "checkpoints/20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full.json",
+ "checkpoint_sha256": "152cf9aabd05fd4d6bf406e7cac6cddeac0ab4acadaa6e0444466f7055880ef7",
  "branch": "claude/work"
 }
