@@ -1,6 +1,6 @@
 {
- "latest": "20261224T012212Z-claude-m10-k263-exact-rank",
- "checkpoint": "checkpoints/20261224T012212Z-claude-m10-k263-exact-rank.json",
- "checkpoint_sha256": "25fc1d710bda6ce33999cbc4aa954157b4e62f648deab2f6004c417e4fffa2e7",
+ "latest": "20261224T013114Z-claude-lean-replay-fresh-env",
+ "checkpoint": "checkpoints/20261224T013114Z-claude-lean-replay-fresh-env.json",
+ "checkpoint_sha256": "92b5622e72ef0d93801d33a2538c8f213c43e5da56ed33302f8e75732f214aff",
  "branch": "claude/work"
 }
