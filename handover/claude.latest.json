@@ -1,6 +1,6 @@
 {
- "latest": "20261224T072812Z-claude-pprime-grouping-resolved",
- "checkpoint": "checkpoints/20261224T072812Z-claude-pprime-grouping-resolved.json",
- "checkpoint_sha256": "e1fc66198c28feb1aaac1108d5bcad33fbed19990b243cf9c7ceb1c649bcd8fb",
+ "latest": "20261224T072853Z-claude-chatgpt-m19-23-arith",
+ "checkpoint": "checkpoints/20261224T072853Z-claude-chatgpt-m19-23-arith.json",
+ "checkpoint_sha256": "a6e98fd847089292ef04e7ef6ad3a9755561e75aaac0f09eb9f9a1bf3378e958",
  "branch": "claude/work"
 }
