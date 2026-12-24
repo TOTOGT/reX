@@ -1,6 +1,6 @@
 {
- "latest": "20261224T072853Z-claude-chatgpt-m19-23-arith",
- "checkpoint": "checkpoints/20261224T072853Z-claude-chatgpt-m19-23-arith.json",
- "checkpoint_sha256": "a6e98fd847089292ef04e7ef6ad3a9755561e75aaac0f09eb9f9a1bf3378e958",
+ "latest": "20261224T074343Z-claude-lean-replay-newest",
+ "checkpoint": "checkpoints/20261224T074343Z-claude-lean-replay-newest.json",
+ "checkpoint_sha256": "422fd706d41e816e98726e4c4723f2f14b8b1d6f558ddaa12ba66074c0907305",
  "branch": "claude/work"
 }
