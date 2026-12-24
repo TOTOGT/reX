@@ -1,0 +1,31 @@
+m=3 k=2 |keys|=3 rec=3 graphrank=3 target=14 cutMat(itinerary)=3
+m=3 k=3 |keys|=5 rec=5 graphrank=5 target=14 cutMat(itinerary)=5
+m=3 k=4 |keys|=8 rec=8 graphrank=8 target=14 cutMat(itinerary)=8
+m=3 k=5 |keys|=11 rec=11 graphrank=11 target=14 cutMat(itinerary)=11
+m=3 k=6 |keys|=13 rec=13 graphrank=13 target=14 cutMat(itinerary)=13
+m=3 k=7 |keys|=15 rec=14 graphrank=14 target=14 cutMat(itinerary)=14
+m=3 k=8 |keys|=16 rec=14 graphrank=14 target=14 cutMat(itinerary)=14
+m=4 k=3 |keys|=7 rec=7 graphrank=7 target=46 cutMat(itinerary)=7
+m=4 k=4 |keys|=11 rec=11 graphrank=11 target=46 cutMat(itinerary)=11
+m=4 k=5 |keys|=18 rec=18 graphrank=18 target=46 cutMat(itinerary)=18
+m=4 k=6 |keys|=28 rec=28 graphrank=28 target=46 cutMat(itinerary)=28
+m=4 k=7 |keys|=44 rec=40 graphrank=40 target=46 cutMat(itinerary)=40
+m=4 k=8 |keys|=57 rec=46 graphrank=46 target=46 cutMat(itinerary)=46
+m=4 k=9 |keys|=64 rec=46 graphrank=46 target=46
+m=4 k=10 |keys|=64 rec=46 graphrank=46 target=46
+m=5 k=6 |keys|=36 rec=36 graphrank=36 target=174
+m=5 k=7 |keys|=63 rec=63 graphrank=63 target=174
+m=5 k=8 |keys|=105 rec=104 graphrank=104 target=174
+m=5 k=9 |keys|=148 rec=137 graphrank=137 target=174
+m=5 k=10 |keys|=188 rec=154 graphrank=154 target=174
+m=5 k=11 |keys|=219 rec=164 graphrank=164 target=174
+m=5 k=12 |keys|=244 rec=173 graphrank=173 target=174
+m=5 k=13 |keys|=256 rec=174 graphrank=174 target=174
+m=6 k=10 |keys|=288 rec=287 graphrank=287 target=686
+m=6 k=11 |keys|=375 rec=360 graphrank=360 target=686
+m=6 k=12 |keys|=447 rec=414 graphrank=414 target=686
+m=6 k=13 |keys|=513 rec=460 graphrank=460 target=686
+m=6 k=14 |keys|=581 rec=501 graphrank=501 target=686
+m=6 k=15 |keys|=655 rec=537 graphrank=537 target=686
+m=6 k=16 |keys|=720 rec=568 graphrank=568 target=686
+cases 30, mismatches 0
