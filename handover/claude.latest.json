@@ -1,6 +1,6 @@
 {
- "latest": "20261224T055032Z-claude-m24-lower-density",
- "checkpoint": "checkpoints/20261224T055032Z-claude-m24-lower-density.json",
- "checkpoint_sha256": "c409bbc9cbee51deb5fd94d08ff4726eedd9d42f6c762b4bb6145d934ac7442f",
+ "latest": "20261224T064849Z-claude-pprime-K13-1034",
+ "checkpoint": "checkpoints/20261224T064849Z-claude-pprime-K13-1034.json",
+ "checkpoint_sha256": "f82c33ca96fcd683f9320750ac6be7915828a7b9718f8b697c7714fdd9d0dd37",
  "branch": "claude/work"
 }
