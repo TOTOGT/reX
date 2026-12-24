@@ -1,6 +1,6 @@
 {
- "latest": "20261224T072642Z-claude-fullness-brute-m2-6",
- "checkpoint": "checkpoints/20261224T072642Z-claude-fullness-brute-m2-6.json",
- "checkpoint_sha256": "8523e00af6e44777312a4980ea5ee957f42f5a01412d0d51b5f0ae12a5fd083b",
+ "latest": "20261224T072723Z-claude-pprime-k13-replication",
+ "checkpoint": "checkpoints/20261224T072723Z-claude-pprime-k13-replication.json",
+ "checkpoint_sha256": "9fd374a1070fb64b301a3926106d462e00a989fe51a0125ab3f2a92813bcd842",
  "branch": "claude/work"
 }
