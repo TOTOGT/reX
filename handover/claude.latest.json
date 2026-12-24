@@ -1,6 +1,6 @@
 {
- "latest": "20261224T034438Z-claude-ledger-update-0325Z",
- "checkpoint": "checkpoints/20261224T034438Z-claude-ledger-update-0325Z.json",
- "checkpoint_sha256": "cea13cb5fa532e1e13de745fca2bbd41c75f612fac741958c5321782db528811",
+ "latest": "20261224T034633Z-claude-pprime-threshold-m9",
+ "checkpoint": "checkpoints/20261224T034633Z-claude-pprime-threshold-m9.json",
+ "checkpoint_sha256": "a3ef25b41ed2ebd7b982043194add4243f3e82a3a575a14a2732d8d440fe56ff",
  "branch": "claude/work"
 }
