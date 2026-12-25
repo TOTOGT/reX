@@ -98,7 +98,7 @@ example : ¬ Threshold.Full (2 ^ (8 - 2) + 6) 8 := by
 
 /-- Among two consecutive `j` there is a level `m` of case A: `cdef m = j' + 1`, `3^j' <= 2^m`, `j <= j'`,
 and `j < m`.  (Let `L = log2 (3^j)`; either `m = L+1` works, or `m = L+2` with `j' = j+1`.) -/
-theorem exists_caseA (j : ℕ) : ∃ m j', j ≤ j' ∧ j < m ∧ cdef m = j' + 1 ∧ 3 ^ j' ≤ 2 ^ m := by
+theorem exists_caseA (j : ℕ) : ∃ m j', j ≤ j' ∧ j' ≤ j + 1 ∧ j < m ∧ cdef m = j' + 1 ∧ 3 ^ j' ≤ 2 ^ m := by
   set L := Nat.log 2 (3 ^ j) with hL
   have h1 : 2 ^ L ≤ 3 ^ j := Nat.pow_log_le_self 2 (by positivity)
   have h2 : 3 ^ j < 2 ^ (L + 1) := Nat.lt_pow_succ_log_self (by norm_num) _
@@ -110,11 +110,11 @@ theorem exists_caseA (j : ℕ) : ∃ m j', j ≤ j' ∧ j < m ∧ cdef m = j' + 
   have e3 : 3 ^ (j + 1) = 3 * 3 ^ j := by ring
   have e3' : 3 ^ (j + 1 + 1) = 9 * 3 ^ j := by ring
   by_cases hc : 2 ^ (L + 2) ≤ 3 ^ (j + 1)
-  · refine ⟨L + 1, j, le_refl _, hjL, cdef_unique (L + 1) (j + 1) (by omega) ?_ ?_, h2.le⟩
+  · refine ⟨L + 1, j, le_refl _, by omega, hjL, cdef_unique (L + 1) (j + 1) (by omega) ?_ ?_, h2.le⟩
     · simp only [Nat.add_sub_cancel]; rw [pow_succ] at h2 ⊢; omega
     · rw [pow_succ] at hc ⊢; omega
   · have hc := Nat.lt_of_not_ge hc
-    refine ⟨L + 2, j + 1, by omega, by omega, cdef_unique (L + 2) (j + 2) (by omega) ?_ ?_, hc.le⟩
+    refine ⟨L + 2, j + 1, by omega, le_refl _, by omega, cdef_unique (L + 2) (j + 2) (by omega) ?_ ?_, hc.le⟩
     · simp only [show j + 2 - 1 = j + 1 by omega]
       have p2 : 2 ^ (L + 2) = 4 * 2 ^ L := by ring
       omega
@@ -125,9 +125,57 @@ theorem exists_caseA (j : ℕ) : ∃ m j', j ≤ j' ∧ j < m ∧ cdef m = j' + 
 /-- Infinitely many levels `m` satisfy the counting lower bound `k*(m) >= 2^(m-2) + cdef m + 1`. -/
 theorem infinitely_many_counting (N : ℕ) :
     ∃ m, N ≤ m ∧ ¬ Threshold.Full (2 ^ (m - 2) + cdef m) m := by
-  obtain ⟨m, j', hj, hm, hc, hA⟩ := exists_caseA (N + 7)
+  obtain ⟨m, j', hj, -, hm, hc, hA⟩ := exists_caseA (N + 7)
   refine ⟨m, by omega, universal_counting_le m (by omega) (by rw [hc]; simpa using hA)⟩
 
+/-- Case-A levels have `m <= 2 j' + 1`. -/
+lemma caseA_m_le (m j' : ℕ) (hc : cdef m = j' + 1) : m ≤ 2 * j' + 1 := by
+  have h := cdef_spec m
+  rw [hc] at h
+  have h4 : 3 ^ (j' + 1) ≤ 4 ^ (j' + 1) := Nat.pow_le_pow_left (by norm_num) _
+  have h5 : (4 : ℕ) ^ (j' + 1) = 2 ^ (2 * j' + 2) := by
+    rw [show (4:ℕ) = 2 ^ 2 by norm_num, ← pow_mul]; ring_nf
+  have h6 : 2 ^ (m + 1) ≤ 2 ^ (2 * j' + 2) := by rw [pow_succ]; omega
+  have := (Nat.pow_le_pow_iff_right (by norm_num : 1 < 2)).1 h6
+  omega
+
+/-- Lower density of the case-A levels: at least `I - 4` of the levels `7 <= m <= 4 I`
+(so lower density >= 1/4; the true value is about 0.369). -/
+theorem caseA_density (I : ℕ) :
+    I - 4 ≤ ((Finset.Icc 7 (4 * I)).filter (fun m => 3 ^ (cdef m - 1) ≤ 2 ^ m)).card := by
+  choose f g hg1 hg2 hg3 hg4 hg5 using fun i : ℕ => exists_caseA (2 * i)
+  have key : ((Finset.Ico 4 I).image f).card ≤
+      ((Finset.Icc 7 (4 * I)).filter (fun m => 3 ^ (cdef m - 1) ≤ 2 ^ m)).card := by
+    apply Finset.card_le_card
+    intro m hm
+    obtain ⟨i, hi, rfl⟩ := Finset.mem_image.1 hm
+    have hi' := Finset.mem_Ico.1 hi
+    have hle := caseA_m_le (f i) (g i) (hg4 i)
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    refine ⟨⟨by have := hg3 i; omega, by have := hg2 i; omega⟩, ?_⟩
+    rw [hg4 i]; simpa using hg5 i
+  have hinj : Set.InjOn f (Finset.Ico 4 I : Set ℕ) := by
+    intro i _ i' _ h
+    have e1 := hg4 i
+    have e2 := hg4 i'
+    rw [h] at e1
+    have : g i = g i' := by omega
+    have := hg1 i; have := hg2 i; have := hg1 i'; have := hg2 i'
+    omega
+  rw [Finset.card_image_of_injOn hinj, Nat.card_Ico] at key
+  exact key
+
+open Classical in
+/-- Lower density (>= 1/4) of the levels with the Lean-proved counting lower bound `k*(m) >= d+c+1`. -/
+theorem counting_levels_density (I : ℕ) :
+    I - 4 ≤ ((Finset.Icc 7 (4 * I)).filter
+      (fun m => ¬ Threshold.Full (2 ^ (m - 2) + cdef m) m)).card := by
+  refine (caseA_density I).trans (Finset.card_le_card fun m hm => ?_)
+  simp only [Finset.mem_filter, Finset.mem_Icc] at hm ⊢
+  exact ⟨hm.1, universal_counting_le m hm.1.1 hm.2⟩
+
+#print axioms counting_levels_density
+#print axioms caseA_density
 #print axioms infinitely_many_counting
 #print axioms universal_counting_le
 #print axioms universal_counting
