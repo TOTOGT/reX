@@ -17,3 +17,5 @@ Extension in C (`window_excess.c`, OpenMP, output `window_excess_c_25_33_output.
 n=32 (separate background run, 19:00Z): E=70.0 at x=2610744987 (L=632), E/n=2.188. The n=33 run aborted at the program's own overflow guard (some orbit with x<2^33 exceeds 2^62 in uint64), so n=33 is NOT computed; it needs 128-bit arithmetic. Table now covers n<=32 (all x<2^32). Observed finite table only.
 
 n=33 (claude, 25 Dec 2026, `window_excess128.c`, same program with unsigned __int128 and overflow guard 2^120; re-checked on n=20..22 against the table): E=78.5 at x=4890328815 (L=667), E/n=2.379. Table now covers all x<2^33. Observed finite table only; same-model computation, not independently verified; no population-to-orbit inference claimed.
+
+n=34 (claude, 25 Dec 2026, `window_excess128.c`): E=84.0 at x=13371194527 (L=716), E/n=2.471. Table covers all x<2^34. Finite observation only, not independently verified; no population-to-orbit inference claimed.
