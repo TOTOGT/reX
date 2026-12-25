@@ -90,6 +90,87 @@ theorem universal_counting (m : ℕ) (hm : 7 ≤ m)
   · exact universal_counting_le m hm h
   · exact universal_counting_gt m hm (by omega) hH
 
+/-- The hypothesis of `universal_counting`. -/
+def Hlev (m : ℕ) : Prop := 3 ^ (cdef m - 1) + 3 * (cdef m - 1) + 5 < 5 * 2 ^ (m - 2)
+
+/-- A failing level is followed by a good level within two steps: `¬H m → H (m+1) ∨ H (m+2)` (m >= 7). -/
+theorem H_or_next (m : ℕ) (hm : 7 ≤ m) : ¬ Hlev m → Hlev (m + 1) ∨ Hlev (m + 2) := by
+  intro hnH
+  unfold Hlev at hnH
+  obtain ⟨hb_lt, hb_ge⟩ := cdef_bounds m
+  have hc1 := cdef_pos m
+  set c := cdef m with hc
+  have hx := m_lt_pow m hm
+  have h4 : 2 ^ m = 4 * 2 ^ (m - 2) := by
+    rw [show m = (m - 2) + 2 by omega, pow_add]; simp; ring
+  have h128 : 128 ≤ 2 ^ m := by
+    calc 128 = 2 ^ 7 := by norm_num
+      _ ≤ 2 ^ m := Nat.pow_le_pow_right (by norm_num) hm
+  have hc2 : 2 ≤ c := by
+    by_contra h
+    have : c = 1 := by omega
+    rw [this] at hb_ge; omega
+  have hbm : c - 1 ≤ m := by
+    by_contra h
+    have h1 : 2 ^ (m + 1) ≤ 2 ^ (c - 1) := Nat.pow_le_pow_right (by norm_num) (by omega)
+    have h2 : 2 ^ (c - 1) ≤ 3 ^ (c - 1) := Nat.pow_le_pow_left (by norm_num) _
+    rw [pow_succ] at h1
+    omega
+  have e3 : 3 ^ c = 3 * 3 ^ (c - 1) := by
+    rw [show c = (c - 1) + 1 by omega, pow_succ]; simp; ring
+  have q1 : 2 ^ (m + 1) = 8 * 2 ^ (m - 2) := by rw [pow_succ]; omega
+  have q2 : 2 ^ (m + 2) = 16 * 2 ^ (m - 2) := by rw [pow_succ, pow_succ]; omega
+  have r1 : 2 ^ (m + 1 - 2) = 2 * 2 ^ (m - 2) := by
+    rw [show m + 1 - 2 = (m - 2) + 1 by omega, pow_succ]; ring
+  have r2 : 2 ^ (m + 2 - 2) = 4 * 2 ^ (m - 2) := by
+    rw [show m + 2 - 2 = (m - 2) + 2 by omega, pow_add]; ring
+  by_cases hcase : 16 * 2 ^ (m - 2) ≤ 3 ^ c
+  · left
+    have hu : cdef (m + 1) = c := cdef_unique (m + 1) c (by omega) (by omega) (by omega)
+    unfold Hlev; rw [hu]; omega
+  · right
+    push Not at hcase
+    have hu1 : cdef (m + 1) = c + 1 :=
+      cdef_unique (m + 1) (c + 1) (by omega) (by simp only [Nat.add_sub_cancel]; omega)
+        (by rw [show c + 1 = c + 1 from rfl, pow_succ]; omega)
+    have hu2 : cdef (m + 2) = c + 1 :=
+      cdef_unique (m + 2) (c + 1) (by omega) (by simp only [Nat.add_sub_cancel]; omega)
+        (by rw [pow_succ]; omega)
+    unfold Hlev; rw [hu2]; simp only [Nat.add_sub_cancel]; omega
+
+open Classical in
+/-- Every block of three consecutive levels `7+3i, 8+3i, 9+3i` contains a level with `Hlev`. Hence at least
+`I` of the levels `7 <= m <= 3I+6` satisfy `k*(m) >= d+c+1` (lower density >= 1/3). -/
+theorem counting_levels_density3 (I : ℕ) :
+    I ≤ ((Finset.Icc 7 (3 * I + 6)).filter
+      (fun m => ¬ Threshold.Full (2 ^ (m - 2) + cdef m) m)).card := by
+  have hex : ∀ i : ℕ, ∃ m, 7 + 3 * i ≤ m ∧ m ≤ 9 + 3 * i ∧ Hlev m := by
+    intro i
+    by_cases h : Hlev (7 + 3 * i)
+    · exact ⟨_, le_refl _, by omega, h⟩
+    · rcases H_or_next (7 + 3 * i) (by omega) h with h' | h'
+      · exact ⟨_, by omega, by omega, h'⟩
+      · exact ⟨_, by omega, by omega, h'⟩
+  choose f hf1 hf2 hf3 using hex
+  have key : ((Finset.range I).image f).card ≤ ((Finset.Icc 7 (3 * I + 6)).filter
+      (fun m => ¬ Threshold.Full (2 ^ (m - 2) + cdef m) m)).card := by
+    apply Finset.card_le_card
+    intro m hm
+    obtain ⟨i, hi, rfl⟩ := Finset.mem_image.1 hm
+    have hi' := Finset.mem_range.1 hi
+    simp only [Finset.mem_filter, Finset.mem_Icc]
+    have := hf1 i; have := hf2 i
+    exact ⟨⟨by omega, by omega⟩, universal_counting (f i) (by omega) (hf3 i)⟩
+  have hinj : Set.InjOn f (Finset.range I : Set ℕ) := by
+    intro i _ i' _ h
+    have := hf1 i; have := hf2 i; have := hf1 i'; have := hf2 i'
+    omega
+  rw [Finset.card_image_of_injOn hinj, Finset.card_range] at key
+  exact key
+
+#print axioms counting_levels_density3
+#print axioms H_or_next
+
 /-- Instance m = 8: cdef 8 = 6, 3^5 = 243 <= 256, so k*(8) >= 2^6 + 6 + 1 = 71 (the recorded value). -/
 example : ¬ Threshold.Full (2 ^ (8 - 2) + 6) 8 := by
   have h : cdef 8 = 6 := cdef_unique 8 6 (by norm_num) (by norm_num) (by norm_num)

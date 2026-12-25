@@ -1,6 +1,6 @@
 {
- "latest": "20261225T174256Z-claude-b6-counting-levels-density",
- "checkpoint": "checkpoints/20261225T174256Z-claude-b6-counting-levels-density.json",
- "checkpoint_sha256": "fb87d5ee63d3d13810e115472c98326e50c82853bb8ea79ad65a4305700984c2",
+ "latest": "20261225T174414Z-claude-b6-h-or-next-density",
+ "checkpoint": "checkpoints/20261225T174414Z-claude-b6-h-or-next-density.json",
+ "checkpoint_sha256": "9da76585ece02f8a17270a3da10a2e8c5cb46155f648e32f52b21a677c0593df",
  "branch": "claude/work"
 }
