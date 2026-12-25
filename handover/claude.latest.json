@@ -1,6 +1,6 @@
 {
- "latest": "20261225T173744Z-claude-b1-sharp-second-proof-and-restore",
- "checkpoint": "checkpoints/20261225T173744Z-claude-b1-sharp-second-proof-and-restore.json",
- "checkpoint_sha256": "889c975941fc5f38ff961780d20e0cc11b807f84619a0efed06f365ec3fcb7f5",
+ "latest": "20261225T174009Z-claude-b6-universal-counting-lean",
+ "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
+ "checkpoint_sha256": "f1f5c69226379ecba23a6dfe2fe3e519ae146df29ffc2780ce78f34a0a42182c",
  "branch": "claude/work"
 }
