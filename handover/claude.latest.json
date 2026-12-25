@@ -1,6 +1,6 @@
 {
- "latest": "20261225T174635Z-claude-b6-threshold-window-h-levels",
- "checkpoint": "checkpoints/20261225T174635Z-claude-b6-threshold-window-h-levels.json",
- "checkpoint_sha256": "ed0ecad91f885d685e3c5a74ac975f123cadfca94700f39a71aa89af1d604d5f",
+ "latest": "20261225T174802Z-claude-b5-window-excess-table",
+ "checkpoint": "checkpoints/20261225T174802Z-claude-b5-window-excess-table.json",
+ "checkpoint_sha256": "514ed6178585917831e81101731b1c17b25d8cecc01ef75d91730a5681ca970f",
  "branch": "claude/work"
 }
