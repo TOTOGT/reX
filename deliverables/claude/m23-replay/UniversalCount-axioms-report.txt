@@ -1,1 +1,2 @@
 'UniversalCount.universal_counting_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalCount.universal_counting' depends on axioms: [propext, Classical.choice, Quot.sound]

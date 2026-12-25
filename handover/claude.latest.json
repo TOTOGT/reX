@@ -1,6 +1,6 @@
 {
- "latest": "20261225T174009Z-claude-b6-universal-counting-lean",
- "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
- "checkpoint_sha256": "f1f5c69226379ecba23a6dfe2fe3e519ae146df29ffc2780ce78f34a0a42182c",
+ "latest": "20261225T174057Z-claude-b6-universal-counting-both-cases",
+ "checkpoint": "checkpoints/20261225T174057Z-claude-b6-universal-counting-both-cases.json",
+ "checkpoint_sha256": "c82358a7842e80b3b63b73f2a0bcefcf89f140bf8bd62df9b3da99c3229091bd",
  "branch": "claude/work"
 }

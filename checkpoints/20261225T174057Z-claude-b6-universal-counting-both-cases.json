@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:40:57.243032+00:00",
+ "id": "20261225T174057Z-claude-b6-universal-counting-both-cases",
+ "items": [
+  {
+   "bytes": 4360,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "d8542f78e6cbb5f5796c448472053c3c0631318188c7de8b9abc89e2a0d5d01e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 193,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "a16a12a82e90fb9352ca4fd55e85b808386baf784f7ff8fa8a6cb59f54ce40ca",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 10354,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "7dd5b54611f4647f220234a7295af9df9f7be74e9350566db8988f5c91f88356",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 18830,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1977a75c0bbcadb08fd9d82beb5414043832887731895f375af936648b09cbd0",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "density of m with H(m): equidistribution of m*log_3(2) mod 1 (Weyl) in Lean or hand",
+  "upper-bound side: general-m P' fullness",
+  "Lean m=20 cheaper per-j check"
+ ],
+ "not_claimed": [
+  "density limit of favourable levels",
+  "hypothesis equivalent to L>d+c for all m",
+  "upper bound on k*",
+  "independent verification"
+ ],
+ "parent_commit": "46862561dd7ab96a106436370d98e5ada40f9227",
+ "summary": "B6: universal_counting in Lean: for all m>=7 with 3^(c-1)+3(c-1)+5 < 5*2^(m-2), not Full (2^(m-2)+c) m, so k*(m)>=d+c+1 (both closed forms of the counting bound). Compiled no sorry, Lean 4.37.1/Mathlib v4.37.1. Numerics m<=3000: hypothesis holds at 1714/2994 levels, equal to the favourable count, 0 violations.",
+ "topic": "b6-universal-counting-both-cases"
+}
