@@ -96,6 +96,39 @@ example : ¬ Threshold.Full (2 ^ (8 - 2) + 6) 8 := by
   have := universal_counting_le 8 (by norm_num) (by rw [h]; norm_num)
   rwa [h] at this
 
+/-- Among two consecutive `j` there is a level `m` of case A: `cdef m = j' + 1`, `3^j' <= 2^m`, `j <= j'`,
+and `j < m`.  (Let `L = log2 (3^j)`; either `m = L+1` works, or `m = L+2` with `j' = j+1`.) -/
+theorem exists_caseA (j : ℕ) : ∃ m j', j ≤ j' ∧ j < m ∧ cdef m = j' + 1 ∧ 3 ^ j' ≤ 2 ^ m := by
+  set L := Nat.log 2 (3 ^ j) with hL
+  have h1 : 2 ^ L ≤ 3 ^ j := Nat.pow_log_le_self 2 (by positivity)
+  have h2 : 3 ^ j < 2 ^ (L + 1) := Nat.lt_pow_succ_log_self (by norm_num) _
+  have hj : 2 ^ j ≤ 3 ^ j := Nat.pow_le_pow_left (by norm_num) _
+  have hjL : j < L + 1 := by
+    by_contra h
+    have : 2 ^ (L + 1) ≤ 2 ^ j := Nat.pow_le_pow_right (by norm_num) (by omega)
+    omega
+  have e3 : 3 ^ (j + 1) = 3 * 3 ^ j := by ring
+  have e3' : 3 ^ (j + 1 + 1) = 9 * 3 ^ j := by ring
+  by_cases hc : 2 ^ (L + 2) ≤ 3 ^ (j + 1)
+  · refine ⟨L + 1, j, le_refl _, hjL, cdef_unique (L + 1) (j + 1) (by omega) ?_ ?_, h2.le⟩
+    · simp only [Nat.add_sub_cancel]; rw [pow_succ] at h2 ⊢; omega
+    · rw [pow_succ] at hc ⊢; omega
+  · have hc := Nat.lt_of_not_ge hc
+    refine ⟨L + 2, j + 1, by omega, by omega, cdef_unique (L + 2) (j + 2) (by omega) ?_ ?_, hc.le⟩
+    · simp only [show j + 2 - 1 = j + 1 by omega]
+      have p2 : 2 ^ (L + 2) = 4 * 2 ^ L := by ring
+      omega
+    · rw [show j + 2 = j + 1 + 1 by omega, e3']
+      have p2 : 2 ^ (L + 2) = 4 * 2 ^ L := by ring
+      omega
+
+/-- Infinitely many levels `m` satisfy the counting lower bound `k*(m) >= 2^(m-2) + cdef m + 1`. -/
+theorem infinitely_many_counting (N : ℕ) :
+    ∃ m, N ≤ m ∧ ¬ Threshold.Full (2 ^ (m - 2) + cdef m) m := by
+  obtain ⟨m, j', hj, hm, hc, hA⟩ := exists_caseA (N + 7)
+  refine ⟨m, by omega, universal_counting_le m (by omega) (by rw [hc]; simpa using hA)⟩
+
+#print axioms infinitely_many_counting
 #print axioms universal_counting_le
 #print axioms universal_counting
 
