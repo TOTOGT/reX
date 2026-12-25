@@ -1,6 +1,6 @@
 {
- "latest": "20261225T202839Z-claude-b5-excess-orbit-recheck",
- "checkpoint": "checkpoints/20261225T202839Z-claude-b5-excess-orbit-recheck.json",
- "checkpoint_sha256": "62fafa6627a8f754599ccbea29eeb81a24b3cdef7bedd68bfcdd66a8ca3905a8",
+ "latest": "20261225T214703Z-claude-b5-window-excess-n35",
+ "checkpoint": "checkpoints/20261225T214703Z-claude-b5-window-excess-n35.json",
+ "checkpoint_sha256": "005929544395431a9064d02cf2c5dd90784e5b6e05af176c0747e38f519879ac",
  "branch": "claude/work"
 }
