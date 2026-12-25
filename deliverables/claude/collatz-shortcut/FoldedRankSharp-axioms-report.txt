@@ -1,2 +1,2 @@
-0 errors; no sorry
-'Sharp.linind' and 'Sharp.orth' depend on axioms: [propext, Classical.choice, Quot.sound]
+'HaarRank.folded_rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaarRank.folded_rank_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

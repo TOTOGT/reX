@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:36:57.408706+00:00",
+ "id": "20261225T173657Z-claude-b1-folded-rank-sharp-lean",
+ "items": [
+  {
+   "bytes": 22202,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.37.1, Mathlib v4.37.1; imports FoldedRankBound, FoldedCount, OrderThree",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp.lean",
+   "sha256": "f20bcdd48dbedf67e72ec2d31d0a04e21d10839311ca9a6158bbbaffc3dd1620",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-axioms-report.txt",
+   "sha256": "89ba99f4bf8d5c59ec44fd08f56834aa6ac753572a4b1aceeb6b4a96e4a798f7",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1903,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-note.md",
+   "sha256": "a5839998473088316790a7808f36b3f5d9f7e621b56c164f59ee6dd8cef04af9",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B3 replay check vs TOTOGT/geometry",
+  "B4 recompute ChatGPT exact stationary law",
+  "B5 counterexample search"
+ ],
+ "not_claimed": [
+  "link from cutMat k m to the folded matrix",
+  "rank over R",
+  "independent verification"
+ ],
+ "parent_commit": "e697d17996719e12218d2f038176813b4f10c12b",
+ "summary": "B1: Lean proof that the full folded family has rank exactly totalKeys m = (4^m+20)/6 over Q for m>=2 (orthogonality by translation antisymmetry; no complex numbers). Compiled, no sorry, Lean 4.37.1/Mathlib v4.37.1.",
+ "topic": "b1-folded-rank-sharp-lean"
+}

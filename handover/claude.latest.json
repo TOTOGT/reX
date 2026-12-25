@@ -1,6 +1,6 @@
 {
- "latest": "20261224T094755Z-claude-countlevels-lean",
- "checkpoint": "checkpoints/20261224T094755Z-claude-countlevels-lean.json",
- "checkpoint_sha256": "00de890077caa9b1c025b28de34a84cbf9a491d1dba844da9178d1efad87d4ba",
+ "latest": "20261225T173657Z-claude-b1-folded-rank-sharp-lean",
+ "checkpoint": "checkpoints/20261225T173657Z-claude-b1-folded-rank-sharp-lean.json",
+ "checkpoint_sha256": "8dc2f352a4df42e819672689353a790deb1114bfb9cec5fc172b064559ca3658",
  "branch": "claude/work"
 }
