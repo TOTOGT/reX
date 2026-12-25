@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:46:35.153420+00:00",
+ "id": "20261225T174635Z-claude-b6-threshold-window-h-levels",
+ "items": [
+  {
+   "bytes": 1041,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/ThresholdH.lean",
+   "sha256": "72afc90551d37d439745e61e6d59b37f0b8703511d6190c1e2a0fbd05e4b4943",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 89,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/ThresholdH-axioms-report.txt",
+   "sha256": "94a2b8005cd6f76cc4be18c2682fa09ff26f9f783cbfb8a438624ce55d06af0a",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13897,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "3c5603d8679beb3f55f3af9b30312a4e5f9f1df03349dc95d8278c92766919f6",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 20040,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "8070b770e700889f82966cb4720ad118c34be796ab6117f6cb780113c5168fcc",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "complement levels general proof (Mis not subset of E1)",
+  "Lean m=20 complement instance (memory-limited: 7 GB, earlier OOM)",
+  "closing the window 3c-4 to zero on H levels via an upper-bound argument at depth d+c+1"
+ ],
+ "not_claimed": [
+  "k* = d+c+1 in general",
+  "complement (non-H) levels",
+  "independent verification"
+ ],
+ "parent_commit": "31211974426590f2eee0cbc682acb60c8605afd0",
+ "summary": "B6: Lean threshold_window: on levels m>=7 with Hlev m (lower density >=1/3, computed density 0.572) the least k0 with Full k0 m exists and lies in [d+c+1, d+4c-3]. Compiled no sorry, Lean 4.37.1/Mathlib v4.37.1 (chain Sandwich/UpperFull/ConnectC recompiled). Also cross-check note: recorded exact k*(m)=d+c+1 for all 7<=m<=18.",
+ "topic": "b6-threshold-window-h-levels"
+}
