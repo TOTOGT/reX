@@ -19,3 +19,5 @@ n=19  argmax x=  511935  L=270  max excess=  31.0  excess/n=1.632
 n=20  argmax x=  837799  L=304  max excess=  35.0  excess/n=1.750
 n=21  argmax x= 1723519  L=324  max excess=  37.0  excess/n=1.762
 n=22  argmax x= 3732423  L=342  max excess=  40.0  excess/n=1.818
+n=23  argmax x= 6649279  L=365  max excess=  44.5  excess/n=1.935
+n=24  argmax x=15733191  L=416  max excess=  47.0  excess/n=1.958

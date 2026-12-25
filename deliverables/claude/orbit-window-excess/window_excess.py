@@ -5,10 +5,11 @@ Report E(n) = max_x max_L (o_L(x) - L/2) and the argmax, plus E(n)/n.  Pure inte
 Purpose (B5/B8 counterexample-first): test whether excess over L/2 is bounded by c*n for a small constant c on the start window.
 No inference about all orbits is claimed; this is a finite table."""
 import numpy as np, sys
+NMIN=int(sys.argv[2]) if len(sys.argv)>2 else 2
 NMAX=int(sys.argv[1]) if len(sys.argv)>1 else 22
-LMAX=400
+LMAX=1500  # >= max shortcut time-to-1 for x<2^25 (936 for x<2^22); after reaching 1 the excess is constant
 out=[]
-for n in range(2,NMAX+1):
+for n in range(NMIN,NMAX+1):
     x=np.arange(1<<(n-1),1<<n,dtype=np.int64)
     cur=x.copy(); odd=np.zeros_like(x); best=np.full_like(x,-10**9); bestL=np.zeros_like(x)
     alive=np.ones_like(x,dtype=bool)
