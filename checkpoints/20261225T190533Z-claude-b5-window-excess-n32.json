@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T19:05:33.785556+00:00",
+ "id": "20261225T190533Z-claude-b5-window-excess-n32",
+ "items": [
+  {
+   "bytes": 535,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "ea95187422da171c0107a9452a701ae0afd4d4803169aa02e17a81bfee7766dd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3776,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "6e004c313d7d248e4829c68c7abafc2d74509f152032041b4e70c3b2978faed6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=33.. with __int128",
+  "complement levels general proof (Mis not subset of E1)",
+  "closing the d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "any bound on excess",
+  "n>=33",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "457336173f84776f7c40733aa8f84ab9d6b7afd2",
+ "summary": "B5: window-excess table extended to n=32: E(32)=70.0 at x=2610744987 (L=632), E/n=2.188. n=33 aborted at uint64 overflow guard (needs 128-bit). Finite table only.",
+ "topic": "b5-window-excess-n32"
+}

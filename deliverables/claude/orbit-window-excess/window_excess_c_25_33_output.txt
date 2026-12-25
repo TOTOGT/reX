@@ -5,3 +5,4 @@ n=28  argmax x=169941673  L=571  max excess=  64.5  excess/n=2.304
 n=29  argmax x=268549803  L=578  max excess=  65.0  excess/n=2.241
 n=30  argmax x=670617279  L=592  max excess=  66.0  excess/n=2.200
 n=31  argmax x=1674652263  L=606  max excess=  67.0  excess/n=2.161
+n=32  argmax x=2610744987  L=632  max excess=  70.0  excess/n=2.188

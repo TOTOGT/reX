@@ -1,6 +1,6 @@
 {
- "latest": "20261225T183929Z-claude-b5-window-excess-c-n25-31",
- "checkpoint": "checkpoints/20261225T183929Z-claude-b5-window-excess-c-n25-31.json",
- "checkpoint_sha256": "bfe88cad64db6432ca88f3fa91b302842c4c89a8697984c39811caa7ff0494de",
+ "latest": "20261225T190533Z-claude-b5-window-excess-n32",
+ "checkpoint": "checkpoints/20261225T190533Z-claude-b5-window-excess-n32.json",
+ "checkpoint_sha256": "f355f1ec20eabec2fcf953d6f827b6f1a88d26943844393a9595308107c67d59",
  "branch": "claude/work"
 }
