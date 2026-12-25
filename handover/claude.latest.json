@@ -1,6 +1,6 @@
 {
- "latest": "20261225T173657Z-claude-b1-folded-rank-sharp-lean",
- "checkpoint": "checkpoints/20261225T173657Z-claude-b1-folded-rank-sharp-lean.json",
- "checkpoint_sha256": "8dc2f352a4df42e819672689353a790deb1114bfb9cec5fc172b064559ca3658",
+ "latest": "20261225T173744Z-claude-b1-sharp-second-proof-and-restore",
+ "checkpoint": "checkpoints/20261225T173744Z-claude-b1-sharp-second-proof-and-restore.json",
+ "checkpoint_sha256": "889c975941fc5f38ff961780d20e0cc11b807f84619a0efed06f365ec3fcb7f5",
  "branch": "claude/work"
 }

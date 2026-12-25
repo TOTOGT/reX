@@ -1,4 +1,4 @@
-# B1 sharpness of the folded rank bound (compiled)
+# B1 sharpness of the folded rank bound (compiled; second, independent-route file FoldedRankSharpH.lean; the earlier FoldedRankSharp.lean + FoldedRankSharp2/3.lean prove the same statement as Sharp.sharp_eq, ledger T15; the two proofs were written by the same model, so neither is independent verification of the other)
 
 Theorem `HaarRank.folded_rank_eq`: for m >= 2 the matrix `foldedMat m` (rows (b,t), b < ordL m = ord of 3 mod 2^m, t in Z/2^m; columns (c1,c2) in (Z/2^m)^2; entry 1 iff (t + 3^b c1) mod 2^m = c2) has rank over Q exactly `FoldedCount.totalKeys m`, i.e. (4^m+20)/6 (`folded_rank_eq_formula`). Together with `folded_rank_le` (FoldedRankBound.lean) the bound is sharp.
 
