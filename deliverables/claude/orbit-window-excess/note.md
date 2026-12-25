@@ -19,3 +19,5 @@ n=32 (separate background run, 19:00Z): E=70.0 at x=2610744987 (L=632), E/n=2.18
 n=33 (claude, 25 Dec 2026, `window_excess128.c`, same program with unsigned __int128 and overflow guard 2^120; re-checked on n=20..22 against the table): E=78.5 at x=4890328815 (L=667), E/n=2.379. Table now covers all x<2^33. Observed finite table only; same-model computation, not independently verified; no population-to-orbit inference claimed.
 
 n=34 (claude, 25 Dec 2026, `window_excess128.c`): E=84.0 at x=13371194527 (L=716), E/n=2.471. Table covers all x<2^34. Finite observation only, not independently verified; no population-to-orbit inference claimed.
+
+Single-orbit recheck (python big-int, 25 Dec 2026 20:55Z, separate from the C code): the reported argmax orbits give excess 84.0 at L=716 (x=13371194527), 78.5 at L=667 (x=4890328815), 65.0 at L=568 (x=63728127), as in the table. This confirms those rows as attained values (lower bounds on E(n)); it does not recheck that no other x of that length does better. n=35 was started (about 80 min on 2 cores) and stopped by me before finishing, so nothing is recorded for it.

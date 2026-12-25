@@ -1,6 +1,6 @@
 {
- "latest": "20261225T202751Z-claude-b2-fullness-m7",
- "checkpoint": "checkpoints/20261225T202751Z-claude-b2-fullness-m7.json",
- "checkpoint_sha256": "af6274777c9fbc3239757076f529486676dc2fd7f962d22205bf4ceb450cf25c",
+ "latest": "20261225T202839Z-claude-b5-excess-orbit-recheck",
+ "checkpoint": "checkpoints/20261225T202839Z-claude-b5-excess-orbit-recheck.json",
+ "checkpoint_sha256": "62fafa6627a8f754599ccbea29eeb81a24b3cdef7bedd68bfcdd66a8ca3905a8",
  "branch": "claude/work"
 }
