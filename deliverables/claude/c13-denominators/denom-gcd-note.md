@@ -6,7 +6,7 @@ Setup: chain y -> y/2, (3y+1)/2 on Z/3^a; D_a = 2^(2*3^(a-1)) - 1; n_a(z) := D_a
 Hand-derived recurrence (stationarity pi(z) = pi(2z)/2 + r(z), r(z) = [z = 2 mod 3] pi_{a-1}((2z-1)/3)/2, using the marginal pi_a -> pi_{a-1}):
   n_a(2z) = 2 n_a(z) - [z = 2 mod 3] * (D_a/D_{a-1}) * n_{a-1}(w(z)),   w(z) = (2z-1)/3 mod 3^(a-1).
 Units mod 3^a are a single doubling cycle of length N = 2*3^(a-1). The seed n_a(1) is sum_i 2^(N-i-1) (...) divided exactly by D_a (divisibility asserted).
-Consequence (denominator) : lcm of reduced denominators of pi_a = D_a / gcd(D_a, all n_a(z)); and D_a divides every common denominator (cycle identity above shows pi(z) * D_a is an integer for every a, by induction from a=1: n_a(1) integral and the recurrence is integral). So lcm | D_a always (given the integer seed); equality iff gcd(D_a, all n_a(z)) = 1.
+Consequence (denominator) : lcm of reduced denominators of pi_a = D_a / gcd(D_a, all n_a(z)); and D_a is a common denominator (pi(z)*D_a is an integer: the seed division is exact at every level checked and the recurrence is integral; that exactness for all a is the observation (cycle identity pi(z)(2^N-1) = sum of integer-weighted terms from level a-1, by induction), not re-proved formally here). So lcm | D_a; equality iff gcd(D_a, all n_a(z)) = 1.
 
 Self-checks inside the script, every level: the orbit closes (n returns to its seed after N steps), sum_z n_a(z) = D_a, seed division exact. a=1 base n_1 = (0,1,2).
 

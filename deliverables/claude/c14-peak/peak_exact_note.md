@@ -1,0 +1,5 @@
+# C14 exact (a=2..12): argmax and c_a from exact integer numerators
+
+Status: computed with exact integers (n_a(z) = D_a pi_a(z), recurrence in c13-denominators/denom-gcd-note.md), c_a printed to 15 digits from the exact rational 2^a n/D. Not Lean, not independently verified.
+Result (peak_exact.py 12 11, peak_exact_output.txt): for every a=2..12 the maximum of pi_a over ALL units is attained at z = -1 mod 3^a (compared against every z, since the full orbit is scanned). c_a = 2^a max pi_a: 1.396825396825397, 1.421209034763469, 1.435760728329134, 1.445633242240234, 1.450928542875484, 1.454330459212533, 1.456745729837718, 1.458667837221739, 1.459756875844932, 1.460612882907342, 1.461263346340522 (a=2..12). c_a strictly increasing on a=2..12. These agree with the float values in peak_float_output.txt (a<=12, 12 digits) and with c11-tower (a<=10); this upgrades the float evidence for a=11,12 to exact-based and the argmax claim from 'at the maximum found' to 'over all z'.
+Not claimed: a>=13 (float only elsewhere), that argmax stays -1 for all a, monotonicity or convergence of c_a, any orbit consequence.

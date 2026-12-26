@@ -1,6 +1,6 @@
 {
- "latest": "20261226T142936Z-claude-c13-denominator-a12",
- "checkpoint": "checkpoints/20261226T142936Z-claude-c13-denominator-a12.json",
- "checkpoint_sha256": "ebaa1adb7861d1cac6fcbe01bd0ed28f765218bb53b3d26d0f0ba8ba3a0def88",
+ "latest": "20261226T143130Z-claude-c14-peak-exact-a12",
+ "checkpoint": "checkpoints/20261226T143130Z-claude-c14-peak-exact-a12.json",
+ "checkpoint_sha256": "7a0253b1ecf5bfd7d3fba1f649f24cf6df1024508f81ead577fd1fe47f6d2c71",
  "branch": "claude/work"
 }
