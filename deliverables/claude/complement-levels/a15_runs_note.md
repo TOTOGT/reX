@@ -12,3 +12,9 @@ So no avoidance structure (interval or pair) that would force coverage of Mis by
 
 What this does not give: any proof that Mis is not contained in E1 for general complement levels, any level m>=18 (not run: the script is O(M) python memory/time; m=20,23 are in onezero_window_m4_23.txt from earlier), independent verification.
 Hand remark (not new): in the coordinate a_w=(w+1)3^{-(n-1)} mod M the set Mis becomes an arithmetic progression with difference 3^{-(n-2)} mod M, and E1 corresponds to the n windows h_j; avoidance would require the n windows to miss one point of this progression, a statement about the binary expansions of 3^{-j}; no equidistribution theorem is claimed.
+
+## Extension m=18..23 (a15_runs_big.py, incremental window formula + numpy; output a15_runs_output_m18_23.txt)
+Complement levels m=20, 23 (and the counting levels 18, 19, 21, 22): uncovered counts 130568 (m=20) and the m=23 value in the output file agree with note.md section 3;
+adjacent uncovered pairs and longest uncovered runs (42, 54, 54, 45, 59 for m=18..22) again show no avoidance structure; the largest element of Mis (M-1 when P<M, else 3*floor((M-1)/3)) is uncovered at every level m=4..23 except m=11.
+Correction to the wording above: 'largest element of Mis = w0' holds only when P>M; for P<M the largest element is M-1 (m=21: M-1 uncovered while w0=2097150 is in E1, consistent with note.md).
+Still not claimed: any general proof, independent verification.
