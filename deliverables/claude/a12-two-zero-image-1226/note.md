@@ -14,3 +14,7 @@ Results (image.py -> image_output.txt, scan.py -> scan_output.txt):
 3. A deterministic restricted-sumset proof was not found; the data are compatible with a random-like image (Poisson tail), which suggests a proof must handle isolated missing residues (like the m=8, k=60 gap) by a different class of itineraries (3+ zeros), as the queue's two-proof-lane design already does.
 
 Not claimed: anything for m>=11 here, any proof of coverage, any statement about the whole key set (other zero counts, other classes), or Lean.
+
+## Addendum: last gap of the two-zero image for m=9,10 (scan2/3/4 outputs)
+m=9: gaps at k=70..79, 81, 83, 89, 90, 99; full for every k=100..189 scanned (k*(9)=136). m=10: gaps up to k=146 (last: 146, with 1 missing residue; scanned from 110); full for every k=147..329 scanned (k*(10)=264).
+Last gap vs pairs/M: m=5..10: k=14,25,36,60,99,146, i.e. pairs C(k,2)/2^m = 2.8, 4.7, 5.1, 7.0, 9.6, 10.4. This grows like log M, matching the random-model prediction (all M residues covered needs pairs/M ~ ln M + O(1)), so the data say the two-zero image becomes permanently full (in the scanned range) about at pairs ~ M ln M, which is far below k* ~ M/4 pairs ~ M^2/32 for m>=7. No proof of persistence; the scanned ranges end at 119 (m=7), 109 (m=8), 189 (m=9), 329 (m=10), and 'full beyond the last scanned k' is not claimed.
