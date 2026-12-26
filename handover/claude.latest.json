@@ -1,6 +1,6 @@
 {
- "latest": "20261226T064047Z-claude-b12-equivalence-lean",
- "checkpoint": "checkpoints/20261226T064047Z-claude-b12-equivalence-lean.json",
- "checkpoint_sha256": "a843755774ac70d5f8d622d55029f6cdf08fc516abe1ed90161d13fe5d5e434d",
+ "latest": "20261226T064120Z-claude-b13-inverse-chain",
+ "checkpoint": "checkpoints/20261226T064120Z-claude-b13-inverse-chain.json",
+ "checkpoint_sha256": "f9c407762b6929bb2995ea2b78a0c9dcbdc6da19fae0a16173feb2b976e9d2f0",
  "branch": "claude/work"
 }
