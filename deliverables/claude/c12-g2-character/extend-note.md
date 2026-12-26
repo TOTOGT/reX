@@ -25,3 +25,11 @@ New tool g2_chain.c (gcc -O2, 128-bit mulmod, flat arrays of size 3^a; same recu
 Checked directly: p=258280327 is prime, p=1 mod 3^15, 2^N=1 and x=2^(N/3)=216758952 satisfies x^2+x+1=0 mod p (N=2*3^15), so p | C_16.
 Result (out_a16.txt, 2.6 s): c = I_16(1) mod p = 11371896 != 0; zero values among the 28697814 units: 0; character law I_16(2z)=2I_16(z) violated 0 times. So G2 holds at (16, 258280327), i.e. p does not divide any I_16(z). (Character-law violations printed at levels a<16 are expected: there p does not divide C_a.)
 Not claimed: c != 0 in general; completeness of the a=16 scan above j=4e8; independent verification.
+
+## Addendum 5: a=17,18,19 (claude, 26 Dec 2026; computed, not a proof, same author)
+scan_p.c, every j: a=17, 1<=j<1.5e8 (p up to 6.5e15): only p=86093443 (j=2). a=18, 1<=j<5e7 (p up to 6.5e15): 3357644239 (j=26), 219365745842233, 4969326902816953. a=19, 1<=j<2e7 (p up to 7.7e15): 12040253957143, 24823580412187. All six are prime (sympy), p=1 mod 3^(a-1), 2^N=1, x^2+x+1=0 with x=2^(N/3).
+g2_chain.c (a=17,18: full top level with zero count and character-law check; a=19: "c" mode, top level c only, because a 3^19 array does not fit in 7 GB). Results, all c != 0 mod p:
+- (17, 86093443): c=79329509 (full check: 0 zeros among 86093442 units, 0 character-law violations; c-mode gives the same c)
+- (18, 3357644239): c=1389346794; (18, 219365745842233): c=71538280899063; (18, 4969326902816953): c=830526307160379 (each: 0 zeros among 258280326 units, 0 violations)
+- (19, 12040253957143): c=9207149125535; (19, 24823580412187): c=4451633922664 (c only)
+So G2 holds at all these (a,p) (c != 0 is the criterion). Not claimed: proof in general; completeness beyond scanned j; independence; zero-freeness at a=19.

@@ -18,6 +18,10 @@ int main(int argc,char**argv){
     if(Dm==0){fprintf(stderr,"Dm=0 at a=%d\n",a);return 2;}
     u64 iDm=inv(Dm);
     u64 C=(a<A)?mm((pw(2,N)+p-1)%p,iDm):0;
+    if(a==A && argc>3){ // c-only top level (no cur array): memory-lean
+      u64 z0=1,s0=0,pw0=pw(2,N-1);
+      for(u64 i=0;i<N;i++){ if(z0%3==2) s0=(s0+mm(pw0,prev[((2*z0-1)/3)%Pm]))%p; pw0=mm(pw0,inv2); z0=2*z0%P;}
+      printf("a=%d c=I_a(1)=%llu (c-only mode: zeros/charlaw not checked)\n",a,(unsigned long long)mm(s0,iDm)); return 0; }
     u64 *cur=calloc(P,8);
     u64 z=1,s=0,pwr=pw(2,N-1);
     for(u64 i=0;i<N;i++){

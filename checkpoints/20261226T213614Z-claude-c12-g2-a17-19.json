@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T21:36:14.402740+00:00",
+ "id": "20261226T213614Z-claude-c12-g2-a17-19",
+ "items": [
+  {
+   "bytes": 5131,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "8afba51a359bab067519985750567dbd0eaae124f96a04707154f87d7c2894ab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1919,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/g2_chain.c",
+   "sha256": "c4359c854944d9a5b689240b48289c12d21db45949b7fa4b7198134490e4240f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 952,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a17.txt",
+   "sha256": "1e55ad4ff1aa27ba09585cd4de35dc968e8122c3182f2ff9fae0136943836a25",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 270,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a18_raw.txt",
+   "sha256": "25b3f949098128f3ed27c52d586556fcf6e33432ed9765b360306ab25b1d02be",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 172,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a19.txt",
+   "sha256": "65ccbf2045538d38c0e0b5f72c31fea14417c032acc795650a5c664fe8f8539b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)",
+  "a=20 scan (3^20 needs c-mode with disk or streaming)"
+ ],
+ "not_claimed": [
+  "c!=0 in general",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "01c8c6b83b7a2977b563af7cc0415c7e728c5a14",
+ "summary": "C12 G2: c!=0 at 6 more (a,p) pairs, a=17,18,19 (j-scan ranges in note); c-only mode added to g2_chain.c.",
+ "topic": "c12-g2-a17-19"
+}
