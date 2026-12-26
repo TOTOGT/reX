@@ -1,6 +1,6 @@
 {
- "latest": "20261226T063933Z-claude-b18-folded-rank-small-m-audit",
- "checkpoint": "checkpoints/20261226T063933Z-claude-b18-folded-rank-small-m-audit.json",
- "checkpoint_sha256": "5315fdf90b3b438a1b2a274adf66be74bbe3d7a82515c203a17e9d8534ac2668",
+ "latest": "20261226T064047Z-claude-b12-equivalence-lean",
+ "checkpoint": "checkpoints/20261226T064047Z-claude-b12-equivalence-lean.json",
+ "checkpoint_sha256": "a843755774ac70d5f8d622d55029f6cdf08fc516abe1ed90161d13fe5d5e434d",
  "branch": "claude/work"
 }

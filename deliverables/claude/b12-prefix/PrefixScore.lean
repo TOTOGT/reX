@@ -107,4 +107,101 @@ theorem bdd_of_reaches_one (x k : Nat) (hk : orb x k = 1) : Bdd x := by
     rw [sc_add, hk]
     have := sc_le_len x k; have := sc_one_le j; omega
 
+
+def cnt (x : Nat) : Nat → Nat
+  | 0 => 0
+  | L + 1 => cnt x L + (if orb x L % 2 = 0 then 0 else 1)
+
+theorem sc_eq_cnt (x L : Nat) : sc x L = 2 * (cnt x L : Int) - L := by
+  induction L with
+  | zero => simp [sc, cnt]
+  | succ L ih =>
+    show sc x L + s (orb x L) = 2 * ((cnt x L + (if orb x L % 2 = 0 then 0 else 1) : Nat) : Int) - ((L + 1 : Nat) : Int)
+    unfold s; split <;> simp_all <;> omega
+
+/-- if no iterate is below x (x >= 2) then 2^(L+o) <= 7^o. -/
+theorem growth (x : Nat) (hx : 2 ≤ x) (h : ∀ i, x ≤ orb x i) (L : Nat) :
+    2 ^ L * 2 ^ cnt x L * orb x L ≤ 7 ^ cnt x L * x := by
+  induction L with
+  | zero => simp [cnt, orb]
+  | succ L ih =>
+    have hy := h L
+    have e : orb x (L + 1) = T (orb x L) := orb_succ_right x L
+    by_cases hp : orb x L % 2 = 0
+    · have : orb x (L + 1) = orb x L / 2 := by rw [e]; simp [T, hp]
+      have hc : cnt x (L + 1) = cnt x L := by simp [cnt, hp]
+      rw [hc, this, Nat.pow_succ]
+      have : 2 * (orb x L / 2) = orb x L := by omega
+      calc 2 ^ L * 2 * 2 ^ cnt x L * (orb x L / 2) = 2 ^ L * 2 ^ cnt x L * (2 * (orb x L / 2)) := by ac_rfl
+        _ = 2 ^ L * 2 ^ cnt x L * orb x L := by rw [this]
+        _ ≤ _ := ih
+    · have : orb x (L + 1) = (3 * orb x L + 1) / 2 := by rw [e]; simp [T, hp]
+      have hc : cnt x (L + 1) = cnt x L + 1 := by simp [cnt, hp]
+      have h4 : 4 * orb x (L + 1) ≤ 7 * orb x L := by omega
+      rw [hc, Nat.pow_succ, Nat.pow_succ]
+      calc 2 ^ L * 2 * (2 ^ cnt x L * 2) * orb x (L + 1) = 2 ^ L * 2 ^ cnt x L * (4 * orb x (L + 1)) := by have h22 : (4:Nat) = 2 * 2 := rfl; rw [h22]; ac_rfl
+        _ ≤ 2 ^ L * 2 ^ cnt x L * (7 * orb x L) := Nat.mul_le_mul_left _ h4
+        _ = 7 * (2 ^ L * 2 ^ cnt x L * orb x L) := by ac_rfl
+        _ ≤ 7 * (7 ^ cnt x L * x) := Nat.mul_le_mul_left _ ih
+        _ = 7 ^ cnt x L * 7 * x := by ac_rfl
+
+theorem odd_lower (x : Nat) (hx : 2 ≤ x) (h : ∀ i, x ≤ orb x i) (L : Nat) :
+    53 * L ≤ 96 * cnt x L := by
+  have g := growth x hx h L
+  have hl := h L
+  have h1 : 2 ^ (L + cnt x L) ≤ 7 ^ cnt x L := by
+    rw [Nat.pow_add]
+    have : 2 ^ L * 2 ^ cnt x L * x ≤ 2 ^ L * 2 ^ cnt x L * orb x L := Nat.mul_le_mul_left _ hl
+    have h2 : 2 ^ L * 2 ^ cnt x L * x ≤ 7 ^ cnt x L * x := Nat.le_trans this g
+    exact Nat.le_of_mul_le_mul_right h2 (by omega)
+  have h2 : (2 ^ (L + cnt x L)) ^ 53 ≤ (7 ^ cnt x L) ^ 53 := Nat.pow_le_pow_left h1 53
+  have h3 : (7 ^ cnt x L) ^ 53 ≤ (2 ^ 149) ^ cnt x L := by
+    rw [← Nat.pow_mul, Nat.mul_comm, Nat.pow_mul]
+    exact Nat.pow_le_pow_left (by decide) _
+  have h4 : 2 ^ ((L + cnt x L) * 53) ≤ 2 ^ (149 * cnt x L) := by
+    have e1 : 2 ^ ((L + cnt x L) * 53) = (2 ^ (L + cnt x L)) ^ 53 := Nat.pow_mul _ _ _
+    have e2 : 2 ^ (149 * cnt x L) = (2 ^ 149) ^ cnt x L := Nat.pow_mul _ _ _
+    rw [e1, e2]; exact Nat.le_trans h2 h3
+  have := (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).1 h4
+  omega
+
+/-- If every x has finite h, then no x >= 2 has all iterates >= x. -/
+theorem exists_smaller (hall : ∀ x : Nat, 1 ≤ x → Bdd x) (x : Nat) (hx : 2 ≤ x) :
+    ∃ i, orb x i < x := by
+  refine Classical.byContradiction fun hno => ?_
+  have hno : ∀ i, x ≤ orb x i := fun i => Nat.not_lt.1 (fun hh => hno ⟨i, hh⟩)
+  obtain ⟨B, hB⟩ := hall x (by omega)
+  have := odd_lower x hx hno (Int.toNat B * 10 + 100)
+  have := hB (Int.toNat B * 10 + 100)
+  rw [sc_eq_cnt] at this
+  have := Int.self_le_toNat B
+  omega
+
+
+theorem T_pos (x : Nat) (hx : 1 ≤ x) : 1 ≤ T x := by
+  unfold T; split <;> omega
+
+theorem orb_pos (x : Nat) (hx : 1 ≤ x) (n : Nat) : 1 ≤ orb x n := by
+  induction n generalizing x with
+  | zero => exact hx
+  | succ n ih => exact ih (T x) (T_pos x hx)
+
+/-- finite h for every positive x implies every orbit reaches 1. -/
+theorem reaches_one_of_all_bdd (hall : ∀ x : Nat, 1 ≤ x → Bdd x) :
+    ∀ x : Nat, 1 ≤ x → ∃ k, orb x k = 1 := by
+  intro x
+  induction x using Nat.strongRecOn with
+  | _ x ih =>
+    intro hx
+    by_cases h1 : x = 1
+    · exact ⟨0, by simp [orb, h1]⟩
+    · obtain ⟨i, hi⟩ := exists_smaller hall x (by omega)
+      obtain ⟨k, hk⟩ := ih _ hi (orb_pos x hx i)
+      exact ⟨i + k, by rw [orb_add]; exact hk⟩
+
+/-- Equivalence: every positive x has finite h iff every positive orbit reaches 1. -/
+theorem all_bdd_iff_all_reach_one :
+    (∀ x : Nat, 1 ≤ x → Bdd x) ↔ (∀ x : Nat, 1 ≤ x → ∃ k, orb x k = 1) :=
+  ⟨reaches_one_of_all_bdd, fun h x hx => let ⟨k, hk⟩ := h x hx; bdd_of_reaches_one x k hk⟩
+
 end PrefixScore
