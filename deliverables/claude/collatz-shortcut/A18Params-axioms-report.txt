@@ -1,0 +1,5 @@
+'A18Params.certified_ceil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18Params.no_overflow128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18Params.Eerr20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18Params.product_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A18Params.boundary_rejected_on_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

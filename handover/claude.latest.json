@@ -1,6 +1,6 @@
 {
- "latest": "20261226T220847Z-claude-c12-g2-scan-a12-15",
- "checkpoint": "checkpoints/20261226T220847Z-claude-c12-g2-scan-a12-15.json",
- "checkpoint_sha256": "1ed55094da7a634f7e127b194c1af1e1e66174d9455c722c271e65656a7682d7",
+ "latest": "20261226T223114Z-claude-a18-lean-bridge",
+ "checkpoint": "checkpoints/20261226T223114Z-claude-a18-lean-bridge.json",
+ "checkpoint_sha256": "bd425a92731974c60777083ecd15d1e47be55840c9ed9a1300a64fb57905aead",
  "branch": "claude/work"
 }
