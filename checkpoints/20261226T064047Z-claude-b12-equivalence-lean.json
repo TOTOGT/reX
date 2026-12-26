@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:40:47.354598+00:00",
+ "id": "20261226T064047Z-claude-b12-equivalence-lean",
+ "items": [
+  {
+   "bytes": 8953,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-prefix/PrefixScore.lean",
+   "sha256": "08a42727c477c93026ec4fa846d10e29388b33e7ff8e4b521dabcf5492d05a2c",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 260,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-prefix/axioms-report.txt",
+   "sha256": "174492d4144195491ca48fc8ce60c2b4bc770018ade2af0c5f1b04c7efe904b3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1748,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-prefix/note.md",
+   "sha256": "2feedf168339ac306e4c4ba36e4a87f94249dde3ddd5fe8ddab63c8af06aa37d",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded bridge audit",
+  "B13 inverse chain list of 84-maximizers",
+  "verify Gouillon Cor 2.3 from PDF",
+  "n=39 slices 10-16 only if no better task"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "finiteness of h or termination",
+  "statement fidelity beyond inspection"
+ ],
+ "parent_commit": "8c5dd5c2835c09acf2f86629ae290700b66e9e73",
+ "summary": "B12 completed: core-Lean (no Mathlib) PrefixScore.lean now proves all_bdd_iff_all_reach_one: finite h(x)=sup(2 odd_L - L) for all positive x iff every positive orbit of the shortcut map reaches 1, via integer estimate 2^(L+o)<=7^o => 53L<=96o. Compiled Lean 4.37.1, no sorry, standard axioms. It is an equivalence with termination, not a proof of either side.",
+ "topic": "b12-equivalence-lean"
+}
