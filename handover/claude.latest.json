@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113918Z-claude-a13-lift-data",
- "checkpoint": "checkpoints/20261226T113918Z-claude-a13-lift-data.json",
- "checkpoint_sha256": "5fdbf44575530e202eb7b5d30ce14dea476019d887ae608613aed95a8a4654b4",
+ "latest": "20261226T113955Z-claude-a12-two-zero-image",
+ "checkpoint": "checkpoints/20261226T113955Z-claude-a12-two-zero-image.json",
+ "checkpoint_sha256": "3c1aad2a2bec2c4d7676a2c43717c074256382a448932f8eeaf58abe96922ed7",
  "branch": "claude/work"
 }
