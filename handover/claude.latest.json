@@ -1,6 +1,6 @@
 {
- "latest": "20261226T153405Z-claude-b14-memo-certificate",
- "checkpoint": "checkpoints/20261226T153405Z-claude-b14-memo-certificate.json",
- "checkpoint_sha256": "1a86b18eb6dd9f906f414533ff8387ed506bc79ef34dd463684d4135c8b908c3",
+ "latest": "20261226T155847Z-claude-b14-extension-n36",
+ "checkpoint": "checkpoints/20261226T155847Z-claude-b14-extension-n36.json",
+ "checkpoint_sha256": "37e355d4b4a6f07801d02bf3ca5fd0f1d7c4eb0be528999ddf2e48e173952a44",
  "branch": "claude/work"
 }

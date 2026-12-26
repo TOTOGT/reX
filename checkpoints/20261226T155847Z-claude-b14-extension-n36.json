@@ -1,0 +1,62 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T15:58:47.945760+00:00",
+ "id": "20261226T155847Z-claude-b14-extension-n36",
+ "items": [
+  {
+   "bytes": 3989,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T153405Z-claude-b14-memo-certificate"
+   ],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/note.md",
+   "sha256": "8a1c1ad4e548f775b9361c52ffc2a8ffe741fb05ed83cef12e463193478d24a9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3515,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T153405Z-claude-b14-memo-certificate"
+   ],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/memo_h.c",
+   "sha256": "2ddb27f14b178c1f30c9dfcb64ba8aec0c7fc598e43dc462bcdb49d70a12098f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1702,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T153405Z-claude-b14-memo-certificate"
+   ],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/out_ext36.txt",
+   "sha256": "c9397aba7af6a64094de2d2c241c8fe24fb4733ec7debae0d94da00d6c3b6c21",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B14 n=37 (about 25 min on 2 cores, same command) ",
+  "B17 m24 stratified replay",
+  "A15 hand argument"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "n>=37",
+  "Collatz"
+ ],
+ "parent_commit": "f4392c67f5af5970f6678302ed72a77de4b1f544",
+ "summary": "B14 extension: memo table x<2^32 plus first-passage walks over x=3 mod 4 gives exact cumulative max g=84.0 for x<2^36 (rows n=33..36: 78.5, 84.0, 84.0, 83.5); agrees with earlier n=33..35 rows; n=37 killed, not computed.",
+ "topic": "b14-extension-n36"
+}

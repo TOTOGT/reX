@@ -36,4 +36,18 @@ int main(int c,char**v){int LN=atoi(v[1]); int CHK=c>2?atoi(v[2]):22;
  // identity check on whole table
  long long bad2=0; for(u64 x=2;x<N;x++){ u128 t=(x&1)?(3*(u128)x+1)>>1:x>>1; if(t<N){int s=(x&1)?1:-1; int r=s+H[(u64)t]; if(r<0)r=0; if(r!=H[x])bad2++;}}
  printf("identity H(x)=max(0,s+H(Tx)) over all x<2^%d with Tx<2^%d: violations=%lld\n",LN,LN,bad2);
+
+ // extension: x in [2^LN,2^LN2), x=3 mod 4 only (cumulative maxima: even x => H(x)<=H(x/2); x=1 mod 4 => H(x)=max(1,H((3x+1)/4)), both smaller than x).
+ if(c>3){int LN2=atoi(v[3]); int cum=0; for(u64 x=1;x<N;x++) if(H[x]>cum)cum=H[x];
+  for(int n=LN+1;n<=LN2;n++){ u64 lo=1ULL<<(n-1),hi=1ULL<<n; int m=-1;u64 am=0;
+   #pragma omp parallel
+   { int lm=-1;u64 la=0;
+     #pragma omp for schedule(dynamic,1<<20)
+     for(u64 x=lo+3;x<hi;x+=4){ u128 y=x;int S=0,best=0;
+       while(y>=N){ if(y&1){S++;y=(3*y+1)>>1;}else{S--;y>>=1;} if(S>best)best=S; if(y>((u128)1<<120)){fprintf(stderr,"overflow guard\n");exit(2);} }
+       int h=S+H[(u64)y]; if(best>h)h=best; if(h>lm){lm=h;la=x;} }
+     #pragma omp critical
+     { if(lm>m||(lm==m&&la<am)){m=lm;am=la;} } }
+   if(m>cum)cum=m;
+   printf("EXT n=%d (x=3 mod 4 only) maxH=%d (g=%.1f) argmax=%llu cumulative max over x<2^%d: H=%d g=%.1f\n",n,m,m/2.0,(unsigned long long)am,n,cum,cum/2.0);fflush(stdout);}}
  return 0;}
