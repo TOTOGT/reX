@@ -69,4 +69,26 @@ theorem boundary_rejected_on_grid (q : ℤ) : cdiv (q * 2 ^ 64) (2 ^ 64) ≠ cdi
   rw [show 0 + 2 ^ 64 * q + 1743392201 = 1743392201 + 2 ^ 64 * q by ring]
   rw [h1, h2, e1, e2]; omega
 
+/-- The enclosure premise for the floor-truncated sum: if X = c + Σ_h 3^h a_h over ℚ (the a_h, c real values of the
+rescaled table entries and class constant) and lo = ⌊c⌋ + Σ_h 3^h ⌊a_h⌋ then lo ≤ X < lo + E with E = 1 + Σ 3^h.
+(Only the truncation direction and error bound; that the real values are the true ones is NOT proved here.) -/
+theorem enclosure {z : ℕ} (c : ℚ) (a : ℕ → ℚ) :
+    ((⌊c⌋ + ∑ h ∈ Finset.range z, 3 ^ h * ⌊a h⌋ : ℤ) : ℚ) ≤ c + ∑ h ∈ Finset.range z, 3 ^ h * a h ∧
+    c + ∑ h ∈ Finset.range z, 3 ^ h * a h < ((⌊c⌋ + ∑ h ∈ Finset.range z, 3 ^ h * ⌊a h⌋ : ℤ) : ℚ) + (Eerr z : ℚ) := by
+  push_cast
+  have e : (Eerr z : ℚ) = 1 + ∑ h ∈ Finset.range z, (3:ℚ) ^ h := by simp [Eerr]
+  rw [e]
+  constructor
+  · have h0 : (⌊c⌋ : ℚ) ≤ c := Int.floor_le c
+    have : ∑ h ∈ Finset.range z, (3:ℚ) ^ h * (⌊a h⌋ : ℚ) ≤ ∑ h ∈ Finset.range z, (3:ℚ) ^ h * a h :=
+      Finset.sum_le_sum (fun h _ => mul_le_mul_of_nonneg_left (Int.floor_le _) (by positivity))
+    linarith
+  · have h0 : c < (⌊c⌋ : ℚ) + 1 := Int.lt_floor_add_one c
+    have : ∑ h ∈ Finset.range z, (3:ℚ) ^ h * a h ≤ ∑ h ∈ Finset.range z, (3:ℚ) ^ h * ((⌊a h⌋ : ℚ) + 1) :=
+      Finset.sum_le_sum (fun h _ => mul_le_mul_of_nonneg_left (Int.lt_floor_add_one _).le (by positivity))
+    have e2 : ∑ h ∈ Finset.range z, (3:ℚ) ^ h * ((⌊a h⌋ : ℚ) + 1) =
+        ∑ h ∈ Finset.range z, (3:ℚ) ^ h * (⌊a h⌋ : ℚ) + ∑ h ∈ Finset.range z, (3:ℚ) ^ h := by
+      rw [← Finset.sum_add_distrib]; exact Finset.sum_congr rfl (fun h _ => by ring)
+    linarith
+
 end A18Params
