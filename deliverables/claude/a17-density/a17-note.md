@@ -22,3 +22,10 @@ Numerics: m=7..6000, 3430/5994 = 0.5722 (limit 0.57218). Own earlier check (dens
 
 ## 4. Lean (added later in the same run): A17Mod.lean
 Compiled (Lean 4.37.1, Mathlib v4.37.1; no errors, no sorry; axioms propext, Classical.choice, Quot.sound; A17Mod-axioms-report.txt). It formalizes only the mod-3/floor step of section 1, in ℤ, with the closed-form counts as hypotheses (3L = 8d-1-P for m odd, 3L = 8d+1-P for m even, taken from DensityCount, not re-derived there): `odd_case` / `odd_case_inst` (m odd ≥ 3, n ≥ 1, d = 2^(m-2), P = 3^n: L > d+c ↔ Hlev), `even_case` (m even: L > d+c ∧ ¬Hlev → P+3c+2 = 5d), `even_case_imp` (Hlev → L > d+c). Not formalized: the closed forms themselves in this file, the P ≤ M case, the density argument (Weyl), nonexistence of the exceptional equation. Fidelity of the statement to Hlev as defined in m23-replay/UniversalCount (Hlev m := 3^(c-1)+3(c-1)+5 < 5*2^(m-2) with P = 3^(c-1), c = n+1) is by inspection of the text, not by a Lean link to that file.
+
+## 5. Lean link to DensityCount and cdef: A17Link.lean
+Compiled (Lean 4.37.1, Mathlib v4.37.1; imports DensityCount.lean from density-review and CDef.lean from m23-replay, both compiled as modules in the same session; no errors, no sorry; axioms propext, Classical.choice, Quot.sound; A17Link-axioms-report.txt). With L the actual cardinality `|{r < 2^m : r ∉ hit (2^m) (3^(cdef m - 1))}|` (DensityCount.hit) and Hlev written out as in UniversalCount.Hlev, for m ≥ 3 and the range 2^m < 3^(cdef m - 1):
+- `odd_link` (m odd): 2^(m-2) + cdef m < L ↔ Hlev m;
+- `even_link_imp` (m even): Hlev m → 2^(m-2) + cdef m < L;
+- `even_link_exc` (m even): (2^(m-2) + cdef m < L) ∧ ¬Hlev m → 3^(c-1) + 3c + 2 = 5·2^(m-2).
+So section 1's theorem is now machine-checked in the case P > M, directly against the DensityCount cardinality (this supersedes the hypotheses-only A17Mod.lean for that case). The case P ≤ M (both sides true for m ≥ 7) and the nonexistence of the exceptional equation are not in Lean. Hlev here is the written-out formula, not an import of UniversalCount (not rebuilt in this session).
