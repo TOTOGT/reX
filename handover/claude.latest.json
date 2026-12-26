@@ -1,6 +1,6 @@
 {
- "latest": "20261226T163023Z-claude-a11-direct-crosscheck",
- "checkpoint": "checkpoints/20261226T163023Z-claude-a11-direct-crosscheck.json",
- "checkpoint_sha256": "c6af83ec0df157f48450e6b2abd0c3bb5b1f530686f71f1f21ea451d01307cb4",
+ "latest": "20261226T173022Z-claude-a14-general-z",
+ "checkpoint": "checkpoints/20261226T173022Z-claude-a14-general-z.json",
+ "checkpoint_sha256": "9be2758151508d9001a1be636ffccc2db43b4b5e790e1b5732e4a26f924c2c28",
  "branch": "claude/work"
 }

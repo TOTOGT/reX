@@ -1,0 +1,10 @@
+identity checks passed: 27290 (F,p,q) triples, k=4..12, z=2..5; endpoint formula vs direct iteration on every zero set
+m=5 k=12: z=2 image 31/32 ; z=3 image over all single fixed zero f: min 24 max 31, #f with cover<M: 12 of 12 (f where z=3 image<z=2 image: 11)
+m=5 k=13=k*: z=2 image 30/32 ; z=3 image over all single fixed zero f: min 23 max 31, #f with cover<M: 13 of 13 (f where z=3 image<z=2 image: 11)
+m=5 k=17: z=2 image 32/32 ; z=3 image over all single fixed zero f: min 31 max 32, #f with cover<M: 9 of 17 (f where z=3 image<z=2 image: 9)
+m=6 k=21: z=2 image 63/64 ; z=3 image over all single fixed zero f: min 58 max 63, #f with cover<M: 21 of 21 (f where z=3 image<z=2 image: 18)
+m=6 k=22=k*: z=2 image 64/64 ; z=3 image over all single fixed zero f: min 60 max 64, #f with cover<M: 19 of 22 (f where z=3 image<z=2 image: 19)
+m=6 k=26: z=2 image 64/64 ; z=3 image over all single fixed zero f: min 61 max 64, #f with cover<M: 14 of 26 (f where z=3 image<z=2 image: 14)
+m=7 k=38: z=2 image 128/128 ; z=3 image over all single fixed zero f: min 125 max 128, #f with cover<M: 13 of 38 (f where z=3 image<z=2 image: 13)
+m=7 k=39=k*: z=2 image 128/128 ; z=3 image over all single fixed zero f: min 126 max 128, #f with cover<M: 8 of 39 (f where z=3 image<z=2 image: 8)
+m=7 k=43: z=2 image 128/128 ; z=3 image over all single fixed zero f: min 126 max 128, #f with cover<M: 7 of 43 (f where z=3 image<z=2 image: 7)
