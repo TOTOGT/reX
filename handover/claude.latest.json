@@ -1,6 +1,6 @@
 {
- "latest": "20261226T114059Z-claude-b15-stopping-time",
- "checkpoint": "checkpoints/20261226T114059Z-claude-b15-stopping-time.json",
- "checkpoint_sha256": "ec701b16296fccfb8745b0e749738368a9119d2a87fb561693b6057f7c5e952d",
+ "latest": "20261226T114309Z-claude-b13-record-chain-n32",
+ "checkpoint": "checkpoints/20261226T114309Z-claude-b13-record-chain-n32.json",
+ "checkpoint_sha256": "c0d251e723b521054a1f919849f91dfb0df4fd53133230d59e7f2272380cc99d",
  "branch": "claude/work"
 }
