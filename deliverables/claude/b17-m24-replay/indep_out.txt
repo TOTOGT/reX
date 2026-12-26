@@ -1,0 +1,7 @@
+19:56:50
+independent identity check: 76/76 sampled witnesses from 19 files agree
+
+real	12m44.975s
+user	8m24.852s
+sys	0m0.076s
+20:09:35
