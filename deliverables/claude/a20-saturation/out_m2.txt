@@ -1,0 +1,10 @@
+m=2 ordL=2 allkeys=8 formula=6
+k=0 keys=1 rank=1  
+k=1 keys=2 rank=2  
+k=2 keys=3 rank=3  
+k=3 keys=4 rank=4  
+k=4 keys=6 rank=5  
+k=5 keys=7 rank=6  SAT
+k=6 keys=8 rank=6 FULLKEYS SAT
+k=7 keys=8 rank=6 FULLKEYS SAT
+k=8 keys=8 rank=6 FULLKEYS SAT

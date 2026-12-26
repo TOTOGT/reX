@@ -1,0 +1,12 @@
+m=3 ordL=2 allkeys=16 formula=14
+k=0 keys=1 rank=1  
+k=1 keys=2 rank=2  
+k=2 keys=3 rank=3  
+k=3 keys=5 rank=5  
+k=4 keys=8 rank=8  
+k=5 keys=11 rank=11  
+k=6 keys=13 rank=13  
+k=7 keys=15 rank=14  SAT
+k=8 keys=16 rank=14 FULLKEYS SAT
+k=9 keys=16 rank=14 FULLKEYS SAT
+k=10 keys=16 rank=14 FULLKEYS SAT
