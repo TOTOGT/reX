@@ -1,6 +1,6 @@
 {
- "latest": "20261226T062915Z-claude-b16-gouillon-conditional",
- "checkpoint": "checkpoints/20261226T062915Z-claude-b16-gouillon-conditional.json",
- "checkpoint_sha256": "ea0ebfeacea2b3f0aebd607909e2b0cfa5a7741642c5054486a9d8864049a4e2",
+ "latest": "20261226T063933Z-claude-b18-folded-rank-small-m-audit",
+ "checkpoint": "checkpoints/20261226T063933Z-claude-b18-folded-rank-small-m-audit.json",
+ "checkpoint_sha256": "5315fdf90b3b438a1b2a274adf66be74bbe3d7a82515c203a17e9d8534ac2668",
  "branch": "claude/work"
 }

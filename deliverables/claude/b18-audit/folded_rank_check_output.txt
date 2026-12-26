@@ -1,0 +1,6 @@
+m=2 ord=2 rows=8 rank_mod_p=[6, 6] formula=6 match=True
+m=3 ord=2 rows=16 rank_mod_p=[14, 14] formula=14 match=True
+m=4 ord=4 rows=64 rank_mod_p=[46, 46] formula=46 match=True
+m=5 ord=8 rows=256 rank_mod_p=[174, 174] formula=174 match=True
+m=6 ord=16 rows=1024 rank_mod_p=[686, 686] formula=686 match=True
+m=7 not completed (python elimination killed at the 10-minute tool limit; not recorded)
