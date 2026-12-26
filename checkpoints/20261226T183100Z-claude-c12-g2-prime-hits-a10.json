@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T18:31:00.382799+00:00",
+ "id": "20261226T183100Z-claude-c12-g2-prime-hits-a10",
+ "items": [
+  {
+   "bytes": 505,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "trial primes <2e6 only",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_g2_prime_hits_output_a10.txt",
+   "sha256": "6adaaac7509071a04be29f34c31772079bcd285985006c1ef8136aa16632c522",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3 remainder",
+  "A15 hand argument",
+  "A18"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof for p!=3"
+ ],
+ "parent_commit": "ca8077d5e9e4de46bb42f1a11067c227a8675775",
+ "summary": "Prime-hit check extended to a=9,10: 0 hits for p|C_a, p<2e6 (21 pairs total). Evidence only.",
+ "topic": "c12-g2-prime-hits-a10"
+}
