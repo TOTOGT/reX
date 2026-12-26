@@ -33,3 +33,6 @@ g2_chain.c (a=17,18: full top level with zero count and character-law check; a=1
 - (18, 3357644239): c=1389346794; (18, 219365745842233): c=71538280899063; (18, 4969326902816953): c=830526307160379 (each: 0 zeros among 258280326 units, 0 violations)
 - (19, 12040253957143): c=9207149125535; (19, 24823580412187): c=4451633922664 (c only)
 So G2 holds at all these (a,p) (c != 0 is the criterion). Not claimed: proof in general; completeness beyond scanned j; independence; zero-freeness at a=19.
+
+## Addendum 6: wider scans a=16..19 (claude, 26 Dec 2026; computed)
+scan_p.c, every j, exit clean, NO candidate in: a=16, 4e8<=j<4e9 (p up to 5.7e16); a=17, 1.5e8<=j<1.5e9 (p up to 6.5e16); a=18, 5e7<=j<5e8 (p up to 6.5e16); a=19, 2e7<=j<2e8 (p up to 7.7e16). With Addenda 3 and 5: the only p | C_a, p != 3 with j below these bounds are those already tested (a=16: 258280327; a=17: 86093443; a=18: three; a=19: two), all with c != 0. Not claimed: completeness beyond these bounds; proof.
