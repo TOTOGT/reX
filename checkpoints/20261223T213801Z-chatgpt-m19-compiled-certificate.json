@@ -1,0 +1,107 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:38:01.136Z",
+  "id": "20261223T213801Z-chatgpt-m19-compiled-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19-compiled-certificate.md",
+      "bytes": 3942,
+      "sha256": "146e7c458a3a2da263174bf3d61da73130cab3489d1a641fb2953fd57708458c",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19.py",
+      "bytes": 2399,
+      "sha256": "77ba1ee1349e31c306e0487e01fd98fecc13d1881c2e20a78d482cc4cba2ff23",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19.cpp",
+      "bytes": 3634,
+      "sha256": "df86b00044f6f7e7b0f37541da9cef0b04d949a780e92a1096409f2d074b292c",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19-compiled-output.txt",
+      "bytes": 3183,
+      "sha256": "11d58332b04869a20cde9b29e853e1ed3c14f2ce4c14ffdc8ad7dfc0492f6f1e",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19_one_zero_lower.py",
+      "bytes": 1212,
+      "sha256": "218deb2b116d0957350804775da53b50e474928936c78f2f9a3e054c8c8e0b68",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T213801Z-chatgpt-m19-compiled-certificate/m19-lower-output.txt",
+      "bytes": 103,
+      "sha256": "3de08c8dc75026667bb421777a31208170c3c5163af5ac885c04cce3ced9f25f",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0"
+      ],
+      "note": "Exact integer interval coverage and separate sampled exact direct modular replay; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Review the compressed integer interval proof and lower counting bound; no duplicate exhaustive sweep.",
+    "Continue general one-step gap and Lean attainment/transfer proofs.",
+    "Next predicted threshold m20 = 262159; prioritize resource-aware proof over brute force."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "cae33e7400b1a068632e4011fe3de112b2b4dd78",
+  "summary": "m19 full-key threshold 131086: transfer covers 131056 slopes; 16 exceptional slopes, 7859551 interval-certified targets, 2421 direct subset checks; k131085 missing 134491 in critical slope. Geometry b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd",
+  "topic": "m19-compiled-certificate"
+}

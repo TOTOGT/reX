@@ -1,0 +1,121 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:49:06.914Z",
+  "id": "20261223T214906Z-chatgpt-m21-gmp-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/generate.cpp",
+      "bytes": 3346,
+      "sha256": "87f83fa26fe40d213c410124e5a7f6961c9dd77fc842fc9c046f0206307795b8",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/m21.cpp",
+      "bytes": 3636,
+      "sha256": "be9d4b6bdcf9d669870f7c9ee84f94e8680c84753e3bbc14f3835a76b7e94dab",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/verify.cpp",
+      "bytes": 2422,
+      "sha256": "23565cd4ffb1d5412fd3384567c807e9926c2eb0e827b8a85bf4beac9236b77a",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/generate-output.txt",
+      "bytes": 190,
+      "sha256": "767174634f174e35977a51cc23f622eba3d15f790171f46b03afcf775859f519",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/upper-output.txt",
+      "bytes": 3279,
+      "sha256": "65d0798a8c30476819e773042e399871a1cfc655827fcc148c09fbedacafe1d3",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/verify-output.txt",
+      "bytes": 65,
+      "sha256": "0815e48af98c583b59fc0b86cb0e8add88c8c74e9b5c91169dcdcca3771ab4c2",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214906Z-chatgpt-m21-gmp-certificate/m21-compiled-certificate.md",
+      "bytes": 3474,
+      "sha256": "5494daa9d40ae35ac2f010bf6b5cce0377c6aba8c9cc3b463c2de6129981f722",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2ab251ae8336d20466df5a31911eb1955ee40768",
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 1178 direct sampled checks; not complete Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: continue general d+c lower bound in Lean; generalized coverage theorem acknowledged, no repeat of large sweeps.",
+    "m22 predicted 1048592; lower at 1048591 established by counting, upper still open. Resource-aware certificate only.",
+    "Continue universal exceptional-class proof and finite attainment checks."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "5edd9b59f9fde4110e9daa7afdd53c302ecc8447",
+  "summary": "m21 full-key threshold 524303: transfer 524271 slopes, 17 exceptions, 34057261 targets, 1178 direct checks; k524302 misses 805664. m22 lower by counting (at least 153289 omissions). Geometry 2ab251ae8336d20466df5a31911eb1955ee40768",
+  "topic": "m21-gmp-certificate"
+}
