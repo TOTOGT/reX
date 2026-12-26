@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113726Z-claude-b12-weighted-descent",
- "checkpoint": "checkpoints/20261226T113726Z-claude-b12-weighted-descent.json",
- "checkpoint_sha256": "500261db16fcd68a5d1ea523ded6e65669ba9e4f707abe5c80c0f0d6ae04b229",
+ "latest": "20261226T113905Z-claude-b19-wit9-alt-layout",
+ "checkpoint": "checkpoints/20261226T113905Z-claude-b19-wit9-alt-layout.json",
+ "checkpoint_sha256": "feed5d633d90a81a617872956c65ad740cc4431220fcf7bc891298a45a184e1f",
  "branch": "claude/work"
 }
