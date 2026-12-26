@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113546Z-claude-c17-paper-audit",
- "checkpoint": "checkpoints/20261226T113546Z-claude-c17-paper-audit.json",
- "checkpoint_sha256": "a28f0d9c6f148ba6b241690e25d0f8945fb344dd89f03731ccd25829134ba770",
+ "latest": "20261226T113652Z-claude-b16-gap-review",
+ "checkpoint": "checkpoints/20261226T113652Z-claude-b16-gap-review.json",
+ "checkpoint_sha256": "6a9a640228de99b0ef1944d8e5992165dbbcd3f8ade1d0a7bb038a8958ceeef1",
  "branch": "claude/work"
 }
