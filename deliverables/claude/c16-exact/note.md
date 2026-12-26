@@ -11,3 +11,7 @@ Chain: from y, go to y/2 or (3y+1)/2 (mod M, M=3^a, 1/2 = (M+1)/2), each with pr
 **Check.** check.py compares the predicted multiset with numpy eigvals of the dense matrix for a=1..7: max matching error 4.2e-13 (check_output.txt).
 
 Scope: this is the spectrum of the finite chain on Z/3^a, a statement about P_a and not about total-variation contraction of the paper (non-normal matrix: eigenvalues do not by themselves give TV rates), and not about individual orbits.
+
+## Numerical addenda (float64, a<=8; not proofs)
+- tv_decay.py / tv_decay_output.txt: worst-start TV distance d_t(a) = max_y TV(P^t(y,.), pi), t<=40, a=1..8. Asymptotically d_t decays by about 1/2 per step as the spectrum predicts, but d_t*2^t is far from constant before it settles and grows with a (at t=20: 1.0, 2.6, 3.7, 31, 163, 673, 2422, 7219 for a=1..8). The time to reach d_t<1/2 grows with a (t=10 gives d=0.71 at a=8). So the spectral gap 1/2 does not by itself give an a-uniform TV bound with a small constant: the prefactor grows with a (non-normality). No rate in a is claimed from 8 levels.
+- jordan_half.py / jordan_half_output.txt: for a<=4 the eigenvalues +-1/2 have geometric multiplicity equal to the predicted algebraic multiplicity a (no Jordan block at +-1/2). At a=5 the geometric multiplicity is also 5, but the higher powers (P-lam)^k show growing numerical nullity (7, 9, 14), which is conditioning noise at tolerance 1e-7, not evidence of a block; not resolved. So the transient growth is attributed to non-normal eigenvectors, as a hypothesis, not tested exactly.

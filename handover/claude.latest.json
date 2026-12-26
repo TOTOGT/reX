@@ -1,6 +1,6 @@
 {
- "latest": "20261226T143130Z-claude-c14-peak-exact-a12",
- "checkpoint": "checkpoints/20261226T143130Z-claude-c14-peak-exact-a12.json",
- "checkpoint_sha256": "7a0253b1ecf5bfd7d3fba1f649f24cf6df1024508f81ead577fd1fe47f6d2c71",
+ "latest": "20261226T143422Z-claude-c16-tv-decay",
+ "checkpoint": "checkpoints/20261226T143422Z-claude-c16-tv-decay.json",
+ "checkpoint_sha256": "61defc0924a93df95b950f172dce67a8e4c4044cc08550346b4d0a302949dba4",
  "branch": "claude/work"
 }
