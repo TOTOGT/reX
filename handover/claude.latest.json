@@ -1,6 +1,6 @@
 {
- "latest": "20261226T114309Z-claude-b13-record-chain-n32",
- "checkpoint": "checkpoints/20261226T114309Z-claude-b13-record-chain-n32.json",
- "checkpoint_sha256": "c0d251e723b521054a1f919849f91dfb0df4fd53133230d59e7f2272380cc99d",
+ "latest": "20261226T114340Z-claude-c13-denominators",
+ "checkpoint": "checkpoints/20261226T114340Z-claude-c13-denominators.json",
+ "checkpoint_sha256": "5d4bc9f9d40a0483777ae7fccca7af205ef3ba3a2ee41fe2a40dd3532b4d9ec1",
  "branch": "claude/work"
 }
