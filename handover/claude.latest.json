@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113905Z-claude-b19-wit9-alt-layout",
- "checkpoint": "checkpoints/20261226T113905Z-claude-b19-wit9-alt-layout.json",
- "checkpoint_sha256": "feed5d633d90a81a617872956c65ad740cc4431220fcf7bc891298a45a184e1f",
+ "latest": "20261226T114128Z-claude-a20-saturation-depth",
+ "checkpoint": "checkpoints/20261226T114128Z-claude-a20-saturation-depth.json",
+ "checkpoint_sha256": "29c0ce01768125fc5b79c2116613c79739630e928cfa1d67c0ba4398a669f9f0",
  "branch": "claude/work"
 }
