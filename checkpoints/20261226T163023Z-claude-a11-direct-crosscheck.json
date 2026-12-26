@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T16:30:23.838218+00:00",
+ "id": "20261226T163023Z-claude-a11-direct-crosscheck",
+ "items": [
+  {
+   "bytes": 3858,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "ac3b292e0e5eb30cc9967f1c4c80adb00af640d92f3b38917480750f0fbdd4b2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 570,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/att_direct.py",
+   "sha256": "b3198a362aea707ba1bad3e11989e0b035afb22c19f96198d2fbc46f64f762aa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 301,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/att_direct_output.txt",
+   "sha256": "66551118870cef84596ab68b9140de1b65d69675ea88d94e3997002ffedb7d1f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B14 n=37 (running)",
+  "A14",
+  "C12"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification"
+ ],
+ "parent_commit": "6c92589441470fc91a45a016a40917f95d00fe06",
+ "summary": "A11: a(c) for c<=8 confirmed by direct brute-force over all r<2^a (Att a true, Att a-1 false).",
+ "topic": "a11-direct-crosscheck"
+}

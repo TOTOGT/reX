@@ -19,3 +19,6 @@ Exact statement computed: residue r mod d (d=2^(m-2)) is "covered by coverage_ge
 
 ## Counting lower bound for a(c) (hand proof + count_lb.py)
 Itineraries of length a with exactly c odd steps correspond bijectively to r mod 2^a, so there are C(a,c) such starts r<2^a; each gives one endpoint, and Att a c needs |V_c| = 2*3^(c-1) distinct endpoints. Hence a(c) >= min{a : C(a,c) >= 2*3^(c-1)} =: a_count(c) (rigorous, elementary; Lean not written). Values c=1..16: 2,4,6,8,10,12,13,15,17,18,20,22,23,25,27,28, against computed a(c) = 2,6,9,11,14,16,18,20,22,25,27,29,31,33,35,36. So at c=16 the true depth is 36 and no depth below 28 is possible; a(c) <= 4c-2 (Lean) is within a factor 1.7 of the counting bound. No asymptotic statement about a(c)/c is claimed (the entropy heuristic suggests a lower bound near 1.65c, computed ratio a/c is 2.25 at c=16; not proved).
+
+## Cross-check of a(c) by brute force (att_direct.py, att_direct_output.txt)
+For c=1..8 every r<2^a was simulated directly (no DP, 2^20 starts at c=8): Att a(c) holds and Att (a(c)-1) fails, so the DP values 2,6,9,11,14,16,18,20 are confirmed by a second method (same author). Values c=9..16 rest on the DP alone.

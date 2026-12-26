@@ -1,6 +1,6 @@
 {
- "latest": "20261226T162951Z-claude-a11-count-lower-bound",
- "checkpoint": "checkpoints/20261226T162951Z-claude-a11-count-lower-bound.json",
- "checkpoint_sha256": "4c0dbd84aa747f48da3e3436969dda51553efb5ab56984ce3dbb10927b914645",
+ "latest": "20261226T163023Z-claude-a11-direct-crosscheck",
+ "checkpoint": "checkpoints/20261226T163023Z-claude-a11-direct-crosscheck.json",
+ "checkpoint_sha256": "c6af83ec0df157f48450e6b2abd0c3bb5b1f530686f71f1f21ea451d01307cb4",
  "branch": "claude/work"
 }
