@@ -1,6 +1,6 @@
 {
- "latest": "20261226T162856Z-claude-a11-attainment-depth",
- "checkpoint": "checkpoints/20261226T162856Z-claude-a11-attainment-depth.json",
- "checkpoint_sha256": "5fc6b5de1059d13fb2ff5ce1df5ae6e2aea3fed0f2bdd36302df6832fb7c2e80",
+ "latest": "20261226T162925Z-claude-a11-exceptional-slopes",
+ "checkpoint": "checkpoints/20261226T162925Z-claude-a11-exceptional-slopes.json",
+ "checkpoint_sha256": "82331a710ee274143f2db32a9133b1274662d10b5f10456a53ea3362abdedd22",
  "branch": "claude/work"
 }
