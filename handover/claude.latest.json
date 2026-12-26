@@ -1,6 +1,6 @@
 {
- "latest": "20261226T111908Z-claude-b19-cutmatwit9-split",
- "checkpoint": "checkpoints/20261226T111908Z-claude-b19-cutmatwit9-split.json",
- "checkpoint_sha256": "668080bab1acd44a14707f32a3469dd67fec0076acc6b8d098b844ec666fea19",
+ "latest": "20261226T112749Z-claude-a17-density",
+ "checkpoint": "checkpoints/20261226T112749Z-claude-a17-density.json",
+ "checkpoint_sha256": "dd9b841d15262dd940e59cfd30f88f0d28fc1202ea15c9a10452849bf8180881",
  "branch": "claude/work"
 }

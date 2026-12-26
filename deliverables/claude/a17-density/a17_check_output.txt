@@ -1,0 +1,3 @@
+brute-force L = closed form for 7<=m<=20: ok
+m=7..6000: H holds at 3430; disagreements H vs L>d+c: []
+solutions of 3^n+3n+5 = 5*2^(m-2) for 1<=n<=20000: (n,m) = [(2, 4)]
