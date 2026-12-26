@@ -1,0 +1,4 @@
+pi_4 max residue 80 value 0.08973504552057088
+block largest residue 80 prob 0.08970833
+TV(block,pi_4)=0.00085736 bound 1351/2^20=0.00128841 TV<=bound: True
+pi_4 zero on multiples of 3: True

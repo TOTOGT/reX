@@ -1,6 +1,6 @@
 {
- "latest": "20261226T112749Z-claude-a17-density",
- "checkpoint": "checkpoints/20261226T112749Z-claude-a17-density.json",
- "checkpoint_sha256": "dd9b841d15262dd940e59cfd30f88f0d28fc1202ea15c9a10452849bf8180881",
+ "latest": "20261226T113546Z-claude-c17-paper-audit",
+ "checkpoint": "checkpoints/20261226T113546Z-claude-c17-paper-audit.json",
+ "checkpoint_sha256": "a28f0d9c6f148ba6b241690e25d0f8945fb344dd89f03731ccd25829134ba770",
  "branch": "claude/work"
 }
