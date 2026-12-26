@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113955Z-claude-a12-two-zero-image",
- "checkpoint": "checkpoints/20261226T113955Z-claude-a12-two-zero-image.json",
- "checkpoint_sha256": "3c1aad2a2bec2c4d7676a2c43717c074256382a448932f8eeaf58abe96922ed7",
+ "latest": "20261226T114059Z-claude-b15-stopping-time",
+ "checkpoint": "checkpoints/20261226T114059Z-claude-b15-stopping-time.json",
+ "checkpoint_sha256": "ec701b16296fccfb8745b0e749738368a9119d2a87fb561693b6057f7c5e952d",
  "branch": "claude/work"
 }
