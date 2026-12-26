@@ -1,6 +1,6 @@
 {
- "latest": "20261226T150213Z-claude-c13-denominator-a13",
- "checkpoint": "checkpoints/20261226T150213Z-claude-c13-denominator-a13.json",
- "checkpoint_sha256": "0f2edbc60b6ec7940b8597c99625179a4be5b2c5c34ba93c1332f08f7266aadb",
+ "latest": "20261226T153405Z-claude-b14-memo-certificate",
+ "checkpoint": "checkpoints/20261226T153405Z-claude-b14-memo-certificate.json",
+ "checkpoint_sha256": "1a86b18eb6dd9f906f414533ff8387ed506bc79ef34dd463684d4135c8b908c3",
  "branch": "claude/work"
 }
