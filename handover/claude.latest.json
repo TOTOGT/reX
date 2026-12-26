@@ -1,6 +1,6 @@
 {
- "latest": "20261226T142632Z-claude-c16-exact-spectrum",
- "checkpoint": "checkpoints/20261226T142632Z-claude-c16-exact-spectrum.json",
- "checkpoint_sha256": "533af0c2d6dfa1b67fc7ee60c29773c527be24376dad116155fb88f8afa81931",
+ "latest": "20261226T142936Z-claude-c13-denominator-a12",
+ "checkpoint": "checkpoints/20261226T142936Z-claude-c13-denominator-a12.json",
+ "checkpoint_sha256": "ebaa1adb7861d1cac6fcbe01bd0ed28f765218bb53b3d26d0f0ba8ba3a0def88",
  "branch": "claude/work"
 }
