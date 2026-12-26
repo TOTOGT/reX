@@ -1,6 +1,6 @@
 {
- "latest": "20261226T073642Z-claude-c11-tower-solver-a10",
- "checkpoint": "checkpoints/20261226T073642Z-claude-c11-tower-solver-a10.json",
- "checkpoint_sha256": "694ac712f9de09619796aafc45fbc0e2b95d9b69896d74d2964f1e18b6cca7ca",
+ "latest": "20261226T074201Z-claude-a19-bridge-axiom-audit",
+ "checkpoint": "checkpoints/20261226T074201Z-claude-a19-bridge-axiom-audit.json",
+ "checkpoint_sha256": "c29f2bdca36ad7ae65d346c68ab1cf238aa45e8db12e029d7a1ab8ed815c7fa2",
  "branch": "claude/work"
 }
