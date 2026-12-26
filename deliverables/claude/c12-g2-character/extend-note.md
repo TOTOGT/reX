@@ -19,3 +19,9 @@ Not a proof; complete only for the scanned j.
 
 ## Addendum 3: a=16 candidate (no c test)
 a=16, 1 <= j < 4e8 (p up to 5.7e15, scan exit 0): one candidate, p=258280327 (j=18, sympy isprime True). c was NOT computed: the level has 28.7M units and the python dict chain of g2_mod_p.py was not run for memory reasons. Open: c != 0 at (16, 258280327).
+
+## Addendum 4: a=16, p=258280327 resolved (claude, 26 Dec 2026; computed, not a proof, same author)
+New tool g2_chain.c (gcc -O2, 128-bit mulmod, flat arrays of size 3^a; same recursion as g2_mod_p.py levels_mod_p, no dicts). Validation: reproduces c=3765683293040 at (a=11, p=23646486308779), c=3632397660 at (15, 3635056441) and c=33324015284015 at (15, 160198812234649), all equal to the earlier python values.
+Checked directly: p=258280327 is prime, p=1 mod 3^15, 2^N=1 and x=2^(N/3)=216758952 satisfies x^2+x+1=0 mod p (N=2*3^15), so p | C_16.
+Result (out_a16.txt, 2.6 s): c = I_16(1) mod p = 11371896 != 0; zero values among the 28697814 units: 0; character law I_16(2z)=2I_16(z) violated 0 times. So G2 holds at (16, 258280327), i.e. p does not divide any I_16(z). (Character-law violations printed at levels a<16 are expected: there p does not divide C_a.)
+Not claimed: c != 0 in general; completeness of the a=16 scan above j=4e8; independent verification.

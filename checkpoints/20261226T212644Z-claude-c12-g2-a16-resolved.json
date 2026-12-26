@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T21:26:44.319674+00:00",
+ "id": "20261226T212644Z-claude-c12-g2-a16-resolved",
+ "items": [
+  {
+   "bytes": 4019,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "c7e722103456e4d77db8f6752ccba6dc0b60b55a0255fa2fe9e86d9aacb2d96a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1577,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/g2_chain.c",
+   "sha256": "4117fda186d70cdac93986383222016b377ec9c237243682533886a2f78f8e37",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 895,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a16.txt",
+   "sha256": "b8baa191ae3bba38e90bf8cdacc55b589cef4da6af7096e69512e6208adfbfe7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "a=17 scan then g2_chain (3^17 array 1GB ok)",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "c!=0 in general",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "94c87c55162f07af35a7f64568cf2545b2237909",
+ "summary": "C12 G2: c!=0 at (a=16,p=258280327): c=11371896, 0 zeros among 28697814 units, character law holds; memory-lean C chain g2_chain.c validated against 3 earlier python values.",
+ "topic": "c12-g2-a16-resolved"
+}
