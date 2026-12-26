@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:42:01.967765+00:00",
+ "id": "20261226T174201Z-claude-c14-peak-float-a16",
+ "items": [
+  {
+   "bytes": 1855,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak-float/note.md",
+   "sha256": "ce42a0a68d85fededc9e4586da0cc2ce7fd9dca278be612d43a2ed096dd4b560",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1101,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak-float/peak_float.py",
+   "sha256": "14ab4cc440c524c35da95a791b3c8758cd686dbef9759af341115d361c0198d5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1536,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak-float/peak_float_output.txt",
+   "sha256": "a47e9ec19a11f2bdc683c40e120651c5a874a2131225943b7a1b0c3ec8121786",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 primes p!=3",
+  "A15",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "exactness",
+  "independent verification",
+  "convergence",
+  "upper enclosure 1.497"
+ ],
+ "parent_commit": "1f7018790e5b8d28cf08712f9900db32f7f7def8",
+ "summary": "Normalized peak c_a for a<=16 by stable orbit series (float64): argmax at -1, c_16=1.46206 passes 1.462; extrapolation ~1.4622 heuristic; consistent with P1 interval.",
+ "topic": "c14-peak-float-a16"
+}
