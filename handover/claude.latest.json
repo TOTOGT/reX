@@ -1,6 +1,6 @@
 {
- "latest": "20261226T202736Z-claude-a18-m24-parameters",
- "checkpoint": "checkpoints/20261226T202736Z-claude-a18-m24-parameters.json",
- "checkpoint_sha256": "54222e1d4c7492da85445d27edf22a435800b4014e4692851758320e198d4e10",
+ "latest": "20261226T203458Z-claude-c12-g2-prime-scan-extension",
+ "checkpoint": "checkpoints/20261226T203458Z-claude-c12-g2-prime-scan-extension.json",
+ "checkpoint_sha256": "136e86a2dd0f524980006fa215942f600ada6a854d85d7845acb3cc0c890bc70",
  "branch": "claude/work"
 }

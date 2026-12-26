@@ -1,0 +1,10 @@
+# C12 G2 p!=3: extended prime search (claude, 26 Dec 2026; computed, not a proof, not independent)
+
+Tool: scan_p.c (gcc -O2, 128-bit mulmod). For p = 1 + j*3^(a-1), x = 2^(N_a/3) mod p, N_a = 2*3^(a-1); x^2+x+1 = 0 mod p is equivalent to p | C_a (x then has order 3, p != 3). Any prime p | C_a, p != 3, has this form (note.md (A)); the scan does not test primality of hits.
+Validation: reproduces the earlier hits p=88219207 (a=13, j<2e5) and p=4361981634559 (a=14, j<6e6); a=12 j<6e6 gives none, as before.
+Ranges scanned (exact, every j):
+- a=12: 6e6 <= j < 1.5e9 (p up to 2.7e14): no candidate. With the earlier range: no p | C_12 with j < 1.5e9.
+- a=13: 1.5e5 <= j < 1.5e9 (p up to 8.0e14): no candidate besides 88219207 (j=166).
+- a=11: 6e6 <= j < 1.5e9 (p up to 8.9e13): ONE hit, p = 23646486308779 (sympy isprime True; p = 1 mod 3^10; ord conditions checked). Beyond the earlier a=11 limit (j<6e7 covered p < 3.5e12... new range j>=6e7 contains it).
+For this new pair (a=11, p=23646486308779) g2_mod_p.py (levels_mod_p, c_formula; out_a11_new_prime.txt): c = I_11(1) mod p = 3765683293040 != 0, zero values among the 118098 units: 0, character law I_a(2z)=2I_a(z) holds on all units, formula (C) c = 3765683293040 matches. So G2 holds at (11, p), i.e. p does not divide any I_11(z).
+Not claimed: a proof of c != 0 in general; completeness above the scanned j; independent verification (same author, same recursion).

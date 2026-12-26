@@ -1,0 +1,2 @@
+p 23646486308779 prime True p mod 3^10 1 p|C_11: True
+c= 3765683293040 zeros 0 / 118098 character-law True formula 3765683293040 True
