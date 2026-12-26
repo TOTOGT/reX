@@ -11,3 +11,8 @@ Not claimed: a proof of c != 0 in general; completeness above the scanned j; ind
 
 ## Addendum: a=4..10, j in [6e7, 1.5e9) (same scan_p.c; earlier runs covered j<6e7 completely for a=4..11)
 Candidates (x^2+x+1=0 mod n): a=4: 22906579627; a=5: five; a=6: 99107274439; a=7: none; a=8: five; a=9: three; a=10: none. Most are composite (sympy isprime False; a composite candidate n has prime factors p' | n with x^2+x+1=0 mod p', p'=1 mod 3^(a-1), which are smaller and therefore already inside the earlier complete range, so they add no new prime). Prime hits, each tested with g2_mod_p.py (out_scan_a4_10.txt): a=8: p=184318815979, 263196614521, 529063556041; a=9: p=526084074721. In all four c != 0, zero values among the units 0, character law and formula (C) match. Together with the a=11 prime above: 5 new prime pairs, all with c != 0. Not a proof; same author.
+
+## Addendum 2: a=14 and a=15
+- a=14: 6e6 <= j < 1.5e9 (p up to 2.4e15): no candidate (so p=4361981634559 is the only p | C_14 with j < 1.5e9).
+- a=15: 1 <= j < 1.5e9 (p up to 7.2e15; first scan of this level): two candidates, both prime: p=3635056441 (j=760) and p=160198812234649. Tested with g2_mod_p.py (run_a15.py, out_a15.txt, 9565938 units, exact mod p): c=3632397660 and c=33324015284015, both != 0, zero values 0, character law and formula (C) match. So G2 holds at (15, p) for these two p.
+Not a proof; complete only for the scanned j.
