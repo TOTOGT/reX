@@ -39,3 +39,13 @@ scan_p.c, every j, exit clean, NO candidate in: a=16, 4e8<=j<4e9 (p up to 5.7e16
 
 ## Addendum 7: scans a=12..15 to j<1.2e10 (claude, 26 Dec 2026; computed)
 scan_p.c, every j, clean exit, NO candidate: a=12, 1.5e9<=j<1.2e10 (p up to 2.1e15); a=13, same j range (p up to 6.4e15); a=14, same (p up to 1.9e16); a=15, same (p up to 5.7e16). Together with Addenda 2 and 5: p | C_a, p != 3 with j<1.2e10 are exactly the ones already tested (a=12: none; a=13: 88219207; a=14: 4361981634559; a=15: 3635056441, 160198812234649), all c != 0. Not claimed: completeness beyond these bounds; proof.
+
+## Addendum 8: a=20..24 first scans (claude, 26 Dec 2026, scheduled run; computed, not a proof, same author)
+scan_p.c, every j, clean exit. Ranges: a=20, 1<=j<6e8 (p up to 7.0e17); a=21, 1<=j<2e8 (p up to 7.0e17); a=22, 1<=j<6e7 (p up to 6.3e17); a=23, 1<=j<2e7 (p up to 6.3e17); a=24, 1<=j<6e6 (p up to 5.7e17; no candidate).
+Candidates (each re-checked in Python: sympy isprime True, p = 1 mod 3^(a-1), x=2^(N/3) mod p satisfies x^2+x+1 = 0):
+- a=20: p=38539400089977793 (j=33158976), p=156638775218956363 (j=134770686)
+- a=21: p=662489036191 (j=190), p=5847637303935487 (j=1677086)
+- a=22: p=426255376246620049 (j=40749616)
+- a=23: p=251048476873 (j=8)
+c = I_a(1) mod p was NOT computed for any of these six pairs: g2_chain.c needs the full level a-1 vector (3^19 entries = 9.3 GB for a=20 and larger above; this session has 7 GB RAM), so G2 (c != 0) is untested for a>=20. Open: a disk-backed or orbit-ordered chain for a=20 (the orbit-sum needs random access prev[((2z-1)/3) mod 3^(a-1)]).
+Not claimed: completeness beyond scanned j; that these p do not divide I_a(z); proof; independence.
