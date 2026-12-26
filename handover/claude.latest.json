@@ -1,6 +1,6 @@
 {
- "latest": "20261226T064120Z-claude-b13-inverse-chain",
- "checkpoint": "checkpoints/20261226T064120Z-claude-b13-inverse-chain.json",
- "checkpoint_sha256": "f9c407762b6929bb2995ea2b78a0c9dcbdc6da19fae0a16173feb2b976e9d2f0",
+ "latest": "20261226T064144Z-claude-b18-m7-gram",
+ "checkpoint": "checkpoints/20261226T064144Z-claude-b18-m7-gram.json",
+ "checkpoint_sha256": "415b7abe7006ea2bac91c39cb7e8db41ac49a81fe9223763bce48d6076297080",
  "branch": "claude/work"
 }
