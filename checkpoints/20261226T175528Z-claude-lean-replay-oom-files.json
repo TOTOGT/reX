@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:55:28.511317+00:00",
+ "id": "20261226T175528Z-claude-lean-replay-oom-files",
+ "items": [
+  {
+   "bytes": 1791,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261226/note.md",
+   "sha256": "e1f8d27dc2390643c241400d12b31f0e3d9f12fd5ee48acef7c936add8a084a4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 primes p!=3",
+  "A15",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Mathlib v4.37.1",
+  "CutMatWit7/8",
+  "PiLawBridge"
+ ],
+ "parent_commit": "d5e3e9265df712b8a4c4fddd12b6fc23b853918a",
+ "summary": "Replayed the four OOM-killed Lean files (NonFullGeneric, Label8/9, PfullGenericInst, CutMatWit6, ComplementLowerInst2) on Lean 4.38.0-rc2/Mathlib master: all compile, no sorry, standard axioms.",
+ "topic": "lean-replay-oom-files"
+}
