@@ -1,6 +1,6 @@
 {
- "latest": "20261226T012102Z-claude-b6-window-excess-n38-partial",
- "checkpoint": "checkpoints/20261226T012102Z-claude-b6-window-excess-n38-partial.json",
- "checkpoint_sha256": "7eb2149a2c9d22d1aefc2eeb9741cc650fdfc1f558d4404d5a27b1e2ee243e7d",
+ "latest": "20261226T014228Z-claude-b6-window-excess-n38-slices3-5",
+ "checkpoint": "checkpoints/20261226T014228Z-claude-b6-window-excess-n38-slices3-5.json",
+ "checkpoint_sha256": "33f35bf605acb72fe5a034ac327ba221906e69f385aee4985f18728192e6bda4",
  "branch": "claude/work"
 }
