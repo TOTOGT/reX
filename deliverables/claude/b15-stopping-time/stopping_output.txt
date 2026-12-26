@@ -1,0 +1,3 @@
+N=24: smallest x with sigma(x)>L: {1: 3, 2: 3, 4: 7, 8: 27, 16: 27, 32: 27, 64: 703, 128: 35655, 256: 13421671}
+running records of sigma (x,sigma): [(1027431, 183), (1126015, 224), (8088063, 246), (13421671, 287)]
+max sigma/log2(x): x=27 sigma=59 ratio=12.4083

@@ -1,0 +1,6 @@
+closed form vs direct iteration verified for k=8,12,16 (all pairs)
+m=5: k*=13; two-zero image full for all tested k>=15 (tested 6..33); first full k 15; full at k<k0: []
+m=6: k*=22; two-zero image full for all tested k>=26 (tested 7..42); first full k 22; full at k<k0: [22]
+m=7: k*=39; two-zero image full for all tested k>=37 (tested 13..59); first full k 34; full at k<k0: [34]
+m=8: k*=71; two-zero image full for all tested k>=61 (tested 23..91); first full k 54; full at k<k0: [54, 55, 56, 57, 58, 59]
+m=9: k*=136; two-zero image full for all tested k>=100 (tested 45..156); first full k 80; full at k<k0: [80, 82, 84, 85, 86, 87, 88, 91, 92, 93, 94, 95, 96, 97, 98]
