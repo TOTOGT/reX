@@ -1,6 +1,6 @@
 {
- "latest": "20261226T064144Z-claude-b18-m7-gram",
- "checkpoint": "checkpoints/20261226T064144Z-claude-b18-m7-gram.json",
- "checkpoint_sha256": "415b7abe7006ea2bac91c39cb7e8db41ac49a81fe9223763bce48d6076297080",
+ "latest": "20261226T071136Z-claude-n39-slices10-11",
+ "checkpoint": "checkpoints/20261226T071136Z-claude-n39-slices10-11.json",
+ "checkpoint_sha256": "9626b4a8966633c78138a610c6dc60f83691947552985c6c73c0b73fb8d873b2",
  "branch": "claude/work"
 }
