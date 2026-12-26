@@ -1,0 +1,10 @@
+a=9 primes p|C_a found (p=1 mod 3^(a-1), j<400000): [52489, 209953, 1299079, 28934011]
+  p=52489 c=I_a(1) mod p=19766  zeros among units=0/13122  character-law=True  formula c=19766 match=True
+  p=209953 c=I_a(1) mod p=54830  zeros among units=0/13122  character-law=True  formula c=54830 match=True
+  p=1299079 c=I_a(1) mod p=398825  zeros among units=0/13122  character-law=True  formula c=398825 match=True
+  p=28934011 c=I_a(1) mod p=11778166  zeros among units=0/13122  character-law=True  formula c=11778166 match=True
+a=10 primes p|C_a found (p=1 mod 3^(a-1), j<400000): [1220347, 141560137]
+  p=1220347 c=I_a(1) mod p=201084  zeros among units=0/39366  character-law=True  formula c=201084 match=True
+  p=141560137 c=I_a(1) mod p=4483300  zeros among units=0/39366  character-law=True  formula c=4483300 match=True
+a=11 primes p|C_a found (p=1 mod 3^(a-1), j<400000): [472393]
+  p=472393 c=I_a(1) mod p=265511  zeros among units=0/118098  character-law=True  formula c=265511 match=True
