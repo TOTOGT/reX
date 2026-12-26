@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:42:13.610844+00:00",
+ "id": "20261226T174213Z-claude-c14-peak-float-a16-fix",
+ "items": [
+  {
+   "bytes": 1849,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak-float/note.md",
+   "sha256": "9cba6bb1145cd15b40bc215e66bbb9ee471b0140c7342522c1b137922e80aa91",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 primes p!=3",
+  "A15",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "exactness",
+  "independent verification"
+ ],
+ "parent_commit": "9c986c3839e996ac53c9f3e7169a2f4514f4759f",
+ "summary": "Fix increments sentence in c14-peak-float note (wording only).",
+ "topic": "c14-peak-float-a16-fix"
+}
