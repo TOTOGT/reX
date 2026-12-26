@@ -1,6 +1,6 @@
 {
- "latest": "20261226T162655Z-claude-b17-lower-recount",
- "checkpoint": "checkpoints/20261226T162655Z-claude-b17-lower-recount.json",
- "checkpoint_sha256": "35d140a375698eeb4bf9f5dcff59a49cb5d903d783e6073145517a0d17b3ac12",
+ "latest": "20261226T162856Z-claude-a11-attainment-depth",
+ "checkpoint": "checkpoints/20261226T162856Z-claude-a11-attainment-depth.json",
+ "checkpoint_sha256": "5fc6b5de1059d13fb2ff5ce1df5ae6e2aea3fed0f2bdd36302df6832fb7c2e80",
  "branch": "claude/work"
 }
