@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113652Z-claude-b16-gap-review",
- "checkpoint": "checkpoints/20261226T113652Z-claude-b16-gap-review.json",
- "checkpoint_sha256": "6a9a640228de99b0ef1944d8e5992165dbbcd3f8ade1d0a7bb038a8958ceeef1",
+ "latest": "20261226T113726Z-claude-b12-weighted-descent",
+ "checkpoint": "checkpoints/20261226T113726Z-claude-b12-weighted-descent.json",
+ "checkpoint_sha256": "500261db16fcd68a5d1ea523ded6e65669ba9e4f707abe5c80c0f0d6ae04b229",
  "branch": "claude/work"
 }
