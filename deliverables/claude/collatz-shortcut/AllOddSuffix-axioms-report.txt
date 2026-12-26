@@ -1,0 +1,3 @@
+AllOddSuffix compiled on Lean 4.32.0 / Mathlib (imports ShortcutSelection).
+'AllOddSuffix.Tn_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOddSuffix.par_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]

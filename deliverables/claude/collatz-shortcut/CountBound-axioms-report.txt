@@ -1,0 +1,4 @@
+OneZero.one_false: propext, Classical.choice, Quot.sound
+CountBound.S1_card: propext, Classical.choice, Quot.sound
+CountBound.count_lower: propext, Classical.choice, Quot.sound
+(Lean 4.32.0 / Mathlib, no sorry; imports Threshold, LowerBound, TnUpperBound, Mod3Lemma, OneZero)

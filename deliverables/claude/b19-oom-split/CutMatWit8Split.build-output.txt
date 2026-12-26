@@ -1,0 +1,21 @@
+Lean 4.37.1, Mathlib v4.37.1, 2 cores, 7.8 GB. Original CutMatWit8.lean (395 KB): not run to completion here (the Wit7 original was OOM-killed at 533 s).
+Split (gen_wit8parts.py: Base + 16 files of 4 rows + Final), original ZMod-form P8 decide +kernel per row, all rc=0, errors=0, sorry=0, peak RSS 5402MB:
+CutMatWit8R1 rc=0 errors=0 sorry=0 wall=39s maxrss_children_cum=5358MB
+CutMatWit8R2 rc=0 errors=0 sorry=0 wall=36s maxrss_children_cum=5358MB
+CutMatWit8R3 rc=0 errors=0 sorry=0 wall=35s maxrss_children_cum=5358MB
+CutMatWit8R4 rc=0 errors=0 sorry=0 wall=35s maxrss_children_cum=5358MB
+CutMatWit8R5 rc=0 errors=0 sorry=0 wall=36s maxrss_children_cum=5358MB
+CutMatWit8R6 rc=0 errors=0 sorry=0 wall=37s maxrss_children_cum=5358MB
+CutMatWit8R7 rc=0 errors=0 sorry=0 wall=40s maxrss_children_cum=5358MB
+CutMatWit8R8 rc=0 errors=0 sorry=0 wall=42s maxrss_children_cum=5358MB
+CutMatWit8R9 rc=0 errors=0 sorry=0 wall=43s maxrss_children_cum=5383MB
+CutMatWit8R10 rc=0 errors=0 sorry=0 wall=48s maxrss_children_cum=5383MB
+CutMatWit8R11 rc=0 errors=0 sorry=0 wall=44s maxrss_children_cum=5394MB
+CutMatWit8R12 rc=0 errors=0 sorry=0 wall=43s maxrss_children_cum=5398MB
+CutMatWit8R13 rc=0 errors=0 sorry=0 wall=43s maxrss_children_cum=5398MB
+CutMatWit8R14 rc=0 errors=0 sorry=0 wall=44s maxrss_children_cum=5402MB
+CutMatWit8R15 rc=0 errors=0 sorry=0 wall=43s maxrss_children_cum=5402MB
+CutMatWit8Final rc=0 errors=0 sorry=0 wall=3s maxrss_children_cum=5402MB
+R0 43s Base 10s
+#print axioms CutFolded.full_71_8 : [propext, Classical.choice, Quot.sound]
+#print axioms CutFolded.rank_cutMat_71_8 : [propext, Classical.choice, Quot.sound]

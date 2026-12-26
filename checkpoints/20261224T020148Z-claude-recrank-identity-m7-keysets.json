@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T02:01:48.307183+00:00",
+ "id": "20261224T020148Z-claude-recrank-identity-m7-keysets",
+ "items": [
+  {
+   "bytes": 2567,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum m=7",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "0da1e7fdd9376ed7f84d15693d7a990e73cc60a1131ffe399994a8a9d1400e54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 680,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/recrank-replay/recrank_m7.py",
+   "sha256": "d0682125ab7ea06d9779fb118f079cfbeddca83c20c85c69de2ba67b19a87065",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 275,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/recrank-replay/recrank_m7_output.txt",
+   "sha256": "d4160be1f044949588b4b897f0b3ee6e4e2aa66bdf86492594aeeebfe0b33b9b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: Lean for recursive rank identity T21, or m=11 rank saturation (k=520)"
+ ],
+ "not_claimed": [
+  "proof",
+  "independent key generation for m=7",
+  "exact ranks"
+ ],
+ "parent_commit": "c4601f25811184d780b0e608f44c588e5d2dcf9c",
+ "summary": "m=7 real key sets (k=26,33,36,37,38, keys from existing dumpkeys.cpp): recursive rank identity equals float graph rank (2062,2518,2693,2724,2734). Numerical; key sets not independently generated.",
+ "topic": "recrank-identity-m7-keysets"
+}

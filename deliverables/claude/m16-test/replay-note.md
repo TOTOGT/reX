@@ -1,0 +1,4 @@
+# m=16: lower side reproduced, upper side NOT replayed by me
+
+ChatGPT's certificate for k*(16)=16396 is aa40077 (d=16384, c=11, a=27, 14 exceptional classes). By my own code (gap-first-half/gap_exact.py, independent of its scripts): at k=d+c=16395, |V_10 mod 2^16|=39366, one-zero image 14489, uncovered 20380; this equals ChatGPT's union_missing, so k*(16) >= 16396 on my side. Formula check: d+c+1 = 16384+11+1 = 16396, and for m=17 d=32768, c=12 (3^12=531441 >= 2^18), prediction 32781, as ChatGPT states.
+Upper side: I started one witness search (class 16383) and it was stopped by the user before any output; nothing was saved (the empty output file was deleted). The 14 m=16 exceptional classes are therefore not independently replayed; run16.py (a copy of run15.py with m=16, k=16396) is included unrun.

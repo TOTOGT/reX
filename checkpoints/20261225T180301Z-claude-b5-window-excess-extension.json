@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T18:03:01.761707+00:00",
+ "id": "20261225T180301Z-claude-b5-window-excess-extension",
+ "items": [
+  {
+   "bytes": 1537,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess.py",
+   "sha256": "41c6aa6905af79772486ae8e1bb39941177f4e1779702561546f471318969102",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1518,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_output.txt",
+   "sha256": "c82925e145530c3cbeef3a6af3e9c0636dec578234fb509bf264094494314ae0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2400,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3a8d7409952f2c932a685044e6d73cdb80a31fc22db0b6cbf5c83bfe6f8bdbe6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "complement levels general proof",
+  "closing the d+c+1 window on H levels",
+  "mid-orbit windows at peak values >= 2^24"
+ ],
+ "not_claimed": [
+  "any bound on excess",
+  "behaviour for x>=2^24",
+  "independent verification"
+ ],
+ "parent_commit": "b8d50d905cbcd4793aeb03eafa6356b6c4ca9070",
+ "summary": "B5/B8 table extended to n<=24 with L<=1500 (covers max time-to-1 936 for x<2^22): E(24)=47.0 at x=15733191, E(n)/n rises 1.64..1.96 for n=18..24; L<=400 first run verified identical for n<=22. Computation only.",
+ "topic": "b5-window-excess-extension"
+}

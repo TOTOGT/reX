@@ -1,0 +1,6 @@
+{'m': 18, 'L': 144046, 'n': 65548, 'complement': False, 'uncovered': 112251, 'longest_unc_run': 42, 'adjacent_unc_pairs': 87559, 'max_mis_uncovered': True, 'sec': 0.7}
+{'m': 19, 'L': 172378, 'n': 131085, 'complement': False, 'uncovered': 134491, 'longest_unc_run': 54, 'adjacent_unc_pairs': 104790, 'max_mis_uncovered': True, 'sec': 2.5}
+{'m': 20, 'L': 167610, 'n': 262158, 'complement': True, 'uncovered': 130568, 'longest_unc_run': 54, 'adjacent_unc_pairs': 101721, 'max_mis_uncovered': True, 'sec': 9.9}
+{'m': 21, 'L': 1034270, 'n': 524302, 'complement': False, 'uncovered': 805664, 'longest_unc_run': 45, 'adjacent_unc_pairs': 627442, 'max_mis_uncovered': True, 'sec': 41.4}
+{'m': 22, 'L': 1201880, 'n': 1048591, 'complement': False, 'uncovered': 935569, 'longest_unc_run': 59, 'adjacent_unc_pairs': 728402, 'max_mis_uncovered': True, 'sec': 160.4}
+{'m': 23, 'L': 809436, 'n': 2097168, 'complement': True, 'uncovered': 631211, 'longest_unc_run': 46, 'adjacent_unc_pairs': 492203, 'max_mis_uncovered': True, 'sec': 671.7}

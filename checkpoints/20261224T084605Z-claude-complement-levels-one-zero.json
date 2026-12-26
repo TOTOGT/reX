@@ -1,0 +1,227 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T08:46:05.367190+00:00",
+ "id": "20261224T084605Z-claude-complement-levels-one-zero",
+ "items": [
+  {
+   "bytes": 7129,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact one-zero endpoint identity, bit-window formula for the n one-zero endpoint residues (hand derivation, numerically cross-checked m=4..19), results at all complement levels m<=23, honest limits.",
+   "path": "deliverables/claude/complement-levels/note.md",
+   "sha256": "4f099bd7e028c6c56a5ea43467fca6d6b8f020170e2510516e75d7318d9d7e44",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2072,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Per-level L, n, |E1|, |Mis\\E1|, target w0/w1 status m=4..23.",
+   "path": "deliverables/claude/complement-levels/table.txt",
+   "sha256": "9c859ba2127287dab85c1d7781973c4bb7a9eff908b9182757e186080f834abe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1352,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Incremental window formula, gmpy2.",
+   "path": "deliverables/claude/complement-levels/onezero_window_big.py",
+   "sha256": "6010c55c6330cc68d823feaa42ae64d8d5c7751ebc3a2aaef2e3bb2611cac958",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3635,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output m=4..23 (m=23: 631211 = ChatGPT's reported lower figure).",
+   "path": "deliverables/claude/complement-levels/onezero_window_m4_23.txt",
+   "sha256": "7c9ed3cca3371133a26c5b73eff807134a6db89600ca8652975ce99e73e3c5f8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1241,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct endpoint computation from the affine identity (independent of the window formula).",
+   "path": "deliverables/claude/complement-levels/onezero_fast.py",
+   "sha256": "19da560a0bc6f061e19fc1aeec156b0803d5bf6be377e57a7e8a4ec766411ecc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 869,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/complement-levels/onezero_fast_m14_19.txt",
+   "sha256": "73f812ea6c222c0f879609090909d3cefb3725ce4f440e48a06337b50cd1f650",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 730,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Window formula vs direct endpoints m=4..13.",
+   "path": "deliverables/claude/complement-levels/window_formula.py",
+   "sha256": "ef8220db84a69c047f7498e929a537eb779d87832fe1c72ba3d4354da700480c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2451,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Generator for ComplementLowerInst*.lean.",
+   "path": "deliverables/claude/complement-levels/gen_lean_instances.py",
+   "sha256": "338a5d39cc43472492822bb0cac7b1cafcd077a3e25c67ad8c3030f796920c14",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 577,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/complement-levels/smallest_L.py",
+   "sha256": "a2b5c951807bc32ff6c3966ec9565e2f4cbf84c5afc36eec87394f9917dbce56",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 904,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/complement-levels/smallest_L_output.txt",
+   "sha256": "53febed241b62c09b99ee1e8f47d2513d0eafd11c3662128aa59415fc16b07c3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1885,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "endpoint_oz: 2^n (T^n x + 1) = 3^(a+c) (x+1) + 2^a 3^c for the word 1^a 0 1^c.",
+   "path": "deliverables/claude/collatz-shortcut/OneZeroEndpoint.lean",
+   "sha256": "26da1035254194a9359473ea4ff631d8a21b81b8756bc4960c836f971c25ce3b",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache), 2026-12-24",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 350,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/OneZeroEndpoint-axioms-report.txt",
+   "sha256": "eae4907556eaa742dc870c206e6940b9c960553e2260be3e855ac555b16945fa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5473,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "not_full_of_key: explicit missing key => not Full (d+b+1) m; word_oz; no_t.",
+   "path": "deliverables/claude/collatz-shortcut/ComplementLower.lean",
+   "sha256": "c933c703910803483ae7e4aa74a36344dc0657a595c89ecf3669861d1a3112f2",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache), 2026-12-24",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 10538,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "lower_m4, m6, m7, m9, m12: not Full (d+c) m by decide +kernel.",
+   "path": "deliverables/claude/collatz-shortcut/ComplementLowerInst.lean",
+   "sha256": "2808ece45d104f84f67690aa5b0969ea7f9ac76fd30143f7608473c1a9c5db29",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache), 2026-12-24",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 65472,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "lower_m15, m17.",
+   "path": "deliverables/claude/collatz-shortcut/ComplementLowerInst2.lean",
+   "sha256": "dad1be74a8b74267ed36b93a540656bd93bd2c0b2a76ce63d5a135fb5820f17c",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache), 2026-12-24",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 895,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ComplementLower-axioms-report.txt",
+   "sha256": "9bf3e5669db5a5c17f5948ed8222fe4c6921c8bdaa941eb9b21f9ddc448e36d3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2487,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended build lines for the four new modules.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "7f19ed329f85324e411464c33c8891d067f41539f25db5112d8b177a157128cb",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Complement levels: prove Mis not contained in E1 in general (needs equidistribution of windows of 3^(-j); no proof)",
+  "Lean m=20,23 would need a faster per-j check (avoid recomputing 3^(K-1-j))",
+  "U8: P' fullness proof (open)"
+ ],
+ "not_claimed": [
+  "universal statement for all m",
+  "Lean proof of the bit-window formula itself",
+  "independent verification (own compile and own scripts)",
+  "Lean for complement levels m=20, 23",
+  "premises of count_lower/lower-density (endpoint restriction, persistence) were not re-proved"
+ ],
+ "parent_commit": "becd57abf33136fbbc9c0dbca5d618ff4e6a60a1",
+ "summary": "Levels where counting fails: exact one-zero endpoint identity (Lean) and bit-window formula for the n one-zero endpoint residues at depth d+c (hand derivation, cross-checked numerically m=4..19). At all complement levels m<=23 an explicit missing key exists (m=23: 631211 uncovered residues, equals ChatGPT's reported figure). Lean: not Full (d+c) m for m=4,6,7,9,12,15,17 via explicit missing key (no sorry, standard axioms). E1 behaves like random residues relative to the missed set, so no uniform target or deterministic argument found.",
+ "topic": "complement-levels-one-zero"
+}

@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:40:11.815776+00:00",
+ "id": "20261223T214011Z-claude-lean-coverage-general-attainment-depth",
+ "items": [
+  {
+   "bytes": 2033,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "coverage and coverage_gen.",
+   "path": "deliverables/claude/collatz-shortcut/Coverage.lean",
+   "sha256": "4696800b4d834b9afe1de88e8a75ac3af8ccd20620deea3472452638dbd031dc",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/Coverage-axioms-report.txt",
+   "sha256": "9650b2954097263280aad537b7ad26a2bb0a0eaca036ed7fa65903c2c035eecd",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: finite check Att k_c c for c=11,12,13 or the DP, so the exact certificates become Lean-backed on the covered side",
+  "Lean: lower bound d+c<=k*(m)"
+ ],
+ "not_claimed": [
+  "Att a c for a=k_c in Lean (only the bound 4c-2 is proved)",
+  "Exceptional classes",
+  "Threshold formula",
+  "Any replay of ChatGPT m=18, 19 certificates"
+ ],
+ "parent_commit": "be44eb242cd3a3167a58b6e86e447a89f3208f55",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: Coverage.coverage_gen. For any a>=c with Att a c (every t in V_c attained at depth a with c odd steps), 3^c>=2*2^m, b>=c and z>=a-c, every residue mod 2^m is attained by a start with exactly b odd steps among the first b+z. With a the true first full attainment k_c (a finite fact per c: 27 for c=11,12; given by the recursion) this is exactly the transfer coverage used by the m=12..19 certificates for the slope classes b in [c, k-(a-c)]; the low classes s<c and the top classes above k-(a-c) are the exceptional classes. What remains per m is to show those exceptional classes full, which is the computational part, and to prove Att a c for the specific a (finite check, or Coverage.coverage with a=4c-2 unconditionally).",
+ "topic": "lean-coverage-general-attainment-depth"
+}

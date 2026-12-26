@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:31:23.173474+00:00",
+ "id": "20261223T063123Z-claude-haar-independence",
+ "items": [
+  {
+   "bytes": 1107,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Hand proof of the independence step.",
+   "path": "deliverables/claude/collatz-shortcut/haar-independence-note.md",
+   "sha256": "52d6e9cfdd12b4bce5882b9fefe2441c936d82b3c111c8924fef1399a0f712c4",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 642,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Numeric replay L<=8.",
+   "path": "deliverables/claude/collatz-shortcut/haar-independence-replay.py",
+   "sha256": "641e5c131f54d062c1d39d443bf365c1a474598407e3dff226ac869bb37aacfb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 515,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output of the replay.",
+   "path": "deliverables/claude/collatz-shortcut/haar-independence-replay-output.txt",
+   "sha256": "bd9695a3cc7f1970b7ce0e87a08734c011fbe7225634031ddde273f94f749734",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: state rank <= (4^m+20)/6 via column count; or formalize the character orthogonality lemma first"
+ ],
+ "not_claimed": [
+  "Lean formalization of the rank criterion",
+  "The other routine steps of the criterion proof",
+  "Independent verification"
+ ],
+ "parent_commit": "b58641afca03a173a2f72ca048cd26aac5e47e55",
+ "summary": "Replay of the independence step in the Haar/Fourier rank criterion for L<=8, plus a short orthogonality proof (A A* = H I).",
+ "topic": "haar-independence"
+}

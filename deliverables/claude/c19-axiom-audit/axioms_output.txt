@@ -1,0 +1,19 @@
+CutFolded.cutMat_rank_eq_of_full : ∀ (k m : ℕ),
+  2 ≤ m →
+    (∀ (b : ℕ) (t : ZMod (2 ^ m)),
+        ∃ r ∈ Finset.Ico 0 (2 ^ k),
+          ↑(ShortcutSelection.Tn k r) = t ∧ 3 ^ ShortcutSelection.odd (ShortcutSelection.itin k r) = 3 ^ b) →
+      (ShortcutSelection.cutMat k m).rank = (4 ^ m + 20) / 6
+'CutFolded.cutMat_rank_eq_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sharp.sharp_eq : ∀ (m : ℕ), 2 ≤ m → (Sharp.A m (Sharp.ordL m)).rank = (4 ^ m + 20) / 6
+'Sharp.sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaarRankR.cut_rank_le : ∀ (k m : ℕ), 2 ≤ m → (ShortcutSelection.cutMat k m).rank ≤ (4 ^ m + 20) / 6
+'HaarRankR.cut_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@HaarRankR.folded_rank_le_formula : ∀ {ι : Type u_1} [Fintype ι] (m : ℕ),
+  2 ≤ m →
+    ∀ (b : ι → ℕ) (t : ι → ℤ),
+      (Matrix.of fun i c => if (t i + 3 ^ b i * ↑↑c.1) % 2 ^ m = ↑↑c.2 then 1 else 0).rank ≤ (4 ^ m + 20) / 6
+'HaarRankR.folded_rank_le_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutFolded.cutMat_rank_eq : ∀ (k m : ℕ),
+  (ShortcutSelection.cutMat k m).rank = Module.finrank ℝ ↥(Submodule.span ℝ (Set.range fun r => CutFolded.Frow k m ↑r))
+'CutFolded.cutMat_rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

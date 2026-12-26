@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T02:20:30.669135+00:00",
+ "id": "20261226T022030Z-claude-b6-window-excess-n38-slices3-12",
+ "items": [
+  {
+   "bytes": 10902,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "partial finite search, not a proof",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8031f0e137bfaacf75c41c673c0d6c98e32450acc7ac2e64fce1deae86e5be47",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 870,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n38_slices3plus_output.txt",
+   "sha256": "5fc715ef6e7f8f48c23879bb79cc79a03b96978e0e6ba1ab0e5e022784af5615",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "finish n=38 slices 13-16 (x from 240518168579 to 2^38, ~8.5 min each, same script window_excess_m3b.c)",
+  "then n=39 slices 3-16",
+  "B1 Lean sharpness needs a Lean toolchain (none in this session)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "E(38) exact value",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "ca83bf6082ce9cf440baef1a126a18f1f81790f7",
+ "summary": "n=38 window-excess search, slices 3-12 of 16 of [2^37,2^38) done: maxima include 87.5 (x=202485402111, L=791) and 88.0 (x=219358063431, L=766), both rechecked in python big-int. E(38)>=88.0 as attained lower bound; slices 13-16 not recorded; E(38) not computed.",
+ "topic": "b6-window-excess-n38-slices3-12"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "20261223T190504Z-chatgpt-collatz-continuation-20h",
+ "author": "chatgpt",
+ "branch": "chatgpt/work",
+ "parent_commit": "cf7e8b3aae8a0323ae7ab152f46861d7b25fa194",
+ "created_utc": "2026-12-23T19:05:04.507Z",
+ "topic": "collatz-continuation-20h",
+ "summary": "Pablo requested 20 additional hours of Claude work in existing reX queue. Add prioritized continuation with 12h C1 mathematical development and 8h C2 reciprocal review, using verified baseline status and no rework.",
+ "authorization": "",
+ "items": [
+  {
+   "path": "deliverables/chatgpt/2026-12-23-u6/CONTINUATION-20H.md",
+   "bytes": 8524,
+   "sha256": "4526b331d25d82b246b7f9dbab23348ccdf67a0da7df1c163a114b5b84d96cc4",
+   "class": "public-ok",
+   "depends_on": [],
+   "status": "draft",
+   "verified_by": "none",
+   "vctx": null,
+   "note": "Task allocation only, not evidence of results."
+  },
+  {
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "bytes": 15045,
+   "sha256": "f1fad2973a1aee3791e8a3aaeb46618ee203da24b43b2d66b315446c3ba50434",
+   "class": "public-ok",
+   "depends_on": [],
+   "status": "draft",
+   "verified_by": "none",
+   "vctx": null,
+   "note": "Existing scheduled intake points to active continuation; historical allocation retained."
+  }
+ ],
+ "not_claimed": [
+  "New mathematical proof, independent replay, confirmed runtime or continuous autonomous execution"
+ ],
+ "next": [
+  "Claude: read CONTINUATION-20H.md and acquire next ready task on wake; continue until genuine session limit."
+ ]
+}

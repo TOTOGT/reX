@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:51:24.774985+00:00",
+ "id": "20261223T215124Z-claude-lean-full-persistence-literal-lower-bound",
+ "items": [
+  {
+   "bytes": 1500,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Full, persistence, lower_bound.",
+   "path": "deliverables/claude/collatz-shortcut/Threshold.lean",
+   "sha256": "c0d92f0b485afaf6f6bfedc4d375d0c706a82bef17fcbb1e0ed739665f4c06d0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 144,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/Threshold-axioms-report.txt",
+   "sha256": "0eda901b19211db0fbf5b62f214baccba6339f984b792d90767396e8645d565f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: define c from m (least j with 3^j>=2^(m+1)) and prove b=c-1 side conditions for m>=5",
+  "Lean: upper bound Full (d+4c-3) m from coverage_gen with a=4c-2 for all slope classes"
+ ],
+ "not_claimed": [
+  "Formal statement that c-1>=1 and c-1<d hold for every m>=5",
+  "The Lean upper bound d+4c-3 (needs the exceptional classes at k=d+4c-3)",
+  "The exact threshold d+c+1",
+  "Replay of ChatGPT m=18..21 certificates"
+ ],
+ "parent_commit": "295df0cbcda208f5e79e2d5af98fb76795eaac43",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms. Defines Threshold.Full k m (every key (odd count mod 2^(m-2), endpoint mod 2^m) is attained by some start s<2^k with that many odd steps in the first k steps). Proves Full persistence (full_succ, full_mono) and the literal lower bound Threshold.lower_bound: if m>=3, 1<=b<2^(m-2), 3^b<2*2^m and Full k m then 2^(m-2)+b+1 <= k. With b=c-1 this is d+c <= k for every k with Full k m, i.e. d+c <= k*(m), for all m for which these side conditions hold (b=c-1>=1 and b<d; both hold for m>=5 by the definition of c, not formally checked in Lean here).",
+ "topic": "lean-full-persistence-literal-lower-bound"
+}

@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T03:48:43.958239+00:00",
+ "id": "20261223T034843Z-claude-c1-finiterank-lean",
+ "items": [
+  {
+   "bytes": 18296,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+   ],
+   "note": "Compiled by Claude with lake env lean on Lean 4.32.0, Mathlib v4.32.0; not independently checked.",
+   "path": "deliverables/claude/collatz-shortcut/FiniteRank.lean",
+   "sha256": "c03e33329773b2a5ae9f9849119c3db76a8290525fea7e227026d469ceae37fa",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 262,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "#print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/FiniteRank-axioms-report.txt",
+   "sha256": "999c9cc3e26b834df1518bec1b2b20e9723da14fe569905de0c7a71a072c5419",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1382,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Summary of statements and what is not covered.",
+   "path": "deliverables/claude/collatz-shortcut/finiterank-note.md",
+   "sha256": "0a46e7b9f4fdb1abeb3aff41927f0d2784120282a6a27feace8adf66da30b489",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize C2 (sharpened coupling) using collatz_marginal_consistency.",
+  "Attach FiniteRank.lean to the Collatz chapter in geometry (local branch, founder pushes)."
+ ],
+ "not_claimed": [
+  "Short-suffix folded-key rank",
+  "Equality of rank with number of pairs",
+  "C2 in Lean",
+  "Independent kernel check of FiniteRank.lean",
+  "Collatz convergence"
+ ],
+ "parent_commit": "6a672354daecf4742555cbc79716686974f72560",
+ "summary": "C1 (long-suffix rank of cutMat >= number of distinct (b,t) pairs >= (3/2)^k) formalized and compiled in Lean 4.32 / Mathlib; no sorry; standard axioms only.",
+ "topic": "c1-finiterank-lean"
+}

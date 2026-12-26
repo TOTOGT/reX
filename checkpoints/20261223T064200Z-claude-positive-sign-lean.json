@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:42:00.880175+00:00",
+ "id": "20261223T064200Z-claude-positive-sign-lean",
+ "items": [
+  {
+   "bytes": 11556,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Supersedes earlier version; adds dd_nonneg, T_pos, follows_pos, pos_cycle_cond, pos_realization.",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink.lean",
+   "sha256": "2901a843515d384c19830479f9560b5cea6e8673aafae2d5543e17a27f6b1442",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 378,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Error count 0; axioms propext, Classical.choice, Quot.sound for the four headline theorems.",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink-axioms-report.txt",
+   "sha256": "61e05c8cef6769eb0d2cb111d2fa9768b8e60cd1289ae1fc76c53a39d3431301",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Overlapping-block admissibility counterexample search.",
+  "Link pos_realization with the n<=30 enumeration (finite cycle exclusion in Lean by decide is likely too large).",
+  "C2 piLaw review needs geometry sources."
+ ],
+ "not_claimed": [
+  "any new Collatz-orbit statement: the sign condition is classical",
+  "that positive eventually periodic orbits other than {1,2} do not exist",
+  "independent check"
+ ],
+ "parent_commit": "87043a698e56b5389c5db5e474757fdca3b6c916",
+ "summary": "Lean (4.32.0/Mathlib, no sorry): positivity along follows, and pos_realization: if a positive integer x follows prefix u to y and y follows a nonempty period w back to itself, then y>0 and 3^b(w) < 2^|w| (Terras-type sign condition on the period). Added to PeriodicLink.lean.",
+ "topic": "positive-sign-lean"
+}

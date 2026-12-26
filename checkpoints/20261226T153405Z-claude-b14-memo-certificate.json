@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T15:34:05.579345+00:00",
+ "id": "20261226T153405Z-claude-b14-memo-certificate",
+ "items": [
+  {
+   "bytes": 2957,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/note.md",
+   "sha256": "0a8751f877c70c277ac16989c4d1abe113a5da8dbc0f0b71beeb0d6f3171c6e5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2562,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/memo_h.c",
+   "sha256": "befc6ea2f71bdb9cba512110af7aa8eb770fc6aba38be0a1d0601ba3693247e6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1287,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/out_32.txt",
+   "sha256": "6d9098a1114885620d5d4816f51d1af691be1bbf970621b87d8c1363a0d7af72",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1044,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/out_26.txt",
+   "sha256": "b5959660925be9b578e2f492b110214683152438c543bbb09bb8bde69d94abc3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B17 m24 stratified replay or A15 hand argument",
+  "B14 extension n=33..38 via chunked table"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "x>=2^32",
+  "84 at n=34..37 rechecked",
+  "Collatz"
+ ],
+ "parent_commit": "e8deecc22f85a1367cd990a254c314be0f1e3c4c",
+ "summary": "B14: first-passage memo computes H(x)=sup(2o_L-L) for all x<2^32 in 4 min (3.5 steps/x), matches earlier exhaustive per-bit-length table n=2..32 exactly, identity and naive self-check 0 violations; hand proof that H(x)<inf iff orbit reaches 1.",
+ "topic": "b14-memo-certificate"
+}

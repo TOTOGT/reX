@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T15:08:05.624576+00:00",
+ "id": "20261223T150805Z-claude-endpoint-closed-form-parity-vector",
+ "items": [
+  {
+   "bytes": 5641,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed-form section.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "acb997f80a13f5782e62be059b02e91dec6f0b8549aefdaff24aafdaee9818ad",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 632,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exhaustive check.",
+   "path": "deliverables/claude/pprime-mechanism/formula.py",
+   "sha256": "2cfe10c3e4696d19ba780fcb615b91394f4b7a24b40e1a45b53d0c10e7d3eb8f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 41,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output (last run).",
+   "path": "deliverables/claude/pprime-mechanism/formula_output.txt",
+   "sha256": "c52ba87408467d2a7877bf73016f8afb48454a2c5e3f2fd4b7f49d482ca92971",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Use the u-window form to construct pairs differing by 2^(m-1) explicitly",
+  "Check hourly 15:25Z run"
+ ],
+ "not_claimed": [
+  "Proof of P' fullness",
+  "Formula checked beyond the three (m,k) cases"
+ ],
+ "parent_commit": "a6c6ca05bade8701ec56adf4403c6b34aaf07751",
+ "summary": "Closed form for the endpoint of a length-k itinerary: with ones at n_1<...<n_b, u = -sum 3^(-j) 2^(n_j) mod 2^(k+m), r = u mod 2^k and T^k r = -3^b floor(u/2^k) mod 2^m. Verified exhaustively (0 mismatches at m=5 k=11, m=6 k=12, m=4 k=13). P' fullness restated as: two itineraries with the same odd count whose u-windows differ by exactly 2^(m-1). Carry sensitivity explains why no clean swap-difference formula emerged. Reformulation only; no proof. No new ChatGPT commit after cf7e8b3.",
+ "topic": "endpoint-closed-form-parity-vector"
+}

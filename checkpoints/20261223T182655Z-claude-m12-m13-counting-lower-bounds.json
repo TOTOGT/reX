@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:26:55.064371+00:00",
+ "id": "20261223T182655Z-claude-m12-m13-counting-lower-bounds",
+ "items": [
+  {
+   "bytes": 1654,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hand counting arithmetic run by script; uses Lean lemmas SharpLower and Mod3Lemma, but the counting step is not in Lean",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "50aefa60df933fab70c62e55e46612f9112b5c8a845724d45b9d0a08723ab9bc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1503,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/count_lower.py",
+   "sha256": "437cef50128644cb171425fe6d9b22cb21465dd2fe32adb157d1e4b7036189a0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2893,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/count_lower_output.txt",
+   "sha256": "ccfa93a33890b7ca5fcd7678bbce1eb895e4a5bff9ea81791e97397d02fc3ac7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=12 upper bound needs ~10h witness search; tighter argument for k=1033 class 8 (do the 1033 lifted itineraries lie inside the allowed set?)",
+  "Lean counting step for class 7 at k=520, m=11"
+ ],
+ "not_claimed": [
+  "any upper bound or exact value for k*(12)",
+  "Lean proof of counting step",
+  "independent verification"
+ ],
+ "parent_commit": "ebf21b5c6e3ab8479e068be6696af1c244af0549",
+ "summary": "Counting lower bounds from SharpLower value bound and Mod3Lemma: k*(12)>=1033 (bound inconclusive at 1033, prediction 1034 not matched by counting, one short), k*(13)>=2058 (equals prediction). Replays m=9 (135), m=10 (264), m=11 (521) of the same bound. No upper bound for m=12 computed (about 10 h of search).",
+ "topic": "m12-m13-counting-lower-bounds"
+}

@@ -1,0 +1,79 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:35:37.477856+00:00",
+ "id": "20261226T143537Z-claude-a12-two-zero-image",
+ "items": [
+  {
+   "bytes": 2016,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/image.py",
+   "sha256": "bed358ece4a796d81bc512aa6fb4877f48baa2f48aa1b269eac9ce851536230f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1689,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/image_output.txt",
+   "sha256": "3a992cb84e21e9869b10fe85773ba5f17f47239eec0608ca2602626d5409cff4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 618,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/scan.py",
+   "sha256": "19b16c2617d6ab8e9ba1b5b314965328e72c442704203292629b7dcca389dc58",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 570,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/scan_output.txt",
+   "sha256": "f02cf11295db3ab44161cf920a17230ce0b8f9efce0f43799a453ce3034398e3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2189,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/note.md",
+   "sha256": "9391f452843c00475d1e4deb6a97197a1b938f30b3f4c13dfc8f89768ac11e08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A13 lift pairs check",
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "m=9,10 scan of last gap"
+ ],
+ "not_claimed": [
+  "proof of coverage",
+  "Lean",
+  "m>=11",
+  "independent verification"
+ ],
+ "parent_commit": "8f0356202b648de182aa7594bcbcb18ddf2b0d00",
+ "summary": "A12 finite part: two-zero image mod 2^m is full at k* for m=6..10 but non-monotone in k (gaps beyond k* at m=5,6, isolated gap at m=8 k=60).",
+ "topic": "a12-two-zero-image"
+}

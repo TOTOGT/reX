@@ -1,0 +1,11 @@
+b=14 k=31 reached 3187815/3188646 outside_V_b=0
+b=14 k=32 reached 3188643/3188646 outside_V_b=0
+b=14 k=33 reached 3188646/3188646 outside_V_b=0
+b=14 first full k=33
+b=16 k=35 reached 28696632/28697814 outside_V_b=0
+b=16 k=36 reached 28697814/28697814 outside_V_b=0
+b=16 first full k=36
+b=15 k=33 reached 9564909/9565938 outside_V_b=0
+b=15 k=34 reached 9565937/9565938 outside_V_b=0
+b=15 k=35 reached 9565938/9565938 outside_V_b=0
+b=15 first full k=35

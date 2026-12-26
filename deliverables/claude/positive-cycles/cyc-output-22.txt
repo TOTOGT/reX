@@ -1,0 +1,12 @@
+n=2 b=1 q=1 words=2 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=4 b=2 q=7 words=6 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=6 b=3 q=37 words=20 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=8 b=4 q=175 words=70 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=10 b=5 q=781 words=252 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=12 b=6 q=3367 words=924 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=14 b=7 q=14197 words=3432 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=16 b=8 q=58975 words=12870 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=18 b=9 q=242461 words=48620 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=20 b=10 q=989527 words=184756 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+n=22 b=11 q=4017157 words=705432 cycle-words-with-positive-integer-solution=2 distinct x: 1 2
+done n<=22

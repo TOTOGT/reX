@@ -1,0 +1,5 @@
+a=1: lcm of reduced denominators = 3; D_a=2^2-1; lcm | D_a: True; D_a/lcm = 1; v_3(lcm)=1; v_3(D_a)=1; distinct primes in lcm 1; support size 2
+a=2: lcm of reduced denominators = 63; D_a=2^6-1; lcm | D_a: True; D_a/lcm = 1; v_3(lcm)=2; v_3(D_a)=2; distinct primes in lcm 2; support size 6
+a=3: lcm of reduced denominators = 262143; D_a=2^18-1; lcm | D_a: True; D_a/lcm = 1; v_3(lcm)=3; v_3(D_a)=3; distinct primes in lcm 4; support size 18
+a=4: lcm of reduced denominators = 18014398509481983; D_a=2^54-1; lcm | D_a: True; D_a/lcm = 1; v_3(lcm)=4; v_3(D_a)=4; distinct primes in lcm 6; support size 54
+a=5: lcm of reduced denominators = ~10^49; D_a=2^162-1; lcm | D_a: True; D_a/lcm = 1; v_3(lcm)=5; v_3(D_a)=5; distinct primes in lcm 12; support size 162

@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:56:20.598455+00:00",
+ "id": "20261223T225620Z-claude-lean-asymptotic-k-star",
+ "items": [
+  {
+   "bytes": 3821,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "kstar and its asymptotics.",
+   "path": "deliverables/claude/collatz-shortcut/Asymptotic.lean",
+   "sha256": "25e45f2cc6e71311d71a232dbee87c88d3be97d172d56c5f35b887df76d8c039",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1167,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Added Asymptotic.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "0e15eec00fdb2504d5512688e8b39286ef946e0283cfc953e394e66fed23b93c",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Exceptional classes at k=d+c+1: write down exactly what must be proved and test the low/top relation numerically for m=5..16"
+ ],
+ "not_claimed": [
+  "Sharp threshold k*=d+c+1 for general m",
+  "Exceptional-class fullness",
+  "PHAT/SLU registration",
+  "Independent replay of any ChatGPT certificate for m>=18"
+ ],
+ "parent_commit": "c891619e94f159ac53914dbc10afa15a59f218e0",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: Asymptotic.kstar m (least k with Threshold.Full k m, for m>=5, via Nat.find using UpperGeneral.upper_general), Asymptotic.kstar_bounds (2^(m-2) <= kstar m <= 2^(m-2)+4(m+1) for m>=5, using cc_le: c(m)<=m+1) and Asymptotic.kstar_asymptotic: kstar m / 2^(m-2) tends to 1 as m tends to infinity (squeeze with 1 + 16(m+1)/2^m). Scope: this concerns the full-key coverage threshold Full(k,m) as defined in Threshold.lean (every key = odd count mod 2^(m-2) and endpoint mod 2^m attained by some start s<2^k), not rank saturation and not Collatz trajectories. It does not settle the sharp additive term (k*=d+c+1 conjecture).",
+ "topic": "lean-asymptotic-k-star"
+}

@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:37:26.931080+00:00",
+ "id": "20261226T113726Z-claude-b12-weighted-descent",
+ "items": [
+  {
+   "bytes": 1487,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-weighted-descent/b12-note.md",
+   "sha256": "fbb4cc140eb50d271d1bdbffcdbcceafa206178f01cb4537a2a041f3d39aa0a8",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1422,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-weighted-descent/h_identity_check.py",
+   "sha256": "902b64a0a8ac0c0d714923e37c28dc55651f8f0664f2280aa091342e4659411b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 174,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-weighted-descent/h_identity_check_output.txt",
+   "sha256": "f599e4334ad4af7d70cc06896f7f2c4a25aed608758664fb62a5023d44cb34e5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 two-zero image numerics",
+  "A13 lifting both bits numerics",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "Lean formalization",
+  "finiteness of H",
+  "independent verification"
+ ],
+ "parent_commit": "3b2d7e8c5c6db78adde88b3fb0e376391bb78c82",
+ "summary": "B12: hand proof of H(x)=max(0,s+H(Tx)) and prefix decomposition; finite check x<=2^18 with 0 violations (identity, even and 1 mod 4 reductions). No Lean.",
+ "topic": "b12-weighted-descent"
+}

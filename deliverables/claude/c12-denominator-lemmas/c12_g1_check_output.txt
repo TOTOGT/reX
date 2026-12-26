@@ -1,0 +1,6 @@
+a=2: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well
+a=3: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well
+a=4: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well
+a=5: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well
+a=6: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well
+a=7: T = sum_w chi(B(w)) I_(a-1)(w) = 0 mod D_(a-1); orbit sum S = 0 mod D_(a-1) as well

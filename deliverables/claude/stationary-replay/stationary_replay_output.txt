@@ -1,0 +1,4 @@
+a=1 M=3 stationary=True support_units_only=True common_den=3 den_eq_2^(2*3^(a-1))-1=True max_at=[2] c_a=1.333333333333
+a=2 M=9 stationary=True support_units_only=True common_den=63 den_eq_2^(2*3^(a-1))-1=True max_at=[8] c_a=1.396825396825
+a=3 M=27 stationary=True support_units_only=True common_den=262143 den_eq_2^(2*3^(a-1))-1=True max_at=[26] c_a=1.421209034763
+a=4 M=81 stationary=True support_units_only=True common_den=18014398509481983 den_eq_2^(2*3^(a-1))-1=True max_at=[80] c_a=1.435760728329

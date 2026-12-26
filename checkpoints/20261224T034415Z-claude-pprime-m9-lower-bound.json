@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:44:15.877881+00:00",
+ "id": "20261224T034415Z-claude-pprime-m9-lower-bound",
+ "items": [
+  {
+   "bytes": 2075,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "restricted DP, exact for the labels stated",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-tail.cpp",
+   "sha256": "ba2e78012a9f86396a9a86e0bf282d0554f0431db6404b07fb4018d71fe67cfc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 688,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-tail-k72-BL8-EL4.txt",
+   "sha256": "ad76a62a5ec34ef8c176fa89d16d8068cb4ad93541f762af48bf28ba183cf5b1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 864,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-tail-k73-BL9-EL9.txt",
+   "sha256": "bdb1f719c0c38cb08cf2c5c8b5b385507f500d513d03b50e573b34fa8c0ce339",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5043,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=9 section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "af4db5b2558e29ad91622918aa62d99d5bb7fa70031d884be2d6365d3a0cd479",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "m=9 middle fibres 10..63 at k=73 (needs a fibre-wise DP)"
+ ],
+ "not_claimed": [
+  "K(9)=73",
+  "fullness of labels 10..63",
+  "independent verification"
+ ],
+ "parent_commit": "430c76b9528ccaec34305b61e2ac524da410ebc5",
+ "summary": "Exact tail-fibre DP at m=9: P' not full at k=72 (label 6 has 246/256), so K(9)>=73; labels 0..9 full at k=73; labels 10..63 not computed. Confirms the sparse-fibre heuristic's prediction range excluding 72.",
+ "topic": "pprime-m9-lower-bound"
+}

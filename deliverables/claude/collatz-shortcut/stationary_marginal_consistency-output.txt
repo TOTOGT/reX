@@ -1,0 +1,4 @@
+2 marginal consistent: True min 0.0 max 0.3492063492063492 sum 1
+3 marginal consistent: True min 0.0 max 0.1776511293454336 sum 1
+4 marginal consistent: True min 0.0 max 0.08973504552057088 sum 1
+5 marginal consistent: True min 0.0 max 0.0451760388200073 sum 1

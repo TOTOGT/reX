@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:31:52.660349+00:00",
+ "id": "20261226T173152Z-claude-c12-denominator-lemmas",
+ "items": [
+  {
+   "bytes": 2730,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "9661942981b60c19df93e4215763208e12105d991e65619a5aa64e39d3a42da1",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2860,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12.py",
+   "sha256": "cd485f63044f222f0cf755aead2ac708ee99c6d40c3428b6699b66ad199c3239",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1236,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_output.txt",
+   "sha256": "95fb21680038a50fb763bb6ada805978d1de4b4731ea55cff5f5e5d147c6663a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B17 m24 stratified replay",
+  "A15",
+  "A19",
+  "G1 integrality proof"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "integrality for all a"
+ ],
+ "parent_commit": "a179c2871d6853e8018577e20ef7681ce8c3368d",
+ "summary": "C12: v3(D_a)=a (hand), exact integer orbit recursion for D_a*pi_a, integrality and gcd=1 verified a<=8; integrality proof (G1) and minimality (G2) stated as exact gaps.",
+ "topic": "c12-denominator-lemmas"
+}

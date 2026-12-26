@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:26:32.612211+00:00",
+ "id": "20261226T142632Z-claude-c16-exact-spectrum",
+ "items": [
+  {
+   "bytes": 1829,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/note.md",
+   "sha256": "2adaf76e92a8eaccbbcd621c871264ed71ed05c6400b8d0a2c5086cd61f6e1ed",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 654,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/check.py",
+   "sha256": "28fa64a521e9cd5e749d2a1614233e61b76bc4fb579fa280de66ada28d013aac",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 233,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/check_output.txt",
+   "sha256": "89bf4bd06e2c2d69dc714094af14e5f7e1efbc29157ec6cee675d6b28871fc0e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C16 link: TV/mixing rate from non-normal structure",
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "Lean items need toolchain"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "TV contraction rate",
+  "anything about orbits"
+ ],
+ "parent_commit": "f46fdd91d601f4e08e3765de507b8f5e286d0c61",
+ "summary": "C16: hand proof that spectrum of tower chain P_a is {1} U {zeta/2}, so |lambda_2|=1/2 exactly for all a; numerical match a<=7.",
+ "topic": "c16-exact-spectrum"
+}

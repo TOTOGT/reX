@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:42:50.422403+00:00",
+ "id": "20261223T134250Z-claude-recrank-identity-more-tests",
+ "items": [
+  {
+   "bytes": 5576,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Addendum 2.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "f8188f74b86674d3ff71a2f7f1303e4e7a0156e37e7fa575407b6f1c6ed81a46",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove P' saturation for itinerary key sets",
+  "Lean formalization of the identity"
+ ],
+ "not_claimed": [
+  "Lean proof of the identity"
+ ],
+ "parent_commit": "8612d1930c108abf834cdea2c441fd1bc366ba36",
+ "summary": "Recursive rank identity agrees with fresh Gram ranks on 13 further key sets (m=7 k=24..35, m=6 k=11..16); 28 real key sets total, 0 mismatches.",
+ "topic": "recrank-identity-more-tests"
+}

@@ -1,0 +1,2 @@
+TnUpperBound.Tn_le compiled on Lean 4.32.0 / Mathlib (replay432 workspace, imports ShortcutSelection). Axioms: propext, Classical.choice, Quot.sound (see below).
+'TnUpperBound.Tn_le' depends on axioms: [propext, Classical.choice, Quot.sound]

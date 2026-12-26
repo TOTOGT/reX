@@ -1,0 +1,8 @@
+k=21 m=6 missing=9 t_div_by_3=9  b_classes: 4(9)
+k=20 m=6 missing=53 t_div_by_3=33  b_classes: 3(35) 2(2) 4(16)
+k=19 m=6 missing=114 t_div_by_3=58  b_classes: 3(46) 2(45) 1(7) 4(16)
+k=36 m=7 missing=163 t_div_by_3=80  b_classes: 3(84) 5(4) 2(1) 4(74)
+k=37 m=7 missing=60 t_div_by_3=36  b_classes: 5(4) 4(56)
+k=38 m=7 missing=3 t_div_by_3=3  b_classes: 5(3)
+k=34 m=7 missing=408 t_div_by_3=168  b_classes: 3(110) 5(4) 2(122) 1(98) 4(74)
+k=30 m=7 missing=921 t_div_by_3=338  b_classes: 3(110) 29(100) 31(128) 5(4) 2(122) 28(3) 1(126) 4(74) 0(127) 30(127)

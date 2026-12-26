@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T04:40:48.794974+00:00",
+ "id": "20261223T044048Z-claude-folded-rank-search",
+ "items": [
+  {
+   "bytes": 1691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact rank (float and mod p) from the active-row graph description.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-search.py",
+   "sha256": "f046b746fa11b5d1d0f16eeece188fad39da3ef8e27e7390f465991948a02708",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4870,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Full output k<=8.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-table.txt",
+   "sha256": "3ae7315efd5dbebb7b561159563d298d04e9f72adcb481123177483657aec908",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2145,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Counterexamples to rank=keyM and rank=keyH; mechanism of the dependency.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-findings.md",
+   "sha256": "613f9998c319441000513cb0371ed71f453634e34151c9de8c47d02a88823d3c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Fourier-line count of the rank for given key sets, then compare with table.",
+  "Replay on a Lean-level cutMat for one small case (k=4,m=2) to tie the active-row description to the actual matrix."
+ ],
+ "not_claimed": [
+  "Any closed formula for short-suffix rank",
+  "Completeness of the relations in the dependency mechanism",
+  "Anything for k>8 or m>12",
+  "Independent check of the script"
+ ],
+ "parent_commit": "ed25e2f8f1ba025e481b8e328e440461e33c6813",
+ "summary": "Folded/short-suffix cut-rank: exact ranks computed for k<=8, m<=12; keyH <= rank <= keyM holds in all cases but neither is exact; explicit dependency found and explained for (k,m)=(4,2). No formula claimed.",
+ "topic": "folded-rank-search"
+}

@@ -1,0 +1,1 @@
+LowerBound.lower: propext, Classical.choice, Quot.sound (Lean 4.32.0 / Mathlib, no sorry; imports ShortcutSelection, AllOddSuffix, TnUpperBound, OrderThree, Mod3Lemma)

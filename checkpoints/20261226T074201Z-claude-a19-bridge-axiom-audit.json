@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:42:01.798543+00:00",
+ "id": "20261226T074201Z-claude-a19-bridge-axiom-audit",
+ "items": [
+  {
+   "bytes": 2304,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c19-axiom-audit/note.md",
+   "sha256": "44e0ca1aa9538820c1500231b188054ffeeb874b083e7931de86e1637e88fb38",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 441,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c19-axiom-audit/AxiomAuditBridge.lean",
+   "sha256": "8e087bb42d06b4bcc4894264f993c136ed7b15d373c43843af1fd225679de601",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1389,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c19-axiom-audit/axioms_output.txt",
+   "sha256": "062f8bb23865b44bab06ee1382d1b7142c1278aa85a7d8b4c9180d3d642e3c67",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 781,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c19-axiom-audit/hfull_check.py",
+   "sha256": "6f41991e3ef5807a369d48ad0c75dce454e326a43b9f5cccdbf3d6b0dc0ade0f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 154,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c19-axiom-audit/hfull_check_output.txt",
+   "sha256": "885ea71145b3f38f0558343964c0fd4fa363eaaa74bc1dd7ad761e8ee007d5de",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A20 earliest rank saturation criterion",
+  "B19 OOM files in smaller chunks",
+  "A17 density"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity to paper",
+  "necessity of fullness for rank saturation"
+ ],
+ "parent_commit": "e684e09f41165748a8fedaa122472f5625504e87",
+ "summary": "A19/B19: 13-file closure of cutMat->folded rank bridge compiled on Lean/Mathlib 4.37.1 (rc=0, no sorry); axioms of cutMat_rank_eq_of_full, sharp_eq, cut_rank_le = [propext, Classical.choice, Quot.sound]; hfull re-checked m=2..5. Same author, not independent.",
+ "topic": "a19-bridge-axiom-audit"
+}

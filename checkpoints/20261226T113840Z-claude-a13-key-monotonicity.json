@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:38:40.393571+00:00",
+ "id": "20261226T113840Z-claude-a13-key-monotonicity",
+ "items": [
+  {
+   "bytes": 1784,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/a13-note.md",
+   "sha256": "a74ab4594eca6f23b9dabf7de2a1effeb0e1bc912e4adb5ac6b1e67fea50d8be",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1406,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/key_monotone.py",
+   "sha256": "a08f189e0fa86a54527863448989bbd33a4bfe8f9b690a3c941770ad3eff5d25",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 857,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/key_monotone_output.txt",
+   "sha256": "38f2eceb34828a1d97328e9c117a9c1d0663260ca1e9de502f78109b7716f3a9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A13 lift-pair criterion numerics",
+  "A12 two-zero image numerics",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "Lean formalization",
+  "A13 lift-pair criterion",
+  "independent verification",
+  "match to Lean Full predicate"
+ ],
+ "parent_commit": "0c7d0d8821cadd8a5eb28c14d50367cf71e88db6",
+ "summary": "Hand lemma K(k,m) subset K(k+1,m) via r'=2r (so Full persists in k); checked m=3..8, k<=24; thresholds 8,9,13,22 recomputed. A13 lift-pair question not addressed.",
+ "topic": "a13-key-monotonicity"
+}

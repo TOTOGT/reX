@@ -1,0 +1,3 @@
+Attain.linear_attainment: propext, Classical.choice, Quot.sound
+Attain.att_step: propext, Classical.choice, Quot.sound
+(Lean 4.32.0 / Mathlib, no sorry; imports ShortcutSelection, LiftChildren, CutMatFolded)

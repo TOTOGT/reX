@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:21:55.675976+00:00",
+ "id": "20261223T112155Z-claude-sharpness-lower-bound-lean",
+ "items": [
+  {
+   "bytes": 7674,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports FoldedRankSharp, FoldedCount, OrderThree. Sharp.sharp_ge.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp2.lean",
+   "sha256": "333a2b0a0c876f7c7b7b5b53c9c4eb146dfd0c6788e69615395639a89183d975",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 95,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp2-axioms-report.txt",
+   "sha256": "5ba45d9eadc0b004843e55ddea0291cf42d13c2589771bc246d93aa39d7cdf40",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Part 4: transport the Fin-form upper bound (HaarRankR.folded_rank_le_formula) to the ZMod matrix to state rank = (4^m+20)/6",
+  "Fullness thresholds in Lean or exact for m=7,8"
+ ],
+ "not_claimed": [
+  "The matching upper bound for THIS ZMod-indexed matrix (the compiled upper bound is for the Fin-indexed matrix; transport is part 4)",
+  "Anything about the actual cutMat k m rank for a given k (that is the fullness thresholds)",
+  "Independent verification"
+ ],
+ "parent_commit": "f976758cf7e196f3ffe22b16e66f30068c59a4fa",
+ "summary": "Lean (4.32.0/Mathlib v4.32.0): for m>=2, the full-family folded matrix over ZMod(2^m) x ZMod(2^m) (rows (b,t), b < ord of 3, t in ZMod(2^m); entry [t + 3^b h = y]) has rank >= totalKeys m = (4^m+20)/6 (Sharp.sharp_ge). Rows span the Haar vectors; the Haar vectors are independent (part 1) and exactly totalKeys in number (orderOf injectivity). With the compiled upper bound this is sharpness.",
+ "topic": "sharpness-lower-bound-lean"
+}

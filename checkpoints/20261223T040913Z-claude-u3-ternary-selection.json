@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T04:09:13.856810+00:00",
+ "id": "20261223T040913Z-claude-u3-ternary-selection",
+ "items": [
+  {
+   "bytes": 5902,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by Claude, Lean 4.32.0, Mathlib v4.32.0; not independently checked.",
+   "path": "deliverables/claude/collatz-shortcut/TernarySelection.lean",
+   "sha256": "1ae86acda23e51eb675801a1b6d4392b7f5d0b958ab5c69bfb839419e38d063d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 277,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "#print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/TernarySelection-axioms-report.txt",
+   "sha256": "4ba347ca888343bca1e00bc4cd493479e7dd903900e2d753e4a55b426cf37709",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 915,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Independent brute-force test, k<=7.",
+   "path": "deliverables/claude/collatz-shortcut/ternary-selection-check.py",
+   "sha256": "a994f532857f827dc6f9e365d797a98819b3f6bdd6f4f955b456263d6bf75187",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1203,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Convention and statements.",
+   "path": "deliverables/claude/collatz-shortcut/ternary-selection-note.md",
+   "sha256": "a4215a11af022aee9c4a4e4e10f5f42abf903c4ab6c04e68bd557821f45332fe",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Folded and short-suffix cut-rank: search for collisions/counterexamples before claiming a formula.",
+  "Attach TernarySelection.lean to geometry Collatz workspace on a local research branch (founder pushes)."
+ ],
+ "not_claimed": [
+  "Collatz convergence for positive integers",
+  "Link between L and the shortcut map T",
+  "Attachment to the geometry Collatz chapter",
+  "Independent kernel check"
+ ],
+ "parent_commit": "7554d68c2395c0073cae903f36251224d8f759a8",
+ "summary": "U3: selection theorem for the original permutation L (agree on first k residues mod 3 iff 3^k | x-y; unique canonical rep in [0,3^k)); compiled in Lean, standalone; brute-force test passes.",
+ "topic": "u3-ternary-selection"
+}

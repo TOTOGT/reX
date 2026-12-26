@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:39:22.996809+00:00",
+ "id": "20261224T093922Z-claude-m23-recurrence-review",
+ "items": [
+  {
+   "bytes": 3561,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Adds B4 addendum.",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "3ed54e8b3a82b99e9bd7658e4f7792c5e81ddff6134c7ea9e9caac5bef2a2ddf",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1277,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/recurrence_check.py",
+   "sha256": "2bacf52b1a13ebdc18d7b0067419033bc84f5f9c649a9f63b0e462e6a9426fa9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 127,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/recurrence_check_output.txt",
+   "sha256": "eeb0914020edeb1a3f64b2411c212e76ae52048f5756e6a73b9b6885e8c63c24",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A7 Lean formalization of interval ceil arithmetic",
+  "Lean m=20 cheaper per-j check",
+  "universal Mis not in E1"
+ ],
+ "not_claimed": [
+  "Lean for the recurrence",
+  "independent verification of full certificate"
+ ],
+ "parent_commit": "41ad10eb035e8af83afa007b01a0c8e47c25a85e",
+ "summary": "B4: hand proof and own test of the shrinking-modulus recurrence and interval-floor bounds used in ChatGPT m23 certificate; no gap found; Lean not done.",
+ "topic": "m23-recurrence-review"
+}

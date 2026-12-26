@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:37:29.081666+00:00",
+ "id": "20261223T113729Z-claude-fullness-m7-dp-and-sharp3-replay",
+ "items": [
+  {
+   "bytes": 2044,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact DP; usage ./a K1 K2 MMAX.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-dp.cpp",
+   "sha256": "f7dd4ea75479a07baa192475da3b6985e678bf07093b4b9c2d3cf66e5160c4d0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4075,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Counts k=1..48, m=3..8.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-dp-output.txt",
+   "sha256": "6d1ef38093350db80e60c3c29946b83d45cf96c8211a4f768b05c83215d3e7c1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2107,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Method, validation, results m=7 (39), m=8 (not full to 48).",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-dp-note.md",
+   "sha256": "9ea01bf77ea64a8f7a17632b6a82f3c6a06d3a3eb6cd1d8d42d30b78c4d13811",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2339,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compat patch via first | ..., recompiled with FoldedCount, OrderThree, FoldedRankBound, BoundR, Sharp, Sharp2 on current Mathlib.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp3.lean",
+   "sha256": "ce1e90764a1e6d0229724674cb5aac1ad8960ddd7fc9bfef88da123e664c89d2",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B3 replay check against TOTOGT/geometry files",
+  "B5 counterexample search for population-to-orbit inference",
+  "B6 bridge cutMat k m -> folded matrix for k>=39 at m=7"
+ ],
+ "not_claimed": [
+  "k*(m) for m>=8",
+  "that a full key set gives the folded rank of cutMat k m (bridge separate)",
+  "any statement about individual Collatz trajectories",
+  "independent verification"
+ ],
+ "parent_commit": "3a29cebec0b924406cc29cfcf2a58f4c1d071809",
+ "summary": "B2: exact fullness threshold for m=7 is k=39 (k=38: 4093/4096); m=8 is 10777/16384 at k=48, not full. Layered-DP in C++ (merging states (A_j mod 2^(8+k-j), b_j)), matches brute-force enumeration line for line for k<=31, m=3..8. Also B1 replay: FoldedRankSharp3.lean re-compiled on Mathlib master of 2026-12-23 (Lean 4.37/4.38) with a one-line compatibility patch (rank_submatrix_le now needs eRank != top); Sharp.sharp_eq, no sorry, axioms propext/Classical.choice/Quot.sound.",
+ "topic": "fullness-m7-dp-and-sharp3-replay"
+}

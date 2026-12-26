@@ -1,0 +1,17 @@
+# m=7: for k>=23, P'(S_k) is the full level-6 key set (rank 686), so by the recursive identity rank(cutMat k 7) = 686 + c_k, c_k = #top classes hit (of 2048)
+k=23 missing_top=868 c=1180 rank=1866
+k=24 missing_top=801 c=1247 rank=1933
+k=25 missing_top=737 c=1311 rank=1997
+k=26 missing_top=672 c=1376 rank=2062
+k=27 missing_top=605 c=1443 rank=2129
+k=28 missing_top=541 c=1507 rank=2193
+k=29 missing_top=475 c=1573 rank=2259
+k=30 missing_top=412 c=1636 rank=2322
+k=31 missing_top=346 c=1702 rank=2388
+k=32 missing_top=280 c=1768 rank=2454
+k=33 missing_top=216 c=1832 rank=2518
+k=34 missing_top=157 c=1891 rank=2577
+k=35 missing_top=95 c=1953 rank=2639
+k=36 missing_top=41 c=2007 rank=2693
+k=37 missing_top=10 c=2038 rank=2724
+k=38 missing_top=0 c=2048 rank=2734

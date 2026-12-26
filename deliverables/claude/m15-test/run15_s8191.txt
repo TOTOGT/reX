@@ -1,0 +1,6 @@
+s=8191 b=8191 zeros=13 targeted=32768 found=32768 remaining=0 attempts=345651 direct_rechecks=332
+ok True
+
+real	2m27.411s
+user	2m26.991s
+sys	0m0.004s

@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:40:59.560908+00:00",
+ "id": "20261226T114059Z-claude-b15-stopping-time",
+ "items": [
+  {
+   "bytes": 1473,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-stopping-time/b15-note.md",
+   "sha256": "00184d71b7674743a207b33a146bf5acb1d29984a14a4097d768b7fe0e39640c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1566,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-stopping-time/stopping.py",
+   "sha256": "fbeae075fa855224c7e89a844d3c0dbbbe7d48177e9e9d4156c262b8847a2345",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-stopping-time/stopping_output.txt",
+   "sha256": "060ecb45438cee562c220f9d4b346c633d9c4df2aed1063867dbc8df0af17289",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded bridge (needs Lean)",
+  "A18 certificate bridge",
+  "A15 complement structured targets"
+ ],
+ "not_claimed": [
+  "any theorem on sigma",
+  "independent verification"
+ ],
+ "parent_commit": "d4fe3adf43c30e6c627f01d7e0bbd0a9cd445288",
+ "summary": "B15 numerics: first-passage time sigma(x), x<2^24: smallest x exceeding fixed L, max sigma/log2 x = 12.41 at x=27.",
+ "topic": "b15-stopping-time"
+}

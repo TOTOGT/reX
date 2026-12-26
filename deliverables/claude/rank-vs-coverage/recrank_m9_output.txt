@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/claude/rex/deliverables/claude/rank-vs-coverage/recrank_m9.py", line 6, in <module>
+    lines=open('../fullness-replay/m9_absence_k135_output.txt').read().splitlines()
+          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../fullness-replay/m9_absence_k135_output.txt'

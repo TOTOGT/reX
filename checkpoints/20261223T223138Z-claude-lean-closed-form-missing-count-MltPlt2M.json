@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:31:38.917057+00:00",
+ "id": "20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M",
+ "items": [
+  {
+   "bytes": 3388,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed form and m=22 instance.",
+   "path": "deliverables/claude/collatz-shortcut/CountClosed2.lean",
+   "sha256": "54c8d35ac8653789b9863e455be765c9f8ce53d5036b16ec2816e70ec4180b3a",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2321,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Updated note.",
+   "path": "deliverables/claude/collatz-shortcut/m24-lean-note.md",
+   "sha256": "c125d54d808995a2bccf9928dccbcd017558777479c98a5aa83faa9033513451",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1058,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Added CountClosed2.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "172494c5f8225b18e2c686d5f5df1e874f2e8bbd38ae7a52fc2af46cbdd253aa",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: define c from m and discharge b=c-1 side conditions for m>=5"
+ ],
+ "not_claimed": [
+  "Density theorem",
+  "Upper bounds",
+  "Independent replay of ChatGPT certificates"
+ ],
+ "parent_commit": "e109507d65cf8fc70464dda0817d9ec3ebb4c95c",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: CountClosed2.missing_set (for 2^m<3^b<2*2^m the residues missed by V_b mod 2^m are exactly the multiples of 3 in [3^b-2^m, 2^m)), card_missing2 (#Missing = (M-1)/3+M/3-P/3+1 as integer divisions), lower_closed2 (criterion implies Full fails at d+b+1) and m22_lower (Full(2^20+15,22) fails, so k*(22)>=1048592=d+c+1, equal to ChatGPT's value). With CountClosed (P<=M) the counting lower bound is now a Lean theorem on the whole range 3^b<2*2^m. Not formalized: the equidistribution argument for density log_3(15/8); definition of c in Lean.",
+ "topic": "lean-closed-form-missing-count-MltPlt2M"
+}

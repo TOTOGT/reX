@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:56:47.710834+00:00",
+ "id": "20261224T015647Z-claude-recrank-identity-m6-float",
+ "items": [
+  {
+   "bytes": 1317,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum m=6",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "82430fd3a6ccdc9314c7fe897e052618aad910d38aa7164a900bd9a61d04efeb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 512,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/recrank-replay/recrank_m6.py",
+   "sha256": "fc45ed5efd65bc6d5b6a7702fb81a056f1c4e2a4b365028f7a2aa6104220a040",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 74,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/recrank-replay/recrank_m6_output.txt",
+   "sha256": "0d05f61b7e7076447145e6e5ea36ca0e8514f45f9b6d3e4d20c5b30a325df32e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: Lean for recursive rank identity T21, or m=11 rank saturation (k=520)"
+ ],
+ "not_claimed": [
+  "proof",
+  "exact rank at m=6 for random subsets"
+ ],
+ "parent_commit": "077f039d1ab53b2d96d054488580ee54149a1737",
+ "summary": "Extension of the recursive-rank identity test to m=6: 21 random key subsets agree with float SVD rank, full set 686. Numerical rank only.",
+ "topic": "recrank-identity-m6-float"
+}

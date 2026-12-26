@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:43:09.433428+00:00",
+ "id": "20261226T114309Z-claude-b13-record-chain-n32",
+ "items": [
+  {
+   "bytes": 1959,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-record-chain/b13-note.md",
+   "sha256": "cf7027fdc5facce9c4ff3efec7fc148c7c75257b5217a873562a5b88d8b01181",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2034,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-record-chain/hrec.c",
+   "sha256": "0425339c85b10c0e4410343b99da5297c7a7532ebceb8b1c41f967485effec38",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-record-chain/hrec_output_n32.txt",
+   "sha256": "cda3511e2d13a89175023ce0092ad092f5f74a88c73e2f4438acd8e85ec92fe5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded bridge (needs Lean)",
+  "A15 complement structured targets",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "anything for bit lengths >=33",
+  "independent verification of the 2^37 search",
+  "Lean"
+ ],
+ "parent_commit": "c455d5195a008cb73be7ca2f8a177e7ab61a2207",
+ "summary": "B13/B14: exact table of H(x)=2g(x) for all x<2^32 via first-passage memoization (C, 73 s); per-bit-length maxima (g=70 at n=32), cumulative max g=70; cross-checked with naive orbits and ChatGPT witnesses.",
+ "topic": "b13-record-chain-n32"
+}

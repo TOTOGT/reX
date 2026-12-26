@@ -1,0 +1,86 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:22:12.698413+00:00",
+ "id": "20261224T012212Z-claude-m10-k263-exact-rank",
+ "items": [
+  {
+   "bytes": 1906,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "rank(cutMat 263 10)=174705; m=10 rank threshold 264",
+   "path": "deliverables/claude/rank-vs-coverage/m10-k263-exact-rank-note.md",
+   "sha256": "147bb0154a442085beedaf421c78029bbc9f5094943aa6e4eb39ca82de7accd6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1220,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "post-processing",
+   "path": "deliverables/claude/rank-vs-coverage/m10_k263_exact_rank.py",
+   "sha256": "b36c2b543010ebb70901431c203c4d84a9e88d0bd4bdfb52b9cae9c895c5b113",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 221,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_k263_exact_rank_output.txt",
+   "sha256": "1d45dd0bf357a1d1d2c346b603e11452853648d59fb78ba6ec23200e4b786d7d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1665,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_small_b_range_fix300.c",
+   "sha256": "c2c61ea8f039f4d8c823bc6a1e9c0d34eb4037c6262cc1d516b059add8d10b7e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1934,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_k263_b6_part_a.txt",
+   "sha256": "b9b59e2a4a8fb1cffdc5b6683294b818361e7b84491fceb89335abfef39a61c8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1934,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_k263_b6_part_b.txt",
+   "sha256": "b9b59e2a4a8fb1cffdc5b6683294b818361e7b84491fceb89335abfef39a61c8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: next obligation, e.g. m=11 rank saturation at k=520 (class enumeration), or A8 folded rank vs full-key saturation"
+ ],
+ "not_claimed": [
+  "Lean check",
+  "independent verification",
+  "recrank identity proof in Lean"
+ ],
+ "parent_commit": "5cde96497e26f4628e979aa825e8a011b9e05772",
+ "summary": "m=10 k=263: exhaustive b=6 enumeration (4.3e11 subsets) certifies 428 absent keys; rank(cutMat 263 10)=174705 via recrank identity; m=10 rank saturation threshold 264.",
+ "topic": "m10-k263-exact-rank"
+}

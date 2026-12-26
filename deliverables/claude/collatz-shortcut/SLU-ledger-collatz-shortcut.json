@@ -1,0 +1,374 @@
+{
+ "schema": "source-provenance-dependency-status-evidence (neutral; to be mapped to the PHAT SLU architecture)",
+ "lean_file_sha256": "665855d599ad841004eba45db325295d231155816fd7ed8f2f52bcc682f8a15f",
+ "entries": [
+  {
+   "id": "D1",
+   "kind": "definition",
+   "name": "T",
+   "statement": "Shortcut map T(x)=x/2 (x even), (3x+1)/2 (x odd) on Z",
+   "status": "defined",
+   "depends_on": [],
+   "provenance": "Terras 1976; Lagarias survey; Lean `T`",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "D2",
+   "kind": "definition",
+   "name": "par, Tn, follows, odd, off",
+   "statement": "parity bit; n-fold iterate; word-following predicate; number of odd letters; offset D with D(Aw)=2D(w), D(Bw)=3^b(w)+2D(w)",
+   "status": "defined",
+   "depends_on": [
+    "D1"
+   ],
+   "provenance": "Lean defs; recursion for D from Tao-style offset (rStation collatz/9/v1 credits Tao Lemma 6.2 for offset injectivity)",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "D3",
+   "kind": "definition",
+   "name": "itin, pre, Pk",
+   "statement": "itinerary word of length k; prefix of infinite word; Pk(w,k,r): r in [0,2^k) with itin k r = pre w k (canonical representative)",
+   "status": "defined",
+   "depends_on": [
+    "D1",
+    "D2"
+   ],
+   "provenance": "Lean defs",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T1",
+   "kind": "theorem",
+   "name": "affine_composition",
+   "statement": "If x follows w (|w|=k, b odd letters) then 2^k T^k x = 3^b x + D(w)",
+   "status": "proved",
+   "depends_on": [
+    "D2"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T2",
+   "kind": "theorem",
+   "name": "two_pow_dvd_sub_iff",
+   "statement": "First k parities of x,y agree iff 2^k | x-y (selection identity)",
+   "status": "proved",
+   "depends_on": [
+    "D1",
+    "D2"
+   ],
+   "provenance": "Lean; classical (Terras, Bernstein-Lagarias)",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T3",
+   "kind": "theorem",
+   "name": "off_bound / off_lt",
+   "statement": "0 <= D(w) < 2^(k-b) 3^b",
+   "status": "proved",
+   "depends_on": [
+    "T1"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T4",
+   "kind": "theorem",
+   "name": "off_injective",
+   "statement": "Same length, same b, same D implies same word",
+   "status": "proved",
+   "depends_on": [
+    "D2"
+   ],
+   "provenance": "Lean (ours); independent GPT formalization reported by user, not seen",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T5",
+   "kind": "theorem",
+   "name": "card_words_le",
+   "statement": "#words(length k, b odd) <= 2^(k-b) 3^b",
+   "status": "proved",
+   "depends_on": [
+    "T3",
+    "T4"
+   ],
+   "provenance": "Lean. WEAKER than elementary C(k,b)<=2^k<=2^(k-b)3^b; value is T4",
+   "evidence": "."
+  },
+  {
+   "id": "T6",
+   "kind": "theorem",
+   "name": "itin_surj, Pk_exists",
+   "statement": "Every finite word of length k is the itinerary of a unique residue in [0,2^k)",
+   "status": "proved",
+   "depends_on": [
+    "T1",
+    "T2"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T7",
+   "kind": "theorem",
+   "name": "Pk_unique, Pk_compat",
+   "statement": "Canonical representative unique; reduces mod 2^k compatibly",
+   "status": "proved",
+   "depends_on": [
+    "T2",
+    "T6"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T8",
+   "kind": "theorem",
+   "name": "realizable_iff_stabilizes",
+   "statement": "w is itinerary of positive integer m iff Pk(w,k,m) for all large k",
+   "status": "proved",
+   "depends_on": [
+    "T7"
+   ],
+   "provenance": "Lean; elementary restatement suggested in user review, not a new result",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "T9",
+   "kind": "theorem",
+   "name": "allodd_not_realized",
+   "statement": "All-odd word is not the itinerary of any m>=0 (2-adic -1 only)",
+   "status": "proved",
+   "depends_on": [
+    "T2"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "H1",
+   "kind": "theorem",
+   "name": "cut-rank lower bound",
+   "statement": "rank >= (3/2)^k/(k+1); table k=4,8,12,16",
+   "status": "proved",
+   "depends_on": [
+    "T4",
+    "T5"
+   ],
+   "provenance": "Chapter Section 4; Lean definitions of the cut-rank matrix not yet fixed",
+   "evidence": "Lean: card_starts, choose_le_fibre, sum_choose_div, exists_many_endpoints, cutMat, cut_rank_ge, cut_rank_bound (rank >= (3/2)^k/(k+1) for 2^m >= 3^k); ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry); numerics for k<=5 reproduced by two systems (cut-matrix-crosscheck.md)"
+  },
+  {
+   "id": "H2",
+   "kind": "theorem",
+   "name": "block total-variation bound",
+   "statement": "TV <= 2^-n sum_{j<a} C(n,j) . Setting (verify script block 6): mu_n = law of T^n(x) mod 3^a for x in a window of 2^n consecutive integers; pi_a = stationary law of the ternary-tower chain; TV(mu_n,pi_a) <= P(Bin(n,1/2) < a). Reason: if the word has b >= a odd steps, T^n(x) = (3^b x + D)/2^n is = D*2^-n mod 3^a, a function of the word alone, so mu_n agrees with the chain's law except on words with b < a.",
+   "status": "proved",
+   "depends_on": [],
+   "provenance": "Chapter; n=20,a=4: 0.00085736<=0.00128841 recomputed",
+   "evidence": "Lean: block_tv, with stat_iter, window_sum, cast_Tn, Phi_sub, Phi_eq_of_odd_ge, lowcount_eq; ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry); hand proof by ChatGPT (321feb4), formalized by Claude"
+  },
+  {
+   "id": "O1",
+   "kind": "observation",
+   "name": "odd-run bound",
+   "statement": "For x<=2,000,000 longest odd run <= log2(peak+1); max (run - log2 x)=1.245 at x=27",
+   "status": "checked, finite range",
+   "depends_on": [
+    "T2"
+   ],
+   "provenance": "to_note_exp.py (this session)",
+   "evidence": "computation only"
+  },
+  {
+   "id": "O2",
+   "kind": "observation",
+   "name": "ternary-tower constants",
+   "statement": "c_a for a<=12; second/first ratio ~0.752",
+   "status": "computed",
+   "depends_on": [],
+   "provenance": "chapter H.3 data tool; verify script",
+   "evidence": "recomputed a<=7 pure Python, a<=12 numpy"
+  },
+  {
+   "id": "P1",
+   "kind": "private_result",
+   "name": "lambda=1/2, max at -1, normalized_speed, C_infty in [1.462,1.497]",
+   "statement": "kernel-checked in the private workspace only (PeakEnc, PeakSpeed, PeakLimit, PeakMax, PeakFinal, AllPathBridge)",
+   "status": "machine-checked privately; unreplayed; unreviewed",
+   "depends_on": [],
+   "provenance": "private receipt in Book VII package; rStation collatz/9/v1 and post 16 state the same results",
+   "evidence": "public repo lists lambda=1/2 as a conjecture"
+  },
+  {
+   "id": "U1",
+   "kind": "obligation",
+   "name": "link block-TV to piLaw, Mmax, 1.497",
+   "statement": "link block-TV to piLaw, Mmax, 1.497",
+   "status": "partly closed",
+   "depends_on": [
+    "H2",
+    "P1"
+   ],
+   "provenance": "",
+   "evidence": "Compiled: PiLawBridge.lean (block_tv_piLaw, window_residue_freq_le) against public Collatz-Spectral-Geometry a51b94a. EnclosureBridge.lean: freq_le_enclosure and freq_neg_one_ge, conditional on the four statements of the public chapter (StatedFacts), whose Lean proofs are in a private workspace, source pending. Open: unconditional version needs those sources public."
+  },
+  {
+   "id": "U2",
+   "kind": "obligation",
+   "name": "constraints on non-stabilizing itineraries",
+   "statement": "whether stationary-law/selection results restrict itineraries whose canonical representatives do not stabilize; population statistics do not transfer to individual trajectories . Finding (note 2): the only individual-integer restriction from selection is Terras' coefficient stopping time (large x descends as soon as the word has 2^j > 3^b); no restriction on non-stabilizing itineraries follows from E_n or the stationary-law results, which concern distributions.",
+   "status": "open",
+   "depends_on": [
+    "T8",
+    "P1"
+   ],
+   "provenance": "",
+   "evidence": ""
+  },
+  {
+   "id": "U3",
+   "kind": "obligation",
+   "name": "original permutation selection theorem",
+   "statement": "analogue of T2 for Collatz's permutation (q=3)",
+   "status": "open",
+   "depends_on": [
+    "T2"
+   ],
+   "provenance": "",
+   "evidence": ""
+  },
+  {
+   "id": "U4",
+   "kind": "obligation",
+   "name": "distribution of admissible offsets",
+   "statement": "find restrictions on offsets inside the interval that beat C(k,b)",
+   "status": "open",
+   "depends_on": [
+    "T4",
+    "T5"
+   ],
+   "provenance": "",
+   "evidence": ""
+  },
+  {
+   "id": "U5",
+   "kind": "obligation",
+   "name": "independent replay and review of P1",
+   "statement": "replay of the private Lean chain; check piLaw and Mmax are the intended objects; novelty review",
+   "status": "open",
+   "depends_on": [
+    "P1"
+   ],
+   "provenance": "",
+   "evidence": ""
+  },
+  {
+   "id": "T10",
+   "kind": "theorem",
+   "name": "rep_succ, E_succ",
+   "statement": "r_{n+1}=r_n+2^n eps_n ; E_n=r_n/2^n ; E_{n+1}=(E_n+eps_n)/2",
+   "status": "proved",
+   "depends_on": [
+    "T7"
+   ],
+   "provenance": "Lean; observable proposed in user's Note 2",
+   "evidence": "ShortcutSelection.lean"
+  },
+  {
+   "id": "T11",
+   "kind": "theorem",
+   "name": "tendsto_zero_iff, tendsto_one_iff, no_limit_iff",
+   "statement": "E_n->0 iff eps eventually 0; E_n->1 iff eps eventually 1; E_n has no limit iff eps is 0 and 1 infinitely often",
+   "status": "proved",
+   "depends_on": [
+    "T10"
+   ],
+   "provenance": "Lean",
+   "evidence": "ShortcutSelection.lean"
+  },
+  {
+   "id": "T12",
+   "kind": "theorem",
+   "name": "nonneg_iff, neg_iff, noninteger_iff",
+   "statement": "eps eventually 0 iff w realized by an integer >=0; eventually 1 iff by an integer <0; no limit iff realized by no integer",
+   "status": "proved",
+   "depends_on": [
+    "T8",
+    "T10",
+    "T11"
+   ],
+   "provenance": "Lean. Arithmetic boundary conditions only; no trajectory convergence",
+   "evidence": "ShortcutSelection.lean"
+  },
+  {
+   "id": "T13",
+   "kind": "theorem",
+   "name": "fibre_bound",
+   "statement": "#{r in [0,2^k): b odd steps, T^k r = t} <= 2^(k-b)",
+   "status": "proved",
+   "depends_on": [
+    "T3",
+    "T4",
+    "T6"
+   ],
+   "provenance": "Lean; arithmetic core of cut-rank hand proof H1",
+   "evidence": "ShortcutSelection.lean"
+  },
+  {
+   "id": "T14",
+   "kind": "theorem",
+   "name": "sum_endpts_ge",
+   "statement": "sum over b of distinct endpoint counts >= (3/2)^k",
+   "status": "proved",
+   "depends_on": [
+    "T13",
+    "H1"
+   ],
+   "provenance": "Claude",
+   "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)"
+  },
+  {
+   "id": "C1",
+   "kind": "hand_proof",
+   "name": "exact continuation rank",
+   "statement": "rank of cutMat k m = number of distinct pairs (b,t), b odd steps, t=T^k r, when 2^m >= 3^k; hence rank >= (3/2)^k with no k+1 loss",
+   "status": "hand_proof; reviewed by Claude (no gap found); numerics k<=6; not formalized",
+   "depends_on": [
+    "H1",
+    "T13"
+   ],
+   "provenance": "ChatGPT, reX chatgpt/work 1086aff; review ce35715",
+   "evidence": "review-of-continuation-rank.md"
+  },
+  {
+   "id": "C2",
+   "kind": "hand_proof",
+   "name": "sharpened block TV",
+   "statement": "TV(mu,pi_a) <= 2^-n sum_{x: b(x)<a} [1 - pi_{a-b}(x mod 3^(a-b))] <= P(Bin(n,1/2)<a)",
+   "status": "hand_proof; reviewed by Claude; not formalized",
+   "depends_on": [
+    "H2"
+   ],
+   "provenance": "ChatGPT, reX chatgpt/work 1086aff",
+   "evidence": "review-of-continuation-rank.md; uses public collatz_marginal_consistency"
+  },
+  {
+   "id": "U6",
+   "kind": "obligation",
+   "name": "formalize C1 and C2 in Lean",
+   "statement": "character-sum independence of graph rows; marginal-consistency coupling",
+   "status": "open",
+   "depends_on": [
+    "C1",
+    "C2"
+   ],
+   "provenance": "",
+   "evidence": ""
+  }
+ ]
+}

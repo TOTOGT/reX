@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:57:08.931416+00:00",
+ "id": "20261223T205708Z-claude-replay-transfer-lemma-lean",
+ "items": [
+  {
+   "bytes": 1013,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay note.",
+   "path": "deliverables/claude/transfer-replay/replay-note.md",
+   "sha256": "6217ff59a0d5a542706fb6eece8d4482b7063140dc2e95bafb9ee82064cb856c",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 84,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom line.",
+   "path": "deliverables/claude/transfer-replay/transfer-axioms-replay.txt",
+   "sha256": "df54ce69476d5b94d27530b43320fee8cec190131003024dca55f4c71932568b",
+   "status": "compiled",
+   "vctx": "Lean 4.37.1, Mathlib master 2026-12-23",
+   "verified_by": "independent"
+  }
+ ],
+ "next": [
+  "B3 retry when web permission is answerable",
+  "lower side of k*(m) for m=13 (see m13-test)",
+  "B5 any new population-to-orbit transfer proposals"
+ ],
+ "not_claimed": [
+  "mathematical review of the transfer lemma beyond compile",
+  "m=14"
+ ],
+ "parent_commit": "bea6868c32eea1497e721235d6637cc6b9d06b12",
+ "summary": "Compile replay of TransferLemma.lean and its dependency chain on Lean 4.37.1 / Mathlib master: no errors, no sorry, axioms propext, Classical.choice, Quot.sound. Compile replay only, not a mathematical review beyond the docstring.",
+ "topic": "replay-transfer-lemma-lean"
+}

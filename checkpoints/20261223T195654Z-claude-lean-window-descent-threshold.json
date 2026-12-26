@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:56:54.577064+00:00",
+ "id": "20261223T195654Z-claude-lean-window-descent-threshold",
+ "items": [
+  {
+   "bytes": 4132,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "No sorry.",
+   "path": "deliverables/claude/collatz-shortcut/WindowDescent.lean",
+   "sha256": "8705cadc2c8dac31651ad1012e9f48d84727e1cddf690bd96beee4b98b883aab",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 395,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/WindowDescent-axioms-report.txt",
+   "sha256": "3f20eed74a71ad39514239c07bc362082f6084b32e3526f27de08e5664296356",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Two-block overlap search",
+  "C1-B two-zero endpoint formula",
+  "Prove or refute the gap inequality for all b (Baker-type input needed)"
+ ],
+ "not_claimed": [
+  "gap inequality for all b",
+  "orbit-level descent",
+  "independent verification"
+ ],
+ "parent_commit": "ce0b7d37ce37299d0eb93cdc029af678b8e8651b",
+ "summary": "Lean (WindowDescent.lean, imports ShortcutSelection): off_le (2^b*off w <= 2^|w|(3^b-2^b)), descent_of_threshold, descent_of_size (x>=2^L plus the gap inequality), ascent (2^L<3^b, x>0). Compiled with Lean 4.38.0-rc2 and current Mathlib master in this session; axioms propext, Classical.choice, Quot.sound; no sorry. Gap inequality for all b is an explicit hypothesis (checked numerically b<=20000 only). Own compile, no independent reviewer.",
+ "topic": "lean-window-descent-threshold"
+}

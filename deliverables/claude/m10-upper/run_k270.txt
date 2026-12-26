@@ -1,0 +1,6 @@
+k=270 m=10 keys=262140/262144 verify_mismatch=0
+missing by class: [(21, 1), (75, 1), (82, 1), (170, 1)]
+
+real	1m51.330s
+user	3m30.720s
+sys	0m0.112s

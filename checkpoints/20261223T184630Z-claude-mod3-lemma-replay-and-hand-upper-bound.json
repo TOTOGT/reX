@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:46:30.057076+00:00",
+ "id": "20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound",
+ "items": [
+  {
+   "bytes": 10620,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Hand induction for the upper bound; Lean replay of Mod3Lemma.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5803f4cba8c04ae28ebeab5488752938eaec98cf8a22f32f656ece291588a82d",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 632,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "32-case scan.",
+   "path": "deliverables/claude/threshold-fit/maxscan.py",
+   "sha256": "d47504897a65037cdb7f93674555f98ef6aee4124fae13f76c48cc8a8009c197",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4417,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/maxscan_output.txt",
+   "sha256": "0476b88cdd58fc2a976b7310177ac4d65abb16f59135a0f0c4f0d04480f2c9f3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove attainment of V_b for large k (or find the obstruction)",
+  "Review the hourly m=12 test when its run ends"
+ ],
+ "not_claimed": [
+  "Attainment of the full value set for all large k",
+  "Proof of the threshold conjecture",
+  "m=12 value"
+ ],
+ "parent_commit": "ef129055bd9a98bd885e83ff66b76317329aab7e",
+ "summary": "Compiled the hourly task's Mod3Lemma.lean on my Lean 4.32 (it used 4.20): compiles, standard axioms, statement equals the hand fact (3 does not divide T^k r with at least one odd step). Gave a hand induction proof that T^k r <= 3^b - 1 for r<2^k with b odd steps, and a 32-case exhaustive scan (b=1..6) with no value outside {v<=3^b-1, 3 not dividing v}, max exactly 3^b-1. Hence the counting lower bounds are rigorous where they apply (m=10, 11) but not for m=7, 9, 12. Attainment of the whole value set for large k remains computed (b=4..7), the conjecture is still unproved. Hourly 18:25Z run (m=12 test files appeared) not yet finished at this read.",
+ "topic": "mod3-lemma-replay-and-hand-upper-bound"
+}

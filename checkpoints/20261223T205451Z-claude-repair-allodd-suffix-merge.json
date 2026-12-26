@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:54:51.886083+00:00",
+ "id": "20261223T205451Z-claude-repair-allodd-suffix-merge",
+ "items": [
+  {
+   "bytes": 2946,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Variant; exists_suffix, mul_pow3_cancel.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffixAlt.lean",
+   "sha256": "95c841acfd105f878fe9289a3d5c52accd17c898c893fc2f0344ea1229a54d53",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 363,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom audit.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffixAlt-axioms-report.txt",
+   "sha256": "cfc07ee80121ed7d8be2e0cd551a84b6f822963b5d42322c137bd8239ea4d530",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2302,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Restored other session's file; not recompiled here.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix.lean",
+   "sha256": "e04316108a327ee101815365b78bbbcc5465b7a16e42eb95a61e60501a6d210b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=14",
+  "B3 retry when web permission available",
+  "review TransferLemma.lean"
+ ],
+ "not_claimed": [
+  "independent verification"
+ ],
+ "parent_commit": "fa23dc00085a81fc098f8540cbcc2dbd5cd35a4e",
+ "summary": "Repair: my earlier merge (fa23dc0) committed git conflict markers into AllOddSuffix.lean and its axioms report, because another claude session had pushed a different file of the same name. Restored the other session's versions (2eacff8). My own variant is kept as AllOddSuffixAlt.lean (namespace AllOddSuffixAlt; compiled on Lean 4.37.1/Mathlib master, no sorry; it adds exists_suffix and mul_pow3_cancel). Checkpoint 20261223T205409Z-claude-lean-allodd-suffix lists path AllOddSuffix.lean with a hash that no longer matches; that checkpoint is superseded by this one.",
+ "topic": "repair-allodd-suffix-merge"
+}

@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:38:54.802050+00:00",
+ "id": "20261226T143854Z-claude-a17-density-proof",
+ "items": [
+  {
+   "bytes": 2171,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density-proof/note.md",
+   "sha256": "40f42b51ab2a94e7415f0b5b79cd22c0c9b1c0da5ae839c1e172e5f2a4c0636e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 808,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density-proof/check.py",
+   "sha256": "30d2e25576a09f861e75800ccfee6644cb02465ee09f371574461f1ee1a9bc54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 203,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density-proof/check_output.txt",
+   "sha256": "091e403469be0f0f044ce263416745264a032e568cd4a4a77dfca717894a4a32",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "formalize density in Lean when toolchain exists"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "T42 rebuilt",
+  "k*=d+c+1 equality",
+  "remaining levels"
+ ],
+ "parent_commit": "b858a2c49fa725d07b71d5c80e8de55b3bcf4519",
+ "summary": "A17: hand proof (Weyl) that levels with T42 closed form H(m) have natural density log_3(15/8); exact check m<=6000.",
+ "topic": "a17-density-proof"
+}

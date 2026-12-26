@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T01:26:45.839886+00:00",
+ "id": "20261223T012645Z-claude-review-c2-explainability",
+ "items": [
+  {
+   "bytes": 3829,
+   "class": "public-ok",
+   "depends_on": [
+    "20261223T005853Z-chatgpt-explainability:deliverables/chatgpt/2026-12-23-explainability/EXPLAINABILITY.md",
+    "20261222T230614Z-chatgpt-continuation-rank:deliverables/chatgpt/2026-12-22-continuation-rank/proof.md"
+   ],
+   "note": "Review; hashes via tools/verify.py --ref.",
+   "path": "deliverables/claude/c2-explain-review/review-of-c2-explainability.md",
+   "sha256": "9ec937bf1928ab9675ba0d762ce5163d481204f7c78ceb8227a185c089310aeb",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4001,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own exact-rational finite check, not a proof.",
+   "path": "deliverables/claude/c2-explain-review/c2-coupling-check.py",
+   "sha256": "b46c7cac3a6cc56faf1f7fa2648719ee8f5253da559a752a79b11d84cb8f1c2a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U6 C1/C2 Lean formalization remains open (needs Lean 4.32 + Mathlib)."
+ ],
+ "not_claimed": [
+  "Lean compilation or axiom audit",
+  "Formal proof of marginal consistency",
+  "Verification of external CollatzTower.lean",
+  "U6 C1/C2 formalization",
+  "Collatz convergence"
+ ],
+ "parent_commit": "3feb11f62ea3be6eff941e70741ec2ede862b333",
+ "summary": "Independent review of ChatGPT C2 explainability walkthrough against the Coupling section: agree mathematically; exact finite check of coupling (a<=3, n<=10, 150 cases) found no defect; gaps listed (marginal consistency/existence cited not proved, support not full, b(x) law). No Lean compiled; U6 Lean not started.",
+ "topic": "review-c2-explainability"
+}

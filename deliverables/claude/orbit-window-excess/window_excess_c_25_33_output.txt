@@ -1,0 +1,10 @@
+n=25  argmax x=23599787  L=415  max excess=  46.5  excess/n=1.860
+n=26  argmax x=63728127  L=568  max excess=  65.0  excess/n=2.500
+n=27  argmax x=95592191  L=567  max excess=  64.5  excess/n=2.389
+n=28  argmax x=169941673  L=571  max excess=  64.5  excess/n=2.304
+n=29  argmax x=268549803  L=578  max excess=  65.0  excess/n=2.241
+n=30  argmax x=670617279  L=592  max excess=  66.0  excess/n=2.200
+n=31  argmax x=1674652263  L=606  max excess=  67.0  excess/n=2.161
+n=32  argmax x=2610744987  L=632  max excess=  70.0  excess/n=2.188
+n=33  argmax x=4890328815  L=667  max excess=  78.5  excess/n=2.379   (window_excess128.c, unsigned __int128)
+n=34  argmax x=13371194527  L=716  max excess=  84.0  excess/n=2.471   (window_excess128.c)

@@ -1,0 +1,68 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:31:30.574977+00:00",
+ "id": "20261226T143130Z-claude-c14-peak-exact-a12",
+ "items": [
+  {
+   "bytes": 2652,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/peak_exact.py",
+   "sha256": "dc11c3448b2667b4c553aba5a87a9973c46e4f796e118fcaff90755027a1a08a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 936,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/peak_exact_output.txt",
+   "sha256": "a25e66bd27e2392c1c2e69b5fdc5ac939dd433e3100bcb5d2c4656754c517712",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1114,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/peak_exact_note.md",
+   "sha256": "42a3eb9f39d98a080bdd0bce27fb20cee2e30f81dbb72a819c94bf9f2b14639d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1929,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom-gcd-note.md",
+   "sha256": "9fe6face0ad30d7af183d89e15c2e5fe0cacc2a416c0dc3d51140cd2da9c6855",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "C16 TV rate",
+  "A12 two-zero split-sum image (numeric)",
+  "C15 enclosure reconcile"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "a>=13",
+  "limit of c_a"
+ ],
+ "parent_commit": "fe29280cfc254dfafaa3a769b9b99f7abb8be549",
+ "summary": "C14: exact-integer argmax (z=-1) over all units and c_a for a=2..12; increasing on that range.",
+ "topic": "c14-peak-exact-a12"
+}

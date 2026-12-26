@@ -1,0 +1,41 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:55:19.541013+00:00",
+ "id": "20261224T015519Z-claude-lean-replay-full-directory",
+ "items": [
+  {
+   "bytes": 2203,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "own recompilation, not third-party verification",
+   "path": "deliverables/claude/lean-replay-20261224/note.md",
+   "sha256": "6ed6b3666cc8f9691cc3545931136618ef760813fa8b6884d44a76416d9d4571",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1850,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "copy of m11-test/Mod3Lemma.lean; compiled in replay, no sorry",
+   "path": "deliverables/claude/collatz-shortcut/Mod3Lemma.lean",
+   "sha256": "1af965e544eaf2302585c5b4e335918116b8d3e719b6d1be369c7adf952865c9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: m=11 rank saturation (k=520) via class enumeration, or Lean for recursive rank identity (T21)"
+ ],
+ "not_claimed": [
+  "PiLawBridge/EnclosureBridge compile",
+  "statement-vs-prose audit of lemmas"
+ ],
+ "parent_commit": "6f8a427b48f3550ffea40261fa31bc0a4bc5147e",
+ "summary": "Full-directory Lean replay: 53 of 55 modules in collatz-shortcut compile (Lean 4.38.0-rc2, Mathlib master), no errors, no sorry. PiLawBridge and EnclosureBridge need the external RamanujanJordan package, not compiled. Fixed missing dependency: Mod3Lemma.lean was only in m11-test/; copied into collatz-shortcut/.",
+ "topic": "lean-replay-full-directory"
+}

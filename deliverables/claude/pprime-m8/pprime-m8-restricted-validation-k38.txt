@@ -1,0 +1,26 @@
+k=38 BL=7 EL=7 peak=637348
+ b=0 pairs=0/128
+ b=1 pairs=0/128
+ b=2 pairs=0/128
+ b=3 pairs=0/128
+ b=4 pairs=0/128
+ b=5 pairs=38/128
+ b=6 pairs=128/128
+ b=7 pairs=128/128
+ b=31 pairs=128/128
+ b=32 pairs=128/128
+ b=33 pairs=128/128
+ b=34 pairs=128/128
+ b=35 pairs=128/128
+ b=36 pairs=116/128
+ b=37 pairs=1/128
+ b=38 pairs=0/128
+ label 0 (real b in fibre set): union 128/128
+ label 1 (real b in fibre set): union 128/128
+ label 2 (real b in fibre set): union 128/128
+ label 3 (real b in fibre set): union 128/128
+ label 4 (real b in fibre set): union 116/128
+ label 5 (real b in fibre set): union 39/128
+ label 6 (real b in fibre set): union 128/128
+ label 7 (real b in fibre set): union 128/128
+ label 31 (real b in fibre set): union 128/128

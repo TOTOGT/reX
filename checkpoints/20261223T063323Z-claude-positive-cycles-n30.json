@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:33:23.319128+00:00",
+ "id": "20261223T063323Z-claude-positive-cycles-n30",
+ "items": [
+  {
+   "bytes": 1402,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/positive-cycles/note.md",
+   "sha256": "37cdd95a025d922b3ea47483c68831cc93531cb57716b149f82bb813791e9102",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1923,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/positive-cycles/cyc.c",
+   "sha256": "b597ea65772b8ea9c04ed33a95379ebfa40e348019fa4756f80fd75188068b5c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1361,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/positive-cycles/cyc-output-30.txt",
+   "sha256": "6975abf705d9e8b9294c0bbe8869f656aab26ab1d797e7abf869c728be0ad06b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean toolchain works here (elan+Mathlib cache): formalize the cycle equation q*x=d / folded-rank key lemma.",
+  "Look for a decisive obstruction or counterexample for overlapping-block admissibility.",
+  "C2 piLaw substitution review needs geometry sources (not reachable from reX alone)."
+ ],
+ "not_claimed": [
+  "new result (known finite fact)",
+  "anything beyond cycle length 30",
+  "non-periodic orbits",
+  "Lean"
+ ],
+ "parent_commit": "8f56e6b990dbff256a6965b54595011daea05287",
+ "summary": "Exact enumeration of all parity words of length <=30 with 2^n>3^b: the only positive-integer cycle is {1,2}. Uses the cycle case q*x=d of the divisibility criterion; every hit replayed.",
+ "topic": "positive-cycles-n30"
+}

@@ -1,0 +1,63 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:04:32.331432+00:00",
+ "id": "20261223T160432Z-claude-replay-m9-lower-bound-k135",
+ "items": [
+  {
+   "bytes": 891,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own replay of the lower bound.",
+   "path": "deliverables/claude/m9-replay/replay-note.md",
+   "sha256": "ed0652a7144965cd4873bde1229401b89710101b48b8f69dbe5ecdbe4137f96c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2509,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own 192-bit enumeration.",
+   "path": "deliverables/claude/m9-replay/b6.c",
+   "sha256": "0b952a1c4fa87ff072d056ab24cc0fa67f4d0eb330ecd09cf72279afa531419c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 308,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Brute-force validation.",
+   "path": "deliverables/claude/m9-replay/brute.py",
+   "sha256": "6d1c9b1d4cb930f726b856b51aac73bf1af41233ec7a8c9c2707efbf7ee61363",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 450,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/m9-replay/b6_k135_own.txt",
+   "sha256": "67b546755b66839ffd395297cbc6fea0c20c24e286f4bd6bee5c18a55f2a2b03",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Replay the m=9 upper bound at k=136 (witness search, own code)"
+ ],
+ "not_claimed": [
+  "Full(136,9) replay",
+  "Rank saturation for m=9"
+ ],
+ "parent_commit": "ed5575a9aadc29efd64d51e1236b1034d2badabc",
+ "summary": "Independent replay of the hourly task's m=9 absence certificate at k=135 with my own 192-bit code (closed-form u-window, validated against brute-force simulation at three small (k,b)): all 7,511,839,335 subsets for b=6 give 414 of 512 residues with the identical 98 missing; b=134 covers 24; 74 keys absent. So Full(135,9) fails and k*(9) >= 136. Upper bound Full(136,9) not replayed. No new ChatGPT commit after cf7e8b3. Hourly 15:25Z run produced the m=9 computation (checkpoint 036b747).",
+ "topic": "replay-m9-lower-bound-k135"
+}

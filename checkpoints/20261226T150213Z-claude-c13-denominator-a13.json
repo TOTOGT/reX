@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T15:02:13.833322+00:00",
+ "id": "20261226T150213Z-claude-c13-denominator-a13",
+ "items": [
+  {
+   "bytes": 2335,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_disk.py",
+   "sha256": "d45da5a574cc32985c895efbbb8c0478f6e4bbfbf4833a1dd8e1853fcf4cec67",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 175,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_disk_a13_output.txt",
+   "sha256": "9abef65ceac9516ca1dca04e327b972a7c061b6c40e908b875360fffebaaa644",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2736,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom-gcd-note.md",
+   "sha256": "664f1f180f117a68ce5adf67fa6e2d9658d1d086c100d6e19cad7713a3640f4b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge (needs Lean)",
+  "all-a denominator theorem: structural gcd(D_a,n_a(z))=1"
+ ],
+ "not_claimed": [
+  "a>=14",
+  "all-a theorem",
+  "Lean",
+  "independent verification"
+ ],
+ "parent_commit": "9f922cc829204854dcaf757ee3c6f2c4ea5150cf",
+ "summary": "C13: exact minimal denominator of pi_13 equals D_13 (streaming integer computation, closure and sum checks passed); now a=2..13.",
+ "topic": "c13-denominator-a13"
+}

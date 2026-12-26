@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:41:00.928360+00:00",
+ "id": "20261224T094100Z-claude-certificate-arith-lean",
+ "items": [
+  {
+   "bytes": 4966,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.38.0-rc2, Mathlib master",
+   "path": "deliverables/claude/m23-replay/Certificate.lean",
+   "sha256": "5596753b5107a4aaa2b5433bd6ba1d5205af5767d86ef7e4ce6ba240b6003bbb",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2484,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/FlooredSum.lean",
+   "sha256": "c184fbb12f061dc74a7c545100a65d8f0cb0866d617d6becea4d317baa0c5ed3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 76,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/Certificate-axioms-report.txt",
+   "sha256": "86b51640fbbf8564a7db77f036f630072e335d9be403efb8063a96ceb6a15269",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4847,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "5c61ca20e130272d2dee7c28026705a70cbd56fdf41f83fa39b3960f25e21599",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean recurrence for table values A_j and endpoint residue identity",
+  "Lean m=20 cheaper per-j check",
+  "universal Mis not in E1"
+ ],
+ "not_claimed": [
+  "Lean verification of the m=23 certificate",
+  "table correctness in Lean"
+ ],
+ "parent_commit": "0dfcc7e59c7d6b551174cf68462c7dfbf0f0c20a",
+ "summary": "Lean certified_ceil: floored-sum interval bound plus agreement of end ceilings fixes ceil(X/(S*P)); compiled, no sorry. Arithmetic of the interval step only.",
+ "topic": "certificate-arith-lean"
+}

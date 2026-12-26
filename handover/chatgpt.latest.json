@@ -1,0 +1,6 @@
+{
+ "latest": "20261226T012725Z-chatgpt-collatz-research-queue",
+ "checkpoint": "checkpoints/20261226T012725Z-chatgpt-collatz-research-queue.json",
+ "checkpoint_sha256": "4395c1979c8bbbfdfafadb4a700e8b83655879ce74cfc3e6a018420eefd9f5b6",
+ "branch": "chatgpt/work"
+}

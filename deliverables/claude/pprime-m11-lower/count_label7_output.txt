@@ -1,0 +1,3 @@
+b=7 fibre: classes t mod 1024 with both endpoints possible: 394
+b=263 fibre: at most 132 pair classes
+label 7 total upper bound: 526 <  1024

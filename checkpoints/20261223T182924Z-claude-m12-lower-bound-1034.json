@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:29:24.311889+00:00",
+ "id": "20261223T182924Z-claude-m12-lower-bound-1034",
+ "items": [
+  {
+   "bytes": 3167,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "uses Lean lemmas SharpLower and Mod3Lemma; enumeration in Python; counting step not in Lean",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "5bc2dcd593bf74cd7da630e816db808e5db6806b0a88b2997fa137398936b4a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1406,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/sharpen.py",
+   "sha256": "15cba23dd1585bf81fc79736adba984c7b4540b79600a912cc97a6f10b76c86a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 591,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/sharpen_output.txt",
+   "sha256": "048d9254a9fa7ba8ea08398ca6a122063b952842859dfcbec24af28c40439861",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=12 upper bound Full(1034,12): about 8.4M keys, long witness search",
+  "Lean counting step for class 7 m=11",
+  "look for an argument that two zeros in the lifted class complete the keys"
+ ],
+ "not_claimed": [
+  "k*(12)=1034 exactly (upper bound missing)",
+  "Lean proof of the counting/enumeration step",
+  "independent verification"
+ ],
+ "parent_commit": "f78af3a4d2a956f98d5cbf0dd8997924fc120890",
+ "summary": "Sharpened counting: exact lifted keys (b'=b*+2^(m-2), one zero) unioned with the allowed set A. Gives not Full(135,9), (263,10), (520,11), (1033,12), so k*(12) >= 1034, equal to the prediction 2^(m-2)+b*+2; k*(9)>=136 reproduced. Upper bound for m=12 not computed.",
+ "topic": "m12-lower-bound-1034"
+}

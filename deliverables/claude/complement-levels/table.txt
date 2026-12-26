@@ -1,0 +1,20 @@
+ 4 COMPLEMENT L=2        n=8        |E1|=7        Mis\E1=2        w0_in_E1=False w1=12 w1_in_E1=False
+ 5 counting   L=14       n=12       |E1|=8        Mis\E1=11       w0_in_E1=False w1=None w1_in_E1=None
+ 6 COMPLEMENT L=16       n=21       |E1|=20       Mis\E1=9        w0_in_E1=False w1=18 w1_in_E1=False
+ 7 COMPLEMENT L=4        n=38       |E1|=36       Mis\E1=3        w0_in_E1=False w1=117 w1_in_E1=False
+ 8 counting   L=94       n=70       |E1|=65       Mis\E1=65       w0_in_E1=False w1=None w1_in_E1=None
+ 9 COMPLEMENT L=98       n=135      |E1|=125      Mis\E1=74       w0_in_E1=False w1=219 w1_in_E1=False
+10 counting   L=538      n=263      |E1|=232      Mis\E1=428      w0_in_E1=False w1=None w1_in_E1=None
+11 counting   L=636      n=520      |E1|=450      Mis\E1=488      w0_in_E1=True  w1=141 w1_in_E1=True
+12 COMPLEMENT L=544      n=1033     |E1|=932      Mis\E1=428      w0_in_E1=False w1=2466 w1_in_E1=False
+13 counting   L=3818     n=2057     |E1|=1858     Mis\E1=2973     w0_in_E1=False w1=None w1_in_E1=None
+14 counting   L=4362     n=4106     |E1|=3604     Mis\E1=3422     w0_in_E1=False w1=3300 w1_in_E1=True
+15 COMPLEMENT L=2162     n=8203     |E1|=7210     Mis\E1=1709     w0_in_E1=False w1=26283 w1_in_E1=False
+16 counting   L=26170    n=16395    |E1|=14489    Mis\E1=20380    w0_in_E1=False w1=None w1_in_E1=None
+17 COMPLEMENT L=28332    n=32780    |E1|=29140    Mis\E1=22051    w0_in_E1=False w1=46077 w1_in_E1=True
+18 counting   L=144046   n=65548    |E1|=57835    Mis\E1=112251   w0_in_E1=False w1=None w1_in_E1=None
+19 counting   L=172378   n=131085   |E1|=115984   Mis\E1=134491   w0_in_E1=False w1=7155 w1_in_E1=False
+20 COMPLEMENT L=167610   n=262158   |E1|=232066   Mis\E1=130568   w0_in_E1=False w1=545748 w1_in_E1=False
+21 counting   L=1034270  n=524302   |E1|=463667   Mis\E1=805664   w0_in_E1=True  w1=None w1_in_E1=None
+22 counting   L=1201880  n=1048591  |E1|=928038   Mis\E1=935569   w0_in_E1=False w1=588666 w1_in_E1=False
+23 COMPLEMENT L=809436   n=2097168  |E1|=1855509  Mis\E1=631211   w0_in_E1=False w1=5960301 w1_in_E1=False

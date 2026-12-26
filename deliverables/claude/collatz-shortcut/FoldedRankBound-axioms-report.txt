@@ -1,0 +1,2 @@
+0 errors; no sorry
+'HaarRank.folded_rank_le_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

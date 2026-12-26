@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:15:49.380772+00:00",
+ "id": "20261223T201549Z-claude-c1b-two-zero-slices-negative",
+ "items": [
+  {
+   "bytes": 899,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Slice test.",
+   "path": "deliverables/claude/threshold-fit/twozero_slices.py",
+   "sha256": "05cc812f35693bf33fa6489bc3bb3cc2887b5e435d2547df05aa4b57bbd2b50a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 974,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output m=5..9.",
+   "path": "deliverables/claude/threshold-fit/twozero_slices_output.txt",
+   "sha256": "62ce82bd5a2d52fc69d5acbe45e1d3cf32ef9d2a5a06b0690a2792a7366333dd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 22195,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Negative result.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "676e09e280a692ab12b7d8e27e052a04e38fe622fdb6a7cc6c1483f04401c1b9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=12 class pruning with k>=4b-2 (C1-C)"
+ ],
+ "not_claimed": [
+  "Surjectivity of two-zero image"
+ ],
+ "parent_commit": "7da93251cc46d8ff75e90c1edbc167355e73bc5e",
+ "summary": "One-parameter slices of the two-zero family (z2=k-1, z1=0, adjacent, z1<=2) do not cover the residues missing from V_{b*} for m=5..9 (e.g. 28/98 at m=9 for z2=k-1); only the full pair family covers. A surjectivity proof must be a genuine two-position sum-set argument; none found.",
+ "topic": "c1b-two-zero-slices-negative"
+}

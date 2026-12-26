@@ -1,0 +1,6 @@
+a=2 ok: I_a(z) = -z mod 3 for all 6 units; 3 does not divide any I_a(z)
+a=3 ok: I_a(z) = -z mod 3 for all 18 units; 3 does not divide any I_a(z)
+a=4 ok: I_a(z) = -z mod 3 for all 54 units; 3 does not divide any I_a(z)
+a=5 ok: I_a(z) = -z mod 3 for all 162 units; 3 does not divide any I_a(z)
+a=6 ok: I_a(z) = -z mod 3 for all 486 units; 3 does not divide any I_a(z)
+a=7 ok: I_a(z) = -z mod 3 for all 1458 units; 3 does not divide any I_a(z)

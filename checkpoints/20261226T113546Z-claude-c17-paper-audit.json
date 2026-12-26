@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:35:46.329458+00:00",
+ "id": "20261226T113546Z-claude-c17-paper-audit",
+ "items": [
+  {
+   "bytes": 2619,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c17-paper-audit/c17-note.md",
+   "sha256": "af2085ec9b1c8e892a6d1f81e69fc5897392f860254cbc7bc31185c831accdda",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1159,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c17-paper-audit/block_tv_check.py",
+   "sha256": "5dc651b86d97d98ea5a61e3e8d426d9ccdf74fa0d85e87fd757232d0384427d2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 190,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c17-paper-audit/block_tv_check_output.txt",
+   "sha256": "d76ed31d540c63be5047034db98f1c7841b582360888451445e01d8e3c6099b0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 409,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c17-paper-audit/ratio_check.py",
+   "sha256": "43a9531c99e364bf4187f0a7a15ed50f746330f68395eac68d0eee807b9caae1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 424,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c17-paper-audit/ratio_check_output.txt",
+   "sha256": "6c2b24016196572b00b0187a7b25156fc3f1b66b54013f0bbccd17b1b3ba45a0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded bridge (needs Lean)",
+  "A18 certificate bridge",
+  "B16 gap inequality review"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "audit of sections 3,4,6",
+  "fidelity to pinned geometry commit 1e35166"
+ ],
+ "parent_commit": "4f6cb84d3818564c427c349ef9e2f649f89fafc6",
+ "summary": "C17: audit of chapter sections 2,5,8 (release-candidate zip, not pinned geometry commit): block TV numbers, pi_4 max, second/max ratios recomputed exactly; no disagreement.",
+ "topic": "c17-paper-audit"
+}

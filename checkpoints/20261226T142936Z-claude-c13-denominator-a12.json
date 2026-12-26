@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:29:36.599928+00:00",
+ "id": "20261226T142936Z-claude-c13-denominator-a12",
+ "items": [
+  {
+   "bytes": 2302,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_gcd.py",
+   "sha256": "5891a190e48f7e7ba37d3a448bcc0b9fe4936f5ccc0a1658882925ef89133f8e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1710,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_gcd_output.txt",
+   "sha256": "72a0c7cdb76763ee405f1d5e3d3e48fa4a4bba75f8fc5ae5a7f99832c8fc6476",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1835,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom-gcd-note.md",
+   "sha256": "d7987f47d1ccca6821aa804f2891bee974c9203acb73cd2ac6d6909df92f9438",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "C16 TV rate from spectral structure",
+  "a>=13 denominators need streaming design"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "a>=13",
+  "all-a theorem",
+  "orbits"
+ ],
+ "parent_commit": "fe23e59fdc2c02140c285f7ef3d22b0cddf65589",
+ "summary": "C13: exact minimal denominator of pi_a equals D_a for a=2..12 via integer recurrence and gcd criterion (new a=11,12).",
+ "topic": "c13-denominator-a12"
+}

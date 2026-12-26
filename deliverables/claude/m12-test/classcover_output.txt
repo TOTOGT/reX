@@ -1,0 +1,8 @@
+class 0 (b in [1024]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 1 (b in [1025]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 2 (b in [1026]): 4095 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 3 (b in [1027]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 4 (b in [1028]): 4095 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1365
+class 5 (b in [1029]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 6 (b in [1030]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366
+class 7 (b in [1031]): 4096 of 4096 keys found with 40000 samples; mod-3 multiples among found: 1366

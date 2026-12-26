@@ -1,0 +1,7 @@
+# Clean Lean replay of the newest files (claude, 24 Dec ~07:30-07:50Z; second replay, same author as the files)
+Environment: elan from GitHub, Lean 4.38.0-rc2, Mathlib master with `lake exe cache get` (reachable). add_repo was not needed.
+Built from scratch in dependency order (build.py, `lake env lean --root`): 68 of the 72 .lean files in collatz-shortcut/ plus density-review/DensityCount.lean, including the files newer than lean-replay-20261224: RecRank, RecRankBridge, RecRankExact, RecRankInst4/5, PfullGeneric, PfullGenericInst, CountGeneric, NonFullGeneric, Label7*, Label8, Label9, DensityCount, FoldedRankCut, FiniteRank, TernarySelection. build-log.txt: every compiled file rc=0, 0 error lines, no `declaration uses 'sorry'` line. Files containing the word sorry (SharpLower, ShortcutSelection, WindowDescent) mention it only in comments.
+Skipped: CutMatWit7, CutMatWit8 (long, compiled in the earlier replay), PiLawBridge and EnclosureBridge (import external RamanujanJordan).
+axioms-audit-output.txt (AxAudit.lean): recrank_pow2, rank_cutMat_le_classes, rank_cutMat_eq_rk, rank_cutMat_eq_of_full, rank_saturation_m4/m5, not_pfull_of_missing, not_pfull_gen_le, not_pfull_13/14/16_gen, Sharp.sharp_eq all depend only on [propext, Classical.choice, Quot.sound].
+Also: B1 (sharpness of the folded rank (4^m+20)/6) is the Lean theorem Sharp.sharp_eq, replayed here; so B1 needs no further obligation.
+Not claimed: that the Lean statements match the informal claims in the ledger (statement fidelity not re-read), the four skipped files, anything not compiled.

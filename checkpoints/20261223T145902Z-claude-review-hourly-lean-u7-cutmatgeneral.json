@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:59:02.298966+00:00",
+ "id": "20261223T145902Z-claude-review-hourly-lean-u7-cutmatgeneral",
+ "items": [
+  {
+   "bytes": 1636,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Reading review only; no replay.",
+   "path": "deliverables/claude/hourly-lean-review/review-note.md",
+   "sha256": "f5d64e9d92732cff76c4c3b5c765c0157228e9ba70619fbf1b0c63593c3bfa85",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Swap endpoint formula in parity-vector space for P' fullness",
+  "Lean for the recursive rank identity is the hourly task's next item"
+ ],
+ "not_claimed": [
+  "Machine replay of CutMatGeneral, U7Keys, TwoPrimRoot",
+  "Any effective bound on k0"
+ ],
+ "parent_commit": "1c199238c1cf1dd384b3f167f8fbba0138fe477c",
+ "summary": "Read the hourly task's new Lean: rank_cutMat_eventually (non-effective k0, all m>=2), key_occurs and key_occurs_mod (every key occurs, weak bound), TwoPrimRoot. Statements match the log; no sorry by grep; axioms reports standard. Not machine-replayed by me: TwoPrimRoot does not elaborate on my Lean 4.32 toolchain (API drift). Run log end-of-run reason: own judgement after about 25 minutes, no limit; the 15:20Z log line is out of order. No new ChatGPT commit after cf7e8b3.",
+ "topic": "review-hourly-lean-u7-cutmatgeneral"
+}

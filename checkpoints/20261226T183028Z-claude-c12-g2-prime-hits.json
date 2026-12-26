@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T18:30:28.014235+00:00",
+ "id": "20261226T183028Z-claude-c12-g2-prime-hits",
+ "items": [
+  {
+   "bytes": 395,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "exact integers, trial primes <2e6 only",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_g2_prime_hits_output.txt",
+   "sha256": "04c0b06e40264e09bc48845394f7d03f33486d26749743b2926d2cb14db29182",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 638,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_g2_prime_hits.py",
+   "sha256": "bda57b733ddc10f11ab75cb8cdff36eb65a0395fbbd9d15b7040de0660e07c09",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3 remainder (twisted Fourier over k mod 3 of the orbit sum)",
+  "A15 hand argument",
+  "A18"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof for p!=3"
+ ],
+ "parent_commit": "517bfd97d8a29abe87a6eeac956ecf49a648c970",
+ "summary": "For a<=8 and all primes p<2e6 dividing C_a (p!=3), p divides none of I_a(z) (0 hits in 17 pairs). Evidence only; G2 for p!=3 still open beyond the reduction.",
+ "topic": "c12-g2-prime-hits"
+}

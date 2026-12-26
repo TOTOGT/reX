@@ -1,0 +1,59 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:50:30.912380+00:00",
+ "id": "20261226T115030Z-claude-a17-le-link-lean",
+ "items": [
+  {
+   "bytes": 6688,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/density-review/DensityCount.lean",
+    "deliverables/claude/m23-replay/CDef.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Link.lean",
+   "sha256": "a5e31269e831f21da51a872c3bb20ec337b0994b46e5f51fbe774bca2f58a72e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 321,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Link-axioms-report.txt",
+   "sha256": "c87f1bc0e83622abddb2e1d10886b69b488a800f425031a34dd7ddaf3f139393",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6187,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "d7bc0be6d37d5b01f55d13733c2a8cf07f2c76b0976fb108bb27bea568d80564",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A16 one-zero window lemma (Lean)",
+  "A15 structured targets",
+  "Weyl density in Lean (if Mathlib supports)"
+ ],
+ "not_claimed": [
+  "nonexistence of exceptional equation",
+  "density in Lean",
+  "import of UniversalCount.Hlev",
+  "independent verification"
+ ],
+ "parent_commit": "babf7fd6cdb2ee464d4410e49ffb05be1d8a6a7f",
+ "summary": "A17Link.lean extended with le_link (P<=M, m>=7: both d+c<L and Hlev hold); compiled, no sorry, standard axioms. Equivalence Hlev<->L>d+c now in Lean for all m>=7 modulo the exceptional equation (even m).",
+ "topic": "a17-le-link-lean"
+}

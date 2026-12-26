@@ -1,0 +1,89 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T02:43:15.740688+00:00",
+ "id": "20261224T024315Z-claude-recrank-bridge-lean",
+ "items": [
+  {
+   "bytes": 8658,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/RecRank.lean"
+   ],
+   "note": "lake env lean, Lean 4.38.0-rc2 + Mathlib, no error, no sorry; standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/RecRankBridge.lean",
+   "sha256": "1b9ddf952812c44a401604a5442cb5a238692df85520036812a980400bf7e3ef",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 339,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/RecRankBridge-axioms-report.txt",
+   "sha256": "1f49766ea346fedf029bbac5c4dfbc8ac06590971122efbbb73912e08cd1717b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4183,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "note updated with bridge addendum",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "58cf1f25ed334452f3ac620ac40194fab54ef35c48eecdf86b6abef68d80d48c",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 9035,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "appended T27, T28, U8",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "243b23ef4a486981c44f8dd85774e87e70aa0e982c5b88f6ca5ce056bf0331c2",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1023,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_bridge_bound.py",
+   "sha256": "7b0d0b4f83fda41a10fe0eaf2a0a4b71628f725773c777f94e91acbb82c91fd1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 940,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_bridge_bound_output.txt",
+   "sha256": "a3006130f4b63f52e6f696cc85c50fe49aece3183090df38b1c9511fde4ef423",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=11 rank saturation at k=520 using T28",
+  "P' saturation proof for itinerary key sets"
+ ],
+ "not_claimed": [
+  "equalities O6/O8/O9 (lower bounds, absent-key enumerations) are not in Lean",
+  "P' saturation for itinerary key sets not proved",
+  "no independent review"
+ ],
+ "parent_commit": "c6099fc60a42a17ac3085bbc67ef931cfa3d3cda",
+ "summary": "Lean (compiled, no sorry): rank (cutMat k (j+1)) <= #top-level classes of the level-k keys + (4^j+20)/6 (RecRankBridge.lean), chaining cutMat_rank_eq, a Q->R rank bound, the T21 identity (RecRank.lean, generic-modulus form recrankN) and the Haar family bound. Ledger T27/T28/U8 added; 29-case numeric sanity check, 0 violations.",
+ "topic": "recrank-bridge-lean"
+}

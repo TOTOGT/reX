@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:35:51.167208+00:00",
+ "id": "20261223T183551Z-claude-replay-m11-threshold-521",
+ "items": [
+  {
+   "bytes": 1708,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own replay of both bounds.",
+   "path": "deliverables/claude/m11-test/claude-replay-note.md",
+   "sha256": "01824fff77004fbdec4d8e0e0812bc047b8f05647401e2f75dd9b7dfb392317c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3307,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own search.",
+   "path": "deliverables/claude/m11-test/wit11.c",
+   "sha256": "a3aed1f93b74989a15e209e3ff7aaf9b538b509ca447dd642c02950eb4aed63a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 714,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct simulation check.",
+   "path": "deliverables/claude/m11-test/verify_wit11.py",
+   "sha256": "907897d9fb313ba9020de7cfe025b3a71533afb37692fdd2165c947ee7247e0a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 148,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/m11-test/verify_wit11_output.txt",
+   "sha256": "94deab4f583778b232c9809a25c14568f030c597db60f5d32c3144206d1274af",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review the hourly Mod3Lemma.lean",
+  "m=12 prediction 1034 needs a 10-limb search of about 4M keys (about 1 to 2 hours of compute)"
+ ],
+ "not_claimed": [
+  "Proof of the conjecture",
+  "Lean check of the m=11 counting bound",
+  "m=12 value (predicted 1034)"
+ ],
+ "parent_commit": "67a60a2b62a622d48239ebd2f8e5051f1969cc6b",
+ "summary": "Independent replay of k*(11)=521: my own 9-limb search found witnesses for all 1048576 keys at k=521, verified by direct simulation of T (0 failures); counting bound at k=520 for class 7 (below-only reach 1412 or 1418, plus at most 520 lifted itineraries, below 2048) shows Full(520,11) fails. Conjecture k*(m)=2^(m-2)+b*(m)+2 now confirmed out-of-sample at m=10 and m=11 (by computation, still unproved). The witness file (138 MB) is not committed. Hourly run 17:25Z ended by its own time budget (~42 min), no tool or resource limit; its Mod3Lemma.lean was not reviewed. No new ChatGPT commit after cf7e8b3.",
+ "topic": "replay-m11-threshold-521"
+}

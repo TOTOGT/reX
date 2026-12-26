@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:36:52.855990+00:00",
+ "id": "20261226T143652Z-claude-a12-last-gap",
+ "items": [
+  {
+   "bytes": 3012,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/note.md",
+   "sha256": "91f26151b1abe719334663d32885f081f3c0db55222680844c972422098b36a3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 162,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/scan2_output.txt",
+   "sha256": "2dfd9aab5d8dfa19f3d785c28cf8d7ff6b230cc2ed69fc13ee22bb7a60f50c95",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 291,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/scan3_output.txt",
+   "sha256": "1ab0d7c592b0171775fd3213d98d75827db0ab60b02bfc38da24045a09f36e34",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 247,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image-1226/scan4_output.txt",
+   "sha256": "558ed26016551dd532b3cc2921a18c2dcbee29e515e529acdf8544e9aac904e7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A13 lift pairs check",
+  "A15 hand argument",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "proof",
+  "persistence beyond scanned k",
+  "Lean",
+  "m>=11"
+ ],
+ "parent_commit": "64c78790c06cee8b919fa103eb9f13ab18689baf",
+ "summary": "A12 addendum: last k where two-zero image mod 2^m is not full: 14,25,36,60,99,146 for m=5..10; ~ log M scale in pairs/M.",
+ "topic": "a12-last-gap"
+}

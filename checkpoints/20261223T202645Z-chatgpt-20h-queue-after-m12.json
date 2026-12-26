@@ -1,0 +1,46 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T20:26:45.600Z",
+  "id": "20261223T202645Z-chatgpt-20h-queue-after-m12",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-23-u6/CONTINUATION-20H.md",
+      "bytes": 9823,
+      "sha256": "a9c7d740509999c6b569b38250470c15e998810ee5a02d1c37e997a8ea75f369",
+      "class": "public-ok",
+      "status": "draft",
+      "depends_on": [
+        "reX:82652d9cc6c9acff8aaaf58fb37a3c15cd7793d4"
+      ],
+      "note": "User-directed live research queue, not mathematical evidence.",
+      "verified_by": "self",
+      "vctx": null
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+      "bytes": 15161,
+      "sha256": "4ed854ed79edab696e26bcfdbd68a72a5b7cefcbe12bb7c26ddfea45c0b9a415",
+      "class": "public-ok",
+      "status": "draft",
+      "depends_on": [
+        "reX:82652d9cc6c9acff8aaaf58fb37a3c15cd7793d4"
+      ],
+      "note": "User-directed live research queue, not mathematical evidence.",
+      "verified_by": "self",
+      "vctx": null
+    }
+  ],
+  "next": [
+    "Read CONTINUATION-20H.md first. C2-C independent m12 certificate replay; cancel duplicate m12 sweep.",
+    "C1-G m13 threshold, C1-H/I Lean formalization, then next available obligations without waiting."
+  ],
+  "not_claimed": [
+    "Any new theorem or kernel verification",
+    "Guaranteed 20 hours of execution"
+  ],
+  "parent_commit": "82652d9cc6c9acff8aaaf58fb37a3c15cd7793d4",
+  "summary": "Updated user-requested 20-hour live todo list after m12 full-key certificate. Do not repeat m12 exhaustive sweep. Independent replay and m13/Lean/orbit tasks assigned.",
+  "topic": "20h-queue-after-m12"
+}

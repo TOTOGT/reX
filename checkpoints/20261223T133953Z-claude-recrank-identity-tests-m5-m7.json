@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:39:53.459380+00:00",
+ "id": "20261223T133953Z-claude-recrank-identity-tests-m5-m7",
+ "items": [
+  {
+   "bytes": 1678,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Key dump variant of rankcov.cpp.",
+   "path": "deliverables/claude/rank-vs-coverage/dumpkeys.cpp",
+   "sha256": "08952e419dc7e02f30b8ab07339d213890bb4e109483ddb9e9a7cbd232c4569f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 311,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Reads keys, recursive rank.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_dump.py",
+   "sha256": "a101372c00935175d5833eb7a53197893e5fab36ea6fed0178e3126fad7657a5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4104,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Addendum with the 15 test cases.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "52f0cbd381cb7c150e4a26073e21e8c820127c7f8666c08b75badb1358805e3f",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove P' saturation criterion (top-level law) for itinerary key sets",
+  "Lean formalization of the identity"
+ ],
+ "not_claimed": [
+  "Lean proof of the identity",
+  "independent review of the identity proof"
+ ],
+ "parent_commit": "0cf9e371068dfd8155a0e47c0305cde0c6150efa",
+ "summary": "Recursive rank identity agrees with all 15 recorded rankcov key sets (m=5 k=10..13, m=6 k=17..22, m=7 k=36..39), using the same DP key sets (dumpkeys.cpp). The mod-p Gram values were lower bounds; with the hand-proved identity they become exact ranks.",
+ "topic": "recrank-identity-tests-m5-m7"
+}

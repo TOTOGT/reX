@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:27:36.784916+00:00",
+ "id": "20261224T072736Z-claude-pprime-brute-m4-7",
+ "items": [
+  {
+   "bytes": 2024,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/note.md",
+   "sha256": "835d9f657645d013b1b1d59a7c7f2c447d0b41f89de1e30e1846d4ffdbfdf1dc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 993,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/pprime_brute.py",
+   "sha256": "509bee767221b6c3fad7e222c49189f001fdfbd4832617204a8357bd4edcd415",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 282,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/pprime_brute_output.txt",
+   "sha256": "085c30e91ce825bfed7e83ebec683b2858a8ff79f46245cde3c3eb59242a48b7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U8: P' fullness proof (open)",
+  "resolve grouping convention behind 248/1006 vs 251/1012"
+ ],
+ "not_claimed": [
+  "independent verification of Lean theorems",
+  "any m>=8 value",
+  "resolution of the sub-threshold count difference"
+ ],
+ "parent_commit": "2a1e0437cc7804cfaa13d25751ed9db11a5365f6",
+ "summary": "Independent brute force of P' thresholds K(4..7)=8,11,15,23 (agree with recorded); sub-threshold class counts differ slightly from pprime-mechanism note at m=6,7 (grouping convention, unresolved).",
+ "topic": "pprime-brute-m4-7"
+}

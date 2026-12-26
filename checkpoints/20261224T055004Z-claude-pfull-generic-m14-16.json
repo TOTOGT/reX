@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T05:50:04.155039+00:00",
+ "id": "20261224T055004Z-claude-pfull-generic-m14-16",
+ "items": [
+  {
+   "bytes": 8185,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/CountGeneric.lean",
+   "sha256": "a4990a3b894b69442a0b74cb621913e3cd6419dc5398d7d1135c485b9a075d75",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5305,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric.lean",
+   "sha256": "0ee92235d43c08dc396fd1d696d00d35e0f9f731257577d653cacc5adb0ed569",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 616,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric-axioms-report.txt",
+   "sha256": "67cf45ea9c08dca3077c545f502dd635114274914a81bd37ffc37e1910918a26",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16714,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "b61d2748286299a26ae8dec4ed977bd807ba49828f036047621d458a197d6b02",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(13) exact: upper bound by witnesses at k=1034 (17 limbs, long job)",
+  "push the Lean counting bound to larger m by scanning (label, b) automatically",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "any upper bound in Lean",
+  "exact K(m) for m>=13",
+  "U8 fullness proof",
+  "independent verification"
+ ],
+ "parent_commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c",
+ "summary": "Lean: pairing bound (pairRes_card, 2*#pair classes <= k) added to the generic counting theorem; m=15 (k<=4107) and m=16 (k<=8203) now proved in Lean, with m=14 (k<=2058) from the previous checkpoint: K(14)>=2059, K(15)>=4108, K(16)>=8204 on the P' route. Standard axioms, no sorry.",
+ "topic": "pfull-generic-m14-16"
+}

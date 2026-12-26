@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T04:09:37.817067+00:00",
+ "id": "20261226T040937Z-claude-n39-slices3-5",
+ "items": [
+  {
+   "bytes": 12332,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "n=39 slices 3-5 appended",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3ed9bcd34698ba89c876b40591b4c374c6e5913bfb882115ffd80cb3ab4e46d7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n39_slices3plus_output.txt",
+   "sha256": "51777510562797f9fd259c4e931483d4b085ddaa518fcb1abcaeff3f03e3b909",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=39 slices 6-16 (x from 360777252867)",
+  "explicit-constant bound on |b log2 3 - L|",
+  "m=7 rank sharpness / Lean once a toolchain exists",
+  "U8/U5 obligations from SLU ledger"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean proof (no toolchain)",
+  "population-to-orbit inference",
+  "E(39) exact value"
+ ],
+ "parent_commit": "86ed0e1c29a96e20b47766f5f5644f4c8aed4eb9",
+ "summary": "Window-excess search n=39: slices 3-5 of 16 done (maxima 84.0, 85.0, 86.0; python recheck agrees). Slices 1-5 searched, E(39)>=87.0 lower bound only. No Lean toolchain this session; add_repo not exposed.",
+ "topic": "n39-slices3-5"
+}

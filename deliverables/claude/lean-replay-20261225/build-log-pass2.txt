@@ -1,0 +1,95 @@
+ShortcutSelection cached
+AllOddSuffix cached
+AllOddSuffixAlt cached
+FoldedCount cached
+OrderThree cached
+FoldedRankBound cached
+CutMatFolded cached
+LiftChildren cached
+Attain cached
+TnUpperBound cached
+Mod3Lemma cached
+LowerBound cached
+Threshold cached
+ThresholdC cached
+TransferCore cached
+TransferStep cached
+TransferLemma cached
+Coverage cached
+UpperGeneral cached
+Asymptotic cached
+CDef cached
+Certificate cached
+OneZero cached
+SparseZero cached
+OneZeroEndpoint cached
+CountBound cached
+ComplementLower cached
+ComplementLowerInst cached
+ComplementLowerInst2 rc=137 errors=0 52s
+ConnectC cached
+CountClosed cached
+CountClosed2 cached
+CutMatExact cached
+FoldedRankBoundR cached
+FoldedRankSharp cached
+FoldedRankSharp2 cached
+FoldedRankSharp3 cached
+CutMatSharp cached
+CutMatPersist cached
+SharpLower cached
+RecRank cached
+RecRankBridge cached
+RecRankExact cached
+PfullGeneric cached
+CountGeneric cached
+DensityCount cached
+CountLevels cached
+TwoPrimRoot cached
+U7Keys cached
+CutMatGeneral cached
+CutMatInst cached
+CutMatMono rc=0 errors=0 11s
+CutMatWit5 cached
+CutMatWit6 rc=137 errors=0 26s
+CutMatWit7 SKIPPED
+CutMatWit8 SKIPPED
+DivThree cached
+PiLawBridge SKIPPED
+EnclosureBridge SKIPPED
+EvenLift cached
+FiniteRank cached
+FlooredSum cached
+FoldedNest cached
+FoldedRankCut cached
+FoldedRankSharpH cached
+FourShift cached
+GapInequality cached
+IntervalCeil cached
+IntervalCert cached
+IntervalSandwich cached
+KeyNested cached
+Label7B7 cached
+Label7Final cached
+Label7Link cached
+Label7Persist rc=0 errors=0 11s
+Label8 rc=137 errors=0 48s
+Label9 SKIPPED
+ModThree cached
+NonFullGeneric rc=137 errors=0 80s
+OddLift cached
+PeriodicCriterion cached
+PeriodicLink cached
+PfullGenericInst SKIPPED
+RecRankInst4 rc=0 errors=0 14s
+RecRankInst5 rc=0 errors=0 25s
+UpperFull cached
+Sandwich cached
+SharpTV cached
+StationaryCycle cached
+StationaryMassObstruction cached
+TernarySelection cached
+UniversalCount cached
+ThresholdH cached
+WindowDescent cached
+ZeroSum cached

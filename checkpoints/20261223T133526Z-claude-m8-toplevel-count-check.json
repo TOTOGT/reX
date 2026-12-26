@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:35:26.878166+00:00",
+ "id": "20261223T133526Z-claude-m8-toplevel-count-check",
+ "items": [
+  {
+   "bytes": 1129,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Count of missing top-level classes at m=8,k=70.",
+   "path": "deliverables/claude/rank-vs-coverage/m8-toplevel-check.md",
+   "sha256": "10ed122d10ea0dc40a6a4d06f7913e8b92eda92111ff690257be62b7534f5b48",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Gram rank at m=8 needs faster exact method"
+ ],
+ "not_claimed": [
+  "rank at m=8,k=70",
+  "the empirical deficiency law"
+ ],
+ "parent_commit": "9ba57d95db8b0eefa0142fa404cd46074e2b193a",
+ "summary": "Own recomputation (class b=5 absent residues plus 69-odd-step itineraries) shows exactly one top-level class (5,126) with both t=126,254 absent at m=8,k=70; agrees with the count behind the m=8 rank prediction. Count only; rank and law untested.",
+ "topic": "m8-toplevel-count-check"
+}

@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:40:59.841804+00:00",
+ "id": "20261223T134059Z-claude-review-recursive-rank-identity",
+ "items": [
+  {
+   "bytes": 2477,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review and corrected statement of the law.",
+   "path": "deliverables/claude/rank-vs-coverage/identity-review-note.md",
+   "sha256": "7d3de2beb566703dcb91990139817476b4656e3482b4aa3e4e1e71fdbe76650e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2294,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own test.",
+   "path": "deliverables/claude/rank-vs-coverage/identity_check.py",
+   "sha256": "a807837b4bc6585a8864e62fb9c9b7a1445f774b0fcb3f7f0736b3910c3430c6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3894,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rank-vs-coverage/identity_check_output.txt",
+   "sha256": "208fae760c0e43c2f489253fe2bf86397ce41a4531038985e89a1546a4e7dd6b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3735,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scan showing where the naive law holds and fails.",
+   "path": "deliverables/claude/rank-vs-coverage/law_scan_m3_m6.txt",
+   "sha256": "e760633c75f3fa8dec42f2eb34317aa8cb10ce728f14fa213b756a4f46f02c8e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize the identity in Lean (DFT over ZMod is heavy; consider a direct Haar/antiperiodic argument)",
+  "Use the identity to get exact rank formulas for any S and the exact rank saturation k for m=9"
+ ],
+ "not_claimed": [
+  "Lean proof of the identity",
+  "m=8 and larger rank computations beyond the identity's consequence",
+  "m=7 rank below saturation via the identity (not rerun)"
+ ],
+ "parent_commit": "3bb83bf28f0595ff053f3b6735e2356e02dcc2b3",
+ "summary": "Review of the hourly task's recursive rank identity rank_m(S)=c(S)+rank_{m-1}(P'(S)): proof re-derived step by step, no gap; own numpy test on 73 real key sets (m=2..6) has 0 mismatches. My empirical law (deficiency = missing top-level classes) is the corollary when P' has full rank; stated as false for small k (m=3 k=6, m=6 k=13 give counterexamples to the naive form). Correct statement is the identity.",
+ "topic": "review-recursive-rank-identity"
+}

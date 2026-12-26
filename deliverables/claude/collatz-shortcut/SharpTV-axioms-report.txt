@@ -1,0 +1,5 @@
+'SharpTV.block_tv_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpTV.Phi_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpTV.sharp_sum_le_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpTV.dis_eq_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpTV.dis_eq_zero_of_ge' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:04:57.606493+00:00",
+ "id": "20261223T110457Z-claude-sharpness-plan",
+ "items": [
+  {
+   "bytes": 1799,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Hand proof plan.",
+   "path": "deliverables/claude/collatz-shortcut/sharpness-plan.md",
+   "sha256": "fb54a2bb8246a188fd19c44f0433c8f7302612efceca511676c25dd4588b77f9",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1373,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact orthogonality and row rank for m=2..7.",
+   "path": "deliverables/claude/collatz-shortcut/haar-orthogonality-check.py",
+   "sha256": "8886f04531a7791ecaa3f0cc54d06f3bcc4f8bb689a17d2bb38cf290c91b849e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 453,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/collatz-shortcut/haar-orthogonality-check-output.txt",
+   "sha256": "d3d566e0141853fc69d4274420e70a12139888be3f77a72acaab1abd1cefbf69",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: (a) orthogonality of Phi vectors, (b) fam subset of span rows, (c) card of fam = totalKeys via orderOf injectivity; B1 of the hourly backlog"
+ ],
+ "not_claimed": [
+  "Lean proof of sharpness",
+  "Independent verification"
+ ],
+ "parent_commit": "06d451552a3b9ae584832f26492cac194e67a9a8",
+ "summary": "Elementary real proof plan for sharpness of the folded-rank bound: spanning vectors are pairwise orthogonal (checked exactly m=2..7), rows span the same space. Not in Lean.",
+ "topic": "sharpness-plan"
+}

@@ -1,0 +1,33 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:39:14.253927+00:00",
+ "id": "20261226T143914Z-claude-b20-review-a17",
+ "items": [
+  {
+   "bytes": 2802,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density-proof/note.md",
+   "sha256": "bad08ac8a2bd63f105a82a1f762e8ea3588c8c071f89c0789a5590a1b5e2bf61",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "A14 general z two-variable map"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independence of party",
+  "new result"
+ ],
+ "parent_commit": "4b86a48f073f5cc29a1621d8a454a063169fd5b9",
+ "summary": "B20 reciprocal review of A17: independent re-derivation of density log_3(15/8)=0.57218 agrees with a17-note; own earlier digit typo corrected.",
+ "topic": "b20-review-a17"
+}

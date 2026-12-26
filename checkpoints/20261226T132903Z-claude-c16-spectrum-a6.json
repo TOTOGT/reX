@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T13:29:03.337714+00:00",
+ "id": "20261226T132903Z-claude-c16-spectrum-a6",
+ "items": [
+  {
+   "bytes": 433,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/spectrum.py",
+   "sha256": "a8ffb5132d37cc845a0a33f6d3e8f87da70fe21662b4fd811e4ee5c1ba3fcbea",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 504,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/spectrum_output.txt",
+   "sha256": "19c137712b2d43aaca4ef43e009af5eed4850739fdc99625bba137c730f21601",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1767,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c14-peak/note.md",
+   "sha256": "f8fdfeb94cb8432566115f85f7fc0e04ada45617cebbd034ffe2a0fbd126ae08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "link A16Window to ComplementLower (needs Lean)",
+  "C16 exact: prove or refute |lambda_2|=1/2"
+ ],
+ "not_claimed": [
+  "a>6",
+  "exact value 1/2",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "61148c35cb212b778bb15ae6fd3e1952e2ddc6c3",
+ "summary": "C16 partial: numerical second eigenvalue modulus of tower chain is 0.5 for a=1..6 (float).",
+ "topic": "c16-spectrum-a6"
+}

@@ -1,0 +1,10 @@
+m=4 k=7: |P'|=13 of 16; classes covered by a parity-vector swap pair 12
+m=4 k=8: |P'|=16 of 16; classes covered by a parity-vector swap pair 16
+m=5 k=10: |P'|=62 of 64; classes covered by a parity-vector swap pair 51
+m=5 k=11: |P'|=64 of 64; classes covered by a parity-vector swap pair 64
+m=6 k=14: |P'|=248 of 256; classes covered by a parity-vector swap pair 241
+m=6 k=15: |P'|=256 of 256; classes covered by a parity-vector swap pair 255
+m=6 k=16: |P'|=256 of 256; classes covered by a parity-vector swap pair 256
+m=7 k=22: |P'|=1006 of 1024; classes covered by a parity-vector swap pair 971
+m=7 k=23: |P'|=1024 of 1024; classes covered by a parity-vector swap pair 1020
+m=7 k=24: |P'|=1024 of 1024; classes covered by a parity-vector swap pair 1024

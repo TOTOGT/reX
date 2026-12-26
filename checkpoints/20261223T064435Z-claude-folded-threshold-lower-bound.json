@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:44:35.686133+00:00",
+ "id": "20261223T064435Z-claude-folded-threshold-lower-bound",
+ "items": [
+  {
+   "bytes": 1180,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Short hand proof relying on compiled OrderThree.lean; exact data from the script.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-threshold-lowerbound-note.md",
+   "sha256": "e2fa321c19cc1aea58c8c3018c6fc6ae802f1a0f2dfc289561ad86fa313a9324",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 966,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-lastkeys.py",
+   "sha256": "c784a26776b00deca03a5ac4641eb2aba5f6524b39922716e071a87c91669772",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 615,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-lastkeys-output.txt",
+   "sha256": "59073670535d41bdb97952196dc673d0ecec4b2ef40159ddf6342fe745fb47ab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Finiteness of k*(m): show every (3^b mod M, t) is reachable for large k (counterexample search over sparse s classes, m=7 with k up to ~30 in C).",
+  "Overlapping-block admissibility.",
+  "Lean: Haar criterion route still open."
+ ],
+ "not_claimed": [
+  "upper bound or finiteness of k*(m)",
+  "formula for k*(m)",
+  "Lean for the lower bound",
+  "independent check"
+ ],
+ "parent_commit": "31058c3c7b03c170ba21356bff04580703d4c927",
+ "summary": "Hand proof k*(m) >= 2^(m-2) for the folded fullness threshold (key (1,t), t!=0 needs b>=ord(3 mod 2^m)); exact data on which keys arrive last (m<=6, k<=22).",
+ "topic": "folded-threshold-lower-bound"
+}

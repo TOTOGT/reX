@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:36:52.644188+00:00",
+ "id": "20261226T113652Z-claude-b16-gap-review",
+ "items": [
+  {
+   "bytes": 1456,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b16-gap-review/b16-note.md",
+   "sha256": "c9a3039790e3034a4bcad2d0bbb1772402434742d1b112406aa780e955cd2888",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1232,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b16-gap-review/gap_recheck.py",
+   "sha256": "5269fc45ce27c93d82a9ed0f404a40418052d64d9ba66f55fe60340f37f4bd34",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 215,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b16-gap-review/gap_recheck_output.txt",
+   "sha256": "5e5c6bc07623c415448ad132701442e03faacce6e4610315fb9e7800121d638a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B12/B13 orbit reduction numerics",
+  "A12 two-zero image numerics",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "independent verification of the 10^60214 range",
+  "effective bound for all b"
+ ],
+ "parent_commit": "e712dad33dcb8dc6159862272ece7f5e3915889f",
+ "summary": "B16: independent recheck of gap inequality range (direct exact b<=30000, CF to 5966 bits); agrees. No effective all-b bound.",
+ "topic": "b16-gap-review"
+}

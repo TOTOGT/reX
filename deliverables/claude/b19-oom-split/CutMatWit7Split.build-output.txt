@@ -1,0 +1,6 @@
+Lean 4.37.1, Mathlib v4.37.1, 2 cores, 7.8 GB, memrun.py (peak RSS of children incl. ~4 GB Mathlib baseline)
+Original CutMatWit7.lean: killed rc=137 after 533 s. Single-file per-row version (gen_wit7split.py output): killed rc=137 after 523 s.
+Split version (gen_wit7parts.py: Base + 8 files of 4 rows + Final), all rc=0, errors=0, sorry=0:
+CutMatWit7Base 4s; R0 18s; R1 30s; R2 44s; R3 63s; R4 74s; R5 84s; R6 101s; R7 119s; Final 11s; peak RSS 5499MB
+#print axioms CutFolded.full_39_7 : [propext, Classical.choice, Quot.sound]
+#print axioms CutFolded.rank_cutMat_39_7 : [propext, Classical.choice, Quot.sound]

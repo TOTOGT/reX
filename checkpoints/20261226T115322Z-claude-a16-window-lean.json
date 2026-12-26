@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:53:22.063162+00:00",
+ "id": "20261226T115322Z-claude-a16-window-lean",
+ "items": [
+  {
+   "bytes": 2806,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a16-window/A16Window.lean",
+   "sha256": "160e402b16c6596884777558eeecd400bf0bd0efe02e6ebecd99fbb82d3d08c0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 84,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a16-window/A16Window-axioms-report.txt",
+   "sha256": "99aa6bdcc5fe48b4bb94f0a18bdc8620a3cbf83457be0fb5a9b10604cb62f1c6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1927,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a16-window/a16-note.md",
+   "sha256": "c12b2a5c2d73301e307eca194ddfa871b881df95aab5317211cb1bfb3256fcb8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1587,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a16-window/window_check.py",
+   "sha256": "b1b414fd6dd38bdb3db54775b1c5fb3ceccbf7f190dbf499643e4628ec23703c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 662,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a16-window/window_check_output.txt",
+   "sha256": "f5ef8e19208deda68d7113f5592f28300f08f68d81f7c24914993cc7f6694a43",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "link A16Window to ComplementLower.not_full_of_key (needs ShortcutSelection chain build)",
+  "A15 structured targets",
+  "Weyl density in Lean"
+ ],
+ "not_claimed": [
+  "instantiation against ComplementLower.hone",
+  "bit-window formula in Lean",
+  "independent verification"
+ ],
+ "parent_commit": "7ab82abbb6b5cc698ef672798100ac1f3e6c95ed",
+ "summary": "A16Window.lean compiled (no sorry, standard axioms): one-zero hone test <-> canonical residue window test; small-case brute force and m=4..11 E1 formula agreement, m=11 negative control reproduced.",
+ "topic": "a16-window-lean"
+}

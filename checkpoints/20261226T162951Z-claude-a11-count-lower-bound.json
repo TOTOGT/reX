@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T16:29:51.059069+00:00",
+ "id": "20261226T162951Z-claude-a11-count-lower-bound",
+ "items": [
+  {
+   "bytes": 3543,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "562151ff490dcfeddf24aaa58f1c64fbe9c4ff8fb503dc6f5778340cfe1f911c",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 222,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/count_lb.py",
+   "sha256": "544fc8de0633ad57fb5314a2007cea18a7f5db2d3f9ed5b29b6f368ee2d495e6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 181,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/count_lb_output.txt",
+   "sha256": "9ea1086e745be809e2590f78aa1f6b4fae8617fe29bd26dc2581284c983bb7fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A14 general z",
+  "C12 denominator lemmas",
+  "B17 m24 stratified replay"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "asymptotics of a(c)"
+ ],
+ "parent_commit": "d1722cf354fe44650dfd2356e013106ca676c490",
+ "summary": "A11: elementary counting lower bound a(c)>=a_count(c) (C(a,c)>=2*3^(c-1)); a(c) for c<=16 lies between a_count and 4c-2.",
+ "topic": "a11-count-lower-bound"
+}

@@ -1,0 +1,14 @@
+m=4 c=4 a=11 k=d+c+1=9: exceptional low 4 (zeros 2..5), top 0 (zeros -..-), total 4; measured k*=9
+m=5 c=4 a=11 k=d+c+1=13: exceptional low 4 (zeros 2..5), top 1 (zeros 6..6), total 5; measured k*=13
+m=6 c=5 a=14 k=d+c+1=22: exceptional low 5 (zeros 2..6), top 2 (zeros 7..8), total 7; measured k*=22
+m=7 c=6 a=16 k=d+c+1=39: exceptional low 6 (zeros 2..7), top 2 (zeros 8..9), total 8; measured k*=39
+m=8 c=6 a=16 k=d+c+1=71: exceptional low 6 (zeros 2..7), top 2 (zeros 8..9), total 8; measured k*=71
+m=9 c=7 a=18 k=d+c+1=136: exceptional low 7 (zeros 2..8), top 2 (zeros 9..10), total 9; measured k*=136
+m=10 c=7 a=18 k=d+c+1=264: exceptional low 7 (zeros 2..8), top 2 (zeros 9..10), total 9; measured k*=264
+m=11 c=8 a=20 k=d+c+1=521: exceptional low 8 (zeros 2..9), top 2 (zeros 10..11), total 10; measured k*=521
+m=12 c=9 a=22 k=d+c+1=1034: exceptional low 9 (zeros 2..10), top 2 (zeros 11..12), total 11; measured k*=1034
+m=13 c=9 a=22 k=d+c+1=2058: exceptional low 9 (zeros 2..10), top 2 (zeros 11..12), total 11; measured k*=2058
+m=14 c=10 a=25 k=d+c+1=4107: exceptional low 10 (zeros 2..11), top 3 (zeros 12..14), total 13; measured k*=-
+m=15 c=11 a=27 k=d+c+1=8204: exceptional low 11 (zeros 2..12), top 3 (zeros 13..15), total 14; measured k*=-
+m=16 c=11 a=27 k=d+c+1=16396: exceptional low 11 (zeros 2..12), top 3 (zeros 13..15), total 14; measured k*=-
+m=17 c=12 a=29 k=d+c+1=32781: exceptional low 12 (zeros 2..13), top 3 (zeros 14..16), total 15; measured k*=-

@@ -1,0 +1,40 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T00:32:13.670727+00:00",
+  "id": "20261223T003213Z-chatgpt-u6-review-guide",
+  "items": [
+    {
+      "bytes": 1201,
+      "class": "public-ok",
+      "depends_on": [],
+      "note": "Lean work pending",
+      "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+      "sha256": "2eb15c18cdf02b8cca07f04b5a8e2f60ad7d918d5b2cd93497633c4b62239d94",
+      "status": "open",
+      "vctx": null,
+      "verified_by": "none"
+    },
+    {
+      "bytes": 2715,
+      "class": "public-ok",
+      "depends_on": [],
+      "note": "Reviewer instructions only",
+      "path": "deliverables/chatgpt/2026-12-23-u6/SECOND-CLAUDE.md",
+      "sha256": "79159bccb98b543049dcf8574d0467d3885a92e22c446c4d665db1c4c75e0f69",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "none"
+    }
+  ],
+  "next": [
+    "Connected Claude: continue U6 per START-HERE.md. Check C2 marginal consistency provenance or prove it locally. Separate cutMat and signed ranks."
+  ],
+  "not_claimed": [
+    "Lean verification of C1 or C2"
+  ],
+  "parent_commit": "622f04902891900bac811cd1f322183ebb304e84",
+  "summary": "Connected Claude retains U6 C1 and C2. Separate read-only review guide.",
+  "topic": "u6-review-guide"
+}

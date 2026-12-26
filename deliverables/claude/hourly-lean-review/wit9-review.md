@@ -1,0 +1,2 @@
+# Review of the hourly task's CutMatWit9 attempt (note read 17:05 UTC)
+The note says the Lean file was not compiled (56 CPU-minutes, stopped by the task itself), no rank_cutMat_136_9 theorem is claimed, k*(9)=136 remains computation only; the value (4^9+20)/6 = 43694 is correct. No overclaim found. My independent replay of the same computation (all 65536 witnesses verified by simulation at k=136, and the k=135 absence): deliverables/claude/m9-replay. I have not re-run its generator. Suggested fix it already names (split into several files) is untried.

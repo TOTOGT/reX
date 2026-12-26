@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:59:36.449188+00:00",
+ "id": "20261223T125936Z-claude-rank-saturation-before-coverage",
+ "items": [
+  {
+   "bytes": 2559,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "DP plus Gram rank mod p.",
+   "path": "deliverables/claude/rank-vs-coverage/rankcov.cpp",
+   "sha256": "65d7ab4baa772b867a40cd58c37a7f3af372da0842ef2e7b3e396db15aab3f81",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2043,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Table and findings.",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "394defc493f6aa66388e5fd96874511e2ecce632600944a9c56a69523a8dba3c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=7 outputs.",
+   "path": "deliverables/claude/rank-vs-coverage/out_m7.txt",
+   "sha256": "9ee26eefee05287da6513447b8cf8f34667b3049c87bb508bad44b9f6ac90ab8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 592,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=5,6 outputs.",
+   "path": "deliverables/claude/rank-vs-coverage/out_m5_m6.txt",
+   "sha256": "d798ad03af17bf66618ed61d6c8eb4a885e271813d708bcba422ba0adfa2cc1c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean certificate for m=6 k=21 or m=7 k=38 would need the witness-table method of CutMatWit (hourly task)",
+  "m=8 needs a bigger machine"
+ ],
+ "not_claimed": [
+  "Rational (not mod p) rank below saturation",
+  "Thresholds for m=8",
+  "Lean verification",
+  "That rank saturation at k=38 (m=7) is the first k; k=37 gives 2724 mod p only a lower bound"
+ ],
+ "parent_commit": "51d0c1f0953e3574f3a895212fe56aa03ca56499",
+ "summary": "Exact-ish computation of rank(cutMat k m) from the exact key set via the Gram matrix mod p. Rank saturation to (4^m+20)/6 occurs at k=13 (m=5), k=21 (m=6), k=38 (m=7), the last two strictly before all-pair coverage (22 and 39): m=6 k=21 has 1015/1024 keys, m=7 k=38 has 4093/4096 keys, and rank already equals the target. Below saturation the mod-p ranks (two primes agree) are 173, 679, 2724, 2693 for (12,5), (20,6), (37,7), (36,7). Equality at saturation is rigorous given the proved upper bound; strict deficiency below is supported but not certified over Q.",
+ "topic": "rank-saturation-before-coverage"
+}

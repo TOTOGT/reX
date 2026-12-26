@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:44:03.424250+00:00",
+ "id": "20261223T064403Z-claude-folded-nesting",
+ "items": [
+  {
+   "bytes": 1372,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.32.0/Mathlib, no sorry, standalone.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedNest.lean",
+   "sha256": "f9bb16352853f524a94d7ebfa368cd369fdbb5ec0d76f009920fcb3fe5e794a3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 85,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/FoldedNest-axioms-report.txt",
+   "sha256": "469c0f6707f890b00a12eca4898225c1234bd08269a8fc0e54efd120d8355e7f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1267,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-nested-note.md",
+   "sha256": "045127619f23b86ff857d6dc7654e21ddd87368b2bf57a08237acc9803d09c64",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1093,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-nested.py",
+   "sha256": "509a3a9e557ce0aded4714b244275fed35cfdbde7ea2983e8685b01ec7d08630",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1388,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-nested-output.txt",
+   "sha256": "5cd2f7d83e3b31576b3061389c92994bce8f571def2e590829874524204cf9bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Covering question: does every (3^b mod M, t) occur for large k (k*(m) finite)? counterexample search by structure of reachable (b,x) pairs.",
+  "Overlapping-block admissibility.",
+  "C2 piLaw review needs geometry sources."
+ ],
+ "not_claimed": [
+  "finiteness of k*(m) for all m",
+  "formula for k*(m)",
+  "the Haar rank criterion",
+  "independent check"
+ ],
+ "parent_commit": "a45bb7be353cb0c523d47768cb992300be9737de",
+ "summary": "Folded key sets satisfy R_{k,m} subset R_{k+1,m} (r -> 2r), proved in Lean; hence folded cut-rank is non-decreasing in k and fullness threshold k*(m) is well-defined. Exact data k*(m)=6,8,9,13,22 for m=2..6 (m=7 not full by k=22); 0 nesting violations.",
+ "topic": "folded-nesting"
+}

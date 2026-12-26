@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T20:33:43.111121+00:00",
+ "id": "20261222T203343Z-claude-collatz-shortcut-correction",
+ "items": [
+  {
+   "bytes": 36781,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "CORRECTION: the 655cffb checkpoint claimed fibre_bound but the file lacked it. fibre_bound is now included, compiles, no sorry, axioms propext/Classical.choice/Quot.sound. Cut-rank counting and block TV not included.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "14a6faaa7e15b36ce9cd390abd803a013272dc1ab8fef90704bebf866590f069",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0, 2026-12-22",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1858,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axiom lines for every #print axioms in the file.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "7c08a53e313bdbc1884729c565eebdcadaa71dfdb501672fc78e05018ffface1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "41c4c5917d95d518c16c82b60b1bceb584a7f26d",
+ "summary": null,
+ "topic": "collatz-shortcut-correction"
+}

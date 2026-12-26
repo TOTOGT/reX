@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T05:29:51.357367+00:00",
+ "id": "20261223T052951Z-claude-folded-rank-universal-bound",
+ "items": [
+  {
+   "bytes": 3000,
+   "class": "public-ok",
+   "depends_on": [
+    "reX:4719d5a"
+   ],
+   "note": "rank <= (4^m+20)/6 for all k, equality for R=<3> x Z_M; proof via Haar criterion (not Lean).",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-universal-bound-note.md",
+   "sha256": "6fcb50189e7a0fec89788a17fc3fa41b27d77838847a4cb3d615d74c76ff0463",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 892,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "formula equality m=2..9, bound holds 96 cases",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-universal-bound.py",
+   "sha256": "ebb2f78bf00e9168798606ced04383bf605c139316263e7253fe0e7ba0b993e3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 385,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-universal-bound-output.txt",
+   "sha256": "e2aed79cf481e432bc010469017ae2f413e6674055584bc4306202977f1ecee8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Lean-level replay of cutMat k=4,m=2 (needs Lean).",
+  "Determine when R_{k,m} = <3> x Z_M (threshold k for sharpness); counterexample search first.",
+  "C2 piLaw substitution review; positive-integer realizability counterexample search."
+ ],
+ "not_claimed": [
+  "Lean compilation",
+  "independent verification",
+  "sharpness for finite k",
+  "char-0 certificate of computations"
+ ],
+ "parent_commit": "4719d5af7326fc4361f6625ee04df94f5f580516",
+ "summary": "Closed k-independent upper bound for folded cut rank: (4^m+20)/6 for m>=2 (and (4^m+2)/3 for general odd s), sharp for the full family; derived from the Haar criterion by orthogonality count. Checked on 96 cases and exact full-family ranks m<=9.",
+ "topic": "folded-rank-universal-bound"
+}

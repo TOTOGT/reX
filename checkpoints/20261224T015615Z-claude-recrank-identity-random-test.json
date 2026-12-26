@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:56:15.337913+00:00",
+ "id": "20261224T015615Z-claude-recrank-identity-random-test",
+ "items": [
+  {
+   "bytes": 1082,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "own test of identity",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "1eb1cabe4832eb7c5c1dd4d1762c4a524611a301f791d932963e6749f1e8e959",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2453,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/recrank-replay/recrank_check.py",
+   "sha256": "260b54bc7ef0dc020ebc8d4a4b5ef922af5a6238b27b7b4ef205068c627b7668",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 326,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/recrank-replay/recrank_check_output.txt",
+   "sha256": "0c0802d3cf7a9689350bd0e53fde202265ff830fcbb20d3dfa3f0e6e9da3ae89",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: Lean for recursive rank identity, or m=11 rank saturation (k=520)"
+ ],
+ "not_claimed": [
+  "proof of the identity",
+  "itinerary key sets",
+  "m>=6"
+ ],
+ "parent_commit": "d5e7eb22f54476a66fa000cda3aa872fd26781c5",
+ "summary": "Own script: recursive rank identity rank_m(S)=c(S)+rank_{m-1}(P'(S)) matches direct float/mod-p ranks on 236 random key subsets, m=1..5, 0 mismatches. Test only, no proof, not Lean.",
+ "topic": "recrank-identity-random-test"
+}

@@ -1,0 +1,4 @@
+x<=262144: identity violations: 0
+even-reduction violations: 0
+x=1 mod 4 two-step reduction H(x)=max(1,H((3x+1)/4)): checked 65535 violations 0
+max H over x<=N: 59 at 230631

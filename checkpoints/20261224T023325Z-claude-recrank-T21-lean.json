@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T02:33:25.394112+00:00",
+ "id": "20261224T023325Z-claude-recrank-T21-lean",
+ "items": [
+  {
+   "bytes": 18907,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "lake env lean, Lean 4.38.0-rc2 + Mathlib, no error, no sorry; axioms propext, Classical.choice, Quot.sound",
+   "path": "deliverables/claude/collatz-shortcut/RecRank.lean",
+   "sha256": "5ab990d8141b3475152de32d9e6d40ba60f7978f8e075ae19d73d3d5e0c1471f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 159,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-axioms-report.txt",
+   "sha256": "cdf01c7ad4027bb5f06d6049832961f3d919ba94216554c7bfe73c366b1e47ee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2243,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "proof sketch and scope",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "b4dbd7e8a14ca41581d1a5b9a16e0d29c4d292c51c1ce38636bb68cb40a6af27",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 738,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_pow2_allkeys.py",
+   "sha256": "3c601025d2952c41961d8f3c25be12d751cca57ade004c09266f71851412dcca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 23,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_pow2_allkeys_output.txt",
+   "sha256": "5c8d28e7537bd8a1a184348c21e8ea2b7eeb8afc4f5704f47526f3a73d779a27",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=11 rank saturation at k=520 via RecRank identity",
+  "prove P' saturation for itinerary key sets"
+ ],
+ "not_claimed": [
+  "rk equals rank(cutMat k m) is CutMatExact, not re-proved here",
+  "saturation of P' for itinerary key sets is not proved",
+  "no independent review of RecRank.lean statements against the prose beyond the author's reading"
+ ],
+ "parent_commit": "e7d42a9c274e1ea6a9ffc4485c36efde854ed8f4",
+ "summary": "Lean proof (compiled, no sorry) of the recursive rank identity rk_{2h}(S) = #classes(S) + rk_h(P'(S)) (T21), general h under a divisibility hypothesis, and unconditionally for h = 2^j; real test-functional proof. 240-case numeric sanity check with arbitrary a, 0 mismatches.",
+ "topic": "recrank-T21-lean"
+}

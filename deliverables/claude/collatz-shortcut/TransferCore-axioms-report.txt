@@ -1,0 +1,2 @@
+TransferCore.cover compiled on Lean 4.32.0 / Mathlib (replay432 workspace, imports Mathlib only).
+'TransferCore.cover' depends on axioms: [propext, Quot.sound]

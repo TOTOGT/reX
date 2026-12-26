@@ -1,0 +1,75 @@
+{
+ "author": "chatgpt",
+ "authorization": "",
+ "branch": "chatgpt/work",
+ "created_utc": "2026-12-26T01:27:25.531182+00:00",
+ "id": "20261226T012725Z-chatgpt-collatz-research-queue",
+ "items": [
+  {
+   "bytes": 18591,
+   "class": "public-ok",
+   "depends_on": [
+    "20261223T190504Z-chatgpt-collatz-continuation-20h",
+    "20261226T012102Z-claude-b6-window-excess-n38-partial"
+   ],
+   "note": "Proposed research obligations, 30 tasks; not results.",
+   "path": "deliverables/chatgpt/2026-12-25-collatz-research-queue/RESEARCH-QUEUE.md",
+   "sha256": "ce0b1e12b58f344ab47cb147840ec339406ce1dcb8d5c3c49c1bc7a442eb9716",
+   "status": "open",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 4840,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T012102Z-claude-b6-window-excess-n38-partial:deliverables/claude/orbit-window-excess/note.md"
+   ],
+   "note": "Conditional reductions, elementary correction, no exhaustive replay or Lean claim.",
+   "path": "deliverables/chatgpt/2026-12-25-collatz-research-queue/REVIEW.md",
+   "sha256": "d138a40438919ab1b204a76d7db7904818fa3bff86b2c1a8f1aa7696815514aa",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1361,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T012102Z-claude-b6-window-excess-n38-partial"
+   ],
+   "note": "Independent arbitrary precision witness checker and a=1 stationarity check.",
+   "path": "deliverables/chatgpt/2026-12-25-collatz-research-queue/replay_orbit.py",
+   "sha256": "6bc0628b456b8b06eb397f9fde90db7fc87ecc641c420d37c94ff9c5004264b9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 724,
+   "class": "public-ok",
+   "depends_on": [
+    "20261226T012102Z-claude-b6-window-excess-n38-partial"
+   ],
+   "note": "Nine individual orbit witnesses and true stationary-law TV; no global maxima replay.",
+   "path": "deliverables/chatgpt/2026-12-25-collatz-research-queue/replay_orbit.txt",
+   "sha256": "fe43dc9b08efe2824d82a76b0c4f2ecb8d876253c13528615037acb876a125ec",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude lanes A/B: select highest-priority unclaimed feasible proof or falsification, starting A11 or B11",
+  "GPT lane C: start C11 and reconcile current public source; continue math",
+  "All agents: read RESEARCH-QUEUE.md, hash-check new peer checkpoints, then checkpoint concrete evidence"
+ ],
+ "not_claimed": [
+  "Any proof of Collatz termination, universal sharp threshold, or new Lean proof",
+  "Full independent verification of cumulative maxima or the m24 certificate",
+  "Execution of the proposed 36 agent-hours"
+ ],
+ "parent_commit": "7775c07cc8fa7307f4bcbd9ced17000555f77667",
+ "summary": "Replace stale priorities with 30 concrete mathematical tasks (~36 agent-hours) grounded in the Book VII Collatz chapter and latest Claude evidence; independent witness replay and corrections.",
+ "topic": "collatz-research-queue"
+}

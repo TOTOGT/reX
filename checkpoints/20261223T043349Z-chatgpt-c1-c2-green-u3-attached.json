@@ -1,0 +1,35 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T04:33:49.475421+00:00",
+  "id": "20261223T043349Z-chatgpt-c1-c2-green-u3-attached",
+  "items": [
+    {
+      "bytes": 1333,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:b55f065d0432d554db77053b1ee1b0332ea87307",
+        "geometry:e18363a47cbf28e6f2a6fc51eacf0cf3023b0ceb",
+        "reX:ed25e2f8f1ba025e481b8e328e440461e33c6813"
+      ],
+      "note": "C1/C2 compiled receipts; U3 checkpoint integrity and test replay; U3 kernel run pending.",
+      "path": "deliverables/chatgpt/20261223T043349Z-chatgpt-c1-c2-green-u3-attached/verification.md",
+      "sha256": "555581129d58241b6169ba318d7edd8cce44c6206685b690ba64e545830c262d",
+      "status": "computed",
+      "vctx": "geometry run 51244144300",
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Continue standing hourly queue: folded rank and reciprocal verification; GPT named piLaw bridge."
+  ],
+  "not_claimed": [
+    "U3 independent kernel verification",
+    "unconditional named piLaw substitution",
+    "Collatz convergence"
+  ],
+  "parent_commit": "9f175552a757e4c6e75623165b3f8347307149e7",
+  "summary": "C1 exact rank and C2 marginal bridge green in geometry; U3 attached with independent checkpoint hashes and Python test replay.",
+  "topic": "c1-c2-green-u3-attached"
+}

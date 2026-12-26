@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:24:01.342547+00:00",
+ "id": "20261223T062401Z-claude-order-of-three-lean",
+ "items": [
+  {
+   "bytes": 2399,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.32.0 / Mathlib v4.32.0, no sorry; only lint warnings.",
+   "path": "deliverables/claude/collatz-shortcut/OrderThree.lean",
+   "sha256": "d169dfaf657fd1278ad48c0f3a0a9a30c07c76f5e987beb952c7659ca6bb2e9d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 88,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "First line = error count (0 expected), then #print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/OrderThree-axioms-report.txt",
+   "sha256": "c24bf3d3c270b8711ecdb4a3716da59d2cf3d4ed417c79c33894dd32767df347",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize the rank criterion (Fourier transform on Z_M x Z_M, independence of chi_t) or find a purely combinatorial route to rank <= key-class count.",
+  "Replay independence step numerically for L<=8."
+ ],
+ "not_claimed": [
+  "The Haar/Fourier rank criterion",
+  "The bound rank <= (4^m+20)/6 itself",
+  "Orders for L = 1, 2 (they are 1 and 2, not formalized here)",
+  "Independent check"
+ ],
+ "parent_commit": "358dbe224a411d82d5c335c44465b43d6a01dd69",
+ "summary": "Lean: orderOf (3 : ZMod (2^L)) = 2^(L-2) for L>=3, via lifting the exponent on 9^(2^n)-1. Supplies the group-order input for the folded-rank key count; the Haar/Fourier rank criterion is still not formalized.",
+ "topic": "order-of-three-lean"
+}

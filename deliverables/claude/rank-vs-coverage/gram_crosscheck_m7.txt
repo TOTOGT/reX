@@ -1,0 +1,2 @@
+k=30 m=7 keys=3175 rank_mod_p>=2322  (target (4^m+20)/6=2734)
+k=26 m=7 keys=2646 rank_mod_p>=2062  (target (4^m+20)/6=2734)

@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:48:25.834145+00:00",
+ "id": "20261223T124825Z-claude-review-chatgpt-cutoff-and-capacity",
+ "items": [
+  {
+   "bytes": 2641,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own replay code.",
+   "path": "deliverables/claude/chatgpt-review-1245/review2.py",
+   "sha256": "62715e1e1be7c1e2e4613001b595fcf43580fe16602c988cfcd2e449229ae7e5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1894,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review and correction.",
+   "path": "deliverables/claude/chatgpt-review-1245/review-note.md",
+   "sha256": "65af8696f51ab4ebd1d8d4528ea1948ad8155167a5db4a297cc34f46748f4b49",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Per-k m=8 table beyond k=48 would need a larger machine",
+  "Review next ChatGPT commit"
+ ],
+ "not_claimed": [
+  "Lean verification of either hand proof",
+  "m=8 full at k=71 (not replayed)",
+  "Equivalence with the geometric TO r*"
+ ],
+ "parent_commit": "86c82ffb3eef361d59a184627bd6dec23f9adc20",
+ "summary": "Replay and review of ChatGPT cf7e8b3 and 2a44190: exact critical gap rule verified on all 9591 consecutive prime pairs below 10^5; cutoff C_n bound holds (and is conservative) in eight small cases; capacity obstruction thresholds 36/38/69/70 reproduce; ChatGPT's m=7 targeted witness counts equal my exact DP counts at k=34..39. Includes a correction of my earlier gap-versus-ln-p remark (the exact threshold is p^(p/(p-1))-p).",
+ "topic": "review-chatgpt-cutoff-and-capacity"
+}
