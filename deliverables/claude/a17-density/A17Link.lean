@@ -93,7 +93,67 @@ theorem even_link_exc (m : ℕ) (hm : 3 ≤ m) (heven : m % 2 = 0) (hP : 2 ^ m <
   rw [hcard, ← h3] at hL; rw [h1, ← h3] at hH ⊢
   omega
 
+
+theorem cdef_le (m : ℕ) : cdef m ≤ m + 1 := by
+  have h : 2 * 2 ^ m ≤ 3 ^ (m + 1) := by
+    rw [pow_succ]; have := Nat.one_le_two_pow (n := m); nlinarith [Nat.pow_le_pow_left (show 2 ≤ 3 by norm_num) m]
+  unfold cdef
+  exact Nat.find_min' _ h
+
+theorem lin_lt_pow (m : ℕ) (hm : 7 ≤ m) : 3 * (m + 1) + 5 < 2 ^ (m - 2) := by
+  induction m, hm using Nat.le_induction with
+  | base => norm_num
+  | succ n hn ih =>
+    have : n + 1 - 2 = (n - 2) + 1 := by omega
+    rw [this, pow_succ]; omega
+
+/-- case P ≤ M (m ≥ 7): both `d + c < L` and `Hlev m` hold. -/
+theorem le_link (m : ℕ) (hm : 7 ≤ m) (hP : 3 ^ (cdef m - 1) ≤ 2 ^ m) :
+    (2 ^ (m - 2) + cdef m <
+        ((Finset.range (2 ^ m)).filter (fun r => r ∉ hit (2 ^ m) (3 ^ (cdef m - 1)))).card) ∧
+      (3 ^ (cdef m - 1) + 3 * (cdef m - 1) + 5 < 5 * 2 ^ (m - 2)) := by
+  have hc : 2 ≤ cdef m := by
+    by_contra h
+    have h0 : cdef m - 1 = 0 := by have := cdef_pos m; omega
+    have hb := cdef_bounds m
+    have : cdef m ≤ 1 := by omega
+    have h3 := cdef_spec m
+    have : cdef m = 1 := by have := cdef_pos m; omega
+    rw [this] at h3
+    have : 8 ≤ 2 ^ m := by
+      calc 8 = 2 ^ 3 := by norm_num
+        _ ≤ 2 ^ m := Nat.pow_le_pow_right (by norm_num) (by omega)
+    omega
+  obtain ⟨j, hj⟩ : ∃ j, cdef m - 1 = j + 1 := ⟨cdef m - 2, by omega⟩
+  have h3 : 3 ^ (cdef m - 1) = 3 * 3 ^ j := by rw [hj, pow_succ]; ring
+  have hd : 2 ^ m = 4 * 2 ^ (m - 2) := by
+    have : m = (m - 2) + 2 := by omega
+    conv_lhs => rw [this]
+    rw [pow_add]; ring
+  have hcl := cdef_le m
+  have hl := lin_lt_pow m hm
+  have hmis := missed_le (2 ^ m) (3 ^ j) (by rw [← h3]; exact hP)
+  have hfil : ((Finset.range (2 ^ m)).filter (fun r => r ∉ hit (2 ^ m) (3 ^ (cdef m - 1)))).card
+      = 2 ^ m - (hit (2 ^ m) (3 * 3 ^ j)).card := by
+    rw [h3, Finset.filter_not, Finset.card_sdiff_of_subset (Finset.filter_subset _ _)]
+    simp only [Finset.card_range]
+    congr 1
+    have : (Finset.range (2 ^ m)).filter (fun r => r ∈ hit (2 ^ m) (3 * 3 ^ j)) = hit (2 ^ m) (3 * 3 ^ j) := by
+      ext r; simp only [Finset.mem_filter, Finset.mem_range]
+      constructor
+      · exact fun h => h.2
+      · intro h
+        refine ⟨?_, h⟩
+        rw [DensityCount.mem_hit] at h
+        obtain ⟨v, _, hv⟩ := h
+        rw [← hv]; exact Nat.mod_lt _ (by positivity)
+    rw [this]
+  rw [hfil, hmis]
+  rw [h3] at hP ⊢
+  constructor <;> omega
+
 #print axioms odd_link
 #print axioms even_link_imp
 #print axioms even_link_exc
+#print axioms le_link
 end A17Link
