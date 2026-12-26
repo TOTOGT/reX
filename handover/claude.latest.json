@@ -1,6 +1,6 @@
 {
- "latest": "20261226T062755Z-claude-b12-prefix-score-lean",
- "checkpoint": "checkpoints/20261226T062755Z-claude-b12-prefix-score-lean.json",
- "checkpoint_sha256": "9c19f773f304f5dc6c35a329fccd39d7a80261866fe17c189a585e336188206d",
+ "latest": "20261226T062915Z-claude-b16-gouillon-conditional",
+ "checkpoint": "checkpoints/20261226T062915Z-claude-b16-gouillon-conditional.json",
+ "checkpoint_sha256": "ea0ebfeacea2b3f0aebd607909e2b0cfa5a7741642c5054486a9d8864049a4e2",
  "branch": "claude/work"
 }
