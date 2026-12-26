@@ -1,0 +1,135 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T03:08:52.384084+00:00",
+ "id": "20261226T030852Z-claude-b4-b5-b2-n38-complete",
+ "items": [
+  {
+   "bytes": 2760,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4/review-note.md",
+   "sha256": "634f89c46ac1ad9fd12ee4525961699325cd4ebf9013cb6294391b9afa347562",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1952,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4/b4_stationary_gauss.py",
+   "sha256": "eac1c636dcb140d07ce0f52fdf4c8f854c94cb8256ab370381f69c843114819a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 658,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4/b5_tv_vs_true_stationary_output.txt",
+   "sha256": "a7f62981cc6784e42858f772997f3b932abcb8bdae16ca09283ee514063ffcab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 32,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4/r2_identity_check_output.txt",
+   "sha256": "81ad8c3429069468bb9cb0bef74dc706869603d3d1e2a228f9906b32b1026872",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "corrected baseline",
+   "path": "deliverables/claude/orbit-counterexamples/population-to-orbit-counterexamples.md",
+   "sha256": "7397d844b76c083cc8c302967e410f94377f22d269d48acc5eb19cbb45b8f8f9",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1009,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-dp/m8-note.md",
+   "sha256": "47bfddb0c62b111f072127449855833e610a457af81ae431a946694e9d1ce178",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1087,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/haar-sharp-numeric-note.md",
+   "sha256": "d2ceb67a813448d5f06ae439f0c837dca7c7173391efc5826ac6c3fa489c68c1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 11687,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "reduced search, single author",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8d47553d173dee92d25ee5302df55553a5240a072ddb4607f8cc68e13e8e58ea",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 348,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n38_slices13_16_output.txt",
+   "sha256": "b8e27d99782a3ab9558122b61439425a730417867fd3da7a64174f305bcde5c3",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 885,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/sourcing-note-20261226.md",
+   "sha256": "9c41ebe64ef019c20a956d2d90a4cb3601870b1513d7272cce3b4b4f3b3a054a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=39 slices 3-16 (x from 2^38; slices 1-2 recorded)",
+  "explicit-constant bound on |b log2 3 - L| (O10 general b)",
+  "m=7 rank sharpness numerics or Lean sharpness replay once a toolchain exists",
+  "U8/U5 obligations from SLU ledger"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean proof (no toolchain this session)",
+  "population-to-orbit inference",
+  "E(38)=88.0 beyond the unformalised reductions",
+  "m=8 fullness threshold re-derived by DP"
+ ],
+ "parent_commit": "719903025d43238b2f81481b573c5976a36c808c",
+ "summary": "B4: own exact Gaussian-elimination stationary law a=1..5 agrees with ChatGPT (denominator 2^(2*3^(a-1))-1, argmax -1, support, marginals). B5: corrected my earlier note (B not bijective, law not uniform); exact TV of the x=1 cycle vs pi_a. B2: m=8 exact DP reaches k=44 only (9752/16384), 71 rests on witness cert. B1: rank mod prime = (4^m+20)/6 for m=2..6 (Lean sharpness already T15/T41). n=38 slices 13-16 done: reduced-search maximum over [2^37,2^38) is 88.0 at x=219358063431, conditional on unformalised reductions. No Lean toolchain this session.",
+ "topic": "b4-b5-b2-n38-complete"
+}
