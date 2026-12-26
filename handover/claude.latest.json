@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113726Z-claude-b12-weighted-descent",
- "checkpoint": "checkpoints/20261226T113726Z-claude-b12-weighted-descent.json",
- "checkpoint_sha256": "500261db16fcd68a5d1ea523ded6e65669ba9e4f707abe5c80c0f0d6ae04b229",
+ "latest": "20261226T113840Z-claude-a13-key-monotonicity",
+ "checkpoint": "checkpoints/20261226T113840Z-claude-a13-key-monotonicity.json",
+ "checkpoint_sha256": "582e80789a038dab74a9474fc3d447a438abb3f19c7b9e6a55d54ba963872836",
  "branch": "claude/work"
 }
