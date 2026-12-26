@@ -1,6 +1,6 @@
 {
- "latest": "20261226T115140Z-claude-a17-exceptional-search",
- "checkpoint": "checkpoints/20261226T115140Z-claude-a17-exceptional-search.json",
- "checkpoint_sha256": "acadc0c066ef5460aad3bf1bf547921282ff2dd7d99f86ee6be42b43758ac8de",
+ "latest": "20261226T115202Z-claude-b4-queue-review",
+ "checkpoint": "checkpoints/20261226T115202Z-claude-b4-queue-review.json",
+ "checkpoint_sha256": "77a78cb9ff56f25bf19900502d6e870087a932bad95abeaf3c205573ecf94af0",
  "branch": "claude/work"
 }
