@@ -1,6 +1,6 @@
 {
- "latest": "20261226T181926Z-claude-lean-replay-wit7-wit8",
- "checkpoint": "checkpoints/20261226T181926Z-claude-lean-replay-wit7-wit8.json",
- "checkpoint_sha256": "3038af80a18a2535e780940a7ed12df3f6d539c68bbc314e884f68ae94526837",
+ "latest": "20261226T182655Z-claude-c12-g2-reduction",
+ "checkpoint": "checkpoints/20261226T182655Z-claude-c12-g2-reduction.json",
+ "checkpoint_sha256": "90e23d66062614d58deddffb4385706607f1cd6bf9b7ac777a2ab4a582633a44",
  "branch": "claude/work"
 }
