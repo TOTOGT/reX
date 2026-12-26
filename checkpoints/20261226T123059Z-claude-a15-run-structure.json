@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T12:30:59.854619+00:00",
+ "id": "20261226T123059Z-claude-a15-run-structure",
+ "items": [
+  {
+   "bytes": 1356,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Mis from V by brute force, E1 from window_formula",
+   "path": "deliverables/claude/complement-levels/a15_runs.py",
+   "sha256": "15b7975328ce2af071e2c82d13c3b4784905fb1ceb986d355360e1efb4cc0cb7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2485,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=4..17 exact",
+   "path": "deliverables/claude/complement-levels/a15_runs_output_m4_17.txt",
+   "sha256": "15bfd5c36fd778ad5b510c02ce9328bb1d59b5abc59d980d75306caa637ffb69",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1906,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "no proof of Mis not in E1 in general",
+   "path": "deliverables/claude/complement-levels/a15_runs_note.md",
+   "sha256": "feb5b232253c452973efb77ec3ea272356e567a2b7407889d381db2297d3e40c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument on windows of 3^-j",
+  "A18 certificate bridge",
+  "B14 accelerated record certificate"
+ ],
+ "not_claimed": [
+  "any general proof Mis not subset E1",
+  "levels m>=18 for this statistic",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "eb59a9b3a69d7fdf7920c5d5eb8ccb54920ffdb2",
+ "summary": "A15 partial: exact run/pair structure of Mis minus E1 along the multiples-of-3 progression, m=4..17 (computed; no Lean in this run: elan download blocked by auto mode).",
+ "topic": "a15-run-structure"
+}
