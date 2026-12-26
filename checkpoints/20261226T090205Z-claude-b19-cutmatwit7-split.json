@@ -1,0 +1,176 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T09:02:05.171481+00:00",
+ "id": "20261226T090205Z-claude-b19-cutmatwit7-split",
+ "items": [
+  {
+   "bytes": 60071,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7Base.lean",
+   "sha256": "da049cc0df7a8dd3725f91ae6794af5ecd7b55711eec36d1353d6eb4278738bc",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 515,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R0.lean",
+   "sha256": "9bfaf3d55d8dfd34c37aba94a6b659841201f62ec01a4a284c7eba73cc58da1e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 515,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R1.lean",
+   "sha256": "4ea2a6603d962d98b566fa983f5e18f3aea3cce410dfa70fd98993ab0a6a7ea8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 519,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R2.lean",
+   "sha256": "f44a22dcca004a6993ebce978e00c7b6a18af0832c3669f589b5fec30f724a58",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 523,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R3.lean",
+   "sha256": "d90cd1e3f893165d68dfd491bf5f0bfa0c155af1436bcb2fd245e77e1ed10598",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 523,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R4.lean",
+   "sha256": "c041ddb3fa9583c99258766a30bd76d7a9516f187604adadece585f73ab68d33",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 523,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R5.lean",
+   "sha256": "2d1cf1c10b59d53978fbec2143586bba484d6b728e9c955892de657fe0767055",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 523,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R6.lean",
+   "sha256": "88088d1bd031ee0d6b4c6ad254debec54006c5902482acb9ee05e1184c6718e6",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 523,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7R7.lean",
+   "sha256": "367e852f183fcb71085e4b203bcffeb592f62145d8cf265814c88d52552a4f36",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1560,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7Final.lean",
+   "sha256": "8434fd0319fe9963bb229b684843d2013882d0205a3e3424cc3cb9c7a8fcd952",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 612,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit7Split.build-output.txt",
+   "sha256": "6eb468af6b4ed9be3fa6b5736a5e05462f9267446d4bc70122c4df5da0b6d13e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1372,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/gen_wit7split.py",
+   "sha256": "1205d13d9002cb35666a0147e9a186abb1e2da42fe374845c0d16ac8ae1561f8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1558,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/gen_wit7parts.py",
+   "sha256": "6113f0a820fcd3dd5b2c5cbb37331d41fcc1e7b93cbe25295f4b69aede1f6a1c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5345,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "b86587f84253d2e45b61f038b453bd628c9bb3d9f0464e3ef94ce87343f468fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "CutMatWit8 split replay (m=8)",
+  "A17 density",
+  "C17 paper audit"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "CutMatWit8",
+  "statement equivalence with original beyond identical text"
+ ],
+ "parent_commit": "0832c1cbbb3c300dee516c2322619021a2d7130f",
+ "summary": "B19: CutMatWit7 (full_39_7, rank_cutMat_39_7 = 2734) reproduced by a base + 8 row-group + final split; original and single-file split are OOM-killed here; all parts compile, 0 sorry, standard axioms.",
+ "topic": "b19-cutmatwit7-split"
+}
