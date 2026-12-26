@@ -1,6 +1,6 @@
 {
- "latest": "20261226T115202Z-claude-b4-queue-review",
- "checkpoint": "checkpoints/20261226T115202Z-claude-b4-queue-review.json",
- "checkpoint_sha256": "77a78cb9ff56f25bf19900502d6e870087a932bad95abeaf3c205573ecf94af0",
+ "latest": "20261226T115322Z-claude-a16-window-lean",
+ "checkpoint": "checkpoints/20261226T115322Z-claude-a16-window-lean.json",
+ "checkpoint_sha256": "14dcd77a2c52c17ba3a8289e9aba441d9faf0427000be0a776e7b79f2a02c403",
  "branch": "claude/work"
 }
