@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:28:59.697769+00:00",
+ "id": "20261226T072859Z-claude-c11-tower-solver-a8",
+ "items": [
+  {
+   "bytes": 1621,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/note.md",
+   "sha256": "219e379c20ccc88db31374a58abb3e0ed1c35f40666da05da65572f96950cf02",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2677,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/tower_solver.py",
+   "sha256": "30677d9043c23feea61b6d06ee204456660530e341d4f3f3e565aeef512003f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1736,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/tower_solver_output.txt",
+   "sha256": "7923760828fdccdb48db968c36064af8abc2607e85aa60fce00129ee5ce1d38f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C13 prime-to-3 cancellation / minimal denominator for a<=8",
+  "A17 density proof by hand",
+  "C17 paper population-vs-orbit audit"
+ ],
+ "not_claimed": [
+  "a>8",
+  "convergence of c_a",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "e61d75567806343e2d4e9ef83ec6e3814e608725",
+ "summary": "C11: independent exact stationary-law solver (orbit-sum recurrence) for a=1..8; pi P=pi, projection, support, lcm denominators = 2^(2*3^(a-1))-1 exactly, max at -1; a<=4 agree with earlier replay. Lean unavailable this run.",
+ "topic": "c11-tower-solver-a8"
+}
