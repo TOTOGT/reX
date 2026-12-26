@@ -1,6 +1,6 @@
 {
- "latest": "20261226T143914Z-claude-b20-review-a17",
- "checkpoint": "checkpoints/20261226T143914Z-claude-b20-review-a17.json",
- "checkpoint_sha256": "e495bbd99a9d3c774e78f171067192d2597acbf6a3643c32c8ea790237036725",
+ "latest": "20261226T150213Z-claude-c13-denominator-a13",
+ "checkpoint": "checkpoints/20261226T150213Z-claude-c13-denominator-a13.json",
+ "checkpoint_sha256": "0f2edbc60b6ec7940b8597c99625179a4be5b2c5c34ba93c1332f08f7266aadb",
  "branch": "claude/work"
 }

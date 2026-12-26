@@ -14,3 +14,7 @@ Result (denom_gcd.py 12 11, output denom_gcd_output.txt, 106 s): for a=2..12, gc
 Extends C13/c11-tower (a<=10) by a=11,12; matches those for a<=10.
 
 Not claimed: any a>=13; the all-a theorem (still open: needs gcd(D_a, n_a(z)) = 1 for some z for all a); anything about orbits. The a=13 level was not run (needs the full level-12 table, ~15 GB).
+
+## Extension to a=13 (denom_disk.py 13; output denom_disk_a13_output.txt; ~17 min)
+Streaming variant: levels <=11 in memory, level 12 numerators written to disk (15.7 GB, deleted afterwards), level 13 streamed with random-access lookups. Self-checks passed at level 12 and level 13: orbit closes (n returns to its seed after N = 1062882 steps), sum_z n_13(z) = D_13 = 2^1062882 - 1, seed division exact. Result: gcd(D_13, n_13(1)) = 1, so pi_13(1) already has denominator exactly D_13 and the lcm of denominators of pi_13 is exactly D_13. Also sanity: denom_disk.py 11 reproduces the in-memory result (gcd 1). 
+So the exact minimal common denominator equals D_a for a=2..13. Not claimed: a>=14 (level-13 table would be ~140 GB), the all-a theorem, anything about orbits. Same author, no independent party.

@@ -1,0 +1,4 @@
+level 12 written to disk, closed, sum=D ok; REC 44295
+seed computed
+level 13 N=1062882 cycle closed, sum n = D ok
+gcd(D_13, n_13(1)) = 1 => lcm of denominators = D_13 EXACTLY
