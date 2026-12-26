@@ -1,6 +1,6 @@
 {
- "latest": "20261226T074201Z-claude-a19-bridge-axiom-audit",
- "checkpoint": "checkpoints/20261226T074201Z-claude-a19-bridge-axiom-audit.json",
- "checkpoint_sha256": "c29f2bdca36ad7ae65d346c68ab1cf238aa45e8db12e029d7a1ab8ed815c7fa2",
+ "latest": "20261226T075301Z-claude-b19-nonfullgeneric-split",
+ "checkpoint": "checkpoints/20261226T075301Z-claude-b19-nonfullgeneric-split.json",
+ "checkpoint_sha256": "f5ed7005de462eccf6cb786c96726cb7d41bd9193700ae6cbb910aa1e511064e",
  "branch": "claude/work"
 }

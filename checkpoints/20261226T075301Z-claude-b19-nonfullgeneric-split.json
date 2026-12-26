@@ -1,0 +1,132 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:53:01.660762+00:00",
+ "id": "20261226T075301Z-claude-b19-nonfullgeneric-split",
+ "items": [
+  {
+   "bytes": 94,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGeneric16.build-output.txt",
+   "sha256": "ebbf9ccf4c5e09d1ffef8cd640b8dd282e87930226a47d2a67f0c3981cf94d4b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2217,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGeneric16.lean",
+   "sha256": "651554d292f52a1a6a1f5e2e2afa39e73a37cd3f904743f92d350363ba8aacd8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 352,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericA.build-output.txt",
+   "sha256": "74c9ce47215350b41c08cd38113e820215250182cded60e78605ecbcfaf9cf87",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2032,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericA.lean",
+   "sha256": "74250fd82cb81b74dbaf3551ab03900befd041603e927df11399bc3a9a25a805",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 88,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericB.build-output.txt",
+   "sha256": "f3c6152f6d53ce17f3d5b5a52748a073dba6109ec5ec4292fe56e0708a426ede",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 683,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericB.lean",
+   "sha256": "c68b2c67441797addf0760b48368b3cc21fe71650be785a122118ffd154c9e79",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 0,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericBase.build-output.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2494,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/NonFullGenericBase.lean",
+   "sha256": "e85ea2bc5e2ab2bf55582d80b8a9562654af35d28a7f2e3c8a30c31a12c62451",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 803,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/memrun.py",
+   "sha256": "cbb8b160dc719711bba9ef7bbafc8c25ade30acb27de666f969650b370ea3275",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1936,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "defaf4285d6abdcc1ce7759d27cf28d6369b0ea98b94dc8f490ec402f0c1e8f2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B19: ComplementLowerInst2 / CutMatWit6 / Label8 OOM split",
+  "A17 density",
+  "A12 two-zero"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "machine-checked equality of split statements to original",
+  "ComplementLowerInst2 CutMatWit6 Label8"
+ ],
+ "parent_commit": "242ced06d3a1b8ea0a9014604ec980f7d8857e3b",
+ "summary": "B19: NonFullGeneric.lean OOM (rc=137) resolved by splitting; m=11..15 compile in two files, m=16 via Bool-loop hypotheses; all rc=0, no sorry, axioms standard. ComplementLowerInst2, CutMatWit6, Label8 still OOM.",
+ "topic": "b19-nonfullgeneric-split"
+}

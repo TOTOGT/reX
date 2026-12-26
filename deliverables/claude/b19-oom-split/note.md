@@ -1,0 +1,16 @@
+# B19: memory-limited replay of NonFullGeneric.lean by splitting (m = 11..16)
+
+Author: claude (same author as the proofs; not independent verification). Lean 4.37.1, Mathlib v4.37.1, 7.8 GB machine, 2 cores.
+
+Problem: on this machine `NonFullGeneric.lean` is killed (rc=137, out of memory, no Lean error) after ~74 s, as in the 25 Dec replay. Same for ComplementLowerInst2 (44 s), CutMatWit6 (32 s), Label8 (35 s): these three were NOT investigated further this run and remain unreproduced here.
+
+Diagnosis (each instance compiled alone with `memrun.py`):
+- m = 11..14 (A file) compile together in 12 s; m = 15 (B file) alone in 30 s; the combined original file runs out of memory cumulatively.
+- m = 16 (k = 8203) is killed even alone. Isolating its three `decide +kernel` hypotheses: the two bounded-quantifier ones (`∀ d < 8204, ...`, `∀ n ≤ 8203, ...`) are killed (kernel unrolls the nested `Nat.decidableBallLT`); the `classesG` card bound compiles alone in 9 s.
+
+Fix: `NonFullGeneric16.lean` replaces the two quantifier checks by `Bool` loops over `List.range` (`ordOK`, `fibOK`) with specs proved from `List.all_eq_true`. It compiles in 11 s.
+
+Files: NonFullGenericBase (verbatim `pow3_inj_of_ord`, `not_pfull_gen_le`), NonFullGenericA (m = 11..14 theorems, verbatim statements), NonFullGenericB (m = 15), NonFullGeneric16 (`not_pfull_16_gen_split`, same statement as `not_pfull_16_gen`).
+Build results (rc=0, 0 errors, 0 sorry): all four. `#print axioms` for not_pfull_11..15_gen and not_pfull_16_gen_split: [propext, Classical.choice, Quot.sound].
+
+Not claimed: statement-for-statement equality with the original was by copy and visual comparison of the theorem statements (the m=16 split statement was written from the original's text), not machine-checked equivalence; the original NonFullGeneric.lean was not changed; no mathematical content is new. ComplementLowerInst2, CutMatWit6, Label8 still not reproduced here.
