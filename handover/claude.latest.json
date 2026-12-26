@@ -1,6 +1,6 @@
 {
- "latest": "20261226T113840Z-claude-a13-key-monotonicity",
- "checkpoint": "checkpoints/20261226T113840Z-claude-a13-key-monotonicity.json",
- "checkpoint_sha256": "582e80789a038dab74a9474fc3d447a438abb3f19c7b9e6a55d54ba963872836",
+ "latest": "20261226T113918Z-claude-a13-lift-data",
+ "checkpoint": "checkpoints/20261226T113918Z-claude-a13-lift-data.json",
+ "checkpoint_sha256": "5fdbf44575530e202eb7b5d30ce14dea476019d887ae608613aed95a8a4654b4",
  "branch": "claude/work"
 }

@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:39:18.731077+00:00",
+ "id": "20261226T113918Z-claude-a13-lift-data",
+ "items": [
+  {
+   "bytes": 2928,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/a13-note.md",
+   "sha256": "503d348f0204ec371851a5176c030264bde1211e3af81d10ba85af5794055bcf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1194,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/lift_pairs.py",
+   "sha256": "2770396a3ef4dfae632c9d9241cbf7296ad1e51783af24b3c708a20fdcd95bc1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2362,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a13-key-monotonicity/lift_pairs_output.txt",
+   "sha256": "2bcd336444c23da422516fbc581f16e383bb4deb8302cfe28f8841f4f1028a8b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 two-zero image numerics",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "Lean formalization",
+  "A13 lift-pair criterion",
+  "independent verification",
+  "match to Lean Full predicate"
+ ],
+ "parent_commit": "84ca90155e459cf39f859eda0c5f2150d70a7724",
+ "summary": "A13 lift data: per level-m key counts of reached lifts at m=4,5,6 around thresholds; no criterion, observations only.",
+ "topic": "a13-lift-data"
+}
