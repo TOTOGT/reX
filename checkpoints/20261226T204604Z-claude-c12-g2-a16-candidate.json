@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:46:04.223299+00:00",
+ "id": "20261226T204604Z-claude-c12-g2-a16-candidate",
+ "items": [
+  {
+   "bytes": 3052,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "16107f0ef2b6ec7f9106b2eef22ab232a44f3bb3c0d58bc3a2e49d69fcfd1bd8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "c at (16,258280327) needs a memory-lean (numpy) chain",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "c!=0 at a=16",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "524a612adc019301dcbd070ad15ec149690f0ca6",
+ "summary": "C12 G2: a=16 scan to j<4e8, one prime p|C_16 (258280327), c not computed.",
+ "topic": "c12-g2-a16-candidate"
+}

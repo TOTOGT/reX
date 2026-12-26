@@ -16,3 +16,6 @@ Candidates (x^2+x+1=0 mod n): a=4: 22906579627; a=5: five; a=6: 99107274439; a=7
 - a=14: 6e6 <= j < 1.5e9 (p up to 2.4e15): no candidate (so p=4361981634559 is the only p | C_14 with j < 1.5e9).
 - a=15: 1 <= j < 1.5e9 (p up to 7.2e15; first scan of this level): two candidates, both prime: p=3635056441 (j=760) and p=160198812234649. Tested with g2_mod_p.py (run_a15.py, out_a15.txt, 9565938 units, exact mod p): c=3632397660 and c=33324015284015, both != 0, zero values 0, character law and formula (C) match. So G2 holds at (15, p) for these two p.
 Not a proof; complete only for the scanned j.
+
+## Addendum 3: a=16 candidate (no c test)
+a=16, 1 <= j < 4e8 (p up to 5.7e15, scan exit 0): one candidate, p=258280327 (j=18, sympy isprime True). c was NOT computed: the level has 28.7M units and the python dict chain of g2_mod_p.py was not run for memory reasons. Open: c != 0 at (16, 258280327).
