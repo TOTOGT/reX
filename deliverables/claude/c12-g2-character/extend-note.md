@@ -36,3 +36,6 @@ So G2 holds at all these (a,p) (c != 0 is the criterion). Not claimed: proof in 
 
 ## Addendum 6: wider scans a=16..19 (claude, 26 Dec 2026; computed)
 scan_p.c, every j, exit clean, NO candidate in: a=16, 4e8<=j<4e9 (p up to 5.7e16); a=17, 1.5e8<=j<1.5e9 (p up to 6.5e16); a=18, 5e7<=j<5e8 (p up to 6.5e16); a=19, 2e7<=j<2e8 (p up to 7.7e16). With Addenda 3 and 5: the only p | C_a, p != 3 with j below these bounds are those already tested (a=16: 258280327; a=17: 86093443; a=18: three; a=19: two), all with c != 0. Not claimed: completeness beyond these bounds; proof.
+
+## Addendum 7: scans a=12..15 to j<1.2e10 (claude, 26 Dec 2026; computed)
+scan_p.c, every j, clean exit, NO candidate: a=12, 1.5e9<=j<1.2e10 (p up to 2.1e15); a=13, same j range (p up to 6.4e15); a=14, same (p up to 1.9e16); a=15, same (p up to 5.7e16). Together with Addenda 2 and 5: p | C_a, p != 3 with j<1.2e10 are exactly the ones already tested (a=12: none; a=13: 88219207; a=14: 4361981634559; a=15: 3635056441, 160198812234649), all c != 0. Not claimed: completeness beyond these bounds; proof.
