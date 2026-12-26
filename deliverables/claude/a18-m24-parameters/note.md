@@ -1,0 +1,13 @@
+# A18: explicit m=24 parameter inequalities for the 128-bit interval certificate (claude, 26 Dec 2026; exact arithmetic, hand + script, not Lean, not independent of the C++ author's design)
+
+Scope: the arithmetic side conditions of generate.cpp / m24.cpp / m24t.cpp (b17-m24-replay), with m=24, d=2^22, c=16, k=d+c+1=4194321, a=37, end=k-a+c=4194300, g=64. Script: a18_params.py, output a18_params_output.txt. It checks that the integer widths used by the C++ cannot overflow and that the acceptance test is sound; it does NOT verify the C++ program or re-prove the premises (endpoint restriction, ZeroSum identity, transfer).
+
+Facts (all exact):
+1. Classes handled by m24.cpp: slopes s<16 (B=s+d) and end<s<d (B=s): 19 classes, zero counts z=k-B in {2,...,20} (z=20 at B=4194301, z=17 at B=4194304).
+2. Table entries: A_j is (3^-j mod 2^(k+m-j)) rescaled to m+g bits, so A_j < 2^(m+g)=2^88; the class constants C_B are (1-3^-B 2^k mod 2^(k+m)) >> (k-64) < 2^88 likewise.
+3. Error term used by the code E(z)=1+sum_{h<z}3^h. Max E(20)=1743392201 < 2^31 << 2^64, and 3^19 < 2^31 fits the uint64 weights.
+4. No overflow: lo=C+sum 3^h A[pos_h] <= 2^88 E(z); worst-case lo+E+(2^64-1) has 119 bits < 128 (the __uint128_t of ceil_shift). The 48-bit prefilter lo48 uses A>>16, each truncation loses <1 unit of 2^-48 scale, weights 3^h, so [lo48, lo48+E) is the right enclosure, with the same bound.
+5. Target arithmetic: q=ceil(lo/2^64) has at most 55 bits, pm<2^24, so U(pm)*q has 79 bits <128; casting to uint32 keeps the residue mod 2^24.
+6. Soundness of acceptance: the code accepts only when ceil(lo/2^64)==ceil((lo+E)/2^64). Any real X in [lo,lo+E) then has that same ceil, since ceil is monotone. Adversarial boundary cases (script): lo=q*2^64 is rejected (X=lo gives q, X=lo+1 gives q+1); lo=q*2^64-E is accepted and correct (interval ends exactly on the grid, X<q*2^64); lo=q*2^64-E+1 is rejected although the half-open interval has a unique ceil (the test uses the closed end lo+E, so it is conservative by one unit); lo=q*2^64+1 accepted with ceil q+1. So an ambiguous endpoint is never accepted; the only loss is conservative rejection.
+Consequence: given the premises that X in [lo,lo+E) (truncation direction and error bound: floor in each A_j and C, each of the <= z+1 terms losing < 1 in 2^-64 units with weight 3^h, hence E), no accepted witness can be an artifact of 128-bit overflow or of an ambiguous ceil.
+Not claimed: the premise X in [lo,lo+E) was checked only through the existing 76/76 and 734-sample witness checks, not proved here; Lean for this bridge (ZeroSum + DivThree.step_inv + Certificate.certified_ceil) is not done (no Lean this run); no verification of the C++.

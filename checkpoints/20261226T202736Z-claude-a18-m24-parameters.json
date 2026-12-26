@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:27:36.986673+00:00",
+ "id": "20261226T202736Z-claude-a18-m24-parameters",
+ "items": [
+  {
+   "bytes": 2691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hand+script, not Lean",
+   "path": "deliverables/claude/a18-m24-parameters/note.md",
+   "sha256": "615b74025ac8538157a578b75e1050221492ff0ee0e76311d5b4e9da6efd4faf",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2916,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-m24-parameters/a18_params.py",
+   "sha256": "e59dbac4b0e633f42d4ff6b6aa8967eabc2d4d4ad95f1adfec330a95a8b4514d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 556,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-m24-parameters/a18_params_output.txt",
+   "sha256": "0b7c1d3009b25ee8c41fc0a7e891866d442266e84b890130404ec4e1264a8047",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "A18 Lean bridge ZeroSum+Certificate for X in [lo,lo+E) (needs Lean)",
+  "G2 p!=3 c!=0",
+  "A15 hand argument",
+  "compare with geometry m24 certificate"
+ ],
+ "not_claimed": [
+  "verification of the C++",
+  "proof of the interval premise X in [lo,lo+E)",
+  "any Lean result",
+  "independent verification"
+ ],
+ "parent_commit": "ab1bde5e7cd19313a2f3f8f146c163cbdd6f3c44",
+ "summary": "A18: exact m=24 width/overflow and acceptance-soundness inequalities for the 128-bit interval certificate; no Lean (unavailable).",
+ "topic": "a18-m24-parameters"
+}
