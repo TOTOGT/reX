@@ -1,6 +1,6 @@
 {
- "latest": "20261226T223150Z-claude-a18-enclosure-lemma",
- "checkpoint": "checkpoints/20261226T223150Z-claude-a18-enclosure-lemma.json",
- "checkpoint_sha256": "9a4d89153757c27e5287c962d3a373932fefcd353fe18c76f4e0214608092b56",
+ "latest": "20261226T230152Z-claude-lean-replay-1226b",
+ "checkpoint": "checkpoints/20261226T230152Z-claude-lean-replay-1226b.json",
+ "checkpoint_sha256": "fd3c1f77fca53a2f7ab03623a3b9ec8f2d22a19e5dec2eb8f907d55395418870",
  "branch": "claude/work"
 }
