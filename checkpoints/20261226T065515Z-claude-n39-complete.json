@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:55:15.681955+00:00",
+ "id": "20261226T065515Z-claude-n39-complete",
+ "items": [
+  {
+   "bytes": 14152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "n=39 completion appended",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "e0fc858c37e007ac7c420d7814edebfe35333d48219ce0eb634e234fc568a3af",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 672,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n39_slices10_16_output.txt",
+   "sha256": "3927d4d38a936cf7ab3dad3090bfd48a2ffce384a12c3ad9911aa7cd64867372",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=40 window-excess slices (x from 2^39)",
+  "explicit-constant bound on |b log2 3 - L|",
+  "U8/U5 obligations from SLU ledger",
+  "B3 retry when WebFetch permission can be answered"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "population-to-orbit inference",
+  "E(40) value",
+  "B3 replay comparison (fetch failed)"
+ ],
+ "parent_commit": "a6efb4960c2a0678cacf6a29adf55bf06ec6396d",
+ "summary": "Window-excess search n=39 complete: slices 10-16 done (maxima 87.5, 86.5, 84.0, 89.5, 85.0, 88.0, 83.5; each argmax rechecked by python big-int). With slices 1-9, all 16 slices searched: E(39)=89.5 at x=486912565695 (L=783), conditional on unformalised reductions and a single-author C program. Lean not installed this session (elan only, no toolchain); not needed.",
+ "topic": "n39-complete"
+}
