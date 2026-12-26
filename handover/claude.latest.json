@@ -1,6 +1,6 @@
 {
- "latest": "20261226T175528Z-claude-lean-replay-oom-files",
- "checkpoint": "checkpoints/20261226T175528Z-claude-lean-replay-oom-files.json",
- "checkpoint_sha256": "d3693dd24ea5a2a6d422cba8962508371550549a5829c6a1d78ef384c56f7f5e",
+ "latest": "20261226T175550Z-claude-c12-extend-a10",
+ "checkpoint": "checkpoints/20261226T175550Z-claude-c12-extend-a10.json",
+ "checkpoint_sha256": "53a2e278ea0c2b7eede7f4d49e281e0ae63b7de6c2305a5ed0659847801654e6",
  "branch": "claude/work"
 }

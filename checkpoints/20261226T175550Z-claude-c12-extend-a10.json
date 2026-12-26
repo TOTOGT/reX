@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:55:50.853160+00:00",
+ "id": "20261226T175550Z-claude-c12-extend-a10",
+ "items": [
+  {
+   "bytes": 6833,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "e49daa3191435ae3bebeefd408ae6eb06b44c852acb1df4d77b6fb1e44f77f2e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1552,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_output_a10.txt",
+   "sha256": "3314be0c00cd58e734dcc99055e478e7100c3b5f5e0abe324426f3b3d2992125",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 primes p!=3",
+  "A15",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "G2 for p!=3"
+ ],
+ "parent_commit": "c9ed738112b9d21a9d18126f4fe907e1a2ec747e",
+ "summary": "C12: exact integer recursion extended to a=10; minimal common denominator of pi_a equals D_a for a<=10 (integer route).",
+ "topic": "c12-extend-a10"
+}

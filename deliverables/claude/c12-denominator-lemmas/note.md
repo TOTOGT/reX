@@ -31,3 +31,6 @@ Not covered: primes p != 3 dividing D_a (the 2-part is empty; D_a is odd). So G2
 
 ## Lean (added same run)
 DenomValuation.lean (Lean 4.38.0-rc2, Mathlib master; compiled with no warnings, no sorry; axioms propext, Classical.choice, Quot.sound, see DenomValuation-axioms-report.txt): `DenomVal.three_dvd_D` (3^a | D a), `DenomVal.not_three_dvd_D` (not 3^(a+1) | D a), i.e. v_3(D_a) = a exactly (L1, divisibility form, self-contained induction; padicValNat form omitted because that API is mid-rename on Mathlib master), and `DenomVal.D_pred_dvd` (D_(a-1) | D_a, so C_a is an integer). Not compiled on Mathlib v4.37.1 (only master was available in this run). G1/G2 remain open.
+
+## Extension to a=10 (c12_output_a10.txt)
+The same exact integer run (c12.py 10) completed for a=1..10 with every assertion passing (orbit-sum division by D_(a-1) exact, orbits close, stationarity and three-lift projection as integer identities) and gcd(D_a, all I_a(z)) = 1 for every a<=10; so the minimal common denominator of pi_a equals D_a for a<=10 by an exact integer route (agrees with c11-tower, different method). Still same author, not independent; primes p != 3 open in general.
