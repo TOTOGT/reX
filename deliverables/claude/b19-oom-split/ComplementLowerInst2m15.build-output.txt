@@ -1,0 +1,2 @@
+/home/claude/lean-env/build/CLI2m15.lean:33:18: warning: exponent 8202 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'ComplementLowerInst2.lower_m15' depends on axioms: [propext, Classical.choice, Quot.sound]
