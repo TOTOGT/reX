@@ -1,6 +1,6 @@
 {
- "latest": "20261226T173538Z-claude-c12-g1-integrality",
- "checkpoint": "checkpoints/20261226T173538Z-claude-c12-g1-integrality.json",
- "checkpoint_sha256": "0d04ba0416ccb610d00d3371f9d603bb9b29ef4deae291bd80562caeae5d99fd",
+ "latest": "20261226T173753Z-claude-c12-g2-three-part",
+ "checkpoint": "checkpoints/20261226T173753Z-claude-c12-g2-three-part.json",
+ "checkpoint_sha256": "e5e15df0d5788f44a475925070fd755208ca46e2dcb02f0514c58ae71fde870a",
  "branch": "claude/work"
 }
