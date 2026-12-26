@@ -1,6 +1,6 @@
 {
- "latest": "20261226T173152Z-claude-c12-denominator-lemmas",
- "checkpoint": "checkpoints/20261226T173152Z-claude-c12-denominator-lemmas.json",
- "checkpoint_sha256": "524ec79a1d3a93bfb7076ea2856f382b6671483c3dcfd56b58ab0bf39624d246",
+ "latest": "20261226T173404Z-claude-c12-lean-valuation",
+ "checkpoint": "checkpoints/20261226T173404Z-claude-c12-lean-valuation.json",
+ "checkpoint_sha256": "9351ffd4c5c8a93f6e2622acfc1ed6f477006e1c91b22aae5ad0d016fc92f4a9",
  "branch": "claude/work"
 }
