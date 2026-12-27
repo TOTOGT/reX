@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T01:31:24.037929+00:00",
+ "id": "20261227T013124Z-claude-b5-cycles-tv",
+ "items": [
+  {
+   "bytes": 1432,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b5-cycles-tv/cycles_tv.py",
+   "sha256": "3120cfa1df484606368926adfb3da2818df1bf9a0cc2f3f60b4c52032c16fb89",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 927,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b5-cycles-tv/cycles_tv_output.txt",
+   "sha256": "485ab6351bb18f5521fedcb0695a888542ba05b95ba1c5e77c34f49959a66da1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1534,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b5-cycles-tv/note.md",
+   "sha256": "6613e6ab5944d3ccd01ca2e857afa7243f740b72993e424a65c97309d3f4825d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "B1 Lean when a toolchain exists"
+ ],
+ "not_claimed": [
+  "exactness (floats)",
+  "any positive population-to-orbit inference",
+  "generic orbits"
+ ],
+ "parent_commit": "6b62dea3628375be16fc69c5cedab75f8de40fa1",
+ "summary": "B5: TV between empirical residue laws of the four small periodic orbits of T and stationary pi_a, a=1..8 (float); all far from pi_a for a>=2.",
+ "topic": "b5-cycles-tv"
+}
