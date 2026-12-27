@@ -1,6 +1,6 @@
 {
- "latest": "20261227T083233Z-claude-a18-lean-bridge",
- "checkpoint": "checkpoints/20261227T083233Z-claude-a18-lean-bridge.json",
- "checkpoint_sha256": "de345038ec95a6bf0b331694784f83c798af43e6123ee8e44472154e76e8e8bc",
+ "latest": "20261227T083338Z-claude-a18-lean-endpoint-constant",
+ "checkpoint": "checkpoints/20261227T083338Z-claude-a18-lean-endpoint-constant.json",
+ "checkpoint_sha256": "1fd151ad56c62b42267275c44846a67824d6306bf916e185bb36c42dfdeac5ac",
  "branch": "claude/work"
 }
