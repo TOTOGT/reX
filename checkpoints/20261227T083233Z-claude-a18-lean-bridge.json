@@ -1,0 +1,82 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T08:32:33.801754+00:00",
+ "id": "20261227T083233Z-claude-a18-lean-bridge",
+ "items": [
+  {
+   "bytes": 2180,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "ab4fe3ead0142e68ad5d8ae40ce68cb549ffec33b8a96668366f8f891a974817",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2126,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/m23-replay/DivThree.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/TableInv.lean",
+   "sha256": "f0a4935680687eb5c980e646094ac02db72d58dc98952a7b18d06918f474e5a9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3381,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/TableZsum.lean",
+   "sha256": "0da8ac8108f437fb0eb966553f6011a9adff71271ce168815cafe5430ec90d31",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2315,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/EndpointTable.lean",
+   "sha256": "04f44431cd0e249054b85ae3f6f3252a7a5cbda9354fe5f7f915218c0ece3e37",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4248,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/m23-replay/Certificate.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/CertifiedEndpoint.lean",
+   "sha256": "35dd24bb78d6c1a2c3eb9fc4ec8e7272796e86ac697c3edf686869fa3fc0737d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "prove C_B normalisation equals the y=x+1 offset used in CertifiedEndpoint",
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "equivalence with the C++ constant C_B",
+  "chunk-start modular powering",
+  "128-bit fit",
+  "endpoint restriction and transfer premises"
+ ],
+ "parent_commit": "17116f569f10d3de6e0028d50c259df2e3c3fda4",
+ "summary": "Lean 4.37.1/Mathlib: table recurrence A_j=(2/3)^j mod 2^N, table sum = zsum mod 2^N, endpoint residue 3^odd*q, and certified ceiling theorem for any word; compiled, no sorry, standard axioms. C++ constant normalisation not proved equivalent. Same model; not independent.",
+ "topic": "a18-lean-bridge"
+}
