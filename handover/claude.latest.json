@@ -1,6 +1,6 @@
 {
- "latest": "20261227T043409Z-claude-a12-last-gap-m13-14",
- "checkpoint": "checkpoints/20261227T043409Z-claude-a12-last-gap-m13-14.json",
- "checkpoint_sha256": "ee523db55e36abb05a9909e4f24d825ae1c51829481029cacffc2247fe4c1b8b",
+ "latest": "20261227T044315Z-claude-a12-three-zero-image",
+ "checkpoint": "checkpoints/20261227T044315Z-claude-a12-three-zero-image.json",
+ "checkpoint_sha256": "6140959b0d6ca4bb2027253c075b713100c795f585526dbda6c727fe96773c6f",
  "branch": "claude/work"
 }

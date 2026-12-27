@@ -1,0 +1,121 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:43:15.752489+00:00",
+ "id": "20261227T044315Z-claude-a12-three-zero-image",
+ "items": [
+  {
+   "bytes": 2181,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "acf1290270ba346bf55f6caca8dec9da5c02d46d665ed0337e31b5cc2c9c2995",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1372,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/three_zero.py",
+   "sha256": "0a4853fe96483d33c1a2bc783a8d4d66c697614232106c6f09aa2623b79de4a3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 532,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/summ.py",
+   "sha256": "7c6d9242ee90028b6d85ebe39433a105ed8b187b4c522698b82256da684b9337",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2083,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m6.txt",
+   "sha256": "35952fa1af04faa566d7c5c1d5ffa628d4fe3c3bff995c9f7af1f906fdfd826a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2876,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m7.txt",
+   "sha256": "e28b036a4bcf0b2f4ff837f7c2544be574dd5819144c7fbd43075df347e8f0f0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3574,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m8.txt",
+   "sha256": "5125f900e318bc0c0e93ef4304f1080c5279a089d78771ddcf48f45f5e6a9605",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4246,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m9.txt",
+   "sha256": "fb37cd24f548fbfbd0f477ad3f6f60642411a692336a590075c2fbc70618ba0a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5654,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m10.txt",
+   "sha256": "8f48bc5ef35bb62cfa31dd720678d05a546f7f84f934a2bdee3625120ccbb0cb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 698,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m10_low.txt",
+   "sha256": "4213f8c42f30b7b5000a136c1b838be929012d1d0c8e52ed8188a131b671e377",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "C20",
+  "three-zero for m=11,12 in C"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "399740ac0c2d7560e7aa35a462eb9cc5ccffd21e",
+ "summary": "Exhaustive three-zero and two-or-three-zero image mod 2^m, m=6..10: z=3 last gap k=12,17,22,29,40 versus z=2 last gap 25,36,60,99,146; z=2 values reproduce earlier code by a different formula.",
+ "topic": "a12-three-zero-image"
+}
