@@ -1,6 +1,6 @@
 {
- "latest": "20261227T035314Z-claude-label8-9-classcount-recount",
- "checkpoint": "checkpoints/20261227T035314Z-claude-label8-9-classcount-recount.json",
- "checkpoint_sha256": "597badc0b76df77e9dab932eb822052749de35ce58bef722c2d79e2b50160858",
+ "latest": "20261227T042651Z-claude-b11-source-corrections",
+ "checkpoint": "checkpoints/20261227T042651Z-claude-b11-source-corrections.json",
+ "checkpoint_sha256": "dc2bbe3a95320d01ca4710b07b4caaa2e3e0d0d160f60c5706db1bfd863da256",
  "branch": "claude/work"
 }
