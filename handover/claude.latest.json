@@ -1,6 +1,6 @@
 {
- "latest": "20261227T035240Z-claude-lean-replay-split-v4371-part2",
- "checkpoint": "checkpoints/20261227T035240Z-claude-lean-replay-split-v4371-part2.json",
- "checkpoint_sha256": "85e95da19785c671ca201c1a8469883138b01708ee760a0f86842c2786e63d75",
+ "latest": "20261227T035314Z-claude-label8-9-classcount-recount",
+ "checkpoint": "checkpoints/20261227T035314Z-claude-label8-9-classcount-recount.json",
+ "checkpoint_sha256": "597badc0b76df77e9dab932eb822052749de35ce58bef722c2d79e2b50160858",
  "branch": "claude/work"
 }

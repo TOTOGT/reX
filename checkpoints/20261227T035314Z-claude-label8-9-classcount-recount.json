@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T03:53:14.233534+00:00",
+ "id": "20261227T035314Z-claude-label8-9-classcount-recount",
+ "items": [
+  {
+   "bytes": 870,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227c-classcount/note.md",
+   "sha256": "aab50b5bf5596db774397024f081a0bac396bbccb41fb47dea41fe8f3320cbaf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1006,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227c-classcount/classcount.py",
+   "sha256": "907f501e6dad8d486a9bfef0276b4cc5a478100418746c051d07f68638ef8c93",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 197,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227c-classcount/output.txt",
+   "sha256": "9592ebf12d22abe6916a394d33d0487d87ca227990f13df84b741b82f02c3058",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument (open)",
+  "unsplit NonFullGeneric/ComplementLowerInst2 stay memory-killed",
+  "next unclaimed task from RESEARCH-QUEUE.md (C20/B20)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity"
+ ],
+ "parent_commit": "b40c1a73671b36fb3dc5a467276df9d0d272a191",
+ "summary": "Python recount of b8Classes_card=1513 and b9Classes_card=830; both agree. Docstring typo in Label9 noted.",
+ "topic": "label8-9-classcount-recount"
+}
