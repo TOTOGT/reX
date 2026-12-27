@@ -1,6 +1,6 @@
 {
- "latest": "20261227T062958Z-claude-lean-replay-sharp-cut",
- "checkpoint": "checkpoints/20261227T062958Z-claude-lean-replay-sharp-cut.json",
- "checkpoint_sha256": "4d591aa588a628a0359aef674288210a331580edc7e36b6f4c2042c5ebc16348",
+ "latest": "20261227T064948Z-claude-lean-replay-broad-4371",
+ "checkpoint": "checkpoints/20261227T064948Z-claude-lean-replay-broad-4371.json",
+ "checkpoint_sha256": "404510d98cbbd57d3972b72c8e240b345ba91d1bb96ca03660a2a08f67327026",
  "branch": "claude/work"
 }
