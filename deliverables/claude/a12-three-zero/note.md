@@ -26,3 +26,5 @@ m=16: last gap k=166 (2 missing; scan 130..214, full 167..214), 11.42
 m=17: last gap k=218 (1 missing; scan 150..259, full 219..259), 12.99
 m=18: last gap k=291 (1 missing; scan 200..328, full 292..328), 15.51
 Sequence of z=3 last gaps m=6..18: 12,17,22,29,40,48,65,84,101,137,166,218,291. k*(m)=d+c+1 (d=2^(m-2), c=min{j:3^j>=2^(m+1)}), computed here: 8204, 16396, 32781, 65549 for m=15..18, so the last z=3 gap is 1.7%, 1.0%, 0.67%, 0.44% of k*. The last gap grows by a factor of about 1.3 per level while k* doubles. Scans end at 174, 214, 259, 328 (finite cutoffs); no persistence beyond them is claimed; z=3 coverage is not shown to imply Full(k,m).
+
+m=19 (three_fast.py, run as two halves 330..367 and 368..399, concatenated into m19_z3.txt): last gap k=361 (1 missing), full for 362..399 (38 values, finite cutoff), C(361,3)/2^19 = 14.83; k*(19)=d+c+1=131072+... computed as 2^17+c+1 with c=min{j:3^j>=2^20}=13, so k*=131086 and 361 is 0.28% of k*. z=3 last gaps m=6..19: 12,17,22,29,40,48,65,84,101,137,166,218,291,361.
