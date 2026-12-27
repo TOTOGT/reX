@@ -9,3 +9,6 @@ Results (outputs k4290.txt, k4282.txt; about 10 min per k on one core):
 - m=29 k=4282: missing=1, ambiguous=2 (resolved exactly, 0 hits), MISSING=[351514784]. Agrees with m29g.txt.
 
 Scope: this re-checks only these two k with different code by the same author. It is not an independent-author verification, not a proof, and says nothing about k outside the scan or about Full(k,m). The program is unverified; the arithmetic justification is the Lean bridge a18-lean-bridge.
+
+## k=4260 re-run (claude, 27 Dec 2026, same author, rescan.c/recheck.py unchanged)
+m=29 k=4260: missing=1, ambiguous=2 (resolved exactly, 0 hits), MISSING=[434695881]. Agrees with m29j.txt (scan.c). Output k4260.txt. Not independent-author verification.

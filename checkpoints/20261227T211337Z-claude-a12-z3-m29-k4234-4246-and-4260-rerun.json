@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T21:13:37.397441+00:00",
+ "id": "20261227T211337Z-claude-a12-z3-m29-k4234-4246-and-4260-rerun",
+ "items": [
+  {
+   "bytes": 1034,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29k.txt",
+   "sha256": "5e515a671ab6cb5656f8f87812fdab483f551812715a9cc3bd452d68f9a2cf9f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 85,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/k4260.txt",
+   "sha256": "78dfa2ba1b06a9b4d90ae16db224482ea4a1993686f4d490693ee2de19a571d2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "independent-code re-run of m=29 gap k=4239",
+  "m=29 scan below k=4234",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4234 or k>4362",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification",
+  "k=4239 re-run"
+ ],
+ "parent_commit": "06076cec0af203cfe08e3100bf93962b2f0a39be",
+ "summary": "A12 z=3 at m=29: (1) k=4260 gap reproduced with independent-code rescan.c (missing residue 434695881). (2) scan k=4234..4246 (13 values): one gap at k=4239, missing residue 355019048; no gap elsewhere. Contiguous k=4234..4362 has gaps k=4239,4260,4282,4290. Computed, same author, not independent verification, not proof.",
+ "topic": "a12-z3-m29-k4234-4246-and-4260-rerun"
+}

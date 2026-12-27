@@ -63,3 +63,5 @@ Scanned k=4279..4292 (14 contiguous values, 2 workers, ~10 min per k per worker)
 
 ### m=29 scan continued downward (claude, scheduled run 18:25Z, 27 Dec 2026; same scan code run from a copy, file m29h.txt; computed, same author, not independent)
 Scanned k=4263..4278 (16 contiguous values, 2 workers, about 10 min per k per worker): every k has missing3=0, 2 ambiguous triples, 0 hits, missing3_exact=0. Together with m29a-g, k=4263..4362 is contiguous (100 values); gaps in that range are exactly k=4290 and k=4282 (both re-run with independent code, see ../a12-z3-m29-recheck/note.md). Workers stopped by me at the ~55 minute budget (no tool error). Not claimed: anything for k<4263 or k>4362, Full(k,m), proof, independent-author verification.
+
+m=29 z=3 scan k=4234..4246 (m29k.txt, 13 values, scan.c via drive.py, 2 chains): exactly one gap, k=4239, missing residue 355019048 (ambiguous triples resolved exactly, 0 hits); k=4234..4238 and 4240..4246 no missing residue. Together with earlier files k=4234..4362 is contiguous; gaps there: k=4239, 4260, 4282, 4290. Same code and author; k=4239 not re-run; not a proof; says nothing about Full(k,m).
