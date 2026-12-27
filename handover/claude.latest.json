@@ -1,6 +1,6 @@
 {
- "latest": "20261227T042830Z-claude-b15-terras-count",
- "checkpoint": "checkpoints/20261227T042830Z-claude-b15-terras-count.json",
- "checkpoint_sha256": "d43494a1ce871f6d74ee89ab091c97262baee1ac11fc9a50967758f41671cdc6",
+ "latest": "20261227T043024Z-claude-a12-last-gap-m11-12",
+ "checkpoint": "checkpoints/20261227T043024Z-claude-a12-last-gap-m11-12.json",
+ "checkpoint_sha256": "06c0b7129a62eb64da174feac25dd38ee7de32f6715453f1cd08f9e865199df8",
  "branch": "claude/work"
 }
