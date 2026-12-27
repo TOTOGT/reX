@@ -1,6 +1,6 @@
 {
- "latest": "20261227T083525Z-claude-a18-lean-chunk-and-bounds",
- "checkpoint": "checkpoints/20261227T083525Z-claude-a18-lean-chunk-and-bounds.json",
- "checkpoint_sha256": "8b128d21aebe9e515debbae63d3f5fd1251fe66655f061042638ae36f959fa91",
+ "latest": "20261227T083613Z-claude-a18-lean-casts",
+ "checkpoint": "checkpoints/20261227T083613Z-claude-a18-lean-casts.json",
+ "checkpoint_sha256": "90f3345c94aba781b789935d8371900b23a4367398834a0f9558a310df9f5f18",
  "branch": "claude/work"
 }
