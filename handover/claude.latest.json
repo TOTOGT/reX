@@ -1,6 +1,6 @@
 {
- "latest": "20261227T073543Z-claude-b20-bruteforce-z2-addendum",
- "checkpoint": "checkpoints/20261227T073543Z-claude-b20-bruteforce-z2-addendum.json",
- "checkpoint_sha256": "96579a79e03ce28ab651496123ba5242f09e602e3b4af9834babbe47058a7c32",
+ "latest": "20261227T075848Z-claude-b20-bruteforce-z2-m7-gap36",
+ "checkpoint": "checkpoints/20261227T075848Z-claude-b20-bruteforce-z2-m7-gap36.json",
+ "checkpoint_sha256": "12267ad0dcad9c8bb972fe8e5e28be1ac8d154d907ab109d7bf74544a42cabb2",
  "branch": "claude/work"
 }

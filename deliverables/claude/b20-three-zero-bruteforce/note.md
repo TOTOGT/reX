@@ -9,3 +9,5 @@ Not checked: m=10 k=34..41 (including the isolated gap at k=40, beyond brute-for
 Build/run: gcc -O2 -fopenmp -o brute3 brute3.c; ./brute3 m k 3.
 
 Addendum (z=2): the same brute3 with Z=2 (out_z2.txt): m=6 k=12..33 and m=7 k=25..33, 31 values that also appear in m6.txt/m7.txt: 0 differences in missing2. Reproduces the m=6 z=2 last gap k=25 (full 26..33; k=22 full, 23..25 have gaps). The m=7 z=2 last gap (36) is beyond brute-force reach here (k<=33 run); m=8..10 z=2 not checked.
+
+Addendum 2 (z=2, m=7): brute3 7 k 2 for k=34..37 (out_z2_m7_34_37.txt): missing 0,1,1,0, equal to missing2 in m7.txt. This reproduces the recorded m=7 z=2 last gap k=36 (1 missing) and fullness at k=37 by direct iteration. k=38,39 not run (cost doubling per k).

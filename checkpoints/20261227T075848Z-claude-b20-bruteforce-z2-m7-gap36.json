@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T07:58:48.680093+00:00",
+ "id": "20261227T075848Z-claude-b20-bruteforce-z2-m7-gap36",
+ "items": [
+  {
+   "bytes": 1853,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/note.md",
+   "sha256": "797d7b690f511289f277a44a86b6de95692f39b10c9cdf156f3381e7d5f6ca5c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 92,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/out_z2_m7_34_37.txt",
+   "sha256": "bbd9f0179a7a2001a1bbbaa58197d7aa7801e993dea9d70734041e46cf6e66c8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "Lean bridges A18 (ZeroSum+DivThree+Certificate) needing toolchain install"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "k>=38 for m=7",
+  "m>=8 z=2"
+ ],
+ "parent_commit": "a127e665cedb947853d96ee3ad92d2cb64cb926b",
+ "summary": "Direct-iteration brute force reproduces the m=7 z=2 last gap k=36 (1 missing) and full image at k=34 and 37. Same model; not independent verification.",
+ "topic": "b20-bruteforce-z2-m7-gap36"
+}
