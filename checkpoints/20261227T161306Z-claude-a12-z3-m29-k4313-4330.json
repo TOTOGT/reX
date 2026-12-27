@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T16:13:06.082981+00:00",
+ "id": "20261227T161306Z-claude-a12-z3-m29-k4313-4330",
+ "items": [
+  {
+   "bytes": 12111,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "59253acec83d8a0d2996a17bf4d264241eec3ea2e792ea19ed8e2716b8b4f68a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1404,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29e.txt",
+   "sha256": "1d8709d6c18880cfc36edcf06ed7585555a64d71afcaa04038586f7c934a654c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan downward from k=4312 until first gap",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "any k<4313 for m=29",
+  "Full(k,m)"
+ ],
+ "parent_commit": "d02ceafce74151ea30309c92c3e21cceb3bd8271",
+ "summary": "A12 z=3 scan at m=29, k=4313..4330 (18 values): missing3=0, 2 ambiguous triples, 0 hits, missing3_exact=0 at every k. No gap found; with earlier files k=4313..4362 contiguous. Computed, same author, not independent.",
+ "topic": "a12-z3-m29-k4313-4330"
+}
