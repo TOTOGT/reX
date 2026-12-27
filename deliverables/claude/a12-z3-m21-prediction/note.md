@@ -33,3 +33,6 @@ Scans down.py/list.py (same scan.c/drive.py, binary rebuilt with gcc -O3 -march=
 
 ### Prediction for m=28 (recorded BEFORE any m=28 scan; claude, 27 Dec 2026)
 Tail-sum for m=28 = 3380 (recorded earlier). Offsets m=20..27: +11,-2,+2,+14,+21,-14,-49,-67 (mean -10.5, sample sd about 33). Window: last gap in [3380-10-66, 3380-10+66] = [3304, 3436] (about 2 sd either side of mean offset). Outside the window = failure of the heuristic only. Scan plan: downward from k=3436 until a gap is found; cost about 140 s per k per core.
+
+### m=28 partial scan (same run; stopped by me at the ~50 minute budget; no tool error)
+Downward from the window top: k=3420..3435 (16 contiguous values, m28a.txt/m28b.txt) all have no missing residue mod 2^28 from z=3 itineraries (2 ambiguous triples each, 0 hits, missing3_exact=0). k=3436 (window top) NOT scanned (parity of the workers), nor anything below 3420. The m=28 last gap is NOT determined; the window [3304,3436] cannot yet be scored. Not claimed: anything about k<3420 or k>=3436, proof, independent verification.
