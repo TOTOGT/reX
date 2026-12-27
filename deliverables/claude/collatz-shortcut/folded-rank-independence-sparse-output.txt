@@ -1,0 +1,11 @@
+m 2 functionals 6 formula 6 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 3 functionals 14 formula 14 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 4 functionals 46 formula 46 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 5 functionals 174 formula 174 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 6 functionals 686 formula 686 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 7 functionals 2734 formula 2734 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 8 functionals 10926 formula 10926 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 9 functionals 43694 formula 43694 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 10 functionals 174766 formula 174766 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 11 functionals 699054 formula 699054 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
+m 12 functionals 2796206 formula 2796206 nonzero off-diagonal Gram entries 0 min diagonal 2 OK
