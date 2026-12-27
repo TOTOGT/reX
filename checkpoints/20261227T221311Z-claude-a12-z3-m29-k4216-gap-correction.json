@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T22:13:11.623784+00:00",
+ "id": "20261227T221311Z-claude-a12-z3-m29-k4216-gap-correction",
+ "items": [
+  {
+   "bytes": 518,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29m.txt",
+   "sha256": "61016a3e099d4ba091d1b9341ccdee7924969cf25b94023effdc3db80c4e5ca6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "independent-code re-run of m=29 gaps k=4216 and k=4239",
+  "m=29 scan below k=4214 (k=4213 downward)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4214",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification",
+  "k=4216 re-run"
+ ],
+ "parent_commit": "ce62b386fecd0dbf7267a92b430d51822360a493",
+ "summary": "CORRECTION to checkpoint 20261227T221302Z (which wrongly said no gap): scan k=4214..4219 at m=29 finds ONE gap at k=4216, MISSING=[171943541] (scan.c, ambiguous accepts resolved exactly, 0 hits); k=4214,4215,4217,4218,4219 have none. Contiguous k=4214..4362 now has gaps at k=4216,4239,4260,4282,4290. Computed, same author, not independent verification, not proof; k=4216 not re-run with independent code.",
+ "topic": "a12-z3-m29-k4216-gap-correction"
+}
