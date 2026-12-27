@@ -1,0 +1,40 @@
+m=26 k=1960 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[10405781, 67094606]
+m=26 k=1961 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1962 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1963 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1964 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1965 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1966 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1967 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1514063]
+m=26 k=1968 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[13603391]
+m=26 k=1969 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[38513333]
+m=26 k=1970 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1971 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[19730888]
+m=26 k=1972 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1973 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[62035382]
+m=26 k=1974 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1975 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1976 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1977 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1978 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[33491411]
+m=26 k=1979 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1980 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1981 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1982 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1983 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1984 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1985 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[59761586]
+m=26 k=1986 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1987 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[20599142]
+m=26 k=1988 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1989 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1990 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1991 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1992 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[1024014, 33080010]
+m=26 k=1993 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1994 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[17452384]
+m=26 k=1995 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1996 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1997 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=26 k=1998 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[65842768]
+m=26 k=1999 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
