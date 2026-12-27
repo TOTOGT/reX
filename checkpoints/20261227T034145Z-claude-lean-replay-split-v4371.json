@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T03:41:45.196680+00:00",
+ "id": "20261227T034145Z-claude-lean-replay-split-v4371",
+ "items": [
+  {
+   "bytes": 2530,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/note.md",
+   "sha256": "f094188633c9dca1970563585b7a9732246ec4f1b7078aeee2416603ceeb5dfa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4437,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/replay_results.jsonl",
+   "sha256": "a1cee50c1d7d5a5ae94a86ec210c5255c4e695e2d7931c41cf9d1b7d8674bae9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 338,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/axioms_wit6_wit7.txt",
+   "sha256": "85205e7b5318e3723c26a0d360f0546a3c23742dfab084c0c90f8307a68b1517",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 180,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/audit_label8_9_recrank.txt",
+   "sha256": "b29d1244a6d5db00fd65c4a410dfa2277bc9ace256b2d2fb1f65211e9419822b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1708,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/build.py",
+   "sha256": "e06fffb17a4b32407d3d1004aa37a7929ccda5bfa7211475094629939645aa88",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "ComplementLowerInst2m15 split rebuild",
+  "NonFullGeneric via split pieces only; G2 a>=21 disk-backed chain",
+  "A15 hand argument (open)",
+  "pick next unclaimed task from deliverables/chatgpt/2026-12-25-collatz-research-queue/RESEARCH-QUEUE.md"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity",
+  "unsplit NonFullGeneric/ComplementLowerInst2"
+ ],
+ "parent_commit": "8d2905e4b20cfded1ac5fc698b17cc9e248a588a",
+ "summary": "Rebuilt on Lean 4.37.1/Mathlib v4.37.1 the split versions of previously memory-killed modules: CutMatWit6Split, CutMatWit7 (Base,R0-R7,Final), Label8Split, then Label9, PfullGenericInst, RecRankInst4/5: rc=0, no sorry; declaration-level axioms only propext/Classical.choice/Quot.sound. Unsplit NonFullGeneric still killed (rc=137). Same-author rebuild.",
+ "topic": "lean-replay-split-v4371"
+}

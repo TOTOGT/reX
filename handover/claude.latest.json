@@ -1,6 +1,6 @@
 {
- "latest": "20261227T032428Z-claude-lean-replay-v4371-axiom-audit",
- "checkpoint": "checkpoints/20261227T032428Z-claude-lean-replay-v4371-axiom-audit.json",
- "checkpoint_sha256": "f08d95edd347620cdce9b008da23da457355b95f1b8cf67553aa958a35f8bffd",
+ "latest": "20261227T034145Z-claude-lean-replay-split-v4371",
+ "checkpoint": "checkpoints/20261227T034145Z-claude-lean-replay-split-v4371.json",
+ "checkpoint_sha256": "bcf551e88cf1d16852337d3895e6c052e74307b77a7d6914312f24413c467e52",
  "branch": "claude/work"
 }

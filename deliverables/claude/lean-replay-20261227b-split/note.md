@@ -7,3 +7,9 @@ Result (replay_results.jsonl): all 23 modules rc=0, 0 errors, 0 `sorry`.
 Axioms (axioms_wit6_wit7.txt): CutFolded.full_22_6, rank_cutMat_22_6 (= 686 for all k >= 22), full_39_7, rank_cutMat_39_7 (= 2734 for all k >= 39) each depend only on [propext, Classical.choice, Quot.sound].
 CutMatWit6Split and CutMatWit7Final cannot be imported together (both define CutFolded.witOK), so they were audited in separate environments.
 Not claimed: statement fidelity, independence, the unsplit originals (still memory-killed here).
+
+## Second part: Label8 chain
+Label8Split.lean (b19-oom-split; it imports NonFullGenericBase, NonFullGeneric16 and reproduces the declarations of Label8 plus labOK12) compiles, rc=0, no sorry. build.py substitutes `import Label8Split` for `import Label8` in scratch copies only, which is valid because Label8Split defines the same declaration names used downstream. With that, Label9, PfullGenericInst, RecRankInst4, RecRankInst5 (and CutMatWit5) compile: rc=0, 0 errors, 0 sorry.
+Declaration-level audit (audit_label8_9_recrank.txt, Lean.collectAxioms over every declaration of the module): Label8Split 12 decls, Label9 11, PfullGenericInst 1, RecRankInst4 11, RecRankInst5 7; nonstd=0 in each (only propext/Classical.choice/Quot.sound).
+Still memory-killed (rc=137, ~67 s, cgroup limit): the unsplit NonFullGeneric.lean; its split pieces NonFullGenericBase/NonFullGeneric16 are what Label8Split uses. ComplementLowerInst2 (unsplit) not retried; ComplementLowerInst2m15 split exists in b19-oom-split and was not rebuilt here. PiLawBridge still lacks RamanujanJordan.
+Not claimed: statement fidelity, independence, that Label8Split is equivalent to Label8 beyond sharing declaration names used downstream (the downstream modules type-checked against it).

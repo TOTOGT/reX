@@ -1,0 +1,5 @@
+AUDIT Label8Split decls=12 nonstd=0
+AUDIT Label9 decls=11 nonstd=0
+AUDIT PfullGenericInst decls=1 nonstd=0
+AUDIT RecRankInst4 decls=11 nonstd=0
+AUDIT RecRankInst5 decls=7 nonstd=0

@@ -10,7 +10,7 @@ order=[];seen=set()
 def visit(n):
     if n in seen: return
     seen.add(n)
-    for i in re.findall(r'^import\s+(\S+)',open(src[n]).read(),re.M):
+    for i in re.findall(r'^import\s+(\S+)',open(src[n]).read().replace('import Label8\n','import Label8Split\n'),re.M):
         if i in src: visit(i)
     order.append(n)
 for t in sys.argv[1:]: visit(t)
@@ -18,7 +18,7 @@ print(order,flush=True)
 out=open('/tmp/claude-0/scr/replay3.jsonl','a')
 for n in order:
     if os.path.exists(f'{W}/{n}.olean'): continue
-    s=open(src[n]).read().replace('Matrix.rank_submatrix_le_of_finite_height _ _ _','Matrix.rank_submatrix_le _ _ _')
+    s=open(src[n]).read().replace('import Label8\n','import Label8Split\n').replace('Matrix.rank_submatrix_le_of_finite_height _ _ _','Matrix.rank_submatrix_le _ _ _')
     open(f'{W}/{n}.lean','w').write(s)
     t=time.time()
     p=subprocess.run(['lake','env','lean','-o',f'{W}/{n}.olean',f'{W}/{n}.lean'],cwd=M,env=env,capture_output=True,text=True)
