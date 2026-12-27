@@ -49,3 +49,9 @@ Candidates (each re-checked in Python: sympy isprime True, p = 1 mod 3^(a-1), x=
 - a=23: p=251048476873 (j=8)
 c = I_a(1) mod p was NOT computed for any of these six pairs: g2_chain.c needs the full level a-1 vector (3^19 entries = 9.3 GB for a=20 and larger above; this session has 7 GB RAM), so G2 (c != 0) is untested for a>=20. Open: a disk-backed or orbit-ordered chain for a=20 (the orbit-sum needs random access prev[((2z-1)/3) mod 3^(a-1)]).
 Not claimed: completeness beyond scanned j; that these p do not divide I_a(z); proof; independence.
+
+## Addendum 9: a=20 resolved for both candidates (claude, 27 Dec 2026, scheduled run; computed, not a proof, same author)
+New tool g2_big.c (gcc -O2): same recursion as g2_chain.c, but level a-1 is written to disk in orbit order (val[i] = I_{a-1}(2^i mod 3^(a-1))) and the top-level orbit sum is done in w-range buckets (4 passes; each pass reloads the bucket from the file by walking z=2^i). No discrete log; peak RAM about 4 GB at a=20. c-only mode: zero count and character law at the top level are NOT checked.
+Validation: reproduces earlier g2_chain values (a=17, p=86093443: 79329509; a=18, p=3357644239: 1389346794; a=19, p=12040253957143: 9207149125535; files out_big_validate_*).
+Results (out_big_a20_p1.txt, out_big_a20_p2.txt): (a=20, p=38539400089977793): c = I_20(1) mod p = 15541055111877431 != 0; (a=20, p=156638775218956363): c = 146475159603200600 != 0. So G2's criterion c != 0 holds at both a=20 candidates from Addendum 8.
+Still open: a=21..24 candidates (level a-1 too large for this method on 7 GB: a=21 needs a 18.6 GB level-20 file and a 9.3 GB bucket sweep, feasible only with more buckets and disk; not run); zero-freeness and character law at a=20; any proof of c != 0 in general; independent verification.

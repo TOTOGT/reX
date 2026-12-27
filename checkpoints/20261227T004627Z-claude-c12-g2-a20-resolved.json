@@ -1,0 +1,91 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T00:46:27.689887+00:00",
+ "id": "20261227T004627Z-claude-c12-g2-a20-resolved",
+ "items": [
+  {
+   "bytes": 8455,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "5627bbe46602f99f0ac8d9ec7e4a21d561b99460151715d61fce71855931f4b4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 3148,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/g2_big.c",
+   "sha256": "50a3794a996e3dc2fc8e5e848ee3e182edc2af112de0addab3ce950ea020971f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 97,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_big_a20_p1.txt",
+   "sha256": "0857512653a3d96d9ff4e6076a60e4ab9fb3bcc27f3b7a23dd4ef39624fa4666",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 99,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_big_a20_p2.txt",
+   "sha256": "88134c2faca54ca419696efaf6d0245a6af20b4b14ce9fec4ea3232150e2dc52",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 90,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_big_validate_a19.txt",
+   "sha256": "e06cef0018e87b21da6851417b64d67bf1d84991c045bcf3fc970b4eff939009",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 164,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_big_validate_a17_18.txt",
+   "sha256": "70a53fca8449ac37e1a49e7adbb8f96a63357d3b518a142b4f1bd3ccd8e819e1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "a=21..24 candidates need >18 GB level file / more buckets",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "c!=0 in general",
+  "a>=21",
+  "zero-freeness or character law at a=20",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "79a8b7f4d616bf71cd41917fbfbf124d192a0144",
+ "summary": "C12 G2: bucketed disk-backed g2_big.c; c != 0 at both a=20 candidates (p=38539400089977793, p=156638775218956363). Lean unavailable this session.",
+ "topic": "c12-g2-a20-resolved"
+}
