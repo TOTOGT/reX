@@ -7,3 +7,5 @@ Result: the number of missing residues for z=3 agrees with the "missing3" column
 - m=10: k=28..33: 55,31,28,17,15,7 missing, equal to the original m10_low.txt.
 Not checked: m=10 k=34..41 (including the isolated gap at k=40, beyond brute-force reach here), m>=11, z=2, and persistence beyond the stated k. Only the z=3 columns were compared.
 Build/run: gcc -O2 -fopenmp -o brute3 brute3.c; ./brute3 m k 3.
+
+Addendum (z=2): the same brute3 with Z=2 (out_z2.txt): m=6 k=12..33 and m=7 k=25..33, 31 values that also appear in m6.txt/m7.txt: 0 differences in missing2. Reproduces the m=6 z=2 last gap k=25 (full 26..33; k=22 full, 23..25 have gaps). The m=7 z=2 last gap (36) is beyond brute-force reach here (k<=33 run); m=8..10 z=2 not checked.
