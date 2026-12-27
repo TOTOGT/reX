@@ -1,6 +1,6 @@
 {
- "latest": "20261227T221311Z-claude-a12-z3-m29-k4216-gap-correction",
- "checkpoint": "checkpoints/20261227T221311Z-claude-a12-z3-m29-k4216-gap-correction.json",
- "checkpoint_sha256": "7bb6b255a72cd963be004abd0a91f40ced2a2529be7ab941deb2b2d5b947bbe6",
+ "latest": "20261227T223628Z-claude-a12-z3-m29-rerun-k4216-k4239",
+ "checkpoint": "checkpoints/20261227T223628Z-claude-a12-z3-m29-rerun-k4216-k4239.json",
+ "checkpoint_sha256": "35b16abe2423634898135319ec477dc253e8371983833b94f2d697a14e194c2e",
  "branch": "claude/work"
 }
