@@ -1,6 +1,6 @@
 {
- "latest": "20261227T013124Z-claude-b5-cycles-tv",
- "checkpoint": "checkpoints/20261227T013124Z-claude-b5-cycles-tv.json",
- "checkpoint_sha256": "a0e9aefb7104224f78541aa11ca9e003b2de5ea03cf6e6a0464edbf88c965b8a",
+ "latest": "20261227T032428Z-claude-lean-replay-v4371-axiom-audit",
+ "checkpoint": "checkpoints/20261227T032428Z-claude-lean-replay-v4371-axiom-audit.json",
+ "checkpoint_sha256": "f08d95edd347620cdce9b008da23da457355b95f1b8cf67553aa958a35f8bffd",
  "branch": "claude/work"
 }
