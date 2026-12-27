@@ -1,0 +1,160 @@
+m=21 k=540 missing3=7 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=7
+m=21 k=541 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[515316, 794327, 837130, 1525096]
+m=21 k=542 missing3=9 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=9
+m=21 k=543 missing3=11 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=11
+m=21 k=544 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[314202, 825707, 957891, 1891302, 2077319]
+m=21 k=545 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=21 k=546 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=21 k=547 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[212698, 1483056]
+m=21 k=548 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[165593, 177388, 1089545, 1672588]
+m=21 k=549 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[488633, 658590, 1480416, 1539372]
+m=21 k=550 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[455706, 547296, 652213, 657045, 1801979]
+m=21 k=551 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[95153, 1480865, 1678696]
+m=21 k=552 missing3=7 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=7
+m=21 k=553 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[75645, 596832, 783608, 1587290, 1737548]
+m=21 k=554 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[530650, 833025, 1363545, 1564647]
+m=21 k=555 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[1534358, 2029684]
+m=21 k=556 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[705717, 1055276]
+m=21 k=557 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[445138]
+m=21 k=558 missing3=7 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=7
+m=21 k=559 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[753693, 1388848, 2034131]
+m=21 k=560 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[554595]
+m=21 k=561 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=562 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[485450, 537956]
+m=21 k=563 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[1528765, 1579505]
+m=21 k=564 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1103217]
+m=21 k=565 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=566 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1379333]
+m=21 k=567 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[749985, 1541370]
+m=21 k=568 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[453023, 1963644]
+m=21 k=569 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=570 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=571 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1676778]
+m=21 k=572 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1409579]
+m=21 k=573 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=574 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=575 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[60242]
+m=21 k=576 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=577 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=578 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=579 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=580 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[289983, 1816629]
+m=21 k=581 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=582 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=583 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=584 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=585 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1361077]
+m=21 k=586 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1425355]
+m=21 k=587 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=588 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=589 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=590 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=591 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=592 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1383185]
+m=21 k=593 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[563783]
+m=21 k=594 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=595 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[1233247]
+m=21 k=596 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=597 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=598 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=599 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=600 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=601 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=602 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=603 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=604 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=605 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=606 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[39363]
+m=21 k=607 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=608 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=609 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=610 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=611 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=612 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=613 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=614 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=615 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=616 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=617 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=618 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=619 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=620 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=621 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=622 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=623 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=624 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=625 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=626 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=627 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=628 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=629 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=630 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=631 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=632 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=633 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=634 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=635 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=636 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=637 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=638 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=639 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=640 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=641 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=642 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=643 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=644 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=645 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=646 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=647 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=648 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=649 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=650 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=651 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=652 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=653 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=654 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=655 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=656 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=657 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=658 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=659 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=660 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=661 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=662 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=663 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=664 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=665 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=666 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=667 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=668 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=669 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=670 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=671 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=672 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=673 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=674 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=675 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=676 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=677 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=678 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=679 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=680 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=681 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=682 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=683 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=684 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=685 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=686 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=687 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=688 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=689 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=690 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=691 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=692 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=693 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=694 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=695 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=696 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=697 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=698 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=21 k=699 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
