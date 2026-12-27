@@ -1,6 +1,6 @@
 {
- "latest": "20261227T004732Z-claude-c11-stationary-a6-modular",
- "checkpoint": "checkpoints/20261227T004732Z-claude-c11-stationary-a6-modular.json",
- "checkpoint_sha256": "247bf765ddab701b5ffc34bd36d5f199f0a09c22cead06ba222e5d390d1621c4",
+ "latest": "20261227T004802Z-claude-b3-replay-refresh",
+ "checkpoint": "checkpoints/20261227T004802Z-claude-b3-replay-refresh.json",
+ "checkpoint_sha256": "117cd3d9d2c83d324085ec5f4d3f85d71d88bbfac774fa969e7fa576f5765367",
  "branch": "claude/work"
 }
