@@ -11,3 +11,11 @@ Last k with a gap (first full k after it), scanned ranges in parentheses:
 Agreement: the z=2 last-gap values 25, 36, 60, 99, 146 reproduce the earlier a12-two-zero-image-1226 results (independent code path: here by the r/c formula, there by the D(z1,z2) formula).
 Observation: the z=3 image alone is, in the scanned range, permanently full after k=12,17,22,29,40 (m=6..10), i.e. 2.1, 2.1, 2.7, 3.4, 3.7 times earlier than the z=2 last gap (25,36,60,99,146), and 1.8, 2.3, 3.2, 4.7, 6.6 times below k*(m)=22,39,71,136,264. It is not monotone in k (m=10: gap at k=40 after full k=36..39). At the last gap, C(k,3)/2^m = 3.44, 5.31, 6.02, 7.14, 9.65 (m=6..10), growing roughly like ln M plus fluctuation, as the pair count did for z=2.
 Not claimed: persistence beyond the scanned k (scans end at 49, 69, 89, 109, 148), a proof of coverage for any z, m>=11, that the key classes with other odd counts behave the same, or that full image of one z gives Full(k,m) for the key set (that requires the lifting/persistence statements of the Lean chain).
+
+## Extension to m=11..14, z=3 only (three_only.py; m11_z3.txt..m14_z3.txt; same endpoint code)
+Last k with a gap in the z=3 image (1 residue missing in each case), scan range, C(k,3)/2^m there:
+m=11: k=48 (scan 40..79; full for 49..79); 8.45
+m=12: k=65 (scan 55..99; full for 66..99); 10.66
+m=13: k=84 (scan 70..129; full for 85..129); 11.63
+m=14: k=101 (scan 85..149; full for 102..149); 10.17
+Sequence of z=3 last gaps for m=6..14: 12,17,22,29,40,48,65,84,101; k*(m) for m=11..14 is 521, 1034, 2056, 4107, so the z=3 image alone is full from about k*/10, k*/16, k*/24, k*/40 on in the scanned ranges. Scans end at 79, 99, 129, 149 (finite cutoffs); lower ends of the m=11..14 scans (40, 55, 70, 85) lie below the last gap found. Not claimed: persistence beyond the scan, a proof, or that z=3 coverage gives Full(k,m).
