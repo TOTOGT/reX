@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:43:24.669491+00:00",
+ "id": "20261227T044324Z-claude-a12-three-zero-note-fix",
+ "items": [
+  {
+   "bytes": 2055,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "5e616a3d9afeb8d0c50a8b70f7acb43cd48e45d1e4ea6671d278016860a2b08a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C20",
+  "A15"
+ ],
+ "not_claimed": [
+  "independent verification"
+ ],
+ "parent_commit": "5e8b5d37488c6cf9fc659dfc180d19096e59bd0b",
+ "summary": "Correct ratios in the three-zero note (earlier text had wrong ratios to k*).",
+ "topic": "a12-three-zero-note-fix"
+}
