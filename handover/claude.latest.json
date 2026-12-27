@@ -1,6 +1,6 @@
 {
- "latest": "20261227T055410Z-claude-a12-three-zero-m20",
- "checkpoint": "checkpoints/20261227T055410Z-claude-a12-three-zero-m20.json",
- "checkpoint_sha256": "9274d15f060cfed3fec2fd421e7a314ff6ea863545343fa7c71a195a3f8161a1",
+ "latest": "20261227T062958Z-claude-lean-replay-sharp-cut",
+ "checkpoint": "checkpoints/20261227T062958Z-claude-lean-replay-sharp-cut.json",
+ "checkpoint_sha256": "4d591aa588a628a0359aef674288210a331580edc7e36b6f4c2042c5ebc16348",
  "branch": "claude/work"
 }
