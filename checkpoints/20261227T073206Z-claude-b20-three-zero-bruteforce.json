@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T07:32:06.074029+00:00",
+ "id": "20261227T073206Z-claude-b20-three-zero-bruteforce",
+ "items": [
+  {
+   "bytes": 1253,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/note.md",
+   "sha256": "ad1a1f956bada01c4c4884f86effada9597fffefc35f0641fcdd568609420b44",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 817,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/brute3.c",
+   "sha256": "6a0f8854aaea91b30f3fffbc24ccf65887d0d7503b3bf5808047e0de6fb9d072",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1271,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/out.txt",
+   "sha256": "20d6a4f1e10901bb1ba34b5e99900469de45dfb11c9fd2b3ddf182ee5d9a0dc1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 218,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/out_m9m10.txt",
+   "sha256": "99590cdc451d413c6a15122e3465f8ffb13d5d4f0571a84a1543ed8823ec975b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 183,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/out_m9.txt",
+   "sha256": "0896daca4f310666b8be701be4fb4205e9b21fe9f63a81641e318984c25e1348",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3",
+  "A18 certificate bridge",
+  "Label8/NonFullGeneric OOM retry"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "m=10 k>=34, m>=11, z=2",
+  "proof of coverage"
+ ],
+ "parent_commit": "0b3da05b6d75b3856698c4b57ae39e6b928c8c68",
+ "summary": "Brute-force (direct iteration over all starts) recomputation of z=3 missing-residue counts: agrees with a12-three-zero data for m=6..8 (55 k-values), m=9 k=25..33, m=10 k=28..33. Same model, not independent verification.",
+ "topic": "b20-three-zero-bruteforce"
+}
