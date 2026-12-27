@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T09:36:39.862568+00:00",
+ "id": "20261227T093639Z-claude-a12-z3-m26-m27-prediction",
+ "items": [
+  {
+   "bytes": 754,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26-completion.md",
+   "sha256": "f556f615a7500b17071857e8c3271030f8d1d5496c2dc19ab9e1dba56224fcb9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26e.txt",
+   "sha256": "6a99a2027d269bb0e7505d747bc2e0ddf8f3687fbbe3a02e9fd6d60cf8dfc8ef",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26f.txt",
+   "sha256": "df1898ade54ce03a82bc9a667efb3313fc287ec5c57c2370d311f7a23b50af23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26-k2093.txt",
+   "sha256": "c9e593b6ee0e7160cef671ba5eb68381061a2325810ea731b42979e2451a9c32",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4967,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b8c26c02ca33f5ec044926be00ab1be9f2f91f6bcfa8b3f6371e50bd77353501",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "scan m=27 around k=2574..2699 and check the recorded window",
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "k outside 1960..2149",
+  "persistence",
+  "m>=27",
+  "proof"
+ ],
+ "parent_commit": "f386af366845e251bd477cf4f48cde86ad5f8022",
+ "summary": "m=26 z=3 scan completed for k=2093..2109 and 2134..2149: no missing residue; scanned range 1960..2149 complete, last gap k=2026. Computed, same author, not independent. Prediction window [2574,2699] for the m=27 z=3 last gap recorded before any scan.",
+ "topic": "a12-z3-m26-m27-prediction"
+}
