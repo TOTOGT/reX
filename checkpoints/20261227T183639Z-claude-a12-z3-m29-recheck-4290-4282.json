@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T18:36:39.710041+00:00",
+ "id": "20261227T183639Z-claude-a12-z3-m29-recheck-4290-4282",
+ "items": [
+  {
+   "bytes": 1152,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/note.md",
+   "sha256": "de09adca93936638b1a894afb69886aee8f5564dc3dc3c3fbe05f49133d507fd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1450,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/rescan.c",
+   "sha256": "7074fc1da7ce8e85e628cb3c775bd4f94ac2ced47d4c59f44d38cce926b3efbd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1449,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/recheck.py",
+   "sha256": "7bdc66a891e00fd9d212b59b9dd8cc769ebec02b937750ae4ad63f528d0d115a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 84,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/k4290.txt",
+   "sha256": "7adafac997ae083c4c75dfc648bad6c8687f29a00e633b6acf9937b5f138322d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 85,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/k4282.txt",
+   "sha256": "9e2dbade3ea5f655cfe6e50a136a5d7daeedc80f261b1b2e5da342ecdc210924",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4279",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent-author verification",
+  "proof",
+  "gaps below k=4279 or above k=4362",
+  "Full(k,m)"
+ ],
+ "parent_commit": "881fe5599cf0d112899f0aec7f5ea47e10e00c89",
+ "summary": "Re-ran the m=29 z=3 gaps k=4290 (43403350) and k=4282 (351514784) with a freshly written scanner (F=90 fixed point, own table and exact()); both reproduce exactly. Validated on m=12 k=65 and m=20 k=485. Same author, different code; not independent verification.",
+ "topic": "a12-z3-m29-recheck-4290-4282"
+}
