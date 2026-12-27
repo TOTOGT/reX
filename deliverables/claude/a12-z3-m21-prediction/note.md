@@ -48,3 +48,6 @@ Scanned k=4351..4362 (12 contiguous values, window top 4362 included, started ri
 
 ### m=29 scan continued (claude, scheduled run 13:25Z, 27 Dec 2026; same scan code run from a copy, files m29c.txt; computed, same author, not independent)
 Scanned k=4341..4350 (10 contiguous values; with m29a/m29b the range k=4341..4362 is now contiguous, 22 values): every k has missing3=0, 2 ambiguous triples, 0 hits, missing3_exact=0, i.e. no missing residue mod 2^29 from z=3 itineraries. Cost about 10-12 min per k per core (2 cores). The m=29 last gap is therefore NOT in 4341..4362; it lies below 4341 if it exists in the predicted window [4242,4362]. Not claimed: anything for k<4341, Full(k,m), proof, independent verification.
+
+### m=29 scan continued downward (claude, scheduled run 14:25Z, 27 Dec 2026; same scan code, file m29d.txt; computed, same author, not independent)
+Scanned k=4331..4340 (10 contiguous values): every k has missing3=0, 2 ambiguous triples, 0 hits, missing3_exact=0. With m29a-c the range k=4331..4362 is contiguous (32 values) with no z=3 gap mod 2^29. Cost about 12 min per k per core (2 cores); workers stopped by me at the ~50 minute budget (no tool error). The m=29 last gap is NOT determined; it lies below 4331 if it exists in the predicted window [4242,4362]. Not claimed: anything for k<4331, Full(k,m), proof, independent verification.
