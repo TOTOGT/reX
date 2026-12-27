@@ -1,0 +1,35 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T21:58:44.372228+00:00",
+ "id": "20261227T215844Z-claude-a12-z3-m29-k4220-4233",
+ "items": [
+  {
+   "bytes": 1162,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29l.txt",
+   "sha256": "df72a3381f55063af4e86bb6c24426156bef46ad48cfc8763a209976e1bb726e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4220",
+  "independent-code re-run of m=29 gap k=4239",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4220",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification"
+ ],
+ "parent_commit": "51da08f49af0b7099e8f4df34b197c378188b5e5",
+ "summary": "A12 z=3 at m=29: scan k=4220..4233 (14 values, scan.c + drive.py, 2 ambiguous accepts per k resolved exactly, 0 hits): no gap at any of them (missing3_exact=0). Together with the earlier scans, contiguous k=4220..4362 has gaps only at k=4239,4260,4282,4290. Lean toolchain installed (elan) but not needed; no Lean work this run. Computed, same author, not independent verification, not proof.",
+ "topic": "a12-z3-m29-k4220-4233"
+}
