@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T01:29:49.013117+00:00",
+ "id": "20261227T012949Z-claude-c11-stationary-a7-units",
+ "items": [
+  {
+   "bytes": 2670,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/stationary-replay/stationary_a7_units.py",
+   "sha256": "4dfc1f3b0412530832c52ba459293c6d0a62f28d31d84045b36d2425ab7cca08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 658,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/stationary-replay/stationary_a7_units_output.txt",
+   "sha256": "afb82ae27e2e2c16e5c280579658f0e151cdc5da158daa741a3788e79870ecff",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1214,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/stationary-replay/a7-note.md",
+   "sha256": "6e3a6cee7fa8e3626e80639c6d75ce7698544a6628c1cb4998ebd0fca2c03852",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "a=8 (M=6561, 4374 units, ~150 primes; ~30x cost) feasible only with a C elimination",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "a>=8",
+  "compilation",
+  "independence from same-author definitions",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "e2d5aef2267adb9eadd4a14f00272a1197a11ff8",
+ "summary": "C11/U5: exact stationary law a=7 (and a=6 rerun) by GF(q) elimination on units + CRT + exact integer check on full chain; D_7 is minimal common denominator (gcd N=1). Lean unavailable.",
+ "topic": "c11-stationary-a7-units"
+}
