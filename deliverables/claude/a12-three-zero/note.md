@@ -19,3 +19,10 @@ m=12: k=65 (scan 55..99; full for 66..99); 10.66
 m=13: k=84 (scan 70..129; full for 85..129); 11.63
 m=14: k=101 (scan 85..149; full for 102..149); 10.17
 Sequence of z=3 last gaps for m=6..14: 12,17,22,29,40,48,65,84,101; k*(m) for m=11..14 is 521, 1034, 2056, 4107, so the z=3 image alone is full from about k*/10, k*/16, k*/24, k*/40 on in the scanned ranges. Scans end at 79, 99, 129, 149 (finite cutoffs); lower ends of the m=11..14 scans (40, 55, 70, 85) lie below the last gap found. Not claimed: persistence beyond the scan, a proof, or that z=3 coverage gives Full(k,m).
+
+## Extension to m=15..18, z=3 (three_fast.py: closed-form run sums, selfcheck vs the plain endpoint code for all triples k=4..14 at m=5,8, and identical output to three_only on m=12 k=60..69)
+m=15: last gap k=137 (1 missing; scan 100..174, full 138..174), C(k,3)/M = 12.79
+m=16: last gap k=166 (2 missing; scan 130..214, full 167..214), 11.42
+m=17: last gap k=218 (1 missing; scan 150..259, full 219..259), 12.99
+m=18: last gap k=291 (1 missing; scan 200..328, full 292..328), 15.51
+Sequence of z=3 last gaps m=6..18: 12,17,22,29,40,48,65,84,101,137,166,218,291. k*(m)=d+c+1 (d=2^(m-2), c=min{j:3^j>=2^(m+1)}), computed here: 8204, 16396, 32781, 65549 for m=15..18, so the last z=3 gap is 1.7%, 1.0%, 0.67%, 0.44% of k*. The last gap grows by a factor of about 1.3 per level while k* doubles. Scans end at 174, 214, 259, 328 (finite cutoffs); no persistence beyond them is claimed; z=3 coverage is not shown to imply Full(k,m).

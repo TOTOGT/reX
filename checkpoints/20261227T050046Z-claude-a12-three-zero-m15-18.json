@@ -1,0 +1,88 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T05:00:46.975694+00:00",
+ "id": "20261227T050046Z-claude-a12-three-zero-m15-18",
+ "items": [
+  {
+   "bytes": 3805,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "12ed986bbc86e985d7d97b05e738bb5afc7e986de570ee9ab0ac682d47035430",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1935,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/three_fast.py",
+   "sha256": "c748b4eaac27fc1a5966b46daa1ce5b31b41f55b7efd266a87cf7fe84544b94d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m15_z3.txt",
+   "sha256": "304333f3f98c7290d5ef726f5007ceaa8d0ad400ca894009a15b7fa03f92665b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1917,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m16_z3.txt",
+   "sha256": "e9bb87b4f37dd1c156fa829509fbeb50addd2779ddebbd647e025a0584e48669",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2519,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m17_z3.txt",
+   "sha256": "ec27428e918909af67136a9738b00bc98fedcfd909bbb9f85c48a0b51cdd5550",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2971,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m18_z3.txt",
+   "sha256": "f3ac39e397d342155cdcd22bab3797556cfcd112a5f3838ee9886d167e6278ab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "z=3 hand argument via run-sum formula",
+  "C20",
+  "A15"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "179df307d7ea6ef181a7c873462626ab79736737",
+ "summary": "z=3 image last gap m=15..18: k=137,166,218,291 (fast closed-form scanner, cross-checked vs plain code); 0.4-1.7% of k*.",
+ "topic": "a12-three-zero-m15-18"
+}
