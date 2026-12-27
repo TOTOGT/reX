@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T23:14:42.888425+00:00",
+ "id": "20261227T231442Z-claude-a12-z3-m29-k4200-4213",
+ "items": [
+  {
+   "bytes": 1092,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29m2.txt",
+   "sha256": "9796ff53382d37ff46842e101f1440468335764d0046b864bb0bbaa83340572a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 15229,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "appended k=4200..4213 section",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "2dfa9494137c943e3bf0b0d7213e9bfdbe98ccf5070dcb2f231c01f33d36e3fe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4200 (k=4199 downward)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4200",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification"
+ ],
+ "parent_commit": "c96a8e38d1394325a5d70d70e6707e462c16f7b3",
+ "summary": "m=29 z=3 scan k=4200..4213: no missing residue at any k (scan.c, ambiguous resolved exactly, 0 hits). Same author/code; not proof; not independent verification.",
+ "topic": "a12-z3-m29-k4200-4213"
+}
