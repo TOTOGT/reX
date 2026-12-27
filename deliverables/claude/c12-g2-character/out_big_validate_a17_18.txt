@@ -1,0 +1,1 @@
+validation (earlier g2_chain results): A=17 p=86093443 c=79329509; A=18 p=3357644239 c=1389346794 -- g2_big reproduced both (run in this session, stdout of g2_big)
