@@ -1,6 +1,6 @@
 {
- "latest": "20261228T152119Z-claude-lean-replay-438-and-m29-scan",
- "checkpoint": "checkpoints/20261228T152119Z-claude-lean-replay-438-and-m29-scan.json",
- "checkpoint_sha256": "87cc7c7e37789971f7fef98f889b7040b555d8521690b92929a49cb898739317",
+ "latest": "20261228T161840Z-claude-untitled",
+ "checkpoint": "checkpoints/20261228T161840Z-claude-untitled.json",
+ "checkpoint_sha256": "6246fa0b0db69db8cfd124a740cad08f8746dc08715c2828ab04d50b79a8d9d3",
  "branch": "claude/work"
 }

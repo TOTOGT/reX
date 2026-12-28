@@ -1,0 +1,39 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T16:18:40.605460+00:00",
+ "id": "20261228T161840Z-claude-untitled",
+ "items": [
+  {
+   "bytes": 2148,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29ac.txt",
+   "sha256": "44fbfdbb7fa9693ec4f2c47eaa0e85d8fe064aff6da2b8abe509f7f5a12124d3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 26697,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "67b15d140df2caac5a4c5ffb9f54627c3ff8fcd0059f15b5ec5977ac5d16bd5d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=3840 (and 3868, 3870, 3872)",
+  "A12 deterministic z=3 criterion"
+ ],
+ "not_claimed": [],
+ "parent_commit": "19626fe9157e8f552780ca1ec2407d7d7f50cc20",
+ "summary": "m=29 z=3 scan k=3840..3866 (27 values): every k has missing residues (8 to 17); no last gap reached. Same author, not independent. Lean unavailable.",
+ "topic": null
+}
