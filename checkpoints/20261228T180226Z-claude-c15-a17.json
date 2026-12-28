@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T18:02:26.910330+00:00",
+ "id": "20261228T180226Z-claude-c15-a17",
+ "items": [
+  {
+   "bytes": 973,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/peak_chunk.py",
+   "sha256": "f23c87bf3c1ddfd3f44460a1c9edc6deb04a7dbf9e2351c9fbb45e76c7c090c2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 377,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/peak_chunk_a17_output.txt",
+   "sha256": "da1a345bed26b026a7f884b822e66b8270dc075f555bb3e64e1bca07fc25933e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 892,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/extrap.py",
+   "sha256": "4406804c8234a32b1305bc2e4e6294ccd57141506a706dd1b3582f01511ac9a9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 371,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/extrap_output.txt",
+   "sha256": "0b497001c13c2ef5d411194818faa9c88fce2935f9b234eb5e51896c18ea029a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3876,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "2b3e127d70a914a0b3c70cf524ff396e7a4b4985da74869c13903c56640a50cd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C20/A12 deterministic z=3 criterion",
+  "c_18 would need chunked + ~50 min"
+ ],
+ "not_claimed": [
+  "a>17",
+  "monotonicity for all a",
+  "bound on C",
+  "independent verification"
+ ],
+ "parent_commit": "336731df0eb008f4bc800901d50579c3848c9618",
+ "summary": "C15: c_17=1.462122587 (chunked float64 power iteration, argmax -1), still increasing; extrapolation refreshed (heuristic). Same author, not independent.",
+ "topic": "c15-a17"
+}

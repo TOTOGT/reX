@@ -1,6 +1,7 @@
 # heuristic extrapolation of C = lim c_a from the a=1..16 values (NOT a bound)
 import re
 c=[float(x) for x in re.findall(r"c_a=([0-9.]+)", open("peak_extend_output.txt").read())]
+c+= [float(x) for x in re.findall(r"c_a=([0-9.]+)", open("peak_chunk_a17_output.txt").read())]  # a=17
 d=[c[i+1]-c[i] for i in range(len(c)-1)]      # d[i]=c_{i+2}-c_{i+1}
 print("lag-3 ratios d_{a+3}/d_a (a=c index of increment end):",[round(d[i+3]/d[i],3) for i in range(len(d)-3)])
 for r in (0.3,0.4,0.5,0.6,0.7,0.8):   # assumed per-step geometric ratio of remaining increments

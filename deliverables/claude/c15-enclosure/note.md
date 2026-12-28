@@ -16,3 +16,6 @@ The lag-3 ratios d_{a+3}/d_a of the increments are 0.16-0.36 for a<=16 (last thr
 
 ## Runner-up ratio (runner_up.py, runner_up_output.txt; float64, a=2..13)
 Top residue is -1 mod 3^a at every a. The second-largest value of pi_a divided by the maximum is 0.7273, 0.7414, 0.7499, 0.7508, 0.7520, 0.7520, 0.7525, 0.7523, 0.7525, 0.7523, 0.7524, 0.7524 for a=2..13: it stabilises near 0.7524, so the maximum is separated from the rest by a ratio bounded away from 1 over these levels (numerics only; the runner-up residue changes with a: -7, -7, -10, -91, -136, -1297, -1945, -2917, -4375, -6562, -275563, -413344). Not claimed for a>13.
+
+## a=17 (peak_chunk.py, peak_chunk_a17_output.txt; chunked, 83 iterations, stop at M*max|Δ|<5e-13)
+c_17 = 1.462122587053 (argmax -1, sum of pi 1 to 15 digits), increment c_17-c_16 = 5.93e-5 (ratio 0.71 to the previous increment 8.36e-5). A first run with threshold 1e-13 stalled at the rounding floor (about 2e-13) and was killed without output; the reported run used 5e-13. extrap.py now includes a=17: updated heuristic estimates are in extrap_output.txt (still heuristic, not a bound). c_a is still increasing through a=17.
