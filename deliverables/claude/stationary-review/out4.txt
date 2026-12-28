@@ -1,0 +1,4 @@
+a=1 M=3 stationary=PASS support==units:True argmax=[2] c_a=1.333333333333 lcm_den==2^(2*3^(a-1))-1:True den_bits=2
+a=2 M=9 stationary=PASS support==units:True argmax=[8] c_a=2.095238095238 lcm_den==2^(2*3^(a-1))-1:True den_bits=6
+a=3 M=27 stationary=PASS support==units:True argmax=[26] c_a=3.197720328218 lcm_den==2^(2*3^(a-1))-1:True den_bits=18
+a=4 M=81 stationary=PASS support==units:True argmax=[80] c_a=4.845692458111 lcm_den==2^(2*3^(a-1))-1:True den_bits=54
