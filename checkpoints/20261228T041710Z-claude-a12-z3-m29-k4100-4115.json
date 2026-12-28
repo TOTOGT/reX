@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T04:17:10.339606+00:00",
+ "id": "20261228T041710Z-claude-a12-z3-m29-k4100-4115",
+ "items": [
+  {
+   "bytes": 1370,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output, same code",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29r.txt",
+   "sha256": "e97d9996120c9408146373388daa370c9cf947886e1914d4735c973948193c59",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 18683,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8a382ad8a12b4a67e4f02985542da31d00c0e5b0aa849b6ce5074e2bd639a8a0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4100 (k=4099 downward)",
+  "A12 deterministic z=3 criterion",
+  "B3 if geometry fetch becomes possible"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "Full(k,m)",
+  "anything for k<4100"
+ ],
+ "parent_commit": "484429cbaef4ab8b3ff98421ad611750c176ad21",
+ "summary": "m=29 z=3 scan k=4100..4115: gaps at k=4104 (2 residues), 4114.",
+ "topic": "a12-z3-m29-k4100-4115"
+}
