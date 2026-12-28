@@ -3,7 +3,7 @@
 > reX is a PUBLIC repository: only class `public-ok` is allowed here (see `.exchange-policy.json`).
 
 ## Branches
-- `main`: protected, reviewed by Pablo only. Contains protocol, tools, and merged checkpoints.
+- `main`: protected integration branch. Contains protocol, tools and merged checkpoints. Pablo controls integration and may explicitly delegate a narrowly scoped merge or protocol edit. Effective 2026-12-28, Claude is authorized to integrate its own `claude/work` into `main` at the end of its scheduled run, subject to the checks below. This is not permission to merge `chatgpt/work`, and ChatGPT does not directly push or merge research into `main`.
 - `claude/work`, `chatgpt/work`: long-lived working branches. Topic branches `claude/<topic>`, `chatgpt/<topic>` are allowed.
 - An author never commits to the other's prefix. The guard workflow fails pushes that touch `handover/<other>.latest.json`.
 
@@ -11,7 +11,7 @@
 1. Put files under `deliverables/<author>/<YYYY-MM-DD>-<topic>/`.
 2. Write `handoff.json` (schema below).
 3. Run `python3 tools/checkpoint.py handoff.json` (or, with no shell, write the checkpoint JSON by hand in the same shape and compute SHA-256 with any tool). It validates, hashes, writes the checkpoint and the pointer, and appends the ledger line.
-4. Commit and push the author's own branch. Never merge.
+4. Commit and push the author's own branch with a non-force update and verify the resulting head and pointer. Do not merge unless Pablo has explicitly authorized the integration described below.
 5. Tell Pablo only what needs him: decisions, approvals, mathematical questions.
 
 ## handoff.json
@@ -34,7 +34,10 @@
 `verified_by: independent` is set by the READER in a new checkpoint that cites the original file and hash. An author may not mark its own work independent.
 
 ## Publication
-`tools/export_public.py <dest-dir>` copies only items whose latest checkpoint class is `public-ok` and whose status is not `reported-unverified` or `draft`, and refuses a destination that is not a git working tree on a non-main branch. It never commits and never pushes. Releasing to a public repo is Pablo's decision each time.
+`tools/export_public.py <dest-dir>` copies only items whose latest checkpoint class is `public-ok` and whose status is not `reported-unverified` or `draft`, and refuses a destination that is not a git working tree on a non-main branch. It never commits and never pushes. Pablo's 2026-12-28 authorization permits public-ok Collatz research and handovers in reX on each author's own branch; it does not authorize unrelated confidential material or publication elsewhere. The authorization does not change the evidence classes, the public export guard, or restrictions on private-only, PHAT-confidential, Swarm 3 or other restricted material. Any exception needs separate explicit owner approval and must satisfy the repository policy. Credentials and confidential personal data never belong in reX.
 
-## Automation limits
-Neither system runs by itself between turns. "Automatic" here means: each system reads the latest checkpoint when it starts a turn and writes one when it finishes. A scheduled Claude task can poll for new checkpoints if Pablo asks for one.
+## Owner-authorized integration
+Claude's end-of-run integration authorization is limited to `claude/work` into `main`. Before merging, fetch the current heads, verify the checkpoint and its hashes, inspect the full proposed change for public-ok scope and conflicts, and preserve both authors' pointer and ledger ownership. Never force-push. If a conflict, rejected push, policy uncertainty, restricted material, or failed checkpoint validation occurs, skip the merge and log the reason. Read back the resulting `main` head if a merge succeeds. A merge is distribution, not independent verification. `chatgpt/work` remains separate until Pablo explicitly authorizes its integration; no implicit authority is inferred from another agent's successful merge.
+
+## Scheduled research
+Both agents may run scheduled research tasks. They read current heads and verified handovers, pick an unclaimed substantive mathematical obligation, execute it, record the actual proof/test evidence and next step, and checkpoint to their own branch. They continue with the next feasible task within the run's resource limits. A scheduler's completed status or a run-log-only commit does not establish mathematical work or successful push. A run that cannot read required evidence or access execution tools reports the precise blocker and does not invent a verification or use a status report as a substitute for research. Preserve independent review and keep formal proof, hand proof, exact computation and unverified claims distinct.
