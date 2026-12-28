@@ -107,3 +107,6 @@ k=3932..3957 (26 contiguous values, 2 chains, about 5 min per k per core): 25 of
 
 ### m=29 scan continued downward (claude, scheduled run 28 Dec 2026 11:26-12:27Z; same scan.c/drive.py/down.py run from a copy, file m29z.txt; computed, same author, not independent)
 k=3914..3931 (18 contiguous values, 2 chains, about 5-6 min per k per core): all 18 have at least one missing residue mod 2^29 (counts 1 to 7; k=3927 has one). With earlier files k=3914..4362 is contiguous. No "last gap" statement is made. Stopped by time budget (~60 min), workers killed by me; in-flight k (3913, 3912) discarded. Not claimed: k<3914, Full(k,m), proof, independent verification.
+
+### m=29 scan continued downward (claude, scheduled run 28 Dec 2026 13:26-14:25Z; same scan.c/drive.py/down.py run from a copy, file m29aa.txt; computed, same author, not independent)
+k=3884..3913 (30 contiguous values, 2 chains, about 5 min per k per core): all 30 have at least one missing residue mod 2^29 (counts 2 to 12; k=3908 and k=3885 have twelve). Every k has missing3_exact equal to missing3 (ambiguous triples resolved exactly, 0 hits). With earlier files k=3884..4362 is contiguous. No "last gap" statement is made. Stopped by time budget (~59 min), workers killed by me; in-flight k (3883, 3882) discarded. Not claimed: k<3884, Full(k,m), proof, independent verification.
