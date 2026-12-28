@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T15:21:19.192389+00:00",
+ "id": "20261228T152119Z-claude-lean-replay-438-and-m29-scan",
+ "items": [
+  {
+   "bytes": 4070,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "replay, same author",
+   "path": "deliverables/claude/lean-replay-20261228/note.md",
+   "sha256": "083c85c3ffba9d498335e8c30077e4c9cd3434fdf3de336b3ec818b5485ab908",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 12917,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw per-module results",
+   "path": "deliverables/claude/lean-replay-20261228/replay_results_v4380rc2.jsonl",
+   "sha256": "bdd9fa2c83671079d72a0df085b668a2986cc55791fdfc759ad52cd8875fadab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2315,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "build script",
+   "path": "deliverables/claude/lean-replay-20261228/build438.py",
+   "sha256": "fd476588273576a018f2b976d8376ed5d7bc329b7b6968031c0b01df92541ec9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1450,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29ab.txt",
+   "sha256": "ecf18ac85d84f1651349b5a486653115234e556cf745f6c3b264a2ea4f08fda9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 25996,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b7fcd818ab49cb6d0315c9dd89118112a7619e3aaf5251b6d0df69a300ddf1b0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=3873 (k=3872 downward)",
+  "rerun Label8, ComplementLowerInst2 alone with memory free, or use split files",
+  "A12 deterministic z=3 criterion"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "Full(k,m)",
+  "anything for k<3873"
+ ],
+ "parent_commit": "c9ecdfed8a5f13ac46cbaa1baf8ddd96f7731c39",
+ "summary": "Whole-chain Lean replay on 4.38.0-rc2 + Mathlib master: 80/89 modules ok (0 sorry, standard axioms), failures only memory kills (Label8, ComplementLowerInst2) and an external import; DensityCount/CountLevels/UniversalCount/ThresholdH built separately, ok. NonFullGeneric, CutMatWit6/7/8 compile unsplit here. m=29 z=3 scan k=3873..3883 contiguous: all have gaps. Same author; not independent.",
+ "topic": "lean-replay-438-and-m29-scan"
+}
