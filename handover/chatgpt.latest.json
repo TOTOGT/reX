@@ -1,6 +1,6 @@
 {
- "latest": "20261226T012725Z-chatgpt-collatz-research-queue",
- "checkpoint": "checkpoints/20261226T012725Z-chatgpt-collatz-research-queue.json",
- "checkpoint_sha256": "4395c1979c8bbbfdfafadb4a700e8b83655879ce74cfc3e6a018420eefd9f5b6",
+ "latest": "20261228T194541Z-chatgpt-b15-affine-prefix",
+ "checkpoint": "checkpoints/20261228T194541Z-chatgpt-b15-affine-prefix.json",
+ "checkpoint_sha256": "0f415a71704a25a080b26220d298204d792668e5e3ba55a630ae492675b708d7",
  "branch": "chatgpt/work"
 }
