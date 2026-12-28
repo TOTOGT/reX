@@ -1,0 +1,12 @@
+# C15 (claude): peak c_a = 2^a * max pi_a for a=1..16, and the stated enclosure/speed facts
+Status: computed (float64), same author, not independent, not Lean. Script `peak_extend.py`, output `peak_extend_output.txt`.
+Method: power iteration of the chain y -> y/2 or (3y+1)/2 mod 3^a (prob 1/2 each) in pull form with index arrays; start uniform on units; stop when M*max|Δ| < 1e-13 (up to 109 iterations). Sum of pi is 1 to 15 digits at every level.
+
+Results: argmax is z = -1 mod 3^a at every a = 1..16. c_a = 1.333333, 1.396825, 1.421209, 1.435761, 1.445633, 1.450929, 1.454330, 1.456746, 1.458668, 1.459757, 1.460613, 1.461263, 1.461642, 1.461845, 1.461980, **1.462063** (a=16). a<=13 agree with c14-peak/peak_float and stationary-replay (a<=7 exact). a=14,15,16 are new here. c_a is increasing through a=16; increments for a=12..16: 3.79e-4, 2.04e-4, 1.34e-4, 8.4e-5 (ratios 0.54, 0.66, 0.62; earlier ratios not monotone, so no rate is claimed).
+
+Checks against the four chapter facts (private Lean proofs, not available here; EnclosureBridge.StatedFacts):
+- fact 4 (max at -1): consistent for a<=16 (numerics).
+- fact 2 lower side 1.462 <= C: c_16 = 1.462063 > 1.462. If c_a is nondecreasing with limit C (fact 1), then C >= c_16 > 1.462, so the lower enclosure is consistent with the data, with margin 6e-5 (about the size of one more increment; double-precision error is ~1e-12, far smaller). The data does not prove monotonicity beyond a=16.
+- fact 2 upper side C <= 1.497: all c_a <= 1.46207; rough extrapolation of the increments (not a bound) puts C near 1.4622, far below 1.497.
+- fact 3 (speed, n>=8): C - c_n <= 0.27 (1411/1500)^(n+1). Since c_m <= C, it implies c_m - c_n <= 0.27 r^(n+1) for m>n. Tested for all 8<=n<m<=16: holds, largest ratio lhs/rhs = 0.034 (c_m-c_n is at most ~1e-3 against bounds 0.1 to 0.2). So the stated speed bound is not contradicted but is very loose at these levels: the observed gap decays much faster than r^n (r = 0.9407).
+Not claimed: any a>16, monotonicity or convergence for all a, an exact C, the stated facts themselves, exactness (float), anything about orbits. This does not reconstruct the private certificate format (that remains the missing bridge named in enclosure-bridge-note.md).
