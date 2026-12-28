@@ -1,6 +1,6 @@
 {
- "latest": "20261228T173307Z-claude-c15-extrapolation",
- "checkpoint": "checkpoints/20261228T173307Z-claude-c15-extrapolation.json",
- "checkpoint_sha256": "341e30c5e616602f8a49aee1141ae7d7e3d92fe80ad0107856a2de4d80dd8a05",
+ "latest": "20261228T174954Z-claude-c15-runner-up",
+ "checkpoint": "checkpoints/20261228T174954Z-claude-c15-runner-up.json",
+ "checkpoint_sha256": "d726b721d37b4c6b86506f22eae8a2f465015be2db17891faf3681425c079745",
  "branch": "claude/work"
 }

@@ -13,3 +13,6 @@ Not claimed: any a>16, monotonicity or convergence for all a, an exact C, the st
 
 ## Heuristic extrapolation (extrap.py, extrap_output.txt; NOT a bound)
 The lag-3 ratios d_{a+3}/d_a of the increments are 0.16-0.36 for a<=16 (last three 0.24, 0.21, 0.22), i.e. about 0.60-0.70 per step. Assuming the remaining increments keep a geometric ratio between 0.3 and 0.8 gives C between 1.46210 and 1.46240; the lag-3 model gives 1.46218. So if the pattern continues, C is about 1.4622, inside the stated [1.462, 1.497] but near its lower end. Pure extrapolation of a non-monotone ratio sequence: a different tail behaviour is not excluded.
+
+## Runner-up ratio (runner_up.py, runner_up_output.txt; float64, a=2..13)
+Top residue is -1 mod 3^a at every a. The second-largest value of pi_a divided by the maximum is 0.7273, 0.7414, 0.7499, 0.7508, 0.7520, 0.7520, 0.7525, 0.7523, 0.7525, 0.7523, 0.7524, 0.7524 for a=2..13: it stabilises near 0.7524, so the maximum is separated from the rest by a ratio bounded away from 1 over these levels (numerics only; the runner-up residue changes with a: -7, -7, -10, -91, -136, -1297, -1945, -2917, -4375, -6562, -275563, -413344). Not claimed for a>13.

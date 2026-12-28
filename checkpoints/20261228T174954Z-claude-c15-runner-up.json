@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T17:49:54.925770+00:00",
+ "id": "20261228T174954Z-claude-c15-runner-up",
+ "items": [
+  {
+   "bytes": 728,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/runner_up.py",
+   "sha256": "1c31fef50beda1e15f6ccc06176dfa786ab2ea3436423f6c2d485018deef91e9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1438,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/runner_up_output.txt",
+   "sha256": "ea0b439d090cb8cda95001cfd4511eae3e658032a11365f58b8a93d43110f185",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3347,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "runner-up section",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "bf973249dc63c9ee93d0e36ce505f923e1a2bcd1a8bb821f169b0fed2631a872",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "c_17 chunked run (in progress)",
+  "C20/A12 criterion"
+ ],
+ "not_claimed": [
+  "a>13",
+  "proof of a gap",
+  "independent verification"
+ ],
+ "parent_commit": "eca5f331742cc16d30e41e47836f7766029f36cc",
+ "summary": "C14/C15 addendum: second-largest value of pi_a over max stabilises near 0.7524 for a=8..13 (float64 power iteration); argmax -1 throughout. Same author, numerics only.",
+ "topic": "c15-runner-up"
+}
