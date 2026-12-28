@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T08:22:29.628502+00:00",
+ "id": "20261228T082229Z-claude-a12-z3-m29-k4004-4027",
+ "items": [
+  {
+   "bytes": 2368,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output, same code",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29v.txt",
+   "sha256": "f378ba9998db19a606d8c650cabc46baabe9372bde931bf91ab64d5580701dd5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 21834,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "de3a9db7d50ff923db68656a499137452654ade5b68dafe0ae3e38556a50bea4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4004 (k=4003 downward)",
+  "A12 deterministic z=3 criterion",
+  "B3 if geometry fetch becomes possible"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "Full(k,m)",
+  "anything for k<4004"
+ ],
+ "parent_commit": "ea4bc594066e8711f9ad611dd2d692190c93dff2",
+ "summary": "m=29 z=3 scan k=4004..4027 (24 contiguous): 18 values have missing residues (counts up to 5 at k=4007); k=4025,4019,4014,4011,4009,4005 none. Same author/code; not proof; not independent verification; says nothing about Full(k,m).",
+ "topic": "a12-z3-m29-k4004-4027"
+}
