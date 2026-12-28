@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T05:54:10.682934+00:00",
+ "id": "20261227T055410Z-claude-a12-three-zero-m20",
+ "items": [
+  {
+   "bytes": 4764,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "8c56e91e6803d95a88405b49dbee8e262823249354c06b5995a53d3e64efd515",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2219,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m20_z3.txt",
+   "sha256": "8bd630969f96395201a8e77508dcdeb5205fce48fe89a605a0d3eb5c3e69bd18",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "z=3 hand argument via run-sum formula",
+  "C20",
+  "A15",
+  "z=3 at m>=21 needs a faster (C or bit-level) implementation"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "b4aaa98c7ae2b564c3f5eca571c8201c72a654c7",
+ "summary": "z=3 image last gap m=20: k=485 (1 missing), full 486..522 (scan 400..522, finite cutoff).",
+ "topic": "a12-three-zero-m20"
+}

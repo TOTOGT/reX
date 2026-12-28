@@ -1,0 +1,89 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:00:39.013355+00:00",
+ "id": "20261224T030039Z-claude-recrank-m5-saturation-lean",
+ "items": [
+  {
+   "bytes": 2908,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/RecRankExact.lean"
+   ],
+   "note": "lake env lean, Lean 4.38.0-rc2 + Mathlib, no error, no sorry; standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/RecRankInst5.lean",
+   "sha256": "5b88dba36e66958a7aadc6e169267d355f5631eb8be1e4aa6da846ce887bc492",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 354,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/RecRankInst5-axioms-report.txt",
+   "sha256": "3ff05b4aebfa5c3efbb55a0e126ef96f24b59741715771c1dbcf03ab1d843f71",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6388,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum 3",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "4868b05965b781e5fd2bde8cb9cc2b0653bd84415b5b78e2e0e08a5395134d85",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 9749,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "T30 appended",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5bcfb48370aabd99201739c8e56906d11c00b5389ba03e959384556a0c7ae3b7",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1236,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_exact_full.py",
+   "sha256": "d0309b39da6f2986b32955c627313f62b0f44ea456a1165559f9680d761d3aea",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 633,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/recrank-replay/check_exact_full_output.txt",
+   "sha256": "84857e8b48bfab86e9a81fbe6c142d87585e685591caef5e53f9d74e60bfb237",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean absent-class instances for m=6 need a cheaper start enumeration than kernel decide over 2^20 starts"
+ ],
+ "not_claimed": [
+  "m>=6 instances not in Lean",
+  "P' fullness not proved for itinerary key sets",
+  "no independent review"
+ ],
+ "parent_commit": "ed94a933310f981afb9acbcbb9a0c4e8867697ee",
+ "summary": "Lean (compiled, no sorry, kernel decide): at m=5, k=12 the top-level class (27,15) is never reached, so rank (cutMat 12 5) <= 173; with monotonicity and CutMatWit5 the rank saturation threshold at m=5 is exactly 13. Ledger T30. Numeric replay of the exact P'-full formula m=4,5 (and m=6 k=12,13), 0 violations.",
+ "topic": "recrank-m5-saturation-lean"
+}

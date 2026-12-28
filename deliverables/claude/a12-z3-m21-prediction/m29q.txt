@@ -1,0 +1,18 @@
+m=29 k=4116 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4117 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[387059489]
+m=29 k=4118 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4119 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4120 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4121 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[219916030]
+m=29 k=4122 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4123 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4124 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4125 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4126 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4127 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4128 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4129 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4130 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4131 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[344947149]
+m=29 k=4132 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=4133 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0

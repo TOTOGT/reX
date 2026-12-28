@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:34:17.506090+00:00",
+ "id": "20261224T033417Z-claude-pprime-threshold-m8",
+ "items": [
+  {
+   "bytes": 2332,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-dp.cpp",
+   "sha256": "15b7f463d94c4c36e984c3ee52274690d9f4aec13664598479e1750b252721c6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1914,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-output.txt",
+   "sha256": "8bef45e4acd271512453dd5a8a5fcfdcbe29e0f3dca99ca26ad6ebc85d2a5249",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1770,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m3-7-output.txt",
+   "sha256": "db73a5bfd68c6839b784298e7eb771bb94fe22b87c3930120fab568010430447",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1554,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fd56639ad507aa769942f08be86fe3d1e616b92da1fb766054783c47829658bc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean formalization of CF reduction for the gap inequality",
+  "m=9 P' threshold needs >7GB"
+ ],
+ "not_claimed": [
+  "P' stays full for all k>=40",
+  "proof of P' fullness (U8)",
+  "independent verification"
+ ],
+ "parent_commit": "af570d2c485e536110062b674446f134487dec87",
+ "summary": "Exact P' fullness threshold at m=8 is k=40 (4090/4096 at k=39, full k=40..44); sequence m=4..8: 8,11,15,23,40. DP validated against recorded m<=7 values.",
+ "topic": "pprime-threshold-m8"
+}

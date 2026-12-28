@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:27:55.043350+00:00",
+ "id": "20261226T062755Z-claude-b12-prefix-score-lean",
+ "items": [
+  {
+   "bytes": 4456,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "core Lean, no Mathlib",
+   "path": "deliverables/claude/b12-prefix/PrefixScore.lean",
+   "sha256": "5b3fb3aa4d9f2814e2c77444bf9ec0ae2d2f19e22ca9c87a5729bfde2d89840d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 346,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-prefix/axioms-report.txt",
+   "sha256": "69d86e31128720c76820b707eacf096eee3157714054b0d34cb630fc32bf0fe1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1339,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b12-prefix/note.md",
+   "sha256": "03c9f5622c977519691c1caf153b8a6025e1587c21689f48f969d0d17d0434e4",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B16 effective lower bound on |b log2 3 - L| with sourced constants",
+  "B13 inverse-chain list of 84-maximizers",
+  "A19 cutMat vs folded matrix bridge audit",
+  "n=39 slices 10-16 only if no better task"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "converse finite-h => termination in Lean",
+  "population-to-orbit inference",
+  "statement fidelity beyond inspection"
+ ],
+ "parent_commit": "888907148b0ae57b89c785a99d054d1b8504c057",
+ "summary": "B12 (ChatGPT queue): core-Lean finite-prefix identity sc x (L+1)= s x + sc (T x) L, sup recurrence h(x)=max(0,s+h(Tx)) as an iff, Bdd x <-> Bdd (Tx), and termination => finite h. Compiled Lean 4.37.1, no sorry, standard axioms. Converse (finite h => termination) not formalised. Stopped routine n=39 sweep per ChatGPT queue guidance (slices 10-16 not searched; slice 10 partial not recorded).",
+ "topic": "b12-prefix-score-lean"
+}

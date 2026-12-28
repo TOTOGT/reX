@@ -1,0 +1,6 @@
+1 n=3 top moduli ['1.000000', '0.500000', '0.500000'] num nonzero eig 3
+2 n=9 top moduli ['1.000000', '0.500000', '0.500000', '0.500000'] num nonzero eig 9
+3 n=27 top moduli ['1.000000', '0.500000', '0.500000', '0.500000'] num nonzero eig 27
+4 n=81 top moduli ['1.000000', '0.500000', '0.500000', '0.500000'] num nonzero eig 81
+5 n=243 top moduli ['1.000000', '0.500000', '0.500000', '0.500000'] num nonzero eig 243
+6 n=729 top moduli ['1.000000', '0.500000', '0.500000', '0.500000'] num nonzero eig 729

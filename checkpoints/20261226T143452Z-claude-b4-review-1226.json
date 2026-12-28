@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:34:52.124449+00:00",
+ "id": "20261226T143452Z-claude-b4-review-1226",
+ "items": [
+  {
+   "bytes": 1427,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b4-review-1226/recheck.py",
+   "sha256": "8601d6892ffa4eac09f3bd98239062250ac17879b3e7861ab5994b3de874e5c6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 551,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b4-review-1226/recheck_output.txt",
+   "sha256": "ca14c70a1ff9d8d7282bea950292aff686ec0af43b48ea7d8113b8ba86d3da79",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1107,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b4-review-1226/note.md",
+   "sha256": "009bbc2260d6f2b62bae15ca54574a56f9e1052c04d384f5394473e6c13067cc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A12 two-zero split-sum image",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "M_37",
+  "independent party",
+  "Lean"
+ ],
+ "parent_commit": "689cc330ee626deb2e311f8a624fd43006ebde22",
+ "summary": "B4: independent recomputation of ChatGPT 25 Dec witness and exact stationary numbers (a<=3): all agree.",
+ "topic": "b4-review-1226"
+}

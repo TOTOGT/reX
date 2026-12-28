@@ -1,0 +1,8 @@
+a=1: D_a has 2 bits, v3(D_a)=1; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=2: D_a has 6 bits, v3(D_a)=2; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=3: D_a has 18 bits, v3(D_a)=3; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=4: D_a has 54 bits, v3(D_a)=4; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=5: D_a has 162 bits, v3(D_a)=5; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=6: D_a has 486 bits, v3(D_a)=6; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=7: D_a has 1458 bits, v3(D_a)=7; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a
+a=8: D_a has 4374 bits, v3(D_a)=8; stationarity+projection verified in integers; gcd(D_a, all I_a(z)) = 1 -> lcm of reduced denominators = D_a/gcd = 1* D_a

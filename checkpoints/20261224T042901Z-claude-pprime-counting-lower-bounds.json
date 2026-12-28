@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:29:01.242100+00:00",
+ "id": "20261224T042901Z-claude-pprime-counting-lower-bounds",
+ "items": [
+  {
+   "bytes": 2036,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "counting argument, hand-proved step uses SharpLower/Mod3Lemma",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "fa3c3674bba18ba96a4b570b9c68676505640c20690ce708730315df591efd78",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1167,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/count_lower_all.py",
+   "sha256": "077ddba481fd70327be27a4d8cb52666e351f51cafad442fc0c5d281d7a9d57d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 795,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/count_lower_all_output.txt",
+   "sha256": "2e7a64c82bd9ab2966610fd4ca6a803819f7d69479da66436c3fd51f1ceba4ef",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(12) upper bound by witnesses at k=522 (est. 3+ hours at 2 cores)",
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean proof of the label counting bound"
+ ],
+ "not_claimed": [
+  "Lean proof of the counting step",
+  "upper bounds for K(12), K(13)",
+  "independent verification",
+  "closed formula"
+ ],
+ "parent_commit": "ba0e0c361dfd8dcf9ede0945eb2cd71e0743e8a7",
+ "summary": "General counting lower bound for the P' threshold: K(m)>=4,8,14,22,39,72,136,265,522,1034 for m=4..13; never exceeds the exact values m<=11 (equal at 11); new lower bounds K(12)>=522, K(13)>=1034. Python counting, not Lean.",
+ "topic": "pprime-counting-lower-bounds"
+}

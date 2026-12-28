@@ -1,0 +1,4 @@
+m=7 k=34 z=2 missing=0
+m=7 k=35 z=2 missing=1
+m=7 k=36 z=2 missing=1
+m=7 k=37 z=2 missing=0

@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:05:07.215748+00:00",
+ "id": "20261223T210507Z-claude-m14-partial-independent-replay",
+ "items": [
+  {
+   "bytes": 1384,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own witness search.",
+   "path": "deliverables/claude/m14-test/run14.py",
+   "sha256": "d8588f1be2296a5d5ff939aac2953770fa190d419d162113e013b6e92d114b2b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 286,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Top three classes.",
+   "path": "deliverables/claude/m14-test/run14_part1.txt",
+   "sha256": "1c6dfbb013bec0959be6ddc60ff8e828bdc0fd2f674aa2676fed92a9305baaee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1343,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scope statement.",
+   "path": "deliverables/claude/m14-test/replay-note.md",
+   "sha256": "4df4a6e54d7adcf56c1eaa80b0aec5cc1ef50c6339ca490890672417e9f02197",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Replay low classes s=0..9 at m=14 in chunks (about 2 min per class)"
+ ],
+ "not_claimed": [
+  "Independent replay of the ten low exceptional classes at m=14",
+  "Proof of the general formula"
+ ],
+ "parent_commit": "4f1f3eb458e1bbbd859a8a612183ce7a4f274b5e",
+ "summary": "Independent replay of ChatGPT's m=14 certificate: lower side fully reproduced with my own code (4362 missing, 3604 one-zero residues, 3422 uncovered at k=4106; and the same union_missing numbers for every m=4..16); upper side only partially replayed: witnesses for the three top exceptional classes s=4093..4095 found and directly verified; the ten low classes s=0..9 not replayed. k*(14)=4107 therefore rests on ChatGPT's certificate for those ten.",
+ "topic": "m14-partial-independent-replay"
+}

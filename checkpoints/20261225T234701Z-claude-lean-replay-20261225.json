@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T23:47:01.442443+00:00",
+ "id": "20261225T234701Z-claude-lean-replay-20261225",
+ "items": [
+  {
+   "bytes": 1609,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "same author as the files; not independent",
+   "path": "deliverables/claude/lean-replay-20261225/note.md",
+   "sha256": "0e2744d31e24838aef4f6bb410d2209a393023ddbff593978008d6d88f9a8556",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1482,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261225/build.py",
+   "sha256": "8fc29d5306ea998431b90aae89e108455c04f17f36a9f23bec7d0a46e3ad9373",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2865,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261225/build-log-pass1.txt",
+   "sha256": "6868a889e0de9f8559faea98d5424a0eac3cb28668f291380852535e14423a74",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1956,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261225/build-log-pass2.txt",
+   "sha256": "a0725420c0b361d7bdbf359a6662cbc09cb420fb3a25b3050e01cd8f5a4db154",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "replay ComplementLowerInst2, CutMatWit6, Label8, NonFullGeneric, Label9, PfullGenericInst with more memory or one at a time with swap",
+  "n=38 window-excess (about 100 min dedicated)",
+  "complement levels general proof"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity",
+  "the 10 uncompiled files"
+ ],
+ "parent_commit": "74037fced61a5683892f08bbbaf5c6bc7c495e4f",
+ "summary": "Clean Lean 4.37.1/Mathlib v4.37.1 replay: 85/95 files compile, no sorry, one compat line in CutMatMono; 4 heavy files OOM-killed (rc=137), 6 skipped.",
+ "topic": "lean-replay-20261225"
+}

@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T21:22:02.207526+00:00",
+ "id": "20261222T212202Z-claude-enclosure-bridge",
+ "items": [
+  {
+   "bytes": 4868,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Conditional: four chapter statements enter as hypotheses of StatedFacts; not proved here.",
+   "path": "deliverables/claude/collatz-shortcut/EnclosureBridge.lean",
+   "sha256": "1bbedbdd04d534f8889b3d2900b59d88df563760a61197212e5506032b31639d",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0; imports ShortcutSelection, PiLawBridge, RamanujanJordan.RateSandwich (a51b94a)",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3146,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Re-checkpointed without trailing #print lines so it compiles as a module.",
+   "path": "deliverables/claude/collatz-shortcut/PiLawBridge.lean",
+   "sha256": "fd59c90cf9e959dada692ad6ab004804ec6237ef8a1df8fa8f7b2853ea41fa23",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1588,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/enclosure-bridge-note.md",
+   "sha256": "251f06a5ccb7878b7587bdaaa1886d8005d7a8134950adcd3892d9e49f480ea9",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "cf7c8e2ed737fd7da81a9dd4294b1fd4fd9036f6",
+ "summary": null,
+ "topic": "enclosure-bridge"
+}

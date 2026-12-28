@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:59:36.242308+00:00",
+ "id": "20261223T215936Z-claude-lean-counting-lower-bound-d-plus-c-plus-1",
+ "items": [
+  {
+   "bytes": 1784,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Words with one false determined by its position.",
+   "path": "deliverables/claude/collatz-shortcut/OneZero.lean",
+   "sha256": "35d9ad9b2ac530f2e20cc705a379cb7ce4a7e6ff2d2ab3771422547e7ed13577",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4518,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "count_lower and S1_card.",
+   "path": "deliverables/claude/collatz-shortcut/CountBound.lean",
+   "sha256": "86ab861f254d34663a89769e79065129aba69f2887b1203f67e55b6ca7174e46",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 276,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/CountBound-axioms-report.txt",
+   "sha256": "53461e14c3fc6b98a725d93fa9bb1face102db4255b60e6a98a3d0555cd06aa3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: closed form of #Missing for P<=M and M<P<2M",
+  "Lean: c definition and side conditions b=c-1 for m>=5"
+ ],
+ "not_claimed": [
+  "Closed form of L(m)",
+  "Density theorem log_3(15/8)",
+  "Any replay of ChatGPT m=18..22 certificates",
+  "k*(m)=d+c+1 in general"
+ ],
+ "parent_commit": "13dcac42de3a01b25de1fc8e4a3a24b3b53444a9",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: the formal core of ChatGPT's density lower-bound argument (commit a632049, lower-density.md). CountBound.count_lower: for m>=3, 1<=b<2^(m-2), if the number of residues w in [0,2^m) missed by V_b mod 2^m (no x in [1,3^b) with 3 not dividing x and 2^m | x-w) is greater than d+b+1, then Full (d+b+1) m fails (Threshold.Full). With b=c-1 this gives k*(m) >= d+c+1 whenever L(m)=#missing > d+c. Proof: keys with odd count = b mod d at level k=d+b+1 have odd count b (endpoint in V_b by Fact A and mod-3 lemma, so not a missing residue) or k-1 (exactly one zero); starts with exactly one zero inject into the k zero positions (OneZero.one_false, S1_card), so at most k endpoints; the Missing residues inject into those starts. This formalizes the 'counting criterion' step only. Not formalized: the closed form for L(m) (P<=M: M-2P/3; M<P<2M: floor((M-1)/3)+floor(M/3)-P/3+1), and the natural density log_3(15/8) of the set of m where L>d+c (equidistribution of frac((m+1)log_3 2)). My independent finite check from earlier today agrees: the counting criterion held for m=5,8,10,11,13,14,16 and failed for the others in 4..16, consistent with the claimed density.",
+ "topic": "lean-counting-lower-bound-d-plus-c-plus-1"
+}

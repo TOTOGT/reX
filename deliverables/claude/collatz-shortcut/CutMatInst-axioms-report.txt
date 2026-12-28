@@ -1,0 +1,2 @@
+'CutFolded.rank_cutMat_6_2', 'rank_cutMat_8_3', 'rank_cutMat_9_4' depend on axioms: [propext, Classical.choice, Quot.sound]
+0 errors; no sorry. (13,5): decide +kernel fails (deep recursion / OOM), not included.

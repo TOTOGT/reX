@@ -1,0 +1,82 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T05:44:25.474086+00:00",
+ "id": "20261224T054425Z-claude-pfull-generic-link",
+ "items": [
+  {
+   "bytes": 4069,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/RecRankExact.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/PfullGeneric.lean",
+   "sha256": "ccdea4fbc6f58bd3864e8f3620448db1262955f236fcd5a0098e48d3442ba77e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1474,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label9.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/PfullGenericInst.lean",
+   "sha256": "049af1b75e09750cc6fe74b58ebd8f09d369e5e2fa1d9af895170fc522bccf08",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 189,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/PfullGeneric-axioms-report.txt",
+   "sha256": "815f0476dfb0aa85ca87acef707e510ca970c56976415959ef8367d2a82a6bbd",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2110,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "14b5c645dbddcffd916574ef43875c018fc98a9e2b4c60d8ad5d7444f7df3f75",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 15499,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "62a434b0e68983088c42b10671245bb7ac5ca3d8428e71ae00544c2016e46de7",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "generic counting lemma: derive label-missing for general m from the counting bound (Label7B7/Label8 pattern) so K(m)>=count bound is one theorem",
+  "K(13) upper bound by witnesses at k=1034 (17 limbs, ~1 h at 2 cores)",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "generic counting lemma (existence of the missing class t) for all m",
+  "generic injectivity of 3^b mod 2^(j+1) (needs order of 3)",
+  "upper bounds / U8",
+  "independent verification"
+ ],
+ "parent_commit": "85d145f040ca033d9e3d1f0e984d95d4ef9dafcd",
+ "summary": "Lean: generic link lemma not_pfull_of_missing (any level j, depth k, label l) replacing per-m linking code; instance check re-derives not_pfull_13_1033. Compiled in a fresh Lean 4.38.0-rc2 + Mathlib build (full dependency chain rebuilt this run), standard axioms, no sorry.",
+ "topic": "pfull-generic-link"
+}

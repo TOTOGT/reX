@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T01:30:56.733406+00:00",
+ "id": "20261227T013056Z-claude-b1-orthogonality-m12",
+ "items": [
+  {
+   "bytes": 1627,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-independence-sparse.py",
+   "sha256": "e34e714c7fa83bc968c912ec27c68054381bf7e70b90937062307620db82f24f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 971,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-independence-sparse-output.txt",
+   "sha256": "67953db9f2378bbe52ccd72702fe4ae14d6973562570abd4113a00f68a519d10",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1228,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-independence-sparse-note.md",
+   "sha256": "42506aa8396f5f5a7ca41540c5e78e20f5aa8c83f65f68e8ad0b32c5c81e77d0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B1 in Lean when a toolchain exists",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "m>=13",
+  "compilation",
+  "Lean sharpness",
+  "independence from same-author definitions"
+ ],
+ "parent_commit": "4e89ffb5c1782ed0cf975bd910b45c2824cf9e4a",
+ "summary": "B1 numerical: exact sparse integer Gram check of the Haar-type functionals, diagonal for m=2..12, count (4^m+20)/6. No Lean in session.",
+ "topic": "b1-orthogonality-m12"
+}

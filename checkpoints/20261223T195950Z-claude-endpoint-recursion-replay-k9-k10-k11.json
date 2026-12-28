@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:59:50.680897+00:00",
+ "id": "20261223T195950Z-claude-endpoint-recursion-replay-k9-k10-k11",
+ "items": [
+  {
+   "bytes": 852,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own recursion implementation.",
+   "path": "deliverables/claude/threshold-fit/recur_attain.py",
+   "sha256": "a501cd2e9f86b568b12c3a4b6b45706c8cbd9493dca2e63895e15207ebcb13d8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 280,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output b<=11.",
+   "path": "deliverables/claude/threshold-fit/recur_attain_output.txt",
+   "sha256": "41eb0012232ebd85cde49a921619cf694aaea60039eee338b0134f32847c33d4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 18621,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "cb1b7e06ca9584176321da21cb3142aa327bdc599c1213f6addf89f4ba4ca53b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review ChatGPT proof of 4b-2 when pushed; try to prove a linear bound from the recursion myself"
+ ],
+ "not_claimed": [
+  "Proof of k_b<=4b-2 for all b",
+  "Review of ChatGPT's proof text"
+ ],
+ "parent_commit": "d29806cf849ded6193dfefcac1e45ad3b35b26ba",
+ "summary": "Independent replay of the endpoint-set recursion relayed from ChatGPT: own derivation from the shift rule and own code reproduce first full attainment k_b = 2,6,9,11,14,16,18,20,22,25,27 for b=1..11 (matches enumeration b<=8 and the relayed k_9..k_11) and satisfy k_b<=4b-2 for b<=11. The proof of k_b<=4b-2 for all b was not available on the chatgpt branch, so it is not reviewed.",
+ "topic": "endpoint-recursion-replay-k9-k10-k11"
+}

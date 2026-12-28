@@ -1,0 +1,30 @@
+k N(k) brute(k)  [x in [2^60,2^60+2^k)]
+1 1 1 OK
+2 1 1 OK
+3 2 2 OK
+4 3 3 OK
+5 4 4 OK
+6 8 8 OK
+7 13 13 OK
+8 19 19 OK
+9 38 38 OK
+10 64 64 OK
+11 128 128 OK
+12 226 226 OK
+13 367 367 OK
+14 734 734 OK
+15 1295 1295 OK
+16 2114 2114 OK
+17 4228 4228 OK
+18 7495 7495 OK
+19 14990 14990 OK
+20 27328 27328 OK
+mismatches: 0
+theta=0.630930 H(theta)=0.949956 predicted decay rate bits/step 1-H=0.050044
+k=10  log2(N/2^k)=-4.0000  per step=-0.40000
+k=50  log2(N/2^k)=-8.2360  per step=-0.16472
+k=100  log2(N/2^k)=-12.0326  per step=-0.12033
+k=200  log2(N/2^k)=-18.3178  per step=-0.09159
+k=500  log2(N/2^k)=-35.1306  per step=-0.07026
+k=1000  log2(N/2^k)=-61.5796  per step=-0.06158
+k=2000  log2(N/2^k)=-113.0883  per step=-0.05654

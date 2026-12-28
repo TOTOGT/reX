@@ -1,0 +1,2 @@
+'ComplementLowerInst2m17.lower_m17' depends on axioms: [propext, Classical.choice, Quot.sound]
+ComplementLowerInst2m17.lower_m17 : ¬Threshold.Full 32780 17

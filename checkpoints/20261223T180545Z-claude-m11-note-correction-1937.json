@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:05:45.027630+00:00",
+ "id": "20261223T180545Z-claude-m11-note-correction-1937",
+ "items": [
+  {
+   "bytes": 3436,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "corrected counting bound; upper bound computed, lower bound hand counting plus Lean mod-3 lemma",
+   "path": "deliverables/claude/m11-test/m11-threshold-note.md",
+   "sha256": "93ed7735c458e71cb329cf0545ebe6f645d9eeedf0eade73b45fce3cd62ec827",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean counting step for class 7 at k=520, m=11: orderOf 3 mod 2^11, itinerary-count 520 for b=519, value-set count 1417"
+ ],
+ "not_claimed": [
+  "Lean proof of the counting step",
+  "independent verification"
+ ],
+ "parent_commit": "d752efb915c520250455e23f5833ed8d2c1aed1b",
+ "summary": "Correction to checkpoint 20261223T175433Z: the class-7 counting bound at k=520, m=11 is 1417+520=1937<2048 (>=111 absent), not 1365+520=1885; the earlier count ignored wrap-around of T^k r (<=2203) mod 2048. Conclusion k*(11)=521 unchanged. Recomputed from the k=520 search data: all 1412 b=7 keys found lie in the allowed set.",
+ "topic": "m11-note-correction-1937"
+}

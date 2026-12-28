@@ -1,0 +1,5 @@
+m=8 k=22 triples=1540 lambda=6.02 var/mean=1.17 min=0 max=14  #zero=1  Poisson expected #zero=0.6247
+m=9 k=29 triples=3654 lambda=7.14 var/mean=1.04 min=0 max=15  #zero=1  Poisson expected #zero=0.4072
+m=10 k=40 triples=9880 lambda=9.65 var/mean=0.98 min=0 max=19  #zero=1  Poisson expected #zero=0.0661
+m=11 k=48 triples=17296 lambda=8.45 var/mean=1.35 min=0 max=22  #zero=1  Poisson expected #zero=0.4401
+m=12 k=65 triples=43680 lambda=10.66 var/mean=1.03 min=0 max=23  #zero=1  Poisson expected #zero=0.0957

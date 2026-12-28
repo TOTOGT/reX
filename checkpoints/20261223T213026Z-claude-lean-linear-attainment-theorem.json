@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:30:26.849077+00:00",
+ "id": "20261223T213026Z-claude-lean-linear-attainment-theorem",
+ "items": [
+  {
+   "bytes": 7954,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "linear_attainment, att_step, even_iter, four_shift_int, surj_int, persistence.",
+   "path": "deliverables/claude/collatz-shortcut/Attain.lean",
+   "sha256": "39cc903454b5702536d36c4fd302a403e617de89bf86f390efaccfc3e9185570",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 208,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/Attain-axioms-report.txt",
+   "sha256": "22975d1c28c26b6830b8d1f54755b85c5b3cc2b05b560afa73c6663d402d4035",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: Full(k,m) coverage statement combining linear attainment with the all-odd transfer lemma (slope classes between c and d-1)",
+  "Lean: lower bound d+c<=k*(m)"
+ ],
+ "not_claimed": [
+  "The threshold formula k*(m)=2^(m-2)+c+1",
+  "The transfer certificate for any specific m",
+  "Injectivity of the odd lift (not needed for attainment)",
+  "Reverse inclusion of the endpoint recurrence (not needed)"
+ ],
+ "parent_commit": "efed58580658e18d3792006d93dab80fe307b293",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: Attain.linear_attainment. For every b>=1 and every t with 1<=t<3^b and 3 not dividing t there is 0<=r<2^(4b-2) with exactly b odd steps among the first 4b-2 steps and T^(4b-2) r = t. Proof: base b=1 at k=2 by explicit witnesses; att_step takes b to b+1 and k to k+4 by one odd lift (surjectivity onto residues 2,8 mod 9), j<=3 even lifts (even_iter, halving mod 3^b), the four-shift cover (four_shift_int), and persistence r -> 2r. Uses LiftChildren.children (Tn_add_mul shift rule). This is the formal version of ChatGPT's hand proof of k_b <= 4b-2 that I reviewed earlier.",
+ "topic": "lean-linear-attainment-theorem"
+}

@@ -1,0 +1,1 @@
+m=18 c=12 b=11 k=d+c=65548 |V_b mod M|=118098 one-zero image=57835 uncovered=112251

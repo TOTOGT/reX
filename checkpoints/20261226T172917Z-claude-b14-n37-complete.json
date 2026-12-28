@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:29:17.629124+00:00",
+ "id": "20261226T172917Z-claude-b14-n37-complete",
+ "items": [
+  {
+   "bytes": 4917,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/note.md",
+   "sha256": "9cb31cca976335bd869b848a9b2ea954887ea227acec22a9bca87785df1292f8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1806,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b14-memo-certificate/out_ext37.txt",
+   "sha256": "448afe0e6eff596a603cd3e5e6132c012395db8f731585dea0f99cc4d704b49e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B17 m24 stratified replay",
+  "A14 general z",
+  "C12 denominator lemmas"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "n>=38",
+  "list of all maximizers",
+  "Collatz"
+ ],
+ "parent_commit": "812fd695957e015ca1473e3453efa557c00281b3",
+ "summary": "B14: first-passage memo run completed for n=37: cumulative max g=84.0 over x<2^37, argmax 75128138247 (n=37 row maxH=168); rows n=33..36 reproduce earlier values. Gives exhaustive bound M_37=84 by a different algorithm than earlier searches, same author.",
+ "topic": "b14-n37-complete"
+}

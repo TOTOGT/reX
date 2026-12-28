@@ -1,0 +1,873 @@
+{
+ "spec": "PHAT knowledge object spec v0.2 (doc 47), structure only",
+ "status": "provisional mapping; rid uses a provisional domain tag because no canonicalization version exists; no oid computed; no certificates of correspondence exist; CONFIDENTIAL internal file, not for any public package",
+ "missing": [
+  "PHAT canonical encoding and schema version (doc 47 section 10, 'None started')",
+  "SLU expression schema: docs 45/47 give S as 'SLU expression' with no field-level schema in the files found",
+  "certificate language for P<->L and L<->S correspondence (only SD-4 exists, a GF(2) elimination certificate kind)",
+  "Opus translation programme, extraction pipeline and receipt tooling: not found in the geometry repo or the phat-g96-trunk-prereg folder (only geometry/g6-opus-map.html and tools/toolchain_ledger.py, tools/axiom_gate.py, tools/leancheck.sh exist)"
+ ],
+ "objects": [
+  {
+   "local_id": "D1",
+   "kind": "definition",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "c86091c613a57afad9a5c7650e227b4f81a1dbc73569e9c21e93612110c75073",
+    "decl": "T",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "9c7ca909c0a8a9f99d7b069770090baf6a7fb2cdababe4d042bd17aedf97e76c",
+    "text": "Shortcut map T(x)=x/2 (x even), (3x+1)/2 (x odd) on Z"
+   },
+   "C": [],
+   "D": [],
+   "V": {
+    "provenance": "Terras 1976; Lagarias survey; Lean `T`",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "defined"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "D2",
+   "kind": "definition",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "071496e3d7ea3685136fd173f19a98dcbc873eee564980df1129b9f7cee71058",
+    "decl": "par, Tn, follows, odd, off",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "8280e2ec001cfe0c7c5f68af9e353867f893bdca6716d2cc9b9d4a993f834f33",
+    "text": "parity bit; n-fold iterate; word-following predicate; number of odd letters; offset D with D(Aw)=2D(w), D(Bw)=3^b(w)+2D(w)"
+   },
+   "C": [],
+   "D": [
+    "D1"
+   ],
+   "V": {
+    "provenance": "Lean defs; recursion for D from Tao-style offset (rStation collatz/9/v1 credits Tao Lemma 6.2 for offset injectivity)",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "defined"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "D3",
+   "kind": "definition",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "50f62a60d3180b422c520d40adb9706afd83301a9cfd2be6384cab72fa242e52",
+    "decl": "itin, pre, Pk",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "032972a26a09d98ae8f49949a09c6c80e7773e73356c4da18154f69ba4ba8df5",
+    "text": "itinerary word of length k; prefix of infinite word; Pk(w,k,r): r in [0,2^k) with itin k r = pre w k (canonical representative)"
+   },
+   "C": [],
+   "D": [
+    "D1",
+    "D2"
+   ],
+   "V": {
+    "provenance": "Lean defs",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "defined"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T1",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "24f000604f3ef6bdcc9d6b32c74a427acf5295bc75ca0d14998f19bd0c2abd65",
+    "decl": "affine_composition",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "4493ffee0ccb81870770b46d954c74cefbe5400eeea34ea9a059950c68eafdb8",
+    "text": "If x follows w (|w|=k, b odd letters) then 2^k T^k x = 3^b x + D(w)"
+   },
+   "C": [],
+   "D": [
+    "D2"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T2",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "9802309cea49b2747115abf2d283f529a7172535a11c8c14ed11c5e12ae31520",
+    "decl": "two_pow_dvd_sub_iff",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "41e4b5f3ecfd53c2d0f82f2b9b6d9f6bdc3c6d04c99e26ac822c3d097cd924af",
+    "text": "First k parities of x,y agree iff 2^k | x-y (selection identity)"
+   },
+   "C": [],
+   "D": [
+    "D1",
+    "D2"
+   ],
+   "V": {
+    "provenance": "Lean; classical (Terras, Bernstein-Lagarias)",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T3",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "f7ae2f1077a6a34e69a31d86329c89321214ac04986080461e5078a50fd5c045",
+    "decl": "off_bound / off_lt",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "bcf6785f117219d0f7127f3d8aafb12f3adb4b6cf321d318c8e345569de63548",
+    "text": "0 <= D(w) < 2^(k-b) 3^b"
+   },
+   "C": [],
+   "D": [
+    "T1"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T4",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "ea35d6742dcf575cc148fb79b0de05c6e01971a603a0e4cb3fc6d966fe7eeade",
+    "decl": "off_injective",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "4d96616f77888cd3fe9e094ee2579f0a7e794dfd51574cfb50bf5a995f212c4a",
+    "text": "Same length, same b, same D implies same word"
+   },
+   "C": [],
+   "D": [
+    "D2"
+   ],
+   "V": {
+    "provenance": "Lean (ours); independent GPT formalization reported by user, not seen",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T5",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "fc95b3e6b5bf431db4162d6ce90456e9d1e98cd4ca22633cf21e5fbc8ac2f461",
+    "decl": "card_words_le",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "99a644b8ea96578e205fdeaa42dc0136c71488d991eac804b03455e8f8bccdc4",
+    "text": "#words(length k, b odd) <= 2^(k-b) 3^b"
+   },
+   "C": [],
+   "D": [
+    "T3",
+    "T4"
+   ],
+   "V": {
+    "provenance": "Lean. WEAKER than elementary C(k,b)<=2^k<=2^(k-b)3^b; value is T4",
+    "evidence": ".",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T6",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "873ad1e5ba157ab31855c95a0c5c478797165766867694707d57b397f8d6002d",
+    "decl": "itin_surj, Pk_exists",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "dfcf8e6036e0fe9c9d5308104b322299162a34a9fa9a8f531dbadf0baee863c0",
+    "text": "Every finite word of length k is the itinerary of a unique residue in [0,2^k)"
+   },
+   "C": [],
+   "D": [
+    "T1",
+    "T2"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T7",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "007f6e3662fef912fec462f81617cc0c18ccdba810bed8f32583658e94d1f166",
+    "decl": "Pk_unique, Pk_compat",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "fd57a566eb65989dc9846f113518445ee995ed0c9255524a68fd4e4caa821506",
+    "text": "Canonical representative unique; reduces mod 2^k compatibly"
+   },
+   "C": [],
+   "D": [
+    "T2",
+    "T6"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T8",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "81366fe34ee3ebf7e5ed35927bdc9c8ccb967f2b1b07e6b1834a728e12b1889e",
+    "decl": "realizable_iff_stabilizes",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "bc97855999b7e81c9eb2f75611518ef0184e9315510d969d1ef11fff04452b6c",
+    "text": "w is itinerary of positive integer m iff Pk(w,k,m) for all large k"
+   },
+   "C": [],
+   "D": [
+    "T7"
+   ],
+   "V": {
+    "provenance": "Lean; elementary restatement suggested in user review, not a new result",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T9",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "a88ec7772a11e7dd0e76b070ce060b5bb9769afa035517a3a81e98ce829aa6ba",
+    "decl": "allodd_not_realized",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "9d1acc5a61f16e0fd54a1c58dce6a63c69428db9c922e710e736bb749b3ebf75",
+    "text": "All-odd word is not the itinerary of any m>=0 (2-adic -1 only)"
+   },
+   "C": [],
+   "D": [
+    "T2"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean (Lean 4.32.0, Mathlib v4.32.0; axioms propext, Classical.choice, Quot.sound; no sorry)",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "H1",
+   "kind": "hand_proof",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (partly formalized: fibre bound proved (T13); open: #words(b)=C(k,b), averaging over b, real-matrix rank = number of distinct endpoints)"
+   },
+   "S": {
+    "rid": "a6640de545e4ee5ba6e92fcfa673a8da11cf5469e817dfe9fbab434174fadee6",
+    "text": "rank >= (3/2)^k/(k+1); table k=4,8,12,16"
+   },
+   "C": [],
+   "D": [
+    "T4",
+    "T5"
+   ],
+   "V": {
+    "provenance": "Chapter Section 4; Lean definitions of the cut-rank matrix not yet fixed",
+    "evidence": "ch-collatz-verify.py recomputes the table",
+    "status": "partly formalized: fibre bound proved (T13); open: #words(b)=C(k,b), averaging over b, real-matrix rank = number of distinct endpoints"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "H2",
+   "kind": "hand_proof",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (hand proof, not formalized, not independently reviewed)"
+   },
+   "S": {
+    "rid": "310e1683e2e91cddee0b91a6311113965ecc06c5374b64c354d38ff56ecddbc9",
+    "text": "TV <= 2^-n sum_{j<a} C(n,j)"
+   },
+   "C": [],
+   "D": [],
+   "V": {
+    "provenance": "Chapter; n=20,a=4: 0.00085736<=0.00128841 recomputed",
+    "evidence": "ch-collatz-verify.py",
+    "status": "hand proof, not formalized, not independently reviewed"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "O1",
+   "kind": "observation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (checked, finite range)"
+   },
+   "S": {
+    "rid": "051c17e1cf9e5cb5393a11d54bb360ee0c50883a02f21c88a46e5e2ff94f4858",
+    "text": "For x<=2,000,000 longest odd run <= log2(peak+1); max (run - log2 x)=1.245 at x=27"
+   },
+   "C": [],
+   "D": [
+    "T2"
+   ],
+   "V": {
+    "provenance": "to_note_exp.py (this session)",
+    "evidence": "computation only",
+    "status": "checked, finite range"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "O2",
+   "kind": "observation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (computed)"
+   },
+   "S": {
+    "rid": "a095efa8be124e02ae1907a6e65ca17d16a6fffc7893df97d61e0a345a6a11c9",
+    "text": "c_a for a<=12; second/first ratio ~0.752"
+   },
+   "C": [],
+   "D": [],
+   "V": {
+    "provenance": "chapter H.3 data tool; verify script",
+    "evidence": "recomputed a<=7 pure Python, a<=12 numpy",
+    "status": "computed"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "P1",
+   "kind": "private_result",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (machine-checked privately; unreplayed; unreviewed)"
+   },
+   "S": {
+    "rid": "025a490f1f62d62270820967a0f278a88e891ad688811b46fc76c29218ca8bed",
+    "text": "kernel-checked in the private workspace only (PeakEnc, PeakSpeed, PeakLimit, PeakMax, PeakFinal, AllPathBridge)"
+   },
+   "C": [],
+   "D": [],
+   "V": {
+    "provenance": "private receipt in Book VII package; rStation collatz/9/v1 and post 16 state the same results",
+    "evidence": "public repo lists lambda=1/2 as a conjecture",
+    "status": "machine-checked privately; unreplayed; unreviewed"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "U1",
+   "kind": "obligation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (open)"
+   },
+   "S": {
+    "rid": "2493c6632bc7ffc91808e71f0ad763297b09009438550952ccd727a511c6febd",
+    "text": "relate the finite-block TV inequality to the stationary law objects and the certified constant"
+   },
+   "C": [],
+   "D": [
+    "H2",
+    "P1"
+   ],
+   "V": {
+    "provenance": "",
+    "evidence": "",
+    "status": "open"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "U2",
+   "kind": "obligation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (open)"
+   },
+   "S": {
+    "rid": "3052eec2742464a8d3662c9d4f3ba7842fc9522c2b11ea5d0a55f6ebd77be5aa",
+    "text": "whether stationary-law/selection results restrict itineraries whose canonical representatives do not stabilize; population statistics do not transfer to individual trajectories"
+   },
+   "C": [],
+   "D": [
+    "T8",
+    "P1"
+   ],
+   "V": {
+    "provenance": "",
+    "evidence": "",
+    "status": "open"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "U3",
+   "kind": "obligation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (open)"
+   },
+   "S": {
+    "rid": "0d625d5b269c1a826806d8f597000cd390f46435d9be87f33cfbe538e5b31788",
+    "text": "analogue of T2 for Collatz's permutation (q=3)"
+   },
+   "C": [],
+   "D": [
+    "T2"
+   ],
+   "V": {
+    "provenance": "",
+    "evidence": "",
+    "status": "open"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "U4",
+   "kind": "obligation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (open)"
+   },
+   "S": {
+    "rid": "c83162b3e5d4117db6e4db627174e73948909cb9fe98798032c6bee84038d9e4",
+    "text": "find restrictions on offsets inside the interval that beat C(k,b)"
+   },
+   "C": [],
+   "D": [
+    "T4",
+    "T5"
+   ],
+   "V": {
+    "provenance": "",
+    "evidence": "",
+    "status": "open"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "U5",
+   "kind": "obligation",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": null,
+    "note": "no Lean artifact (open)"
+   },
+   "S": {
+    "rid": "c6766ddaba5d2c6209e89cedef59a8da50fd91096b5c32c60d9d1e20ba73f34c",
+    "text": "replay of the private Lean chain; check piLaw and Mmax are the intended objects; novelty review"
+   },
+   "C": [],
+   "D": [
+    "P1"
+   ],
+   "V": {
+    "provenance": "",
+    "evidence": "",
+    "status": "open"
+   },
+   "vctx": null,
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T10",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "e9087282ece5e3c45d7114d28f016cb5ec2b1ac6f471a06f3f50bcd1b2a7180d",
+    "decl": "rep_succ, E_succ",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "9df630d4855caa6dff08abc58240861a15f0476cfb4b69514606deb88a212e6d",
+    "text": "r_{n+1}=r_n+2^n eps_n ; E_n=r_n/2^n ; E_{n+1}=(E_n+eps_n)/2"
+   },
+   "C": [],
+   "D": [
+    "T7"
+   ],
+   "V": {
+    "provenance": "Lean; observable proposed in user's Note 2",
+    "evidence": "ShortcutSelection.lean",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T11",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "7969f53ad419e4a0a03ef82cf734d862ced218ec2299fd73f013622aefd10537",
+    "decl": "tendsto_zero_iff, tendsto_one_iff, no_limit_iff",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "d3bd0e92e4a1b8c1dc17af21f42111cbea3c7080bcd50a2f26511e6ba87c3db7",
+    "text": "E_n->0 iff eps eventually 0; E_n->1 iff eps eventually 1; E_n has no limit iff eps is 0 and 1 infinitely often"
+   },
+   "C": [],
+   "D": [
+    "T10"
+   ],
+   "V": {
+    "provenance": "Lean",
+    "evidence": "ShortcutSelection.lean",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T12",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "0db54877136d8232ef1112844f03069ec4e08f3be08f0d6c64dd57a6e4468ff8",
+    "decl": "nonneg_iff, neg_iff, noninteger_iff",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "ac1b5cb3a87f33ab3ab6d9ed4ab95edc62b2a61610c7ce68a88a7cd732469a38",
+    "text": "eps eventually 0 iff w realized by an integer >=0; eventually 1 iff by an integer <0; no limit iff realized by no integer"
+   },
+   "C": [],
+   "D": [
+    "T8",
+    "T10",
+    "T11"
+   ],
+   "V": {
+    "provenance": "Lean. Arithmetic boundary conditions only; no trajectory convergence",
+    "evidence": "ShortcutSelection.lean",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  },
+  {
+   "local_id": "T13",
+   "kind": "theorem",
+   "P": {
+    "rid": null,
+    "note": "PHAT representation absent: canonical PHAT encoding/schema is not implemented (doc 47 s.10 'None started')"
+   },
+   "L": {
+    "rid": "4b9eaa3f97a8c4ade49d8d96cf3c6aaf1af5adc519249e2b76753110551e5aee",
+    "decl": "fibre_bound",
+    "file": "ShortcutSelection.lean",
+    "file_sha256": "ce57ef69b4d961f301f97ccdf50287584722ca00c38b4926532c836f59b8c3f8"
+   },
+   "S": {
+    "rid": "f542df544f215acfb80b743776cc12c4e3687e7df141ccd9b8a7a9fbcdb003ac",
+    "text": "#{r in [0,2^k): b odd steps, T^k r = t} <= 2^(k-b)"
+   },
+   "C": [],
+   "D": [
+    "T3",
+    "T4",
+    "T6"
+   ],
+   "V": {
+    "provenance": "Lean; arithmetic core of cut-rank hand proof H1",
+    "evidence": "ShortcutSelection.lean",
+    "status": "proved"
+   },
+   "vctx": {
+    "toolchain": "Lean 4.32.0",
+    "mathlib": "v4.32.0",
+    "axiom_policy": "propext, Classical.choice, Quot.sound only; no sorry",
+    "checker": "lake env lean ShortcutSelection.lean",
+    "imports": "Mathlib"
+   },
+   "oid": null,
+   "oid_note": "oid=H(tag||rid(P)||rid(L)||rid(S)||ids of C||sorted oids of D||V) not computable while rid(P) is absent"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:35:38.168258+00:00",
+ "id": "20261226T173538Z-claude-c12-g1-integrality",
+ "items": [
+  {
+   "bytes": 4893,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "2226db61f1cd62cc3a479145a0bcfd0f709884d13b4ee598549b7f74b58e60b7",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 910,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_g1_check.py",
+   "sha256": "c93820a4e62248531ea9712bf01e38ab049ba07db707719fb1b58ee4bd7f4d66",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 534,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_g1_check_output.txt",
+   "sha256": "4a29202e17586dc7720c31d684aaaed5d478abd5b7725d99e6771e14cda9b6ed",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 minimality gcd=1",
+  "A15",
+  "A19",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "G2",
+  "uniqueness of stationary law re-proved"
+ ],
+ "parent_commit": "e996bfe762c25a8898206a3b9cae241a4c4cec2e",
+ "summary": "C12: hand proof that D_a*pi_a is an integer vector for all a (twisted stationarity with chi(2^k)=2^-k into Z/D_(a-1)); minimality gcd=1 (G2) still open; numerics a<=7.",
+ "topic": "c12-g1-integrality"
+}

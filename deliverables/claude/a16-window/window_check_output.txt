@@ -1,0 +1,9 @@
+window test vs brute-force over t: 630 cases, mismatches 0
+m=4: n=8, |E1|=7, window test == note formula: True, w0=15 in E1: False
+m=5: n=12, |E1|=8, window test == note formula: True, w0=30 in E1: False
+m=6: n=21, |E1|=20, window test == note formula: True, w0=63 in E1: False
+m=7: n=38, |E1|=36, window test == note formula: True, w0=126 in E1: False
+m=8: n=70, |E1|=65, window test == note formula: True, w0=255 in E1: False
+m=9: n=135, |E1|=125, window test == note formula: True, w0=510 in E1: False
+m=10: n=263, |E1|=232, window test == note formula: True, w0=1023 in E1: False
+m=11: n=520, |E1|=450, window test == note formula: True, w0=2046 in E1: True

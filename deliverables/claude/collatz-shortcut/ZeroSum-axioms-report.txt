@@ -1,0 +1,3 @@
+'ZeroSum.endpoint_zsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroSum.off_zsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroSum.zsum_oz' depends on axioms: [propext, Classical.choice, Quot.sound]

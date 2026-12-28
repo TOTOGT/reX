@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T08:33:38.894690+00:00",
+ "id": "20261227T083338Z-claude-a18-lean-endpoint-constant",
+ "items": [
+  {
+   "bytes": 5095,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/a18-lean-bridge/CertifiedEndpoint.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/EndpointC.lean",
+   "sha256": "d15edaa4332b1c7e4222b0de71cc0eabcc1fb3f010a8c98c6f212c010190831f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 757,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/sanity_C.py",
+   "sha256": "75389474efa3f6e4a46c385bd0fdc122e64c5c98dd3e69d4d20224245cab14ee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3336,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "c1a847da499b5a2b6c1743fbb29fe436a34e0e4666a65b3722d5deb8da8524c5",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: chunk start by modular powering and word-size bounds (A18 params)",
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "C++ source ordering of zero positions / weights",
+  "128-bit fits",
+  "chunk-start powering",
+  "endpoint restriction and transfer premises"
+ ],
+ "parent_commit": "10c0ade0b71cb2450bde8d544b23d93e1145bb83",
+ "summary": "Lean: EndpointC.endpoint_with_C and certified_endpoint_C prove the C++ constant C_B=(1-3^-B 2^k) mod 2^(k+m) makes t=3^B*ceil(...) the endpoint residue T^k x mod 2^m, with the interval acceptance test; compiled, no sorry, standard axioms; numeric sanity 1200/0 mismatches. Same model; not independent.",
+ "topic": "a18-lean-endpoint-constant"
+}

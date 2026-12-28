@@ -1,0 +1,2 @@
+0 errors; no sorry (Lean 4.38.0-rc2, Mathlib master)
+'CutFolded.rank_cutMat_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]

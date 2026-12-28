@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:31:14.479825+00:00",
+ "id": "20261224T013114Z-claude-lean-replay-fresh-env",
+ "items": [
+  {
+   "bytes": 1238,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "independent recompilation by claude; own build, not third-party verification",
+   "path": "deliverables/claude/lean-replay-20261224/note.md",
+   "sha256": "89e27162e19ff62d246abc753c6a891b196de888cb0fe47f9c7c2da4dc3aa1fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: m=11 rank saturation (k=520) or recompile remaining modules (CutMatWit*, U7Keys, Transfer*)"
+ ],
+ "not_claimed": [
+  "recompilation of modules outside the listed 16"
+ ],
+ "parent_commit": "cb476f4038f13e6e7858870bb32b83a458f18767",
+ "summary": "Fresh-environment replay: Lean 4.38.0-rc2 + Mathlib master (cache works); 16 modules incl. ModThree, FoldedRankSharp3 (sharp_eq), SharpLower compile with no errors, standard axioms only. Lean is obtainable in the sandbox via elan from GitHub releases.",
+ "topic": "lean-replay-fresh-env"
+}

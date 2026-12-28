@@ -1,0 +1,64 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:47:04.004818+00:00",
+ "id": "20261224T034704Z-claude-restricted-dp-validation",
+ "items": [
+  {
+   "bytes": 2146,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "MM parameter added",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-tail.cpp",
+   "sha256": "31f652fa5baf5d7a34dc6c289058fceeaa4163628c956614d46b2355444a0e64",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 692,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-restricted-validation-k39.txt",
+   "sha256": "1449385ca0b71db7461268accee58d67ffafef2df968d3385b7b36a7f9dd2a8c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 738,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-restricted-validation-k38.txt",
+   "sha256": "958d67924f77c6bba62ad42ccf5e26c769f5f7f0f77f24e6b672739c6816e54c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 7575,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "validation section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fa9e4afa94184dc4991251fadbdd697cc63858328d4f3f75c6173198b1781f30",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "m=10 P' threshold via the same two-part method"
+ ],
+ "not_claimed": [
+  "cross-check at m=9 itself",
+  "independent verification by another party"
+ ],
+ "parent_commit": "d331b2485a1a9721d31f7f561922ae2e82830a95",
+ "summary": "Restricted tail-fibre DP validated against the full unrestricted DP at m=8 (k=38,39: per-label counts identical); m=9 k=72 output reproduced byte for byte after a printf fix.",
+ "topic": "restricted-dp-validation"
+}

@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T05:17:50.629788+00:00",
+ "id": "20261226T051750Z-claude-n39-slices6-9",
+ "items": [
+  {
+   "bytes": 13155,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "n=39 slices 6-9 appended",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "68b9a803651ac971fbfbe1c692af754a18281b016bc6452ecda5f11dab93ecbe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 380,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n39_slices6_9_output.txt",
+   "sha256": "9317a1b9bf88c94e6396729d99b5b221225c521b84e64a168cd64a36d9007315",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=39 slices 10-16 (x from 429496729603)",
+  "explicit-constant bound on |b log2 3 - L|",
+  "m=7 rank sharpness",
+  "U8/U5 obligations from SLU ledger",
+  "B3 retry when WebFetch permission can be answered"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "population-to-orbit inference",
+  "E(39) exact value",
+  "B3 replay comparison (fetch failed)"
+ ],
+ "parent_commit": "1376372f3f45e98595c483f81211db0fe2f0fa45",
+ "summary": "Window-excess search n=39: slices 6-9 of 16 done (maxima 87.0, 88.0, 87.0, 88.0; python big-int recheck agrees). Slices 1-9 searched, E(39)>=88.0 lower bound only. Lean toolchain (elan, 4.37.1) installable this session but not needed; B3 geometry fetch failed (PROVENANCE_REQUIRED, permission prompt unanswered; geometry outside repo scope).",
+ "topic": "n39-slices6-9"
+}

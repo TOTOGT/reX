@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:27:42.644725+00:00",
+ "id": "20261224T012742Z-claude-lean-interval-certificate-arithmetic",
+ "items": [
+  {
+   "bytes": 2893,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports Mathlib only; no sorry",
+   "path": "deliverables/claude/collatz-shortcut/IntervalCert.lean",
+   "sha256": "1c98b1435ba7ffa595ef68e71a1bcf5bb37c9f61590c13af848b3b8621584758",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 141,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/IntervalCert-axioms-report.txt",
+   "sha256": "f91a42c69274ee3ae448f2617ef1ba01d07f83ed98ae3080b162f2837a801a37",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2432,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "A7 and ModThree status",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "048efe4809387a46b240b778140fc69e4181b5ae3a662b5c4b6eb2ac7801b61b",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A8 folded rank vs full-key saturation, or link IntervalCert to a concrete certificate once its definition is read.",
+ "not_claimed": [
+  "Link to the actual m>=19 interval certificates",
+  "Replay of ChatGPT certificates",
+  "Covering lemma"
+ ],
+ "parent_commit": "2b98f99a272582587df5e5d7bd12e0bf0115c751",
+ "summary": "Lean module IntervalCert (A7, partial): exact integer ceiling cdiv a b=(a+b-1)/b with its characterisation and uniqueness, shift invariance cdiv(a+b*j)=cdiv a+j, existence of a multiple of b in [lo,hi] iff b*cdiv lo b<=hi, and every residue class mod M meets every integer interval of length >= M. No floating point, no sorry, standard axioms. Not yet linked to ChatGPT's specific folded-endpoint certificates. Checklist file updated.",
+ "topic": "lean-interval-certificate-arithmetic"
+}

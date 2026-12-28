@@ -1,0 +1,39 @@
+computed H for 1<=x<2^32, total walk steps 15177809190 (3.53 per x)
+n=2 maxH=2 (g=1.0) argmax=3
+n=3 maxH=3 (g=1.5) argmax=7
+n=4 maxH=4 (g=2.0) argmax=15
+n=5 maxH=21 (g=10.5) argmax=27
+n=6 maxH=20 (g=10.0) argmax=41
+n=7 maxH=20 (g=10.0) argmax=73
+n=8 maxH=20 (g=10.0) argmax=129
+n=9 maxH=22 (g=11.0) argmax=327
+n=10 maxH=26 (g=13.0) argmax=703
+n=11 maxH=26 (g=13.0) argmax=1161
+n=12 maxH=33 (g=16.5) argmax=3711
+n=13 maxH=36 (g=18.0) argmax=6171
+n=14 maxH=37 (g=18.5) argmax=13255
+n=15 maxH=41 (g=20.5) argmax=26623
+n=16 maxH=45 (g=22.5) argmax=52527
+n=17 maxH=47 (g=23.5) argmax=77031
+n=18 maxH=59 (g=29.5) argmax=230631
+n=19 maxH=62 (g=31.0) argmax=511935
+n=20 maxH=70 (g=35.0) argmax=837799
+n=21 maxH=74 (g=37.0) argmax=1723519
+n=22 maxH=80 (g=40.0) argmax=3732423
+n=23 maxH=89 (g=44.5) argmax=6649279
+n=24 maxH=94 (g=47.0) argmax=15733191
+n=25 maxH=93 (g=46.5) argmax=23599787
+n=26 maxH=130 (g=65.0) argmax=63728127
+n=27 maxH=129 (g=64.5) argmax=95592191
+n=28 maxH=129 (g=64.5) argmax=169941673
+n=29 maxH=130 (g=65.0) argmax=268549803
+n=30 maxH=132 (g=66.0) argmax=670617279
+n=31 maxH=134 (g=67.0) argmax=1674652263
+n=32 maxH=140 (g=70.0) argmax=2610744987
+self-check vs naive walk-to-1 for x<2^24: mismatches=0
+identity H(x)=max(0,s+H(Tx)) over all x<2^32 with Tx<2^32: violations=0
+EXT n=33 (x=3 mod 4 only) maxH=157 (g=78.5) argmax=4890328815 cumulative max over x<2^33: H=157 g=78.5
+EXT n=34 (x=3 mod 4 only) maxH=168 (g=84.0) argmax=13371194527 cumulative max over x<2^34: H=168 g=84.0
+EXT n=35 (x=3 mod 4 only) maxH=168 (g=84.0) argmax=31694683323 cumulative max over x<2^35: H=168 g=84.0
+EXT n=36 (x=3 mod 4 only) maxH=167 (g=83.5) argmax=35656518739 cumulative max over x<2^36: H=168 g=84.0
+EXT n=37 (x=3 mod 4 only) maxH=168 (g=84.0) argmax=75128138247 cumulative max over x<2^37: H=168 g=84.0

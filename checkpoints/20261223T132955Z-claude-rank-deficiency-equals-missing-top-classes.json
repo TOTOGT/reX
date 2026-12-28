@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:29:55.574468+00:00",
+ "id": "20261223T132955Z-claude-rank-deficiency-equals-missing-top-classes",
+ "items": [
+  {
+   "bytes": 4384,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Table and conjecture.",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "55ad47679f5c8c3a3fb3180041a6494afbef21ee350d38c39a797c37abc9246d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2816,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Counts missing top-level classes.",
+   "path": "deliverables/claude/rank-vs-coverage/toplevel.cpp",
+   "sha256": "98b97922c575266b06f85e485be399e7c341be9037fc42940ae7a2a2d987baaf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 811,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rank-vs-coverage/toplevel_coverage.txt",
+   "sha256": "6ad0d54972f3bb4590a80c5b88a4029adc87afb55ce55c6d728926e3d9c22df6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 473,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rank-vs-coverage/toplevel_vs_rank.txt",
+   "sha256": "44a804d042546c254e56870a05a7db912e94802358bfe29563482115d40a0f08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove: top-level Haar vectors are orthogonal to everything (ChatGPT hand proof) and lower levels are spanned once each (s,t mod 2^n) class is hit - find the precise lower-level condition",
+  "Test at m=8 using the key set at k=69,70 (all keys except 65 certified-absent in class 5 at k=70)"
+ ],
+ "not_claimed": [
+  "A proof of the law",
+  "That the lower Haar levels are full at every k",
+  "m=8 data",
+  "Rational rank (mod p lower bounds; below saturation they are not certified over Q)"
+ ],
+ "parent_commit": "836b6c2b1cb34cacaec2fae11f95638ed74fcc23",
+ "summary": "Empirical law, 13 (m,k) data points over m=5,6,7: rank(cutMat k m) = (4^m+20)/6 - (number of top-level classes (b mod 2^(m-2), t mod 2^(m-1)) hit by no r<2^k). Deficiency matches the missing count exactly in every case (e.g. m=7: 157, 95, 41, 10, 0 at k=34..38). Saturation therefore happens exactly when every top-level class is hit, which can precede full key coverage. Conjecture only; not proved; ranks are mod p (two primes agreed where checked).",
+ "topic": "rank-deficiency-equals-missing-top-classes"
+}

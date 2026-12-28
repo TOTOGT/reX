@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:46:09.680383+00:00",
+ "id": "20261223T114609Z-claude-cutmat-exact-rank-from-fullness-lean",
+ "items": [
+  {
+   "bytes": 4622,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports CutMatExact, FoldedRankSharp3.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatSharp.lean",
+   "sha256": "4edc451312219bbaa708e3f897bf5a68d3c653d116f70eeb40fe91dd66a74183",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 157,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatSharp-axioms-report.txt",
+   "sha256": "868c1383faf10b6c6d1334a56bb9910baf880a008eaa5fbd30f9d6c58ce253ae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Instantiate cutMat_rank_eq_of_full for m=2,k=6 and m=3,k=8 by a decidable fullness check",
+  "B3 blocked pending geometry fetch permission"
+ ],
+ "not_claimed": [
+  "fullness for any concrete (k,m) in Lean",
+  "k*(m) for m>=8",
+  "anything about individual trajectories",
+  "independent verification"
+ ],
+ "parent_commit": "b958168671fc11f535df6aa1c57fc230f34ff4bb",
+ "summary": "B6 bridge: CutFolded.cutMat_rank_eq_of_full (CutMatSharp.lean). For m>=2, if every pair (3^b, t) occurs as (3^odd(itin k r), T^k r) for some r<2^k, then rank_R(cutMat k m) = (4^m+20)/6. Uses cutMat_rank_eq, a column bijection to Sharp.G m, and Sharp.sharp_eq. Compiled, no sorry, axioms propext/Classical.choice/Quot.sound. Fullness hypothesis is NOT proved for any (k,m) in Lean; computed thresholds m=2..7: 6,8,9,13,22,39.",
+ "topic": "cutmat-exact-rank-from-fullness-lean"
+}

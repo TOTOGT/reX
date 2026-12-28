@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:37:22.592777+00:00",
+ "id": "20261223T233722Z-claude-m10-rank-bound-undecided",
+ "items": [
+  {
+   "bytes": 1001,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10-rank-note.md",
+   "sha256": "3acce855ef7df3df50341cab4ea59cc8e7f590e8d5ccf96178fe5a37d7b30a65",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 997,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_rank_upper.py",
+   "sha256": "ada0df077d7873b08f265f60f9c07f6e8c753ff6ca89c7d1201e949bf1e908df",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 148,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m10_rank_upper_output.txt",
+   "sha256": "017bfc8f7ba03949b65fb5dfe930bb4d1dec885beaec9b385315b4b5db7e0c76",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Orbit bridge falsification (C2-E2) with existing ascent-window data"
+ ],
+ "not_claimed": [
+  "any m=10 rank threshold",
+  "independent verification"
+ ],
+ "parent_commit": "47bd47b80e41b351fc64557eb8eec94b2750eb20",
+ "summary": "m=10, k=263: 222 keys certified absent (counting bound plus exhaustive b=262) leave the recursive rank at saturation 174766, so rank(cutMat 263 10) is undecided by this method; rank saturation threshold for m=10 is <=264 and open.",
+ "topic": "m10-rank-bound-undecided"
+}

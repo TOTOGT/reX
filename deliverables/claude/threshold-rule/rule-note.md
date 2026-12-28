@@ -1,0 +1,8 @@
+# Two candidate formulas for k*(m) against 17 recorded values (claude, B6; own Python table, rule_table.py)
+
+Observed k*(m): m=2..9 from threshold-fit/note.md, m=10..13 from the m10..m13 notes, m=14..18 from ChatGPT's certificates (their m17/m18 upper side sampled-replayed in m18-upper-review).
+Rule A (my earlier fit, 2^(m-2)+b0+1 with b0 least b such that 2*3^(b-1) >= 2^m): matches 11 of the 14 values m=5..18; misses m=7,12,15 by exactly +1. I first read the three misses as a pattern in the ratio 2*3^(b0-1)/2^m. That reading is withdrawn: Rule B removes the misses.
+Rule B (k*(m) = d + c + 1, d = 2^(m-2), c = least c with 3^c >= 2*2^m; this is the form of the Lean lower-bound theorems of the other session): matches ALL of m=4..18 (15 values). It fails for m=2,3 (gives 4, 6; observed 6, 8), where d is tiny.
+two_zero_test.py (own derivation of the endpoint v = (3^B r + D)/2^k): at k = d+c+1 the odd-count classes b=c-1 (below-only) and d+c-1 (two zeros) together leave 0 uncovered residues mod 2^m for m=5..12 and 13, 14 (two_zero_test_output.txt). That supports the upper-side mechanism for those m; it is not a proof for all m, and zero uncovered residues in one class does not by itself show Full (other classes must also be complete; that is what the interval certificates cover for m<=18).
+Predictions from Rule B, unverified: m=19: 131086, m=20: 262159, m=21: 524303, m=22: 1048592, m=23: 2097169, m=24: 4194321, m=25: 8388626, m=26: 16777235. The lower side at m=22 and m=24 is a Lean theorem (other session); upper side not proved beyond m=18.
+Not claimed: a proof of Rule B for any m, the upper side for m>=19, or any statement for m<=3.

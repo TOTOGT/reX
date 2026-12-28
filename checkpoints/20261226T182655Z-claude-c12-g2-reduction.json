@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T18:26:55.018834+00:00",
+ "id": "20261226T182655Z-claude-c12-g2-reduction",
+ "items": [
+  {
+   "bytes": 8608,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hand proof of reduction; numeric sanity a<=5; not Lean; not independent",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "c2e1e63ea0007527137a3689a09ccfa4ba46db0c6f869e14e38d887bdc4ae7a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3 remainder",
+  "A15 hand argument",
+  "A18"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean compile of the reduction"
+ ],
+ "parent_commit": "2e9eff11b6827ed4f215ff4f44983bc695685988",
+ "summary": "G2 (minimality of D_a as denominator) reduced: given G2 at level a-1, any bad prime p!=3 at level a divides C_a, is 1 mod 3, and has v3(ord_p 2)=a-1. Hand proof, same author; remainder (no such prime divides all I_a) still open. Lean unavailable at start of this run.",
+ "topic": "c12-g2-reduction"
+}

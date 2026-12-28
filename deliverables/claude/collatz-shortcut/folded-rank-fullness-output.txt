@@ -1,0 +1,5 @@
+m 2 first full k 6
+m 3 first full k 8
+m 4 first full k 9
+m 5 first full k 13
+{2: 6, 3: 8, 4: 9, 5: 13}

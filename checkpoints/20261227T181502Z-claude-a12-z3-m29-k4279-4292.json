@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T18:15:02.350169+00:00",
+ "id": "20261227T181502Z-claude-a12-z3-m29-k4279-4292",
+ "items": [
+  {
+   "bytes": 13627,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d0a9690a9181380b2f28a94875f8e78be2a4e56f25e54c17707aaf709c8047b6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1131,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29g.txt",
+   "sha256": "7f9f2ff7319243b2d1eb0ccf1c4970898a9a8205e12fc48f906787232eff4eb7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4279 to locate further gaps and the full gap set",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)",
+  "independent re-run of k=4290 residue 43403350 with exact()"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "gaps above k=4362 or below 4279 (unscanned)",
+  "Full(k,m)"
+ ],
+ "parent_commit": "f4af6ac480b29e23cdc97f74216e76d3d9f73b2b",
+ "summary": "A12 z=3 scan at m=29, k=4279..4292 (14 values): first gaps found, k=4290 (missing3_exact=1, residue 43403350) and k=4282 (residue 351514784); all other k have none. With earlier files k=4279..4362 contiguous, so k=4290 is the largest gap in the scanned range. Computed, same author, not independent.",
+ "topic": "a12-z3-m29-k4279-4292"
+}

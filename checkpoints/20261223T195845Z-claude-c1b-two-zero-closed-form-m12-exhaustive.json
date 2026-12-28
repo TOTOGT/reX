@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:58:45.953627+00:00",
+ "id": "20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive",
+ "items": [
+  {
+   "bytes": 2004,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed form and result.",
+   "path": "deliverables/claude/c1b-two-zero/two-zero-note.md",
+   "sha256": "8c72662c5dcbc4f27be277016d3457e74bc8972461211ef366d68bdaba862141",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1442,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Verification k<=22.",
+   "path": "deliverables/claude/c1b-two-zero/closed_form.py",
+   "sha256": "c99233605a36ae2a500d1e2f7a38de192a1a41c36dead44cf03156472c892d23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 31,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c1b-two-zero/closed_form_output.txt",
+   "sha256": "2fe239d2dff8d62dc2e809058d998bc1d5ed7bb462bc628e74e126b023ac783c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1374,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exhaustive two-zero image.",
+   "path": "deliverables/claude/c1b-two-zero/m12_exhaustive.py",
+   "sha256": "39b1b2e7e783dc137e99449b4896165effa115430f748cfa4c9a788735824eae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 164,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c1b-two-zero/m12_exhaustive_output.txt",
+   "sha256": "7933086e5c88a82ddf46b3c8506ec945677e3624fd136b710bcdcd61c1f2f1d3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Class 7 (three zeros, C(1034,3)=1.9e8 pairs of positions) with closed form in C, plus b=7 value set",
+  "Classes 0..6 lifted coverage",
+  "Lean statement of the closed form"
+ ],
+ "not_claimed": [
+  "k*(12)=1034 upper bound",
+  "coverage of classes other than 8",
+  "independent verification"
+ ],
+ "parent_commit": "c54946f663f10ba01dff117a583857786de337ae",
+ "summary": "C1-B: closed form v(z1,z2)=D*2^(-k) mod 3^b for itineraries with exactly two zeros (verified k<=22 all pairs, and by direct iteration on 300 random pairs at k=1034). Exhaustive over all 534061 pairs at m=12,k=1034,b'=1032: the two-zero endpoints alone reach all 4096 residues mod 4096 (multiplicity 92..177). Class 8 at k=1034 is therefore fully covered; other classes (0..7 with 3+ zeros) not enumerated. Own computation, not independently replayed.",
+ "topic": "c1b-two-zero-closed-form-m12-exhaustive"
+}

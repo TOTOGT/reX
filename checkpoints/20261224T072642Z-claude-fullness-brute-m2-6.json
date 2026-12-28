@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:26:42.874910+00:00",
+ "id": "20261224T072642Z-claude-fullness-brute-m2-6",
+ "items": [
+  {
+   "bytes": 1169,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/note.md",
+   "sha256": "5ce2b1632cebdc28ff6a763c0fa0642d1cf54885daf63e2dfb8c9934e92d7b02",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 826,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/brute_full.py",
+   "sha256": "544c893b586f5c923e806bdddd15066e33a6c6e3035d0a811690b447a6f355ea",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 166,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/brute_full_output.txt",
+   "sha256": "ed4d2d8a1d46549cc1c973660cc2e605ea20c8800f987e22354c864290684d1b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U8: P' fullness proof (open)",
+  "B1 Lean sharpness already present as Sharp.sharp_eq per ledger; no Lean toolchain in this session"
+ ],
+ "not_claimed": [
+  "independent verification of Lean theorems",
+  "any m>=7 value"
+ ],
+ "parent_commit": "01f12cbe31aec2f76ace02d5fce65a3423191887",
+ "summary": "Independent brute-force recomputation of Full(k,m) thresholds: m=3..6 give 8,9,13,22 (agree with recorded); m=2 gives 5 under b mod 1 and 6 under b mod 2 (definition difference).",
+ "topic": "fullness-brute-m2-6"
+}

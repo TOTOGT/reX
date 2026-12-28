@@ -1,0 +1,4 @@
+b=262 distinct y: 232 in [741,1024): 61 certified absent (6,y): 222
+full m=10: 262144
+full rank 174766 target 174766
+rank full minus absent: 174766

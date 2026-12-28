@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:40:21.784094+00:00",
+ "id": "20261224T094021Z-claude-interval-ceil-lean",
+ "items": [
+  {
+   "bytes": 1934,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.38.0-rc2, Mathlib master, standard axioms.",
+   "path": "deliverables/claude/m23-replay/IntervalCeil.lean",
+   "sha256": "d45f5ccfbf273854391e795f54d2020d724aeb893e08995bb75bfb19608fef34",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 75,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/IntervalCeil-axioms-report.txt",
+   "sha256": "30509086fc5989621fb706c2c10c83e045b18733858c61f96b8c43ca2d36c824",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4139,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "f8a4e3579da0017341805a9a4912355d0d2466f0ef0af1e08f73edcc860d5341",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A7 remainder: floored-sum bound X<S*(lo+E) and recurrence in Lean",
+  "Lean m=20 cheaper per-j check",
+  "universal Mis not in E1"
+ ],
+ "not_claimed": [
+  "Lean for the C++ certificate",
+  "m=23 in Lean"
+ ],
+ "parent_commit": "f6abafcd56a17e363a1deab3ee3485a48688a66b",
+ "summary": "Lean: interval_ceil (ceiling of X/(S*P) fixed by agreement of ceilings at interval ends); compiled, no sorry. Partial A7 only.",
+ "topic": "interval-ceil-lean"
+}

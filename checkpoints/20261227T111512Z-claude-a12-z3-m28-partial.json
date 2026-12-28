@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T11:15:12.736265+00:00",
+ "id": "20261227T111512Z-claude-a12-z3-m28-partial",
+ "items": [
+  {
+   "bytes": 7998,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "c8a19ca83de8f8e4141e9c44ee4f3c54426204037a57d2d22746a92d9ad7050a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m28a.txt",
+   "sha256": "a73a61da73c30995ec0a12e4ef9ab2f0891f7e49a536cf0da1303f0e174094b8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m28b.txt",
+   "sha256": "263af9734a446b8e243577a245e5d603a1f1873befccac982b98ed76e56261bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=28 scan downward from k=3419 until a gap (about 45 s per k wall-clock with 2 cores), plus k=3436",
+  "A12 deterministic z=3 criterion"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "m=28 last gap",
+  "k<3420",
+  "proof"
+ ],
+ "parent_commit": "d40915e0d48c694a7ccccbfdf17f538b2f8dbf7e",
+ "summary": "m=28 prediction [3304,3436] recorded before scan; k=3420..3435 scanned, no gap; last gap not located. Computed, same author, not independent.",
+ "topic": "a12-z3-m28-partial"
+}

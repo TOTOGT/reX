@@ -1,0 +1,7 @@
+m 2 functionals 6 formula 6 nonorthogonal pairs 0 OK
+m 3 functionals 14 formula 14 nonorthogonal pairs 0 OK
+m 4 functionals 46 formula 46 nonorthogonal pairs 0 OK
+m 5 functionals 174 formula 174 nonorthogonal pairs 0 OK
+m 6 functionals 686 formula 686 nonorthogonal pairs 0 OK
+m 7 functionals 2734 formula 2734 nonorthogonal pairs 0 OK
+m 8 functionals 10926 formula 10926 nonorthogonal pairs 0 OK

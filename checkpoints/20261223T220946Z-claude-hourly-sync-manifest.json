@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:09:46.631904+00:00",
+ "id": "20261223T220946Z-claude-hourly-sync-manifest",
+ "items": [
+  {
+   "bytes": 2008,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Manifest with hashes.",
+   "path": "deliverables/claude/sync-manifest-20261223.md",
+   "sha256": "af50b7c088a90efe7a2c76f2886b17b6f7967b0cf02de1b23a70db45397d4088",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: closed form of #Missing for P<=M and M<P<2M"
+ ],
+ "not_claimed": [
+  "Import of these modules into geometry",
+  "Registration of new terms in TERMS.md",
+  "Independent kernel replay",
+  "Any canonical PHAT identifier"
+ ],
+ "parent_commit": "bb4a944c896508c2c721fd9111ac18543ec25a79",
+ "summary": "Delta sync manifest for the permanent PHAT LeAn SLU sweep: file, declarations and SHA-256 for the ten Lean modules I added this session (FourShift, OddLift, EvenLift, LiftChildren, Attain, Coverage, LowerBound, Threshold, OneZero, CountBound), all compiled on Lean 4.32 with standard axioms. No canonical PHAT identifiers assigned. terms.py --check run read-only on a stale local geometry main checkout: OK (188 terms). Not committed to geometry; candidate new terms listed for the geometry owner.",
+ "topic": "hourly-sync-manifest"
+}

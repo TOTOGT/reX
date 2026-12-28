@@ -1,0 +1,5 @@
+OddLift.fwd: propext, Classical.choice, Quot.sound
+OddLift.surj: propext, Quot.sound
+EvenLift.halve: propext, Quot.sound
+EvenLift.preserves: propext, Classical.choice, Quot.sound
+(Lean 4.32.0 / Mathlib, no sorry)

@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T00:45:30.295581+00:00",
+ "id": "20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity",
+ "items": [
+  {
+   "bytes": 7597,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "L2 structural analysis section; identity numerically verified, bound 0<=E<3^n unproved",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "4e71e63a248e342fea09f3dc0f5ad07bda004ea9cab568fb536a94c1f82aa376",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A7 exact interval-certificate arithmetic; prove the mod-3^n identity in Lean.",
+ "not_claimed": [
+  "Proof of L2",
+  "Proof of the identity (only numerical)",
+  "H(m)"
+ ],
+ "parent_commit": "2d0dee7389ed90e946f501bca741234741669cd6",
+ "summary": "Found and numerically verified (1200 cases, zero mismatches) the identity endpoint = D*2^(-k) mod 3^n for words with n odd steps, reducing z=2 coverage to an image question for a map into Z/3^n reduced mod 2^m. Explained why induction m->m+1 and near-end families do not give a constructive cover; no proof of L2.",
+ "topic": "l2-structural-analysis-mod-3n-identity"
+}

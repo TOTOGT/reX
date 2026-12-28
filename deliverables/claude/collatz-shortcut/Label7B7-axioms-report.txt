@@ -1,0 +1,2 @@
+'CutFolded.pair_b7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.b7Classes_card' depends on axioms: [propext, Classical.choice, Quot.sound]

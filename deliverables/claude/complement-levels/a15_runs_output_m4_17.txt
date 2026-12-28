@@ -1,0 +1,14 @@
+{'m': 4, 'L': 2, 'n': 8, 'complement': True, 'E1': 7, 'uncovered': 2, 'longest_unc_run': 2, 'adjacent_unc_pairs': 1, 'min_unc': 12, 'max_unc': 15, 'max_mis': 15}
+{'m': 5, 'L': 14, 'n': 12, 'complement': False, 'E1': 8, 'uncovered': 11, 'longest_unc_run': 6, 'adjacent_unc_pairs': 8, 'min_unc': 0, 'max_unc': 31, 'max_mis': 31}
+{'m': 6, 'L': 16, 'n': 21, 'complement': True, 'E1': 20, 'uncovered': 9, 'longest_unc_run': 3, 'adjacent_unc_pairs': 3, 'min_unc': 18, 'max_unc': 63, 'max_mis': 63}
+{'m': 7, 'L': 4, 'n': 38, 'complement': True, 'E1': 36, 'uncovered': 3, 'longest_unc_run': 2, 'adjacent_unc_pairs': 1, 'min_unc': 117, 'max_unc': 126, 'max_mis': 126}
+{'m': 8, 'L': 94, 'n': 70, 'complement': False, 'E1': 65, 'uncovered': 65, 'longest_unc_run': 10, 'adjacent_unc_pairs': 46, 'min_unc': 3, 'max_unc': 255, 'max_mis': 255}
+{'m': 9, 'L': 98, 'n': 135, 'complement': True, 'E1': 125, 'uncovered': 74, 'longest_unc_run': 12, 'adjacent_unc_pairs': 55, 'min_unc': 219, 'max_unc': 510, 'max_mis': 510}
+{'m': 10, 'L': 538, 'n': 263, 'complement': False, 'E1': 232, 'uncovered': 428, 'longest_unc_run': 28, 'adjacent_unc_pairs': 337, 'min_unc': 0, 'max_unc': 1023, 'max_mis': 1023}
+{'m': 11, 'L': 636, 'n': 520, 'complement': False, 'E1': 450, 'uncovered': 488, 'longest_unc_run': 19, 'adjacent_unc_pairs': 375, 'min_unc': 144, 'max_unc': 2043, 'max_mis': 2046}
+{'m': 12, 'L': 544, 'n': 1033, 'complement': True, 'E1': 932, 'uncovered': 428, 'longest_unc_run': 26, 'adjacent_unc_pairs': 326, 'min_unc': 2466, 'max_unc': 4095, 'max_mis': 4095}
+{'m': 13, 'L': 3818, 'n': 2057, 'complement': False, 'E1': 1858, 'uncovered': 2973, 'longest_unc_run': 22, 'adjacent_unc_pairs': 2310, 'min_unc': 0, 'max_unc': 8190, 'max_mis': 8191}
+{'m': 14, 'L': 4362, 'n': 4106, 'complement': False, 'E1': 3604, 'uncovered': 3422, 'longest_unc_run': 33, 'adjacent_unc_pairs': 2678, 'min_unc': 3303, 'max_unc': 16383, 'max_mis': 16383}
+{'m': 15, 'L': 2162, 'n': 8203, 'complement': True, 'E1': 7210, 'uncovered': 1709, 'longest_unc_run': 26, 'adjacent_unc_pairs': 1342, 'min_unc': 26283, 'max_unc': 32766, 'max_mis': 32766}
+{'m': 16, 'L': 26170, 'n': 16395, 'complement': False, 'E1': 14489, 'uncovered': 20380, 'longest_unc_run': 33, 'adjacent_unc_pairs': 15886, 'min_unc': 0, 'max_unc': 65535, 'max_mis': 65535}
+{'m': 17, 'L': 28332, 'n': 32780, 'complement': True, 'E1': 29140, 'uncovered': 22051, 'longest_unc_run': 35, 'adjacent_unc_pairs': 17200, 'min_unc': 46080, 'max_unc': 131070, 'max_mis': 131070}

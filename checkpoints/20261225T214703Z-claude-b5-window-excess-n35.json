@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T21:47:03.275431+00:00",
+ "id": "20261225T214703Z-claude-b5-window-excess-n35",
+ "items": [
+  {
+   "bytes": 6368,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "4b94ae6646ffdac97d11401dc052804d065fb51dc62b9e813b81b1ba150b5017",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1788,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_m3.c",
+   "sha256": "19f07a6b1e849b3efad38092297ca8e0d51c7db823598f2b17a09246a3e4127a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 672,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n35_output.txt",
+   "sha256": "3524a04d0729a06dd5336205a6816d27ed5770a6b28a7884f23e8a4919de776d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=36 would need about 40 min on 2 cores with window_excess_m3.c (2^33 values)",
+  "complement levels general proof",
+  "d+c+1 window on H levels",
+  "m=8 fullness replay needs a different method than the e-recursion DP"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "n>=36",
+  "Lean formalisation of the reduction",
+  "any population-to-orbit inference"
+ ],
+ "parent_commit": "3771d008128ab8d76d9d447877fa882c660b14b8",
+ "summary": "Exact n=35 window-excess: E(35)=84.0 at x=31694683323 (L=722), via a hand-proved 4x reduction to x=3 mod 4; single-orbit recheck agrees.",
+ "topic": "b5-window-excess-n35"
+}

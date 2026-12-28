@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T16:28:56.253595+00:00",
+ "id": "20261226T162856Z-claude-a11-attainment-depth",
+ "items": [
+  {
+   "bytes": 1720,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "7d206aacc1f168eb4000d87505c2cc658c7f74a416f8891ac9e8fbec218b400b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1102,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/att_depth.py",
+   "sha256": "9c8ddfdb243f7158f47834a44d5b8a996e3ff59fc6c3cf776eb505e68a2a23cc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 429,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/att_depth_output.txt",
+   "sha256": "6353b671e38b12ac00f6ef470f91d24b9fc759c3beccef875730ad25a8adc755",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean lemma Att a(c) c for small c if toolchain",
+  "A14/A18",
+  "C12"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "formula for a(c)",
+  "improved sandwich theorem"
+ ],
+ "parent_commit": "d33a4456e2b98b44f5b89e23adf5528ad2fde76f",
+ "summary": "A11 numerical: exact first attainment depth a(c) of V_c for c<=16 (2,6,9,11,14,16,18,20,22,25,27,29,31,33,35,36) vs Lean 4c-2; suggests the sandwich upper bound d+4c-3 is far from tight on its own proof route. Not formalised. Lean unavailable.",
+ "topic": "a11-attainment-depth"
+}

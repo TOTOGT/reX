@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:28:12.754094+00:00",
+ "id": "20261224T072812Z-claude-pprime-grouping-resolved",
+ "items": [
+  {
+   "bytes": 2618,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/note.md",
+   "sha256": "6ff7eb0e1c4d571a397726d8af2f9d539363264859192d5ebfabdef889b6309d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1195,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/pprime_grouping.py",
+   "sha256": "a48f5bf11e1004349fbf2cdb80c3f1dfb34045802a87b6898345bfb255963582",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 127,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-brute/pprime_grouping_output.txt",
+   "sha256": "c3df1efec53b1741dc6376960f5db9d2ef07b4dc9fcdc3f19902b509c617fbdb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U8: P' fullness proof (open)"
+ ],
+ "not_claimed": [
+  "m>=8",
+  "independent verification of Lean theorems"
+ ],
+ "parent_commit": "c7a5ac17cb313a4be9d9fda7b988ca41d13dd3d2",
+ "summary": "Resolved the 248/1006 vs 251/1012 difference: recorded P' uses pairing within the same actual odd count (convention B); thresholds K(4..7)=8,11,15,23 identical under both conventions.",
+ "topic": "pprime-grouping-resolved"
+}

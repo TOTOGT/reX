@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:35:29.824192+00:00",
+ "id": "20261224T033529Z-claude-density-note-review",
+ "items": [
+  {
+   "bytes": 1945,
+   "class": "public-ok",
+   "depends_on": [
+    "20261223T215533Z-chatgpt-m22-density-certificate:deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/lower-density.md"
+   ],
+   "note": "own code",
+   "path": "deliverables/claude/density-review/density_review.py",
+   "sha256": "d96e68c1f29472248aab5086dbb63abd1fa098e5045c830a0ee083ad0bbf7d34",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1469,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/density-review/density_review_output.txt",
+   "sha256": "37fa8686112927c42bbeec97fd367b914ff8b2b99a76e50cae224bd2299307f7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1904,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review of counting arithmetic only",
+   "path": "deliverables/claude/density-review/density-review-note.md",
+   "sha256": "3ac9a6e66211cc0b9b635790faafa81b8ceced1749c90f2485b92ac3b392130f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean formalization of CF reduction for gap inequality",
+  "replay of the m22 interval certificate (needs GMP)"
+ ],
+ "not_claimed": [
+  "review of the premises (endpoint restriction, persistence, pigeonhole step)",
+  "replay of m22/m23 witness certificates",
+  "independent verification of the lower bound proof"
+ ],
+ "parent_commit": "bce6aaa528c9b52998f8cde175c023af62767bcc",
+ "summary": "Independent recomputation of ChatGPT m22 lower-density counting arithmetic: L(m) brute force m=4..22 matches closed forms; 5720/9997 favourable indices m=4..10000 and equality with the rotation test at every index; m=23 L=809436 matches. Arithmetic only; proof premises not reviewed.",
+ "topic": "density-note-review"
+}

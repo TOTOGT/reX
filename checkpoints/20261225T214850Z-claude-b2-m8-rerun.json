@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T21:48:50.139039+00:00",
+ "id": "20261225T214850Z-claude-b2-m8-rerun",
+ "items": [
+  {
+   "bytes": 3078,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "ac4a6afcaf63fbc2c51a0e2695af67bf662fd861b312f75efa7f199b6ae8b4d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "complement levels general proof",
+  "d+c+1 window on H levels",
+  "n=36 window-excess (about 60 min on 2 cores)"
+ ],
+ "not_claimed": [
+  "independent verification (same program, same author)",
+  "Lean proof of the absence side"
+ ],
+ "parent_commit": "e7dd6d806adf421193796ae1e38aff936c4fd025",
+ "summary": "Fresh-build rerun of witness_cert.c for m=8: k=70 gives 16319/16384, k=71 gives 16384/16384, as recorded.",
+ "topic": "b2-m8-rerun"
+}

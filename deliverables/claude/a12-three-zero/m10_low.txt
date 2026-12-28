@@ -1,0 +1,14 @@
+selfcheck ok
+m=10 k=28 missing2=722 missing3=55 missing_union23=44
+m=10 k=29 missing2=711 missing3=31 missing_union23=21
+m=10 k=30 missing2=693 missing3=28 missing_union23=21
+m=10 k=31 missing2=678 missing3=17 missing_union23=15
+m=10 k=32 missing2=648 missing3=15 missing_union23=9
+m=10 k=33 missing2=631 missing3=7 missing_union23=5
+m=10 k=34 missing2=605 missing3=5 missing_union23=4
+m=10 k=35 missing2=578 missing3=4 missing_union23=2
+m=10 k=36 missing2=562 missing3=0 missing_union23=0
+m=10 k=37 missing2=538 missing3=0 missing_union23=0
+m=10 k=38 missing2=517 missing3=0 missing_union23=0
+m=10 k=39 missing2=494 missing3=0 missing_union23=0
+m=10 k=40 missing2=502 missing3=1 missing_union23=1

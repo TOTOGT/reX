@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T02:02:11.471046+00:00",
+ "id": "20261224T020211Z-claude-pprime-threshold-replay",
+ "items": [
+  {
+   "bytes": 3080,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum P' thresholds",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "033ebedc1c27f326c44a9ab9ded91ddc8573023c415b58efdbe7795a36fa1869",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 749,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/recrank-replay/pprime_thresholds.py",
+   "sha256": "909d544adbca75426563e0cbb906001d4e7462bd6a738d78c4d224660e2fd83a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 944,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/recrank-replay/pprime_thresholds_output.txt",
+   "sha256": "18b67d98bcb66658f54cb1b667f72fc6fd1a0dfa6293f1fd9745c450df943197",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: Lean for recursive rank identity T21, or m=11 rank saturation (k=520)"
+ ],
+ "not_claimed": [
+  "persistence for m>=8",
+  "proof"
+ ],
+ "parent_commit": "421a711f1a46d34dd1b92f53ac97261305f8a7da",
+ "summary": "Replay of P' full-set thresholds: m=4 k=8, m=5 k=11, m=6 k=15, m=7 k=23, with all intermediate counts equal to the earlier note. Computation only; key sets from existing dumpkeys.cpp.",
+ "topic": "pprime-threshold-replay"
+}

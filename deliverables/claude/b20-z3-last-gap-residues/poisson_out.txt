@@ -1,0 +1,15 @@
+m= 6 obs_last_gap= 12  model: first k with E[gaps]<0.5 is  14 ; E[total gap residues over k>obs]=1.015 ; E[gaps at obs]=2.057
+m= 7 obs_last_gap= 17  model: first k with E[gaps]<0.5 is  18 ; E[total gap residues over k>obs]=0.306 ; E[gaps at obs]=0.631
+m= 8 obs_last_gap= 22  model: first k with E[gaps]<0.5 is  23 ; E[total gap residues over k>obs]=0.393 ; E[gaps at obs]=0.625
+m= 9 obs_last_gap= 29  model: first k with E[gaps]<0.5 is  29 ; E[total gap residues over k>obs]=0.313 ; E[gaps at obs]=0.407
+m=10 obs_last_gap= 40  model: first k with E[gaps]<0.5 is  38 ; E[total gap residues over k>obs]=0.055 ; E[gaps at obs]=0.066
+m=11 obs_last_gap= 48  model: first k with E[gaps]<0.5 is  48 ; E[total gap residues over k>obs]=0.561 ; E[gaps at obs]=0.440
+m=12 obs_last_gap= 65  model: first k with E[gaps]<0.5 is  62 ; E[total gap residues over k>obs]=0.137 ; E[gaps at obs]=0.096
+m=13 obs_last_gap= 84  model: first k with E[gaps]<0.5 is  80 ; E[total gap residues over k>obs]=0.130 ; E[gaps at obs]=0.073
+m=14 obs_last_gap=101  model: first k with E[gaps]<0.5 is 102 ; E[total gap residues over k>obs]=1.639 ; E[gaps at obs]=0.627
+m=15 obs_last_gap=137  model: first k with E[gaps]<0.5 is 131 ; E[total gap residues over k>obs]=0.264 ; E[gaps at obs]=0.091
+m=16 obs_last_gap=166  model: first k with E[gaps]<0.5 is 168 ; E[total gap residues over k>obs]=2.927 ; E[gaps at obs]=0.717
+m=17 obs_last_gap=218  model: first k with E[gaps]<0.5 is 216 ; E[total gap residues over k>obs]=1.440 ; E[gaps at obs]=0.298
+m=18 obs_last_gap=291  model: first k with E[gaps]<0.5 is 276 ; E[total gap residues over k>obs]=0.266 ; E[gaps at obs]=0.048
+m=19 obs_last_gap=361  model: first k with E[gaps]<0.5 is 353 ; E[total gap residues over k>obs]=1.381 ; E[gaps at obs]=0.190
+m=20 obs_last_gap=485  model: first k with E[gaps]<0.5 is 452 ; E[total gap residues over k>obs]=0.128 ; E[gaps at obs]=0.016

@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T16:29:25.647914+00:00",
+ "id": "20261226T162925Z-claude-a11-exceptional-slopes",
+ "items": [
+  {
+   "bytes": 2758,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "7ec2eb25c4d42000ecb32551e8dab5e7eef386d8a56990db40cea8f423c662d5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 857,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/exceptional.py",
+   "sha256": "f28f7bbbfe73f792aca4ed413b75572f8433b19848465ac8e67c8401f3feaa79",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1272,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a11-attainment-depth/exceptional_output.txt",
+   "sha256": "e9c743f4bb8a43ca7139c36ab38f86df60dcd6666c3181713245524fee09f876",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A14 general z two-variable map",
+  "C12 denominator lemmas",
+  "B17 m24 stratified replay"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "coverage of exceptional classes"
+ ],
+ "parent_commit": "045deb1a871d7b204d184046257aafc6b4899391",
+ "summary": "A11 addendum: exact exceptional odd-count residue sets at k=d+c+1 for m=4..23 under Lean depth 4c-2 versus computed a(c); counts roughly halve (m=23: 44 vs 18).",
+ "topic": "a11-exceptional-slopes"
+}

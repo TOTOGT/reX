@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:55:53.250208+00:00",
+ "id": "20261224T045553Z-claude-pprime-counting-m14-16",
+ "items": [
+  {
+   "bytes": 335,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/m14_15.py",
+   "sha256": "53d068dde10fe698f5b192d0a2c08b042f9468857162fda699a5bbaa6fb315f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 327,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/m14_15_output.txt",
+   "sha256": "495d216d1411855d4fef6aa163614d97dc771827431489f46d3bb36edf380a50",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3912,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "551a9c1f778666594d2eb5a464832286d7ca189cff731bb754f5a38ddcee3022",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "generic-m Lean lemma replacing the per-m copies Label7*/Label8/Label9",
+  "K(12) upper bound by witnesses at k=522 (hours at 2 cores)",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "Lean for m>=14",
+  "exact values",
+  "upper bounds",
+  "independent verification"
+ ],
+ "parent_commit": "98be0726638a2a9c556d2f4495de237ae706712b",
+ "summary": "Counting lower bounds K(14)>=2059, K(15)>=4108, K(16)>=8204 (Python, same label argument); Lean covers m=11..13.",
+ "topic": "pprime-counting-m14-16"
+}

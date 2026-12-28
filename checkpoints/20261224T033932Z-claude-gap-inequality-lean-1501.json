@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:39:32.046183+00:00",
+ "id": "20261224T033932Z-claude-gap-inequality-lean-1501",
+ "items": [
+  {
+   "bytes": 1132,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "finite range b<=1501",
+   "path": "deliverables/claude/c2e-window-descent/GapInequality.lean",
+   "sha256": "40f02edb722599728ffbb08be1e0b91e4669bab0ce20d4a928cb28e10f5fc196",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache)",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 81,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/GapInequality-axioms-report.txt",
+   "sha256": "1cc58f48f4534efd414b09effe6fad4888fbe6eea013d846768d5c1c52c39237",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 6868,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "e73a8b31da87bdc79289b3fe977296f68b507a32329d4e54d955d197d536b040",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean formalization of CF reduction for gap inequality"
+ ],
+ "not_claimed": [
+  "gap inequality for all b",
+  "Lean proof of the CF reduction"
+ ],
+ "parent_commit": "172781778bfa8c5684c072e76dae2c27bb7ad5d7",
+ "summary": "Lean kernel check of the gap inequality 2^b(2^L-3^b)>3^b-2^b for all 2<=b<=1501 (exact naturals, standard axioms). Larger range remains python (CF certificate).",
+ "topic": "gap-inequality-lean-1501"
+}

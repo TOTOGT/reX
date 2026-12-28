@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T20:27:51.976831+00:00",
+ "id": "20261225T202751Z-claude-b2-fullness-m7",
+ "items": [
+  {
+   "bytes": 1410,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-dp/note.md",
+   "sha256": "9b244b74147d43bdf67d16a744ebeb7ece9b718efa557e42a9a2200cbb9c35a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1596,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-dp/fullness_dp.cpp",
+   "sha256": "3dfea0b203e0b2ff00536f0d58dfe0ebc15b49f460b23f2598f9b1e44de9b3d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1448,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-dp/m7_K44.txt",
+   "sha256": "7a1e0de72b9f64897bbe48d39bdfbae0b7b6755bf8a698d504219f6d828867bd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=35 window-excess (about 80 min on 2 cores)",
+  "complement levels general proof",
+  "d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "m>=8",
+  "Lean proof",
+  "independent verification"
+ ],
+ "parent_commit": "2f435e665444c49b73fb954b0e3bcb9c7cdd1fac",
+ "summary": "Exact first full k for m=7 is 39 via e-recursion DP; validated on m=3..6 (8,9,13,22). m=8 out of range.",
+ "topic": "b2-fullness-m7"
+}

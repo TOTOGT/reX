@@ -1,0 +1,6 @@
+m=3: keys total 16; first full k=8; stays full to k=19: True; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 16
+m=4: keys total 64; first full k=9; stays full to k=20: True; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 64
+m=5: keys total 256; first full k=13; stays full to k=21: True; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 256
+m=6: keys total 1024; first full k=22; stays full to k=24: True; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 1024
+m=7: keys total 4096; first full k=None; stays full to k=24: None; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 2387
+m=8: keys total 16384; first full k=None; stays full to k=24: None; k with K(k)\not subset K(k+1) (k, #lost): [] (count 0); |K(k)| at k=kmax: 4523

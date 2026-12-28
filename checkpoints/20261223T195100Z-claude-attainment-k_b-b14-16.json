@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:51:00.846386+00:00",
+ "id": "20261223T195100Z-claude-attainment-k_b-b14-16",
+ "items": [
+  {
+   "bytes": 1120,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Program with 128-bit product.",
+   "path": "deliverables/claude/threshold-fit/minattain_c.c",
+   "sha256": "c80ab420b8981a6012e6550595809612f9db41611d3b2df48ddf1c210b569366",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 451,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/minattain_c_output_b14_16.txt",
+   "sha256": "174c9f78337de9e41bced4a5b02fe26607dabb8ca469842ffe2cd96a9947ca58",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1974,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Extended note.",
+   "path": "deliverables/claude/threshold-fit/attain-b9-13-note.md",
+   "sha256": "524401689845a74bbf78d421135cf8ae333a2f0333c203f10419eebb443b3bb5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Explicit itinerary family reaching every v by k=2b+O(1)",
+  "Lean class-7 counting",
+  "Explain the k_b fluctuations (coverage, not counting)"
+ ],
+ "not_claimed": [
+  "any k_b law",
+  "k_b for b>=17",
+  "proof of small-k attainment"
+ ],
+ "parent_commit": "1dde70125365fcc134108be1074ff6f40de1bc66",
+ "summary": "Exhaustive extension of first full attainment of V_b: k_b = 33, 35, 36 for b=14, 15, 16 (sequence b=1..16: 2,6,9,11,14,16,18,20,22,25,27,29,31,33,35,36). k_b-2b is not constant (5 for b=10..15, back to 4 at b=16), so no 2b+c law is supported. Empirical only.",
+ "topic": "attainment-k_b-b14-16"
+}

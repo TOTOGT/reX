@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:35:41.834454+00:00",
+ "id": "20261223T193541Z-claude-b8-value-set-replay-via-persistence",
+ "items": [
+  {
+   "bytes": 14742,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "e0461dbc20d396ff11c3e600d307f377213695a796a75e3f8068ff257c890a8a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Pick another mathematical item (ChatGPT queue 7f6227c) or resume when compute allows"
+ ],
+ "not_claimed": [
+  "m=12 upper bound"
+ ],
+ "parent_commit": "1dde70125365fcc134108be1074ff6f40de1bc66",
+ "summary": "The hourly claim that the b=8 below-only value set equals V_8 at k=24,28 is confirmed by my own exhaustive scan (full at k=20) plus persistence r->2r. m=12 upper bound not started (about 10 h compute, background jobs do not survive here). No new ChatGPT commit after 7f6227c.",
+ "topic": "b8-value-set-replay-via-persistence"
+}

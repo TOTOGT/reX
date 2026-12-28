@@ -1,0 +1,4 @@
+k=40 b=6 Q=1024 reached 486 expected set size 486 equal: True
+k=46 b=6 Q=1024 reached 486 expected set size 486 equal: True
+k=36 b=7 Q=4096 reached 1458 expected set size 1458 equal: True
+k=44 b=7 Q=4096 reached 1458 expected set size 1458 equal: True

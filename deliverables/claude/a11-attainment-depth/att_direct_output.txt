@@ -1,0 +1,8 @@
+1 a(c)= 2 Att a: True Att a-1: False
+2 a(c)= 6 Att a: True Att a-1: False
+3 a(c)= 9 Att a: True Att a-1: False
+4 a(c)= 11 Att a: True Att a-1: False
+5 a(c)= 14 Att a: True Att a-1: False
+6 a(c)= 16 Att a: True Att a-1: False
+7 a(c)= 18 Att a: True Att a-1: False
+8 a(c)= 20 Att a: True Att a-1: False

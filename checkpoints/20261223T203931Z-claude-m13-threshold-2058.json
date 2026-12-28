@@ -1,0 +1,98 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:39:31.611305+00:00",
+ "id": "20261223T203931Z-claude-m13-threshold-2058",
+ "items": [
+  {
+   "bytes": 694,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own endpoint by run decomposition + direct verification.",
+   "path": "deliverables/claude/m13-test/m13lib.py",
+   "sha256": "3f7d154540ffdf437cf6e2ad352c2d6628a704dd9b4a469594ab8be9c83b4e9d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 724,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Witness search for 11 classes.",
+   "path": "deliverables/claude/m13-test/run13.py",
+   "sha256": "bb09e7abf0b54deb0ea3558a6e491937f09eb56fe422a818ba766e5dd3bd0b35",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 792,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "All classes remaining 0.",
+   "path": "deliverables/claude/m13-test/run13_output.txt",
+   "sha256": "2e9ee94292530213e239900a72f205107c0c4efa854ec5081d743ee5fbfae44b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 476,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k=2057 lower bound.",
+   "path": "deliverables/claude/m13-test/lower13.py",
+   "sha256": "47b3db4a843161981afb86132607387b704e2a5dc331648ec557cad50a494c12",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 135,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "2973 missing.",
+   "path": "deliverables/claude/m13-test/lower13_output.txt",
+   "sha256": "d1bedd513d95c1f7c2d21926c77919ea8f1021af13071364a9e84281fc7644bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 456,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Cross-check of the run decomposition.",
+   "path": "deliverables/claude/m13-test/xcheck.py",
+   "sha256": "cbc41c19b3654e2f2df950f4db301c1c71ebb249097e084d20d52a3f39edba6c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1630,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Summary.",
+   "path": "deliverables/claude/m13-test/m13-note.md",
+   "sha256": "7c39d03a938830e97e4264def5033102a734613d019f74884f1e16ddc90da396",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for transfer lemma and recurrence",
+  "m=14 (predicted 4107 per hourly bound)"
+ ],
+ "not_claimed": [
+  "Lean for the transfer lemma",
+  "General-m threshold theorem",
+  "Independent replay by another worker"
+ ],
+ "parent_commit": "d317fa97945476512083b27ef67f3bdf3b173352",
+ "summary": "m=13 full-key coverage threshold k*(13)=2058 by the transfer lemma (c=9,a=22 covers slope classes 9..2045) plus own verified witnesses for the 11 exceptional classes (all targeted residues found) and a lower bound at k=2057 (class 8 misses 2973 residues). Confirms the predicted 2058. Upper side conditional on the hand-read transfer lemma; not Lean; general-m formula unproved.",
+ "topic": "m13-threshold-2058"
+}

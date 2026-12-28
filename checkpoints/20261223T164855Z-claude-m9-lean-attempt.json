@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:48:55.323501+00:00",
+ "id": "20261223T164855Z-claude-m9-lean-attempt",
+ "items": [
+  {
+   "bytes": 2884,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "generator, re-verifies 65536 witnesses",
+   "path": "deliverables/claude/collatz-shortcut/gen_wit9.py",
+   "sha256": "e0ea3c94c2d3e6cf12a90a2395c8a6fe00744bf6c93bf41d25689c7cbe317962",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1019,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "attempt status",
+   "path": "deliverables/claude/collatz-shortcut/cutmatwit9-note.md",
+   "sha256": "d2f83df49dd3962de47635c420be7643cf5c10b1697d462a10ec771280c400b4",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Split CutMatWit9 into per-b chunk files to compile Full 136 9",
+  "Lean recursive rank identity T21",
+  "explicit k0 bound"
+ ],
+ "not_claimed": [
+  "CutMatWit9 compiles",
+  "rank_cutMat_136_9"
+ ],
+ "parent_commit": "ed5575a9aadc29efd64d51e1236b1034d2badabc",
+ "summary": "Generator for a Lean witness table Full 136 9 (CutMatWit9) written; single-file compile did not finish in 56 CPU-min (4-5 GB), stopped by me; not compiled, no claim. Splitting into per-b files is the next step.",
+ "topic": "m9-lean-attempt"
+}

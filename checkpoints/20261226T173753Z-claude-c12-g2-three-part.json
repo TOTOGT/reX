@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:37:53.116979+00:00",
+ "id": "20261226T173753Z-claude-c12-g2-three-part",
+ "items": [
+  {
+   "bytes": 6341,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "0b9b8fdc412d14597192abb935366f63805cdf39a40fbc1650b48ed022167ce1",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 833,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_mod3_check.py",
+   "sha256": "e582d5e371743e67b13adff5f4a35e13f72932a47887f04ffe4a6bd549279e62",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 441,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/c12_mod3_check_output.txt",
+   "sha256": "75d245977722d60be931243d9fdd9b8825b7e996ed7c4f553b4a831a18a7db08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 primes p!=3",
+  "A15",
+  "B17 m24"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "G2 for p!=3"
+ ],
+ "parent_commit": "2b9469a29ac7702d635807ae49222ac2b8998056",
+ "summary": "C12: hand proof that 3 does not divide any I_a(z) (I_a(z) = -z mod 3, a>=2), so the 3-part of the denominator of pi_a is exactly 3^a; other primes still open; numerics a<=7.",
+ "topic": "c12-g2-three-part"
+}

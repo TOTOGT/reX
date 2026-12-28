@@ -1,0 +1,88 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:46:33.637107+00:00",
+ "id": "20261224T034633Z-claude-pprime-threshold-m9",
+ "items": [
+  {
+   "bytes": 2293,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "witness generator",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-mid.cpp",
+   "sha256": "0a6503bffbce85b6a45039ae8d4714215560085d2dbeb47f356c33c3108e7b0c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1371,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "direct-trajectory verifier",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-mid-verify.py",
+   "sha256": "1a7c573b9263173135ae760aa53d41c0b2443a833706236d59fbbaa708ac67cd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 121,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-mid-verify-output.txt",
+   "sha256": "57a5b4a44a68b9494304010b5485f0824d637193cf2c6b4f1f452e788b3c51c3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1154,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-mid-output.txt",
+   "sha256": "758e895be0225cc30f074e7fc7b2d2436e109c71a08f5ecd4ef66c9617438d4d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6796,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=9 exact section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "63a3660a08a2804ed07e75a696732cf5767a8e18ea3af87ed794a1fdb83b0dd9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 11999,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "O13 updated",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "ce632828491a806a78d4a0674a5e7a67bb30d86493aa3f57a0d5fc69d8d68c44",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "brute-force cross-check of the restricted tail DP on a smaller modulus",
+  "m=10 prediction via the same two-part method"
+ ],
+ "not_claimed": [
+  "proof of P' fullness for general m (U8)",
+  "independent verification",
+  "restricted DP cross-checked by brute force at m=9"
+ ],
+ "parent_commit": "4a8b16c22b34772cd325357e9f73d4607c5cd9e3",
+ "summary": "P' fullness threshold at m=9 is exactly k=73: not full at 72 (exact tail-fibre DP, label 6 = 246/256), full at 73 (labels 0..9 exact DP; labels 10..63 by 27648 witnesses each re-verified by direct trajectory). K(4..9)=8,11,15,23,40,73.",
+ "topic": "pprime-threshold-m9"
+}

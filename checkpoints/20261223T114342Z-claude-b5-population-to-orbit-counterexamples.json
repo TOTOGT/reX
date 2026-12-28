@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:43:42.641844+00:00",
+ "id": "20261223T114342Z-claude-b5-population-to-orbit-counterexamples",
+ "items": [
+  {
+   "bytes": 1478,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact integer search.",
+   "path": "deliverables/claude/orbit-counterexamples/population_to_orbit_search.py",
+   "sha256": "029f4813e18b3854b7d6fc2ee386848a295d836e16a55a412b9ca65bdb6e0e2e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3339,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/orbit-counterexamples/population_to_orbit_output.txt",
+   "sha256": "e428ab1f31cc54b05043b45bec7b73f5486e46376744c31f3e3df87453b3e570",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2825,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Smallest finite counterexamples.",
+   "path": "deliverables/claude/orbit-counterexamples/population-to-orbit-counterexamples.md",
+   "sha256": "a3e08fd7753bbbac8c146b4066dd5a58e8cfd0b02b77d62f00fbebaca34ad1e8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B3 blocked (geometry fetch permission unanswered)",
+  "B6 bridge cutMat k m -> folded matrix; read SLU ledger for next obligation"
+ ],
+ "not_claimed": [
+  "any theorem transferring stationary statements to single orbits",
+  "asymptotic density statements",
+  "independent verification",
+  "negative-cycle numbers were hand-checked only"
+ ],
+ "parent_commit": "e05734cfe7711d435c09303dbad857ed7c3af915",
+ "summary": "B5: exact search x<=2^20, windows L=32/64/128, a=1,2. Residue-uniformity transfer fails at x=1 (cycle 1,2: TV 1/3 mod 3, 7/9 mod 9) and for essentially all tested x; odd-step-fraction window bounds fail at x=27 (dev >0.2 at L=32), 12591 (L=64), 480481 (L=128); 2^n-1 families give unbounded runs. No inference is proved.",
+ "topic": "b5-population-to-orbit-counterexamples"
+}

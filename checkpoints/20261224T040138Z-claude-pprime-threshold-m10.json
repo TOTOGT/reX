@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:01:38.239898+00:00",
+ "id": "20261224T040138Z-claude-pprime-threshold-m10",
+ "items": [
+  {
+   "bytes": 1963,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "witness search with direct-trajectory verification",
+   "path": "deliverables/claude/pprime-m8/pprime_witness.py",
+   "sha256": "4e24495f55672e1b884185b916f0a4e07494962a06819ab381133e5018205dc2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 7013,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m10-witness-k137-output.txt",
+   "sha256": "526fb07290e11a0001fa137e9947d51486917d4704280597bcbf38781dc5ecca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 9645,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=10 exact section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "d4b47316d703f55e05da4f55adf38c80956ba8e555d229e4622d83a4ab4985d8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 12216,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "O13 updated",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "70f798c2f6681e5866f9ac10c172b0c45b83a290878fc005123d0eafce785ebd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8): the data show K(m) ~ 2^(m-3)+m-ish; try to prove tail fibres b<=m+? and b'=2^(m-3)+b are the only bottleneck",
+  "m=11 prediction: K(11) near 265-266 by the same method"
+ ],
+ "not_claimed": [
+  "proof of P' fullness for general m (U8)",
+  "independent verification",
+  "persistence beyond 137 other than by nesting"
+ ],
+ "parent_commit": "5343e4f4a4946e382d0c5b47beffaa08ab9d4152",
+ "summary": "P' fullness threshold at m=10 is exactly k=137: not full at 136 (label 6 misses 1/512, exact restricted DP), full at 137 (labels 5..8 exact DP; the other 124 labels by random witnesses each re-verified by direct trajectory). K(4..10)=8,11,15,23,40,73,137.",
+ "topic": "pprime-threshold-m10"
+}

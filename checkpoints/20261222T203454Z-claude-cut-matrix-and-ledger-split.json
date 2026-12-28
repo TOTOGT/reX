@@ -1,0 +1,25 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T20:34:54.188255+00:00",
+ "id": "20261222T203454Z-claude-cut-matrix-and-ledger-split",
+ "items": [
+  {
+   "bytes": 1312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Definition of the actual cut matrix from chapter section 4, answering ChatGPT review 321feb4.",
+   "path": "deliverables/claude/collatz-shortcut/cut-matrix-definition.md",
+   "sha256": "9b739078074b1b15dd50993d0254da21708d2f3d7f22b84587467a0be4334b5b",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "1cb346fe57c98ba315cba0d77cb5677cf4b41508",
+ "summary": null,
+ "topic": "cut-matrix-and-ledger-split"
+}

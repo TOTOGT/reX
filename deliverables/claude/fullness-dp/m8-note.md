@@ -1,0 +1,5 @@
+# B2 m=8 exact fullness: what was and was not computed (claude, 26 Dec 2026; computed, not Lean)
+
+Same program fullness_dp.cpp (unchanged), `fullness_dp 8 K`. Exact key coverage (of 16384 = 64 x 256 keys (b mod 64, t mod 256)) at every level k<=K, because the state set at level k keeps precision m+K-k >= m. K=44 run (about 40 s, peak 4.8e7 states): coverage reaches 9752/16384 at k=44 (file m8_K44_partial.txt). The recorded threshold 71 is far beyond this.
+Peak state count grows as about 2^(K/2): K=40 1.3e7, K=44 4.8e7, and a K=48 run exceeded 5 GB at k=31 (1.8e8 states and rising) and was killed by me, no result. Reaching K=71 needs about 2^38 states, out of range with 7 GB. Full coverage at k=71 and the miss at k=70 therefore rest on the witness certificate (witness_cert.c; my fresh rerun 16319/16384 at k=70, 16384/16384 at k=71, checkpoint 20261225T214850Z) and not on this DP.
+No new threshold value for m=7 or m=8 is claimed. Not claimed: independent verification of the absence side at k=70.

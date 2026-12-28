@@ -1,0 +1,2 @@
+'A17Mod.odd_case_inst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A17Mod.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]

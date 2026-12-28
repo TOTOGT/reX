@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T20:19:12.867772+00:00",
+ "id": "20261227T201912Z-claude-a12-z3-m29-k4247-4262",
+ "items": [
+  {
+   "bytes": 644,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29i.txt",
+   "sha256": "85a9aef6f0184f6d8d1483576aae1d5828c5d02db53121bf44b726dfed1bbec4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29j.txt",
+   "sha256": "8cfbf8a56876f86f0f984cc58f78433f2ca3cc0123c1e297a112f691442fa01c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "independent-code re-run of m=29 gap k=4260",
+  "m=29 scan below k=4247",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4247 or k>4362",
+  "Full(k,m)",
+  "proof",
+  "independent verification",
+  "k=4260 gap re-run"
+ ],
+ "parent_commit": "e35f91e8812906b15072ed3da6b96133038035a9",
+ "summary": "A12 z=3 scan at m=29, k=4247..4262 (16 values, files m29i.txt, m29j.txt): no missing residue except k=4260, one missing residue 434695881 (ambiguous triples resolved exactly, 0 hits). Together with earlier files, k=4247..4362 is contiguous; gaps there are k=4260, 4282, 4290. Computed with the same code and author; not independent, not re-run.",
+ "topic": "a12-z3-m29-k4247-4262"
+}

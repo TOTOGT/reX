@@ -1,0 +1,1 @@
+s=0 b=4096 zeros=11 targeted=16383 found=16383 remaining=0 attempts=157835

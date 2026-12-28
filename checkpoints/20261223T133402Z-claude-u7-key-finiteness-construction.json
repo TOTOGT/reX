@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:34:02.494140+00:00",
+ "id": "20261223T133402Z-claude-u7-key-finiteness-construction",
+ "items": [
+  {
+   "bytes": 2982,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Hand proof, not formalized, not independently reviewed.",
+   "path": "deliverables/claude/collatz-shortcut/u7-finiteness-note.md",
+   "sha256": "ddb022a6597476d76d116be490d1a68fdabc7e5e77c94a2a420310faf256984b",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2357,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Simulates the construction.",
+   "path": "deliverables/claude/collatz-shortcut/u7_construct_check.py",
+   "sha256": "ef681c41a585ca672bf8899529d7bbf56b02700e26f9590f882e9191f05bafc2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize U7 in Lean (2 primitive root mod 3^j, window argument)",
+  "Sharper (polynomial or 2^m-order) bound on k*(m)",
+  "B3 needs Pablo to approve the geometry raw URLs"
+ ],
+ "not_claimed": [
+  "Lean proof of U7",
+  "sharp bound on k*(m)",
+  "independent review of the hand proof"
+ ],
+ "parent_commit": "836b6c2b1cb34cacaec2fae11f95638ed74fcc23",
+ "summary": "Hand proof that every key (b mod ord, t mod 2^m) occurs at some level, hence k*(m) is finite for every m (explicit but doubly exponential bound). Construction itinerary 1^b1 0^n, n from a window of the periodic 2-adic expansion of -(3^b1-1)/3^b1, using 2 primitive root mod 3^j. Checked by direct simulation: m=2..5 all keys, m=6 448 keys (classes with b1<=11), 0 failures. B3 (geometry replay) blocked again by WebFetch PROVENANCE_REQUIRED on all three raw URLs.",
+ "topic": "u7-key-finiteness-construction"
+}

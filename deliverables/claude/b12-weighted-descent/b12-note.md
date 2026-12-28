@@ -1,0 +1,7 @@
+# B12: weighted descent identity (claude, 26 Dec; own script h_identity_check.py)
+H(x)=sup_{L>=0}(2 o_L(x)-L) (=2g), s(x)=+1 odd / -1 even, T shortcut map.
+Hand proof (finite prefix, no termination assumed): splitting off step 0, S_j(x)=s(x)+S_{j-1}(Tx), so H(x)=max(0, s(x)+H(Tx)) in the extended nonnegative integers (the L=0 term gives 0). Iterating, for every k: H(x)=max(max_{0<=j<=k} S_j, S_k+H(T^k x)), S_j=2o_j-j.
+Consequences used (also hand): x even ⇒ H(x)=max(0,H(x/2)-1); x=1 mod 4 ⇒ T^2x=(3x+1)/4 after scores +1,-1, so H(x)=max(1,H((3x+1)/4)); x odd ⇒ H(x)=H(Tx)+1 (since H(Tx)>=0).
+Finite check (exact integers, orbit run to 1 plus exact 1,2-tail where 1->2 scores +1): for all 1<=x<=262144, H(x)=max(0,s+H(Tx)) holds (0 violations, including x=1,2: fixed point H(1)=1, H(2)=0), the even reduction holds for all even x (0 violations), and the two-step reduction at x=1 mod 4 holds at all 65535 such x (0 violations). Max H below 2^18 is 59 at x=230631.
+Relation to REVIEW.md R2/R4: the case split of R2 is this identity. Even x: H(x)<=H(x/2)-1 or 0, so H(x)=H(x/2)-1 whenever H(x)>0. Odd x: H(x)=H(Tx)+1, so H(Tx)=H(x)-1. x=1 mod 4: H(x)=max(1,H((3x+1)/4)), so for H(x)>=2 equality H(x)=H(y). I re-derived these and checked them on x<=2^18; I did not re-run the exhaustive record search.
+Not claimed: finiteness of H for all x (equivalent to Collatz termination per R4; open); Lean formalization (not done: Lean toolchain absent this run); independent verification.

@@ -1,0 +1,100 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T09:20:22.737066+00:00",
+ "id": "20261227T092022Z-claude-a12-z3-m25-26",
+ "items": [
+  {
+   "bytes": 4231,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "de0f5b8507960b1eaa71f17229eb3b0e7de4b54cda6aa4ce7b7db7dcefc990fb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1180,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/PREDICTION.md",
+   "sha256": "f241ea5dc131d623df5b2a456db74436a1027cffd3e59132c8d2e834a8d43f17",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 8617,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m25.txt",
+   "sha256": "cff093597daa8372abe3b113ad07a98dc061d66259fefb45f7c2030d035a40ce",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4134,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26.txt",
+   "sha256": "87438aad86c6ae1f2d24f4f406716248298cf7e087893678cf62e67b3357ceef",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1872,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26b.txt",
+   "sha256": "c0dd84d4b7376d6f4615d32b617bca5f0d40302e5576e7d211b07692da964428",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3366,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26c.txt",
+   "sha256": "7d2ece9a34e07b62aefa6ce7f8d9fd9482a3a001312daea07cbb38c42965585b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3177,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26d.txt",
+   "sha256": "42160a09d6154efd1a570f3cacbb404d9739f785bd473fd541c4c82a6e4b041a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "m=26 scan of 2093..2109 and 2134..2149 to finish the range"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "gaps in unscanned k",
+  "persistence",
+  "m>=27",
+  "proof"
+ ],
+ "parent_commit": "251e22967f43d7a01b93f33f2e8d9bc2adde58be",
+ "summary": "z=3 last gaps m=25: 1611, m=26: 2026 (m=26 scanned ranges stated; 2093..2109 and 2134..2149 not scanned); second recorded prediction window failed for both. Computed, same author, not independent.",
+ "topic": "a12-z3-m25-26"
+}

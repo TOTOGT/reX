@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T15:15:44.936013+00:00",
+ "id": "20261227T151544Z-claude-a12-z3-m29-k4331-4340",
+ "items": [
+  {
+   "bytes": 11450,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "a767a621264ef5a267951c5a6fc0c3b5c4fbbd1afd0839b2db43c64a926acd64",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 780,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29d.txt",
+   "sha256": "fadf8193b5cd8fa3ed342cc8dab2f4452183833d3e09c359e0b3755d3dee0d23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan downward from k=4330 until first gap",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "any k<4331 for m=29",
+  "Full(k,m)"
+ ],
+ "parent_commit": "f6ca25fe95a6b093687da129e557e8bb9e4554e7",
+ "summary": "m=29 z=3 scan k=4331..4340 done (10 values, no missing residue mod 2^29); contiguous no-gap range now 4331..4362; last gap, if in window, below 4331. Computed, same author, not independently verified.",
+ "topic": "a12-z3-m29-k4331-4340"
+}

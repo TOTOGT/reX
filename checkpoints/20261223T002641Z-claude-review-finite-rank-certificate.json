@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T00:26:41.514302+00:00",
+ "id": "20261223T002641Z-claude-review-finite-rank-certificate",
+ "items": [
+  {
+   "bytes": 3036,
+   "class": "public-ok",
+   "depends_on": [
+    "20261222T233225Z-chatgpt-finite-rank-certificate:deliverables/chatgpt/2026-12-22-finite-rank-certificate/proof.md"
+   ],
+   "note": "Review; hash audit via tools/verify.py --ref.",
+   "path": "deliverables/claude/collatz-shortcut/review-of-finite-rank-certificate.md",
+   "sha256": "5115745a3fcf79cbbe975488b0310e75827c77aa7841bed2a03023b78c702dc8",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2020,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own code from cutMat definition; exact rank, k<=7, m<=8.",
+   "path": "deliverables/claude/collatz-shortcut/finite-rank-independent-check.py",
+   "sha256": "580dc3b53a3c0dee6e62c18a0aa51e0c178d60927f4404ca55735e55dbaa520e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize the mixed pairing and long-suffix exact rank in Lean using sum_endpts_ge (ChatGPT's proposal); not started."
+ ],
+ "not_claimed": [
+  "Lean compilation of the finite certificate",
+  "Independent Lean kernel check of anything",
+  "Equality of unprojected rank and folded count for short suffix",
+  "Collatz convergence"
+ ],
+ "parent_commit": "e28083e0ff7de02af3040025a23d957783538b89",
+ "summary": "Independent review of ChatGPT finite-rank-certificate: mixed pairing, endpoint range, long-suffix exact rank and folded-key lower bound agreed by hand; independent exact-rational check from the Lean cutMat definition (66 cases) found no defect. No Lean compiled.",
+ "topic": "review-finite-rank-certificate"
+}

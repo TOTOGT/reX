@@ -1,0 +1,70 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:41:31.605967+00:00",
+ "id": "20261224T044131Z-claude-pfull-11-264-lean",
+ "items": [
+  {
+   "bytes": 3381,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label7Final.lean",
+    "deliverables/claude/collatz-shortcut/RecRankExact.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7Link.lean",
+   "sha256": "0c8c95482c0feaf4d0fff86783494da41e36fc999043cc8f23642286bb89bde0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 88,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7Link-axioms-report.txt",
+   "sha256": "cdcb02e53ad7f55ad2030602778ac69230db4368907f0e6864f519a0885ffe0d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13060,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "rows O15, T34",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5b4b94d9cb7ce032713818721897ba7e4c22c0458b5f2b0e7a489f8ab4d06c97",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3097,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "549cbd14cfa2eb152933520e62cf06729ded5a68d43e3c676a3c06f8fcc21f4d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(12) upper bound by witnesses at k=522",
+  "U8",
+  "Lean not_pfull for all k<=264 via nesting"
+ ],
+ "not_claimed": [
+  "all k<=264 in Lean",
+  "K(11)<=265 in Lean",
+  "independent verification",
+  "K(12), K(13) exact values"
+ ],
+ "parent_commit": "d9f1a401d045350901f5cac65972f4e4a5b370a2",
+ "summary": "Lean: CutFolded.not_pfull_11_264, the P' fullness hypothesis of rank_cutMat_eq_of_full fails at k=264, m=11 (standard axioms, no sorry). SLU ledger rows O15, T34 added.",
+ "topic": "pfull-11-264-lean"
+}

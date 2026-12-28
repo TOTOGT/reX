@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T00:48:02.890777+00:00",
+ "id": "20261227T004802Z-claude-b3-replay-refresh",
+ "items": [
+  {
+   "bytes": 1021,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/geometry-replay/replay-note-20261227.md",
+   "sha256": "20de8a914ad8f76df53d65ff3d76ee1ea5a2fffcb1d877c0615c72329a36e936",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "a=21..24 G2 c test needs bigger disk-backed chain",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "compilation",
+  "other files"
+ ],
+ "parent_commit": "25d787b228a2ab1c4e798f4cbce947ba0b8dff05",
+ "summary": "B3: content comparison geometry vs reX refreshed; same result as 23 Dec.",
+ "topic": "b3-replay-refresh"
+}

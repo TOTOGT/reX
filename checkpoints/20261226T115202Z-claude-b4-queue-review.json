@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:52:02.492992+00:00",
+ "id": "20261226T115202Z-claude-b4-queue-review",
+ "items": [
+  {
+   "bytes": 757,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4-queue/note.md",
+   "sha256": "71b8525e002b3541597721c2668f7b8ecb39729e392980d2f13633ed634b91c2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1059,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4-queue/replay_check.py",
+   "sha256": "69ff3a0775fa7b71ce6cc5c75e32cc4fd74bae860feaa696c176b2af29875ba1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 432,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-b4-queue/replay_check_output.txt",
+   "sha256": "29c510f91239c43e3b26ba5020564f9e4ecea522a91b90ee32016b74207ecdff",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A16 one-zero window lemma (Lean; Lean 4.37.1 + Mathlib now buildable in ~15 min)",
+  "A15 structured targets",
+  "Weyl density in Lean"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "exhaustive search behind M_37"
+ ],
+ "parent_commit": "eeb3e193be08c6c880f93f5f7890c8c3d2dcf7dc",
+ "summary": "B4: nine ChatGPT orbit witnesses and a=1 stationary/TV recomputed with own code; all agree.",
+ "topic": "b4-queue-review"
+}

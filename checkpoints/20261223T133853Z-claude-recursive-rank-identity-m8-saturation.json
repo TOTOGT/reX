@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:38:53.420382+00:00",
+ "id": "20261223T133853Z-claude-recursive-rank-identity-m8-saturation",
+ "items": [
+  {
+   "bytes": 3614,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Identity, proof, tests, m=8 consequence.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "249702705d5b9caee7e502a951a503e21e2f198ce6293065c461c6fa82642193",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2510,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Recursive rank + direct rank tests.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank.py",
+   "sha256": "e4b9048d78e11f8de49a7fca411dab8b7d0f2756dbbbb8e221ab3bc9f3f5421b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 958,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Real key sets m=5,6.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_real.py",
+   "sha256": "cbebc29a0c26dd433a32e084626810d0c84b1798cf93a80d272060406adb5343",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 689,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=8 minus 65 absent keys: 10925.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_m8.py",
+   "sha256": "e2571d7c0e00647a0a7b4855e03795b564eef3b71927fa07a1af59808c7d4546",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize the identity in Lean",
+  "Use the identity to prove the top-level law for all (m,k) (needs P' saturated)",
+  "Run the identity on m=7 key sets k=36..38 against rankcov output"
+ ],
+ "not_claimed": [
+  "Lean proof of the identity",
+  "independent review of the proof",
+  "presence of the other 16319 keys at k=70 (not needed for the upper bound)"
+ ],
+ "parent_commit": "3722f8652429e9c9ab2dff864ad6c82f7a199583",
+ "summary": "Hand proof of rank_m(S) = c(S) + rank_{m-1}(P'(S)) (c = #(a, t mod Q/2) classes hit, P' = level m-1 keys with both t and t+Q/2 present in some fibre), via DFT split into odd/even frequencies. Tested: 0 mismatches vs direct mod-p rank on random key sets m=1..5; matches rankcov Gram ranks on real key sets m=5 (173,174), m=6 (679,686,686). Consequence: rank(cutMat k 8) <= 10925 for all k<=70, so with the Lean result rank=10926 for k>=71 the m=8 rank saturation threshold is exactly 71. Identity is a hand proof, not Lean-checked.",
+ "topic": "recursive-rank-identity-m8-saturation"
+}

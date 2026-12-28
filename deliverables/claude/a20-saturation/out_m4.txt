@@ -1,0 +1,13 @@
+m=4 ordL=4 allkeys=64 formula=46
+k=0 keys=1 rank=1  
+k=1 keys=2 rank=2  
+k=2 keys=4 rank=4  
+k=3 keys=7 rank=7  
+k=4 keys=11 rank=11  
+k=5 keys=18 rank=18  
+k=6 keys=28 rank=28  
+k=7 keys=44 rank=40  
+k=8 keys=57 rank=46  SAT
+k=9 keys=64 rank=46 FULLKEYS SAT
+k=10 keys=64 rank=46 FULLKEYS SAT
+k=11 keys=64 rank=46 FULLKEYS SAT

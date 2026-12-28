@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T22:08:47.441116+00:00",
+ "id": "20261226T220847Z-claude-c12-g2-scan-a12-15",
+ "items": [
+  {
+   "bytes": 6124,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "44e2de335e7c53bff15e13b2fd3d15a415e7aa74ad372a09b7cb5948103f9548",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean; elan download did not finish this run)",
+  "a=20 needs a disk/streaming chain (3^19 array exceeds 7GB)"
+ ],
+ "not_claimed": [
+  "completeness beyond scanned j",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "f2f15e2eaf183fdb86041765efe99d56cf86fb6a",
+ "summary": "C12 G2: scans a=12..15 extended to j<1.2e10, no new primes dividing C_a.",
+ "topic": "c12-g2-scan-a12-15"
+}

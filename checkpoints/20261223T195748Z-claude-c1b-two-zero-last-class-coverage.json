@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:57:48.526444+00:00",
+ "id": "20261223T195748Z-claude-c1b-two-zero-last-class-coverage",
+ "items": [
+  {
+   "bytes": 1186,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own implementation of closed-form endpoint.",
+   "path": "deliverables/claude/threshold-fit/twozero_c1b.py",
+   "sha256": "2b6c34af4b353e70d465310df711831a28245cf92d5b79863cc700b5f58b3e05",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1240,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=5..11 output.",
+   "path": "deliverables/claude/threshold-fit/twozero_c1b_output.txt",
+   "sha256": "9150778fc9fb8e9dacc6bae90839f7de20a627bbf9fc51f33816aafd1208baa5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 17478,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "C1-B section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "70e09042e2eb01ac5c1bbef402bf2d9a8e63d9adb7a6344d472e273b6f71a049",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Closed formula for the two-zero endpoint as a function of (z1,z2)",
+  "C2-E orbit bridge falsification"
+ ],
+ "not_claimed": [
+  "Surjectivity for all m",
+  "Coverage of non-last classes",
+  "Any statement about higher-dimensional lifts or forces"
+ ],
+ "parent_commit": "581f11fe3c7307734af43820fd54185b5457d668",
+ "summary": "C1-B: for m=5..11, the endpoints of lifted itineraries with two zeros at k=2^(m-2)+b*+2 cover every residue mod 2^m not supplied by V_{b*} (uncovered 0); for m>=6 the two-zero image is all of Z/2^m. Empirical support for the last-class mechanism of the threshold conjecture; no proof of surjectivity for general m.",
+ "topic": "c1b-two-zero-last-class-coverage"
+}

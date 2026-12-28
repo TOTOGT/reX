@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:02:29.497462+00:00",
+ "id": "20261223T120229Z-claude-fullness-dp-independent-replay",
+ "items": [
+  {
+   "bytes": 1616,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own exact DP.",
+   "path": "deliverables/claude/fullness-replay/fdp.cpp",
+   "sha256": "8d27bceae5e25e945b65354787cf5cd10cedde921a2b6a00f14254e05d38eccc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 197,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay output.",
+   "path": "deliverables/claude/fullness-replay/fdp_output.txt",
+   "sha256": "fc7319baf019650205bdd4813a9eb6e03613649b823dff9678542672abe681c4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Run k=32..37 for m=7 to complete the per-k table",
+  "m=8 beyond 48 needs a larger-memory run"
+ ],
+ "not_claimed": [
+  "k=32..37 for m=7 not run individually, so 'first full at 39' relies on the monotone key count (more steps never remove keys is NOT proved here) or on the hourly task's per-k output",
+  "m=8 only sampled at k=40,44,48 in this replay",
+  "Fullness of the rank (key set count vs matrix rank are different; rank can fall below key count)"
+ ],
+ "parent_commit": "7a588e1651cb54e4fb327e8de9045c962bd1a5e3",
+ "summary": "Independent replay of the hourly task's B2 result with my own DP (fdp.cpp, same math as any exact method but separately coded): matches brute force at k=20 and k=31 for m=7,8 (m7 3302/4096 and m8 6368/16384 at k=31); m=7 gives 4093/4096 at k=38 and 4096/4096 at k=39, so first full k for m=7 is 39 given the k<=38 not-full evidence (k<=31 by brute force, k=32..38 not replayed individually); m=8 gives 8717, 9752, 10777 keys of 16384 at k=40, 44, 48 (equal to the hourly DP's 44 and 48 values), so not full through 48 at those sampled k.",
+ "topic": "fullness-dp-independent-replay"
+}

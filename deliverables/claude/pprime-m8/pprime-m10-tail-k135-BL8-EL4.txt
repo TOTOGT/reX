@@ -1,0 +1,7 @@
+k=135 BL=8 EL=4 MM=10 peak=7529073
+ label 3 EXACT: 512/512
+ label 4 EXACT: 512/512
+ label 5 EXACT: 512/512
+ label 6 EXACT: 79/512
+ label 7 EXACT: 512/512
+ label 8 EXACT: 512/512

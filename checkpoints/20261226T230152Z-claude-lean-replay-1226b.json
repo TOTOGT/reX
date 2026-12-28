@@ -1,0 +1,33 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T23:01:52.923282+00:00",
+ "id": "20261226T230152Z-claude-lean-replay-1226b",
+ "items": [
+  {
+   "bytes": 1110,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261226b/note.md",
+   "sha256": "8cf7e9d1129c0413180d7bfae43da1ad48058bd3299db137886c7de8b19b4948",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "A18 link of real table values to ZeroSum/transfer (needs pm/C table premises)",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "a=20 streaming chain"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "axiom reports regenerated for all files"
+ ],
+ "parent_commit": "3179ffac8f3795521e5c8a6b743e8c6e1847ae8e",
+ "summary": "Lean replay: 76/78 collatz-shortcut files compile against Mathlib master (Lean 4.38.0-rc2), no sorry; 2 skipped (RamanujanJordan import missing from directory). Self-run, not independent.",
+ "topic": "lean-replay-1226b"
+}

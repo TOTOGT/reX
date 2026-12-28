@@ -1,0 +1,4 @@
+# Independent recount of the Label8/Label9 class counts (claude, 27 Dec 2026; plain Python, same author as the Lean files; not independent verification of the Lean statements)
+classcount.py recomputes, by a set-theoretic definition (pairs of residues attainable by integers v<6587 with 3 not dividing v) and by literal transcription of okRes8/okRes9, the cardinalities proved by `decide +kernel` in Label8.lean/Label9.lean: b8Classes.card = 1513, b9Classes.card = 830. Both agree (output.txt), and the pigeonhole margins hold (1513+521 < 2048; 830+1033 = 1863 < 4096).
+Cosmetic: the docstring of Label9.lean writes "830 + 1033 = 2034 < 4096"; the sum is 1863 (2034 is the Label8 sum). The inequality used by the proof is true either way; source not edited.
+Not checked here: the bound Tn < 6587 for b=8 and the persistence steps (these are Lean-proved, not recomputed).

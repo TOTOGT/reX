@@ -1,0 +1,61 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:37:43.235009+00:00",
+ "id": "20261224T033743Z-claude-density-count-lean",
+ "items": [
+  {
+   "bytes": 4198,
+   "class": "public-ok",
+   "depends_on": [
+    "20261223T215533Z-chatgpt-m22-density-certificate:deliverables/chatgpt/20261223T215533Z-chatgpt-m22-density-certificate/lower-density.md"
+   ],
+   "note": "counting step only",
+   "path": "deliverables/claude/density-review/DensityCount.lean",
+   "sha256": "8486bfe9bb708028d1625850f4dd53a4ddc0f341e2549e4f29c89e531add7abc",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache)",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 256,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/density-review/DensityCount-axioms-report.txt",
+   "sha256": "0465bab5baadf34424a22b2d33139a15eaca3ded9b0838072613ffc5c6958434",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2956,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum",
+   "path": "deliverables/claude/density-review/density-review-note.md",
+   "sha256": "20e3880a36062e27b4e965cf12bcb53e8db60beb903c46460d33eec97b8d50b3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean formalization of CF reduction for gap inequality",
+  "replay of m22 interval certificate (needs GMP headers, unavailable here)"
+ ],
+ "not_claimed": [
+  "pigeonhole premise (L>n implies full-key failure)",
+  "equidistribution/density statement in Lean",
+  "independent verification"
+ ],
+ "parent_commit": "87b4622911974110edb4582075edd0f2585d4ad5",
+ "summary": "Lean: the two counting formulas of ChatGPT's lower-density note (missed residues of {v<P,3 nmid v} mod M, cases P<=M and M<P<2M) compiled, no sorry, standard axioms. Counting step only.",
+ "topic": "density-count-lean"
+}

@@ -1,0 +1,87 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:44:26.138432+00:00",
+ "id": "20261223T164426Z-claude-threshold-formula-two-mechanisms",
+ "items": [
+  {
+   "bytes": 4804,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Rule and tables; empirical.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5af45d87b5c4e1927c0098cec54de106f8b734e3b2f173cd60975727d3c3b60b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2542,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own enumerator.",
+   "path": "deliverables/claude/threshold-fit/bg.c",
+   "sha256": "057759d037895d74fbb15dabb51ff041255e1459a273020423023b1b5b3ba5ca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 723,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Union with the lifted class.",
+   "path": "deliverables/claude/threshold-fit/comb.py",
+   "sha256": "da652ea3028b2872553d2b98374ac4c5eacdb99bb56b927b59e15f650f3d0ed8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1277,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Below-only reach table.",
+   "path": "deliverables/claude/threshold-fit/lowside.txt",
+   "sha256": "b5fba73451ff5cf3313db95c2bc95f5db3086e0673b7c66272c68974765ffe38",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 392,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/size_m6.txt",
+   "sha256": "b9ea0300d6e6b01877e590700f0967fff19fd5a3123c6dacd7b406bcc69f1522",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 479,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/size_m7.txt",
+   "sha256": "78234d48f7f6b826b0367782f2053fadf11f5c317ed0f6ab8802ea2f0af7a08f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Quick check of the +2 claim at m=5 and m=8 directly",
+  "Review hourly 16:25Z outputs"
+ ],
+ "not_claimed": [
+  "Proof of the rule",
+  "m=10 value",
+  "Behaviour at m<=4"
+ ],
+ "parent_commit": "d432bbac5e51fc9da7c4ab46b220125efd653442",
+ "summary": "Empirical explanation of k*(m)=2^(m-2)+b*+2 for m=5..9: small odd-count classes reach only about 2*3^(b-1) residues from below (computed: 2,6,18,54|48,162|124,... then full), the rest must come from the lifted class b+2^(m-2), which supplies everything exactly when two extra positions exist. With b*=3,4,5,5,6 the formula gives 13,22,39,71,136, matching all five computed thresholds; fails at m=4. Not proved; m=10 prediction not computed. No new ChatGPT commit after cf7e8b3; hourly 16:25Z log still no end line.",
+ "topic": "threshold-formula-two-mechanisms"
+}

@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:17:38.781003+00:00",
+ "id": "20261223T191738Z-claude-attainment-first-k-b7-b8",
+ "items": [
+  {
+   "bytes": 535,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exhaustive scan.",
+   "path": "deliverables/claude/threshold-fit/minattain78.py",
+   "sha256": "d85c7417fc6ba21a80c3b85db2be590e6143f2017535cd3e45f31ba6018d3ac2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 252,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/minattain78_output.txt",
+   "sha256": "2fe74f65f5484aa52d991d0a28fcf1feda0ea38a0d5d7ca281ce2d81bf33a924",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13307,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "New section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5293a9bdd23441aeb4c423d835289b84313a7d0b879fd5dd2a2711f5ecf9d4de",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Look for an explicit itinerary family reaching every v by k=2b+O(1)"
+ ],
+ "not_claimed": [
+  "k_b = 2b+4 for all b",
+  "Proof of small-k attainment"
+ ],
+ "parent_commit": "5bf6a797eca9819db8f8f2d7c26a4704d3bbf8c1",
+ "summary": "Exhaustive scan: V_b first fully attained at k=18 for b=7 and k=20 for b=8; sequence k_b for b=1..8 is 2,6,9,11,14,16,18,20 (2b+4 for b>=5). Empirical pattern only; proved bound stays 2*3^(b-1)+b. No new ChatGPT commit after 7f6227c.",
+ "topic": "attainment-first-k-b7-b8"
+}

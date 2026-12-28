@@ -1,0 +1,37 @@
+name: guard
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Branch naming
+        run: |
+          b="${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
+          case "$b" in claude/*|chatgpt/*) ;; *) echo "branch $b must be claude/* or chatgpt/*"; exit 1;; esac
+      - name: Policy classes
+        run: |
+          python3 - <<'PY'
+          import json,glob,sys
+          pol=json.load(open('.exchange-policy.json'))
+          bad=[(f,i['path'],i['class']) for f in glob.glob('checkpoints/*.json') for i in json.load(open(f))['items'] if i['class'] not in pol['allowed_classes']]
+          for b in bad: print('class not allowed:',b)
+          sys.exit(1 if bad else 0)
+          PY
+      - name: No Pages content
+        run: |
+          if [ -d docs ] || [ -f CNAME ] || [ -f .nojekyll ]; then echo "Pages content is not allowed in the exchange repository"; exit 1; fi
+      - name: Cross-author writes
+        run: |
+          b="${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
+          other=$([ "${b%%/*}" = claude ] && echo chatgpt || echo claude)
+          base=$(git merge-base origin/main HEAD 2>/dev/null || git rev-list --max-parents=0 HEAD | tail -1)
+          if git diff --name-only "$base" HEAD | grep -E "^(handover/$other\.latest\.json|deliverables/$other/)"; then echo "touches $other's files"; exit 1; fi
+      - name: Hashes and ledger chain
+        run: |
+          for f in checkpoints/*.json; do [ -f "$f" ] && python3 tools/verify.py "$f" || exit 1; done; python3 tools/verify.py

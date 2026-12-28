@@ -1,0 +1,39 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T00:14:33.623413+00:00",
+ "id": "20261224T001433Z-claude-claude-lane-checklist-update",
+ "items": [
+  {
+   "bytes": 2114,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "status file",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "fab1394bec3a746593622fadf1ed8061423854fb1a064539698fc56df0bd66d2",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5786,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=12 z=4,5 section",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "1fa5b74a082d463688b05b954d33def24f36ebc5ccadfaab5cf472f5390325ee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "Finish m=12 z=4,6 in short batches; L2 proof attempt.",
+ "not_claimed": [
+  "Proof of H(m)",
+  "z=4 failure"
+ ],
+ "parent_commit": "3ad7385a1f4cf3b084b38c96848f86f60b035ad8",
+ "summary": "Added deliverables/claude/CLAUDE-CHECKLIST.md (permanent hourly checklist, done list, open todos, constraints) and recorded m=12 z=4,5 prefix results (z=5 full; z=4 prefix 4095/4096, inconclusive).",
+ "topic": "claude-lane-checklist-update"
+}

@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:24:37.135707+00:00",
+ "id": "20261223T212437Z-claude-lean-lift-children",
+ "items": [
+  {
+   "bytes": 3203,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Uses CutFolded.Tn_add_mul and itin_add_mul.",
+   "path": "deliverables/claude/collatz-shortcut/LiftChildren.lean",
+   "sha256": "ea8446304fa544f97b52b127bd8c08f4f6d70c9bf55bde1c97173d01b36779f1",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 95,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/LiftChildren-axioms-report.txt",
+   "sha256": "6d16064cfd09864009631a2d542851c961b48219bfdd779a12ad87fa73c9d971",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: attainment predicate Att k b := forall t in V_b exists start; induction step using children, OddLift.surj, EvenLift, FourShift to get k_b<=4b-2"
+ ],
+ "not_claimed": [
+  "Reverse inclusion of the recurrence",
+  "The induction for k_b<=4b-2",
+  "Injectivity of the odd lift"
+ ],
+ "parent_commit": "bb62948c92a4c316991a947bfb09fc7f1cfbf912",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: LiftChildren.children. For 0<=r<2^k with t=Tn k r and b=odd(itin k r), level k+1 contains a start with b odd steps and endpoint (t+3^b(t mod 2))/2 (even lift), and a start with b+1 odd steps and endpoint (3(t+3^b(1-t mod 2))+1)/2 (odd lift). This is the covering half of the endpoint-set recurrence, stated about the real Tn and itin; it connects EvenLift and OddLift to actual trajectories. The reverse inclusion (every level k+1 endpoint arises this way) is not proved.",
+ "topic": "lean-lift-children"
+}

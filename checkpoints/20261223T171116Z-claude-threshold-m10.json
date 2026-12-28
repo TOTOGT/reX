@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T17:11:16.009381+00:00",
+ "id": "20261223T171116Z-claude-threshold-m10",
+ "items": [
+  {
+   "bytes": 1898,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k*(10)=264: upper bound by verified witnesses, lower bound by hand counting argument",
+   "path": "deliverables/claude/m10-upper/m10-threshold-note.md",
+   "sha256": "63065e0aa6e286cd51516da91a3221d59785b1df525b5175b37556eaea81bcbc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1830,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "witness search and verifier",
+   "path": "deliverables/claude/m10-upper/m10_witness.py",
+   "sha256": "68efd37e8ac44f3bf7852221930471a6a4e8f334094ababf063788b7b9da2917",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 69,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "262144/262144 keys",
+   "path": "deliverables/claude/m10-upper/run_k264_seed4.txt",
+   "sha256": "ac7f28cac88cc25947776956b3b9e77ce562a1a6ebca5639c3dba29f43e66016",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 77,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "class 6 missing",
+   "path": "deliverables/claude/m10-upper/run_k263_seed6.txt",
+   "sha256": "e4206fbaaefcb276a2a2e4a95faa388084d227639dd84d355d20970224bafd54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6882,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "row O7",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "826ac82500cbff8722c43f2b6e00d24555891f8640ec67af6e4e78d99d1a247e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=11 same method: lower bound 518 from SharpLower, try witness search near 520 (about 1M keys; Python too slow, need C)",
+  "Lean statement of the class-6 counting argument"
+ ],
+ "not_claimed": [
+  "Any m>=11 value",
+  "Lean-checked m=10 witnesses",
+  "Independent verification",
+  "A formula"
+ ],
+ "parent_commit": "0f87cfeadfeda66864437a408dc236954a360785",
+ "summary": "Coverage threshold k*(10)=264: Full(264,10) by 262144 re-verified witnesses (random search), not Full(263,10) by a counting argument (class 6: at most 741 values from b=6, at most 263 from b=262, total 1004<1024). Sequence 6,8,9,13,22,39,71,136,264. Counting step not in Lean; witnesses not Lean-checked.",
+ "topic": "threshold-m10"
+}

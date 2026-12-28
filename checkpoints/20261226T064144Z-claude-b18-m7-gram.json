@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:41:44.488208+00:00",
+ "id": "20261226T064144Z-claude-b18-m7-gram",
+ "items": [
+  {
+   "bytes": 741,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/folded_rank_m7_gram.py",
+   "sha256": "90805ab8e527a84deae2251f3e4d0038372347f356e9ce25ca4e4e260b5d8774",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 162,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/folded_rank_m7_gram_output.txt",
+   "sha256": "d6b34af9d310eb99d1f8937cd39c83e78b6eced93cb89c3750db4c0640ac4bf8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1337,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/note.md",
+   "sha256": "3df2218338e7a0d2cbc7968c233c9c98d5b4e55fc867586dba6a06b3e4fc4166",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "verify Gouillon Cor 2.3 from PDF",
+  "paper section audit C17",
+  "n=39 slices 10-16 only if no better task"
+ ],
+ "not_claimed": [
+  "exact arithmetic at m=7",
+  "independent verification"
+ ],
+ "parent_commit": "587c2e5b8b29143443bb69a7aef310b0c11acb39",
+ "summary": "B18 addendum: folded matrix m=7 numerical rank over R = 2734 = (4^7+20)/6 via Gram eigenvalues with a clear gap (128 vs 1e-11); m=6 control 686. Floating-point evidence, not exact.",
+ "topic": "b18-m7-gram"
+}

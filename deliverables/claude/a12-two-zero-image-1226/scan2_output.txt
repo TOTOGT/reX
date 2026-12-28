@@ -1,0 +1,6 @@
+m=9 k in [110,190): full at 80 values; NOT full at k = []
+m=10 k in [230,330): full at 100 values; NOT full at k = []
+
+real	0m42.489s
+user	0m42.453s
+sys	0m0.000s

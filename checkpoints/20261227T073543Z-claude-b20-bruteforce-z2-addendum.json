@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T07:35:43.591953+00:00",
+ "id": "20261227T073543Z-claude-b20-bruteforce-z2-addendum",
+ "items": [
+  {
+   "bytes": 1590,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/note.md",
+   "sha256": "e38ba9333d1b2890ba284c09d3b6989693b6bc9b9a6fad74b240c868f1deda14",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 721,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/out_z2.txt",
+   "sha256": "c7b020f69047d107a3d904b5b6083fd4d92a9ace433a320f70e46b44ce67807c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "m>=8 z=2",
+  "m=7 z=2 last gap"
+ ],
+ "parent_commit": "9c141727a46cfbdd796569d42d104cf4fece4da2",
+ "summary": "Brute-force direct-iteration recheck extended to z=2 (m=6 k=12..33, m=7 k=25..33): 31 values, 0 differences from a12-three-zero missing2 column.",
+ "topic": "b20-bruteforce-z2-addendum"
+}

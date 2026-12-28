@@ -1,0 +1,4 @@
+'CutFolded.absent_class_5_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.classes_5_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_cutMat_12_5_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_saturation_m5' depends on axioms: [propext, Classical.choice, Quot.sound]

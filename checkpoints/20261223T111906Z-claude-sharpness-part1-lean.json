@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:19:06.405153+00:00",
+ "id": "20261223T111906Z-claude-sharpness-part1-lean",
+ "items": [
+  {
+   "bytes": 11865,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports Mathlib only. Sharp.orth, Sharp.self_pos, Sharp.linind.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp.lean",
+   "sha256": "61f0987cf03b29908d81a4e6fba51ff2ce69677cfa1d4a40d08d157c5ec10a7d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 109,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-axioms-report.txt",
+   "sha256": "6e6cd07792e937ab86d686ab5f11af9f5ccb94ad6742f191c750831e0ac2819a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Part 2: each Phi is a signed sum of rows (sum over t in ZMod M of Psi(red t) * row(b,t))",
+  "Part 3: card of the index set = totalKeys using orderOf injectivity",
+  "Part 4: transport the Fin-form upper bound"
+ ],
+ "not_claimed": [
+  "That the rows span these vectors (part 2)",
+  "The card count equals totalKeys (part 3)",
+  "Transport to the Fin-indexed matrix and the full equality rank = (4^m+20)/6 (part 4)",
+  "Independent verification"
+ ],
+ "parent_commit": "952b88cd39c555e0c813cbeb74000eb5ee7bce65",
+ "summary": "Lean (4.32.0/Mathlib v4.32.0): the Haar spanning vectors Phi(n,sigma,tau) and the constant vector on ZMod(2^m) x ZMod(2^m) are pairwise orthogonal and nonzero for the real inner product, hence linearly independent (Sharp.linind). Each orthogonality is a sign flip under a group translation. Part 1 of the sharpness proof.",
+ "topic": "sharpness-part1-lean"
+}

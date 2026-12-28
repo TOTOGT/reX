@@ -1,0 +1,2 @@
+a=15 p=3635056441 c=3632397660 zeros=0/9565938 charlaw=True formula_match=True
+a=15 p=160198812234649 c=33324015284015 zeros=0/9565938 charlaw=True formula_match=True

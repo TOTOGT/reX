@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T23:14:55.350754+00:00",
+ "id": "20261225T231455Z-claude-b5-window-excess-n37",
+ "items": [
+  {
+   "bytes": 8561,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "f2ae2ffbc70ca1a87f9939d614ab48d8270a484a86613e4f1dc783d21f354d18",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1375,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n37_output.txt",
+   "sha256": "9fc0f743d5fafa2e5884b3a3c15026d46f8a714a16ac6fab42329f61c25226f6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=38 needs about 100 min on 2 cores: dedicated run",
+  "complement levels general proof",
+  "d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "any population-to-orbit inference",
+  "Lean proof",
+  "decision of E(37) itself (bracketed)"
+ ],
+ "parent_commit": "ccd937589621a684aefc4dc5abaa2b828d6a419a",
+ "summary": "n=37 window-excess: no new maximum; max over x<2^37 stays 84.0 (ties at x=75128138247 L=728 and x=133561134663 L=732).",
+ "topic": "b5-window-excess-n37"
+}

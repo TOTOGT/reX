@@ -1,0 +1,28 @@
+a=2 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [7]
+  p=7 c=I_a(1) mod p=1  zeros among units=0/6  character-law=True  formula c=1 match=True
+a=3 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [19, 73]
+  p=19 c=I_a(1) mod p=18  zeros among units=0/18  character-law=True  formula c=18 match=True
+  p=73 c=I_a(1) mod p=69  zeros among units=0/18  character-law=True  formula c=69 match=True
+a=4 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [87211, 262657]
+  p=87211 c=I_a(1) mod p=12443  zeros among units=0/54  character-law=True  formula c=12443 match=True
+  p=262657 c=I_a(1) mod p=256782  zeros among units=0/54  character-law=True  formula c=256782 match=True
+a=5 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [163, 2593, 71119, 135433, 97685839]
+  p=163 c=I_a(1) mod p=99  zeros among units=0/162  character-law=True  formula c=99 match=True
+  p=2593 c=I_a(1) mod p=2469  zeros among units=0/162  character-law=True  formula c=2469 match=True
+  p=71119 c=I_a(1) mod p=22461  zeros among units=0/162  character-law=True  formula c=22461 match=True
+  p=135433 c=I_a(1) mod p=30510  zeros among units=0/162  character-law=True  formula c=30510 match=True
+  p=97685839 c=I_a(1) mod p=35947933  zeros among units=0/162  character-law=True  formula c=35947933 match=True
+a=6 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [487, 1459, 139483]
+  p=487 c=I_a(1) mod p=65  zeros among units=0/486  character-law=True  formula c=65 match=True
+  p=1459 c=I_a(1) mod p=1034  zeros among units=0/486  character-law=True  formula c=1034 match=True
+  p=139483 c=I_a(1) mod p=114270  zeros among units=0/486  character-law=True  formula c=114270 match=True
+a=7 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [80191, 97687, 379081, 227862073]
+  p=80191 c=I_a(1) mod p=33975  zeros among units=0/1458  character-law=True  formula c=33975 match=True
+  p=97687 c=I_a(1) mod p=93107  zeros among units=0/1458  character-law=True  formula c=93107 match=True
+  p=379081 c=I_a(1) mod p=329513  zeros among units=0/1458  character-law=True  formula c=329513 match=True
+  p=227862073 c=I_a(1) mod p=88770450  zeros among units=0/1458  character-law=True  formula c=88770450 match=True
+a=8 primes p|C_a found (p=1 mod 3^(a-1), j<3000000): [17497, 39367, 5419387, 6049243]
+  p=17497 c=I_a(1) mod p=5085  zeros among units=0/4374  character-law=True  formula c=5085 match=True
+  p=39367 c=I_a(1) mod p=3548  zeros among units=0/4374  character-law=True  formula c=3548 match=True
+  p=5419387 c=I_a(1) mod p=1049342  zeros among units=0/4374  character-law=True  formula c=1049342 match=True
+  p=6049243 c=I_a(1) mod p=2004489  zeros among units=0/4374  character-law=True  formula c=2004489 match=True

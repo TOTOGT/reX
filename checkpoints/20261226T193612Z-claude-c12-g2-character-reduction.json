@@ -1,0 +1,99 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T19:36:12.575783+00:00",
+ "id": "20261226T193612Z-claude-c12-g2-character-reduction",
+ "items": [
+  {
+   "bytes": 4396,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hand proof of reduction; computation not Lean",
+   "path": "deliverables/claude/c12-g2-character/note.md",
+   "sha256": "ec0a99cb4b244a68a3d788c5c96c625acc4b92de9a5a1b13a91470b27f015014",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2492,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/g2_mod_p.py",
+   "sha256": "d834905d01b6fcb6ea0cdb920706abdbac9eefe7ee8be89371d42145ab401e5f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 430,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/crosscheck_exact.py",
+   "sha256": "aee7e4a35857d3ea6322e69ce18986019ae33577667af410412d2654f0af43e3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 607,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/c_form4.py",
+   "sha256": "5d602eacd59f81e4a000e7b63a50bf76a630306f33f7cbb5b9ef591a6b22de8b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3973,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_bigprimes.txt",
+   "sha256": "9e2b12877238d491f20fb96b765fd1ec1134ae1902205a7ab0ce81d0e764266d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 352,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_form4.txt",
+   "sha256": "75f8ae4dbf97fddcc9a30bd5753d0e3ce743a99285d116a1056cda3c0f11b623",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 259,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a12_14_big.txt",
+   "sha256": "26809ce721d76a920a86a813cce589b5d5b840c31d7e101400d7d6959f9916a9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3: prove c!=0 or find a structural zero",
+  "A15 hand argument",
+  "B17 m24 stratified replay"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof of G2 for p!=3",
+  "Lean"
+ ],
+ "parent_commit": "32a4393ca26e8e8a5a03667d326efab07a50a0ae",
+ "summary": "G2 for p!=3 reduced by hand: for p|C_a (p!=3) I_a mod p = c*psi (psi(2^i)=2^i), c given by a twisted sum of I_(a-1); G2 at (a,p) iff c!=0. Checked vs exact integers a<=8 (19 pairs) and c!=0 for all primes p|C_a below 6e7*3^(a-1), a=4..11, plus a=13,14 samples. Not a proof of c!=0; Lean unavailable.",
+ "topic": "c12-g2-character-reduction"
+}

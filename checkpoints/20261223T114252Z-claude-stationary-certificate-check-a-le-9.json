@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:42:52.060417+00:00",
+ "id": "20261223T114252Z-claude-stationary-certificate-check-a-le-9",
+ "items": [
+  {
+   "bytes": 1020,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports ChatGPT lift() from its public file only to obtain vectors; the checks are independent.",
+   "path": "deliverables/claude/stationary-replay/certificate_check.py",
+   "sha256": "93e429a63afc9b614bbd82f88bd33edd9267469c31b9d8dc9ff581f681753bd8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 835,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output a=1..9.",
+   "path": "deliverables/claude/stationary-replay/certificate_check_output.txt",
+   "sha256": "da98619e9812ef298626c4ddb8150ed7c6fbadce57bc3165a9d701310cb0e836",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review hand proofs in reX 60d4859",
+  "Review the hourly task's B2 DP result (m=7 threshold 39)"
+ ],
+ "not_claimed": [
+  "Uniqueness of the stationary law for a>=6",
+  "Level 10",
+  "The hand proofs",
+  "Any claim about Collatz trajectories"
+ ],
+ "parent_commit": "e05734cfe7711d435c09303dbad857ed7c3af915",
+ "summary": "Certificate check, with my own checker coded from the chain definition (y->y/2, y->(3y+1)/2 mod 3^a, exact integers): ChatGPT's integer stationary vectors for a=1..9 satisfy pi P = pi exactly, have support exactly the units, sum equal to 2^(2*3^(a-1))-1, and a unique maximum at -1. This checks that the vectors are stationary; uniqueness of the stationary law is not re-derived here (dense elimination in the earlier checkpoints found a unique solution for a<=5 only).",
+ "topic": "stationary-certificate-check-a-le-9"
+}

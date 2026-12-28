@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:40:09.321318+00:00",
+ "id": "20261225T174009Z-claude-b6-universal-counting-lean",
+ "items": [
+  {
+   "bytes": 2484,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports CountLevels, CDef",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "1a792e496ccf7a9b7527f67e675ccbfe7a46c3ac28b3317066dc704de1708e7f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 98,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "84d8fdb5de14f57d6f7ef15d7f984ef382fdfadefe8a25846d80e8f577d9c0e3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 9475,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "B6 section appended",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "ce45c4ad893f642a667c196845c910e2041f59ce45f054b4c2802298b7796158",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 18457,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "T40, T41 appended",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "703af4be64370976c7d879f80c97f63a5505684a7b00f999d6ae55775b7b6ca4",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "general-m Lean statement for the P>M levels: L(m)>d+c via counting_lower_gt closed-form inequality",
+  "density of favourable levels (equidistribution) ",
+  "Lean m=20 cheaper per-j check"
+ ],
+ "not_claimed": [
+  "levels with 2^m < 3^(c-1)",
+  "density limit 1-1/log2 3",
+  "upper bound on k*",
+  "independent verification"
+ ],
+ "parent_commit": "e246bba5c46f8f96afeabaa7cbebecf945c03215",
+ "summary": "B6: Lean theorem universal_counting_le: for all m>=7 with 3^(cdef m -1) <= 2^m, k*(m) >= d+c+1 (general m, case P<=M). Compiled no sorry on Lean 4.37.1/Mathlib v4.37.1. Levels covered have density 0.369 up to m=3000 (computed); the case P>M and the density limit are not proved.",
+ "topic": "b6-universal-counting-lean"
+}

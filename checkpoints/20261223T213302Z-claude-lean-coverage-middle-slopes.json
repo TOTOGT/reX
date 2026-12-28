@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:33:02.658912+00:00",
+ "id": "20261223T213302Z-claude-lean-coverage-middle-slopes",
+ "items": [
+  {
+   "bytes": 1189,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Corollary of Attain and TransferLemma.",
+   "path": "deliverables/claude/collatz-shortcut/Coverage.lean",
+   "sha256": "d4a0d50dc7988e25d0aa7df99b4b310aee3aa3b2c5fcf58494996dc7206003f3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 91,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms.",
+   "path": "deliverables/claude/collatz-shortcut/Coverage-axioms-report.txt",
+   "sha256": "fba523dc1d593616aa64771cdf490096f366334380b183411a3e3922adc2acca",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: translate Full(k,m) keys to slope classes (b mod 2^(m-2) and endpoint mod 2^m) and state which classes Coverage covers at k=d+c+1",
+  "Lean: lower bound d+c<=k*(m)"
+ ],
+ "not_claimed": [
+  "Full(k,m) at k=d+c+1 for any m (exceptional slope classes are not covered by this theorem)",
+  "The threshold formula",
+  "The lower bound d+c<=k*(m)"
+ ],
+ "parent_commit": "54ef625915dc19f2a580c78680175830d87bed81",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: Coverage.coverage. If c>=1 and 3^c >= 2*2^m, then for every b>=c, every z>=3c-2 and every integer w there is 0<=s<2^(b+z) with exactly b odd steps among the first b+z steps and T^(b+z) s = w mod 2^m. That is: every slope class (k=b+z, b) with at least c odd steps and at least 3c-2 zero steps is full for every residue mod 2^m, unconditionally in m. It combines Attain.linear_attainment (k=4c-2), TransferLemma.transfer and persistence. In the d,c notation of the threshold work (d=2^(m-2), c=least j with 3^j>=2^(m+1)) it is the formal core of the upper-bound argument for the non-exceptional slope classes; the exceptional classes near the top and bottom slopes are not covered by it and remain computational for each m.",
+ "topic": "lean-coverage-middle-slopes"
+}

@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:44:28.584133+00:00",
+ "id": "20261226T204428Z-claude-c12-g2-scan-a14-15",
+ "items": [
+  {
+   "bytes": 2752,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "43bdc169101145a2ca813f87ee29b3a9f46ab4d3081433ce23097acf18999ec0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 348,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/run_a15.py",
+   "sha256": "fb7b17ea5369a6fe914a4a734cfd09aebebd6e3661716c4ccbf64d20e3fb3abf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 167,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a15.txt",
+   "sha256": "5f020680d0abdd8d47c4c8a467e7201182f0d30ffb809a45b9f17fd0ce9e18ca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "proof of c!=0",
+  "independent verification"
+ ],
+ "parent_commit": "ad837b125b72f29258357f185037642fe955104b",
+ "summary": "C12 G2: a=14 scan to j<1.5e9 (none new); a=15 first scan: two prime p|C_15, c!=0 at both.",
+ "topic": "c12-g2-scan-a14-15"
+}

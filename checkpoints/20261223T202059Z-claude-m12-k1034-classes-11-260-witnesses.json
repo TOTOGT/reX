@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:20:59.708893+00:00",
+ "id": "20261223T202059Z-claude-m12-k1034-classes-11-260-witnesses",
+ "items": [
+  {
+   "bytes": 1087,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Generator.",
+   "path": "deliverables/claude/c1b-two-zero/m12_classes_11up.py",
+   "sha256": "d12b90bdde870d2c22b4c3a9afaf1b9ad50ae3b1a3721d66d443ff74d175f9ea",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 941,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Checker.",
+   "path": "deliverables/claude/c1b-two-zero/check_class_witnesses.py",
+   "sha256": "0530e2ed23d864464d0621270bd9a82b39bf25b1fe8be81755c2933e0594a076",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 450,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Hashes of uncommitted witness files.",
+   "path": "deliverables/claude/c1b-two-zero/m12_classes_json_sha256.txt",
+   "sha256": "7796a0919f862d472624de34e3f2588b62c2a5da48d15e6160be4bfb35abce4d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 37,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Checker output.",
+   "path": "deliverables/claude/c1b-two-zero/check_class_witnesses_116_260_output.txt",
+   "sha256": "d06d0848c3732ea0d8b2bc2c74930a5bf7aeef3f7121bcc0a0e6576d56abfa92",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4897,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended.",
+   "path": "deliverables/claude/c1b-two-zero/two-zero-note.md",
+   "sha256": "86750e30571d25650e24519ce136fc87d1e571c5f489f7e18051d23ac138f2fa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Run classes 261..1023 at k=1034 (sample zero sets when c>517), then m=12 Full(1034,12) certificate",
+  "m=13 analogue"
+ ],
+ "not_claimed": [
+  "Full(1034,12)",
+  "k*(12)<=1034",
+  "classes 261..1023"
+ ],
+ "parent_commit": "512d647ef503380b7e21b57332c3d0cc31f7cba6",
+ "summary": "m=12,k=1034: classes 11..260 each have a witness for all 4096 residues (1,024,000 witnesses, all re-verified by direct iteration of T, 0 failures); with classes 0..10 earlier, classes 0..260 are certified complete at k=1034. Classes 261..1023 not run, so Full(1034,12) and k*(12)<=1034 remain open. Large witness JSON not committed (sha256 recorded).",
+ "topic": "m12-k1034-classes-11-260-witnesses"
+}

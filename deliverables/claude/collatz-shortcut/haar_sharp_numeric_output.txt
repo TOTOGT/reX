@@ -1,0 +1,5 @@
+m=2 sigmas=2 rows=8 cols=16 rank_mod_P=6 bound=(4^m+20)/6=6
+m=3 sigmas=2 rows=16 cols=64 rank_mod_P=14 bound=(4^m+20)/6=14
+m=4 sigmas=4 rows=64 cols=256 rank_mod_P=46 bound=(4^m+20)/6=46
+m=5 sigmas=8 rows=256 cols=1024 rank_mod_P=174 bound=(4^m+20)/6=174
+m=6 sigmas=16 rows=1024 cols=4096 rank_mod_P=686 bound=(4^m+20)/6=686

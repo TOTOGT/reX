@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:44:38.685576+00:00",
+ "id": "20261224T034438Z-claude-ledger-update-0325Z",
+ "items": [
+  {
+   "bytes": 11855,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "bookkeeping only",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1e6e728e2368ace10cb8160d460fa033e333e4bde3cd91dfa0956f8665193b85",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)"
+ ],
+ "not_claimed": [
+  "any new mathematics beyond the cited checkpoints"
+ ],
+ "parent_commit": "a4f26b0b2b7ff3c35e8a80afdfab49837ac8284a",
+ "summary": "SLU ledger rows O11-O14, T32, T33 for this run's results (P' thresholds m=4..8 and m=9 bound, density counting Lean, gap inequality Lean, review).",
+ "topic": "ledger-update-0325Z"
+}

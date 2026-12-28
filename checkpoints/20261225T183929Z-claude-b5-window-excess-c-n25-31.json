@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T18:39:29.790913+00:00",
+ "id": "20261225T183929Z-claude-b5-window-excess-c-n25-31",
+ "items": [
+  {
+   "bytes": 1342,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess.c",
+   "sha256": "a28bc64c8de40db539748cb12babdb97a1e9a09d887d48c69234c490e85f8aa2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 467,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "cde5c0672c1b91996be00dd1041e67a6fe56aad1d1496d158c010427581e7d85",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3467,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "ca7bdfe472a1375294356beed3743c5181b6ea89f2ce614ccfa25db021f902bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=32,33 in background chunks",
+  "mid-orbit windows at peak values >= 2^24",
+  "complement levels general proof",
+  "closing the d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "any bound on excess",
+  "behaviour for x>=2^31",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "afbbe2b561e1cf57f7c2fcb98b3a56c7767cb939",
+ "summary": "B5: C program (OpenMP) reproduces the Python window-excess table for n=18..24 exactly and extends it to n=25..31: E(26)=65.0 at x=63728127 (E/n=2.50), E(31)=67.0 at x=1674652263; E/n non-monotone. n=32,33 not completed (10-min tool timeout). Finite table only.",
+ "topic": "b5-window-excess-c-n25-31"
+}

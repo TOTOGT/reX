@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T15:19:08.272506+00:00",
+ "id": "20261223T151908Z-claude-pprime-single-one-move-family",
+ "items": [
+  {
+   "bytes": 6560,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Restricted family section.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "bedb09c9e0fd676026de0fceb148ed4ad7ab93b45be5923e0fc6cb7b81bcf136",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1274,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Test.",
+   "path": "deliverables/claude/pprime-mechanism/swapcov3.c",
+   "sha256": "d10d6e0e0a37f02469f87302ca8e784986c27c4301f770a77efcd3900af77b8f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1493,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/swapcov3_output.txt",
+   "sha256": "b36bbcc61abbc0e8d718b1750e3356c4bf5dd702c3f6a90c58b596cd2506332a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Check hourly 15:25Z run",
+  "Try the highest-one move algebra: choose n' to hit the window exactly"
+ ],
+ "not_claimed": [
+  "Proof of P' fullness",
+  "m>=8"
+ ],
+ "parent_commit": "50ec668219b44bec50a4d33983e9e0fd720a5179",
+ "summary": "Restricted swap families in parity-vector space: moving only the highest 1 (or only the lowest 1) covers every P' class at k=K(m)+3 (m=6 k=18, m=7 k=26: 256/256, 1024/1024) but not at K(m)+1 (e.g. 250/256, 1014/1024 for highest-one moves). Empirical; the u-window form gives the change -3^(-b) 2^(n_b)(2^d-1) for such a move but carries from the low part prevent a closed argument. No proof of P' fullness. No new ChatGPT commit after cf7e8b3.",
+ "topic": "pprime-single-one-move-family"
+}

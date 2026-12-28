@@ -1,0 +1,25 @@
+m=6 ordL=16 allkeys=1024 formula=686
+k=0 keys=1 rank=1  
+k=1 keys=2 rank=2  
+k=2 keys=4 rank=4  
+k=3 keys=7 rank=7  
+k=4 keys=12 rank=12  
+k=5 keys=21 rank=21  
+k=6 keys=37 rank=37  
+k=7 keys=68 rank=68  
+k=8 keys=120 rank=120  
+k=9 keys=197 rank=197  
+k=10 keys=288 rank=287  
+k=11 keys=375 rank=360  
+k=12 keys=447 rank=414  
+k=13 keys=513 rank=460  
+k=14 keys=581 rank=501  
+k=15 keys=655 rank=537  
+k=16 keys=720 rank=568  
+k=17 keys=785 rank=597  
+k=18 keys=852 rank=627  
+k=19 keys=910 rank=656  
+k=20 keys=971 rank=679  
+k=21 keys=1015 rank=686  SAT
+k=22 keys=1024 rank=686 FULLKEYS SAT
+k=23 keys=1024 rank=686 FULLKEYS SAT

@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:48:01.025492+00:00",
+ "id": "20261223T224801Z-claude-lean-universal-bracket-k-star",
+ "items": [
+  {
+   "bytes": 1902,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "upper_general and bracket.",
+   "path": "deliverables/claude/collatz-shortcut/UpperGeneral.lean",
+   "sha256": "5ada9ba7ee520d76ad31892a69733c7724d056fc30920bf93c5ae6be2de5d945",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1128,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Added UpperGeneral.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "d50001002aa6eb1b5a2e317d899360ac83255340cc1425c86147ca8c941d1b30",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Hand proof/classification of exceptional classes at k=d+c+1 (what exactly must be covered, and whether low and top classes are related by a symmetry)"
+ ],
+ "not_claimed": [
+  "Exact threshold d+c+1 for any m beyond the finite certificates",
+  "Fullness of the exceptional classes for general m",
+  "Density theorem",
+  "Independent replay of ChatGPT certificates m>=18"
+ ],
+ "parent_commit": "ee377707b42aeb2d09d25a944910a286c2fc5f2d",
+ "summary": "Lean 4.32 / Mathlib, no sorry, standard axioms: UpperGeneral.upper_general: for every m>=5, Threshold.Full (2^(m-2)+4*c(m)-3) m, and UpperGeneral.bracket: Full holds at d+4c-3 and every k with Full k m satisfies d+c<=k. So 2^(m-2)+c(m) <= k*(m) <= 2^(m-2)+4c(m)-3 is a Lean theorem for all m>=5, with c(m)=least j with 3^j>=2^(m+1). Proof: Coverage.coverage (depth 4c-2 from linear attainment plus the all-odd transfer lemma); slope beta>=c uses b=beta, slope beta<c uses b=beta+d. No exceptional-class argument is needed for this bound; exceptional classes only arise for the sharp value d+c+1, where coverage_gen with the true attainment depth leaves the low classes s<c and the top classes above k-(a-c) uncovered, and those are not proved full in general.",
+ "topic": "lean-universal-bracket-k-star"
+}

@@ -1,0 +1,3 @@
+'DensityCount.card_hit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DensityCount.missed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DensityCount.missed_card' depends on axioms: [propext, Classical.choice, Quot.sound]

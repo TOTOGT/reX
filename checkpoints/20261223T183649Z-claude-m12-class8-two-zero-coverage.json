@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:36:49.986362+00:00",
+ "id": "20261223T183649Z-claude-m12-class8-two-zero-coverage",
+ "items": [
+  {
+   "bytes": 4295,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "11b08eb1b20cf7792b86cd516cc4007085879db8d3228560ae353a1b3da506eb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1106,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/twozero.py",
+   "sha256": "568422d812cdeca0127be840ccae96759283f4ebae2b0797bed4f8fd365ea48d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 96,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/twozero_output.txt",
+   "sha256": "304df67bbb760d422ad28da73348f93512ed6c82265895d0c46984a75606e37b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 635,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/valueset8.c",
+   "sha256": "c97c658f69eb5722635c45cb21a45975fadc0650444594a333879bedea9eff8c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 215,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m12-test/valueset8_output.txt",
+   "sha256": "9ef831d8fe2dadba8d55af4930fce1cca44253dfdd9cb280dd04af6a533a90cd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "remaining 1023 classes at k=1034, m=12 (long search)",
+  "m=14,15,16 sharpened lower bounds (background runs sharpen_14_9_4106 etc.)",
+  "Lean counting step class 7 m=11"
+ ],
+ "not_claimed": [
+  "Full(1034,12)",
+  "value-set claim for b=8 at large k",
+  "Lean",
+  "independent verification"
+ ],
+ "parent_commit": "67a60a2b62a622d48239ebd2f8e5051f1969cc6b",
+ "summary": "m=12, k=1034: the 535 class-8 keys outside the allowed set A are all covered by the lifted class b'=1032 with two zeros (all found within 42125 of 534061 itineraries, each re-verified by iteration). Class-8 value set equals {v<3^8, 3 not dividing v} for k=24,28 by exhaustion. Conditional on that claim at large k, class 8 mod 1024 is complete at k=1034. Other classes not checked, so Full(1034,12) is not established.",
+ "topic": "m12-class8-two-zero-coverage"
+}

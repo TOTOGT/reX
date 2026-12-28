@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T13:26:40.485308+00:00",
+ "id": "20261226T132640Z-claude-c14-peak-float-a13",
+ "items": [
+  {
+   "bytes": 797,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "independent of tower_solver.py",
+   "path": "deliverables/claude/c14-peak/peak_float.py",
+   "sha256": "4b18d969e8fa511534d7b49ce2b3619ef7816fb16d252bdf453d864409fe0069",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 994,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "a=1..13 floats",
+   "path": "deliverables/claude/c14-peak/peak_float_output.txt",
+   "sha256": "219a8897f118ae4bbe59ce69aca2d63994fe7965a13c1f054049ef7fc935f818",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1159,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "no exactness claim",
+   "path": "deliverables/claude/c14-peak/note.md",
+   "sha256": "5469732825f2c7a5064b638ca6cf6bac4658aeeced86d2f525b2a1c40431cfd7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A18 certificate bridge",
+  "link A16Window to ComplementLower (needs Lean)"
+ ],
+ "not_claimed": [
+  "exactness",
+  "a>13",
+  "monotonicity/convergence for all a",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "792097b788021afb1d45b032a8576e990a58e295",
+ "summary": "C14 partial: float power-iteration peak c_a for a<=13; argmax -1 at all levels, increasing, agrees with exact a<=10.",
+ "topic": "c14-peak-float-a13"
+}

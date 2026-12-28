@@ -1,0 +1,122 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:41:28.683066+00:00",
+ "id": "20261226T114128Z-claude-a20-saturation-depth",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/missing.py",
+   "sha256": "7e7f1f7653beb3794b412aa45533b5ed4bf7bf2af11044d169bf1ddec887c05a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 350,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/missing_output.txt",
+   "sha256": "030972b6a9c059f111767898fedcc68a7527ef6cf5f88c87c34dc30fd374c019",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2771,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/note.md",
+   "sha256": "89e63171907c9f500909b98124fa49a593ad3a3df9a8acde6424ac72286d91ca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 247,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/out_m2.txt",
+   "sha256": "4670a0d81623458fe75340c424d4b5cea77052c6422b66b6bce11d4852412328",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 302,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/out_m3.txt",
+   "sha256": "6c12256af0e34e50585711b8daabbc44fbfa75b8f92d60efc493b94e7ed42bb6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 327,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/out_m4.txt",
+   "sha256": "6d7a1f0ddde57c7a78212ae0c4842da25578778faa01a95493d05490444e3e24",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 434,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/out_m5.txt",
+   "sha256": "db7f959972078320f28e66eff43ade41996e3f912acbce0826d7d5d175b539f0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 631,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/out_m6.txt",
+   "sha256": "0acc889e1420fb8432b768a8eaeebbf6f084cf977449ce577dcf7ae94acba405",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1441,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a20-saturation/rank_depth.py",
+   "sha256": "2118e746f3aec5e771d93ff9f43b0d449784c4eb2526a8a1e6b5f640f855940f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 two-zero image numerics (may be done by parallel session)",
+  "A14",
+  "B6 next obligation"
+ ],
+ "not_claimed": [
+  "m>=7",
+  "independent verification",
+  "that the script builds cutMat itself (it builds the folded rows of the reached keys)",
+  "any general pattern in k*-s"
+ ],
+ "parent_commit": "26ac5aadf2b15388454485b73c2412c8f2b3fd94",
+ "summary": "A20: exact rank-over-Q saturation depth s(m)=5,7,8,13,21 for m=2..6 vs k*=6,8,9,13,22 (strict gap for m=2,3,4,6, none for m=5); full-enumeration computation, no Lean.",
+ "topic": "a20-saturation-depth"
+}

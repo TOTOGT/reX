@@ -1,0 +1,10 @@
+k 4194321 end 4194300 classes 19 z range 2 20
+Emax 1743392201 bits 31 < 2^g: True
+worst-case lo+E+2^g-1 bits 119 < 2^128: True
+qmax bits 55 pm*q bits 79 <128: True
+3^(zmax-1) bits 31 <64
+lo exactly on grid (lo=q*2^g): accepted=False, true ceil values over [lo,lo+E) = [5, 6]
+lo=q*2^g-E (interval ends exactly on grid): accepted=True, true ceil values over [lo,lo+E) = [5]
+lo=q*2^g-E+1: accepted=False, true ceil values over [lo,lo+E) = [5]
+lo=q*2^g+1: accepted=True, true ceil values over [lo,lo+E) = [6]
+class table (z values): [2, 3, 4] ... [18, 19, 20]

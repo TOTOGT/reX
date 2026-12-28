@@ -1,0 +1,6 @@
+search ok True 131072 29
+32765 checked 20 bad 0 5 s
+search ok True 131072 12
+32774 checked 20 bad 0 5 s
+search ok True 131072 24
+32768 checked 20 bad 0 5 s

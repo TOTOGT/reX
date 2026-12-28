@@ -1,0 +1,4 @@
+p=12040253957143
+a=19 c=I_a(1)=9207149125535 (c-only mode: zeros/charlaw not checked)
+p=24823580412187
+a=19 c=I_a(1)=4451633922664 (c-only mode: zeros/charlaw not checked)

@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T23:27:51.062271+00:00",
+ "id": "20261226T232751Z-claude-c12-g2-scan-a20-24",
+ "items": [
+  {
+   "bytes": 7220,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "6ac3c7ccbcc3e4ddb64bf1cc92469fb6575a29e2a1be248d143fb0a900cfb776",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 169,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_scan_a20_24.txt",
+   "sha256": "d23d2743b5bd8bd560379fa04e69a04cc57c0300581fda6e1630a63d45e002b5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "a=20 c at p=38539400089977793 needs disk-backed chain (3^19 array)",
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "c!=0 at a>=20",
+  "completeness beyond scanned j",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "1d2834261b42e3ca618b40e3fe94d5bc643f5024",
+ "summary": "C12 G2: first scans a=20..24; six prime pairs found, c untested (memory).",
+ "topic": "c12-g2-scan-a20-24"
+}

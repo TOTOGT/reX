@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:27:02.545993+00:00",
+ "id": "20261223T232702Z-claude-m9-rank-bound-absent-keys",
+ "items": [
+  {
+   "bytes": 719,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "own script using recrank identity (hand proof, not Lean)",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_m9.py",
+   "sha256": "85907e06d4d71a992872dd0e70a805838353455ca747bcf36a708efb68dc9bb5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 385,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_m9_output.txt",
+   "sha256": "903f6055a65705137c0ebfe2940844679c757f5d958d69228683da63d3646ce5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1048,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "863ea8d38d821d70f9e4a8a579e600ac53e2e5416c307271c6414b95f426343e",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Orbit bridge falsification (C2-E2) or Lean statement of recrank identity (C1-E)"
+ ],
+ "not_claimed": [
+  "exact m=9 rank saturation threshold",
+  "rank(cutMat 135 9) value",
+  "Lean proof of recrank identity",
+  "independent verification"
+ ],
+ "parent_commit": "766658e4b7bc6caa6fc5e6aa321725532323c36a",
+ "summary": "m=9: removing the 74 keys certified absent at k=135 leaves the recursive rank at 43694 = (4^9+20)/6, so this method gives no rank bound below saturation at k<=135 (contrast m=8, where it gave 10925). m=9 rank saturation threshold <=136, not shown equal to coverage threshold. Lean installed again (elan) but no Lean work this item.",
+ "topic": "m9-rank-bound-absent-keys"
+}

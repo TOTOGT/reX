@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T10:26:34.118244+00:00",
+ "id": "20261223T102634Z-claude-stationary-marginal-consistency-exact",
+ "items": [
+  {
+   "bytes": 411,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/sharp_strict_improvement.py"
+   ],
+   "note": "Exact Fractions.",
+   "path": "deliverables/claude/collatz-shortcut/stationary_marginal_consistency.py",
+   "sha256": "3968809940d89020978d5d45542d12b683805488f9fa6c7dc2e1b4a5b0cba218",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/collatz-shortcut/stationary_marginal_consistency-output.txt",
+   "sha256": "ffba88247294d18df9b1fd9611f30492e852d8d9e3b47c2a17027dd9ef69d02e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Compare this exact stationary law with the named piLaw definition (C2 substitution review)",
+  "Positive-integer realizability counterexample search, no population-to-individual inference",
+  "Extend sharp-vs-tail to a=5"
+ ],
+ "not_claimed": [
+  "Independent verification",
+  "Identification with piLaw",
+  "Marginal consistency for a>5",
+  "Lean compilation of this item"
+ ],
+ "parent_commit": "6f4e307890c8646efd9e0423526af58f921e24fb",
+ "summary": "Exact rational check: the stationary law of the fair chain on Z/3^a, a=2..5, reduces exactly to the level a-1 stationary law (marginal consistency holds in these cases); min mass is 0, so the law is not uniform and has zero-mass residues. Finite evidence only; the identification with the named piLaw was not checked here.",
+ "topic": "stationary-marginal-consistency-exact"
+}

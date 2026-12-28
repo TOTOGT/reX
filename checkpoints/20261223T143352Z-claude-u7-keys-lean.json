@@ -1,0 +1,68 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:33:52.198352+00:00",
+ "id": "20261223T143352Z-claude-u7-keys-lean",
+ "items": [
+  {
+   "bytes": 4930,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "2 is a primitive root mod 3^(j+1); no sorry",
+   "path": "deliverables/claude/collatz-shortcut/TwoPrimRoot.lean",
+   "sha256": "ed120d4ee15d458fc2e18e920d193b974f037e9e53d3c9067b97fc605acac3b1",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 8378,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/TwoPrimRoot.lean",
+    "deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+   ],
+   "note": "key_occurs, key_occurs_mod; no sorry",
+   "path": "deliverables/claude/collatz-shortcut/U7Keys.lean",
+   "sha256": "2b2498e122c2e66f9f9f9fffea4128d915fb4958ff8e16748a62c48820e1c6b3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 299,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axiom audit",
+   "path": "deliverables/claude/collatz-shortcut/U7Keys-axioms-report.txt",
+   "sha256": "2dbd5782a9c5f8780e5c05faffb3346d76135b51c9168c7b293c4988da3edd20",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1443,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "proof outline",
+   "path": "deliverables/claude/collatz-shortcut/u7-lean-note.md",
+   "sha256": "808d0f1aabfcee5fc11207164816c59734b300e36f804aed6a103f37aba77413",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for the recursive rank identity rank_m(S)=c+rank_{m-1}(P')",
+  "P' fullness proof"
+ ],
+ "not_claimed": [
+  "Any bound on k*(m) beyond finiteness",
+  "Nesting of levels in Lean",
+  "Independent verification"
+ ],
+ "parent_commit": "707205f5c9c265ff92d9ce2c052c7cf1d3171e1e",
+ "summary": "U7 (every key occurs, so k*(m) finite) now compiled in Lean: U7Keys.key_occurs and key_occurs_mod, using a new simpler proof (endpoint recursion e_{n+1}=e_n/2 or (e_n+3^b)/2 plus 2 primitive root mod 3^b, also compiled). Standard axioms only. Also replayed Sharp.sharp_eq (B1) and Sharp lemmas in this session: compile, standard axioms.",
+ "topic": "u7-keys-lean"
+}

@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T08:33:28.795034+00:00",
+ "id": "20261226T083328Z-claude-b19-lower-m17-split",
+ "items": [
+  {
+   "bytes": 15134,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-m17/ComplementLowerInst2m17.lean",
+   "sha256": "3b623f92492bacea55b5dab4e61e89b5b82dc283672f376210a03e4ad7f2ef43",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 157,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-m17/ComplementLowerInst2m17-axioms-report.txt",
+   "sha256": "91109e890f4fee6655bf06e892f99a5f98dc7e13dffafa5edb11783188cf2b21",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 128,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-m17/ComplementLowerInst2m17.build-output.txt",
+   "sha256": "cb44e28500eafcf32473ed346a0cf4aba664ff4597b3c4ba88001241f30baf10",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3520,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-m17/gen_m17.py",
+   "sha256": "af39456ba8d07f29e037ebf74c96958f86a1d407953f6e931f372b7ecd456482",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2044,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-m17/note.md",
+   "sha256": "1ddb320e17069491c5bf97f32bfb4273655302eaeaa99f6c41e4bed312705cb4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "CutMatWit7/8 OOM replay",
+  "A17 density",
+  "C17 paper audit"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "machine-checked statement equivalence with original ComplementLowerInst2.lower_m17 beyond identical text",
+  "CutMatWit7/8"
+ ],
+ "parent_commit": "7dd60737e7759fba8df4b139230f90d6eee9b76b",
+ "summary": "B19: ComplementLowerInst2 lower_m17 (depth 32780) now compiles via 33 per-block Bool-loop decide+kernel theorems; 29 s, 0 sorry, standard axioms.",
+ "topic": "b19-lower-m17-split"
+}

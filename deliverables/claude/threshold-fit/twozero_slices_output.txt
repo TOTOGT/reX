@@ -1,0 +1,5 @@
+m=5 k=13 |miss|=14: all pairs: image 30, covers 14/14; z2=k-1: image 10, covers 7/14; z1=0: image 8, covers 3/14; adjacent z2=z1+1: image 8, covers 3/14; z1 in {0,1,2}: image 20, covers 7/14
+m=6 k=22 |miss|=16: all pairs: image 64, covers 16/16; z2=k-1: image 20, covers 7/16; z1=0: image 20, covers 7/16; adjacent z2=z1+1: image 19, covers 7/16; z1 in {0,1,2}: image 43, covers 11/16
+m=7 k=39 |miss|=4: all pairs: image 128, covers 4/4; z2=k-1: image 36, covers 1/4; z1=0: image 36, covers 1/4; adjacent z2=z1+1: image 35, covers 1/4; z1 in {0,1,2}: image 83, covers 1/4
+m=8 k=71 |miss|=94: all pairs: image 256, covers 94/94; z2=k-1: image 66, covers 30/94; z1=0: image 65, covers 29/94; adjacent z2=z1+1: image 64, covers 28/94; z1 in {0,1,2}: image 149, covers 65/94
+m=9 k=136 |miss|=98: all pairs: image 512, covers 98/98; z2=k-1: image 123, covers 28/98; z1=0: image 125, covers 24/98; adjacent z2=z1+1: image 124, covers 24/98; z1 in {0,1,2}: image 298, covers 58/98

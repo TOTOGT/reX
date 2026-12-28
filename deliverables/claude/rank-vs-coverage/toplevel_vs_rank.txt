@@ -1,0 +1,4 @@
+m=7 k=35: top-level (s,t mod H) pairs missing: 95 of 2048 k=35 m=7 keys=3815 rank_mod_p>=2639  (target (4^m+20)/6=2734)
+m=7 k=34: top-level (s,t mod H) pairs missing: 157 of 2048 k=34 m=7 keys=3688 rank_mod_p>=2577  (target (4^m+20)/6=2734)
+m=6 k=18: top-level (s,t mod H) pairs missing: 59 of 512 k=18 m=6 keys=852 rank_mod_p>=627  (target (4^m+20)/6=686)
+m=5 k=10: top-level (s,t mod H) pairs missing: 20 of 128 k=10 m=5 keys=188 rank_mod_p>=154  (target (4^m+20)/6=174)

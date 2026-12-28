@@ -1,0 +1,6 @@
+{'m': 14, 'c': 10, 'n': 4106, 'L': 4362, 'counting': True, 'E1': 3604, 'uncovered': 3422, 'w0': 16383, 'w0_in_E1': False, 'first_unc': 3303}
+{'m': 15, 'c': 11, 'n': 8203, 'L': 2162, 'counting': False, 'E1': 7210, 'uncovered': 1709, 'w0': 32766, 'w0_in_E1': False, 'first_unc': 26283}
+{'m': 16, 'c': 11, 'n': 16395, 'L': 26170, 'counting': True, 'E1': 14489, 'uncovered': 20380, 'w0': 65535, 'w0_in_E1': False, 'first_unc': 0}
+{'m': 17, 'c': 12, 'n': 32780, 'L': 28332, 'counting': False, 'E1': 29140, 'uncovered': 22051, 'w0': 131070, 'w0_in_E1': False, 'first_unc': 46080}
+{'m': 18, 'c': 12, 'n': 65548, 'L': 144046, 'counting': True, 'E1': 57835, 'uncovered': 112251, 'w0': 262143, 'w0_in_E1': False, 'first_unc': 0}
+{'m': 19, 'c': 13, 'n': 131085, 'L': 172378, 'counting': True, 'E1': 115984, 'uncovered': 134491, 'w0': 524286, 'w0_in_E1': False, 'first_unc': 7155}

@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:31:17.797584+00:00",
+ "id": "20261224T033117Z-claude-gap-inequality-cf-certificate",
+ "items": [
+  {
+   "bytes": 2591,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "interval-arithmetic CF; 400000-bit run 0 failures",
+   "path": "deliverables/claude/c2e-window-descent/gap_cf_certificate.py",
+   "sha256": "0e742509cddf63f6c8cb7e376c1f7daea1a19546729431b1cc1919ced0dbdc95",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 308,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/gap_cf_certificate_output_400000bits.txt",
+   "sha256": "79e13c494c1816290cf713c8741a2148e2d461bea3f0540bb9b8d0b1f03d9ebe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6397,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum with argument",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "515fc507e30fff847845850653c5ebd81e6956e9e7704b01bc6d3a2baffd5109",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "Lean formalization of the CF reduction for the gap inequality",
+  "m=8 fullness beyond k=48 needs more than 7 GB"
+ ],
+ "not_claimed": [
+  "gap inequality for b beyond about 10^60214",
+  "effective Baker-type bound",
+  "independent verification",
+  "Lean formalization",
+  "any statement about the Collatz conjecture"
+ ],
+ "parent_commit": "e58bae3dc363f8e8c901918786e8029c46195170",
+ "summary": "O10 window-descent gap inequality 2^b(2^L-3^b)>3^b-2^b certified for all 2<=b<~10^60214 via continued fractions of log2 3 (interval arithmetic, best-approximation argument); replaces scan to b<=3e6. General b still open (needs effective linear-forms bound, unsourced).",
+ "topic": "gap-inequality-cf-certificate"
+}

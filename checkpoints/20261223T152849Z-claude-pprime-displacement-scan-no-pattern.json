@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T15:28:49.268982+00:00",
+ "id": "20261223T152849Z-claude-pprime-displacement-scan-no-pattern",
+ "items": [
+  {
+   "bytes": 7406,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Displacement scan section.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "356eb6fc7ebfb845fa12712e77627f27897a7777fd5641e83282555d83b36012",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1250,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Scan.",
+   "path": "deliverables/claude/pprime-mechanism/hmove.py",
+   "sha256": "20ccf151cb79f3c7b313b09e2f46969e484086951c8716ab166e07f405a447d3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 645,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/hmove_output.txt",
+   "sha256": "0cbbcd89c60467dfd8fc3461ca1f77626a0bbd2d8bb242b0d21ba3cd6835bda5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Different construction: add two ones/zeros pair near the top",
+  "Read hourly 15:25Z end-of-run reason"
+ ],
+ "not_claimed": [
+  "Proof of P' fullness",
+  "Any uniform construction"
+ ],
+ "parent_commit": "5f7850a510308096dee3bb98ee4ed622d5b3f736",
+ "summary": "Displacement scan for the highest-one move at m=4 k=10 and m=5 k=13: each displacement d realizes only a fraction (4 to 51 of 64 classes); no single d or small d-set covers all classes; no pattern tied to m or ord found. Negative result; P' fullness still unproved. Hourly 15:25Z run had no end-of-run reason yet at 15:28Z. No new ChatGPT commit after cf7e8b3.",
+ "topic": "pprime-displacement-scan-no-pattern"
+}

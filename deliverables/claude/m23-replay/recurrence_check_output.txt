@@ -1,0 +1,1 @@
+recurrence OK for all tested (k,m,begin); invariant Y_j = 3^-j mod 2^(k+m-j) and A_j=(2/3)^j mod 2^(k+m) checked at every step

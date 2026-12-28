@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:46:35.261207+00:00",
+ "id": "20261223T204635Z-claude-lean-all-odd-suffix",
+ "items": [
+  {
+   "bytes": 2302,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by me on Lean 4.32.0.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix.lean",
+   "sha256": "e04316108a327ee101815365b78bbbcc5465b7a16e42eb95a61e60501a6d210b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 245,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms report.",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix-axioms-report.txt",
+   "sha256": "1730623b2aab6d284a3d458fc1da15af3008ce05025e8097d276eb6de763515a",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: selection of e, assembly: Reach(a,c) full => Reach(a+L,c+L) mod M full"
+ ],
+ "not_claimed": [
+  "Full transfer lemma in Lean"
+ ],
+ "parent_commit": "ef5513ec2dc6259d5d0ef48d99ba88b39c0c3302",
+ "summary": "Lean (4.32.0/Mathlib, imports ShortcutSelection): Tn_allodd: Tn L (2^L u - 1) = 3^L u - 1, and par_allodd: all of the first L steps from 2^L u - 1 are odd. This is the endpoint formula used in the all-odd transfer lemma. Standard axioms only. Together with TransferCore.cover it formalizes two of the three arithmetic ingredients; the selection of e with y = -1 mod 2^L and the assembly with the endpoint recurrence are not yet formalized.",
+ "topic": "lean-all-odd-suffix"
+}

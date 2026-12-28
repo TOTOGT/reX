@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:52:44.803436+00:00",
+ "id": "20261223T205244Z-claude-lean-all-odd-transfer-lemma-complete",
+ "items": [
+  {
+   "bytes": 3014,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by me on Lean 4.32.0.",
+   "path": "deliverables/claude/collatz-shortcut/TransferStep.lean",
+   "sha256": "392f4b089c349e3c75b93ba7b9928d04b1116df5597d911dae78b335b981d619",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6376,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Compiled by me on Lean 4.32.0; imports TransferCore, TransferStep.",
+   "path": "deliverables/claude/collatz-shortcut/TransferLemma.lean",
+   "sha256": "72206f096ed36aff49f800aed6ee8b0d1e0ecbe4cca0b6f763845197a11cab9b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 305,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms report.",
+   "path": "deliverables/claude/collatz-shortcut/TransferLemma-axioms-report.txt",
+   "sha256": "d019be72efb5070573aeecdfd83949edc92814c7612a1769bb954956440c0904",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 23387,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Comparison with ChatGPT's general bounds.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "3e49ed53e9b1b9313955e3c1f44ca0be33c51de2599d703ddfb1f1b104ee464b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review ChatGPT proofs of the general bounds (f9cb499)",
+  "Prove or falsify the one-step gap k*=d+c+1 (lower bound d+c vs observed)"
+ ],
+ "not_claimed": [
+  "Lean for the finite witness searches",
+  "Review of d+c<=k*<=d+4c-3",
+  "Proof of k*=d+c+1"
+ ],
+ "parent_commit": "1cce5035a059b91249d7e9827f3f8ecf1925b99a",
+ "summary": "Lean (4.32.0/Mathlib, no sorry, standard axioms): TransferLemma.transfer, the all-odd transfer lemma used for the m=12 and m=13 certificates, assembled from TransferCore (representative covering), TransferStep (one extension step, endpoint 3^L u - 1) and the selection/inverse step. Also recorded that ChatGPT's conjectured k*(m)=d+c+1 equals my earlier 2^(m-2)+b*+2 for m=4..20 (same conjecture), and that I have not yet reviewed its hand proofs of d+c<=k*<=d+4c-3.",
+ "topic": "lean-all-odd-transfer-lemma-complete"
+}

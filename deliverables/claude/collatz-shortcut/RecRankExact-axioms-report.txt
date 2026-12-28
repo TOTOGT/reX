@@ -1,0 +1,2 @@
+'CutFolded.rank_cutMat_eq_rk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_cutMat_eq_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]

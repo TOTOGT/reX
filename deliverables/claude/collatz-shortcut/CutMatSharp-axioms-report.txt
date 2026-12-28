@@ -1,0 +1,2 @@
+'CutFolded.cutMat_rank_eq_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+0 errors; no sorry (Lean 4.37/4.38, Mathlib master 2026-12-23)

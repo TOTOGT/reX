@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T17:54:33.176415+00:00",
+ "id": "20261223T175433Z-claude-m11-threshold-521",
+ "items": [
+  {
+   "bytes": 2779,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "computed upper bound, hand counting lower bound, not Lean-checked",
+   "path": "deliverables/claude/m11-test/m11-threshold-note.md",
+   "sha256": "703ddce6570ed9e9c7af99a4ea28245a7800297e684f97ac363970a12aebf041",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2985,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m11-test/m11_witness.py",
+   "sha256": "a63a562c6b9672560b536c8f2bcfaf9a75f80c8fe3d0dbf1cf98463a6e63fd8c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1097,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m11-test/hunt.py",
+   "sha256": "bfcf9310f5451f1fd75cd6a47232c487f5fd0ca62941de8a8e2bc9b613fe63a5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 95,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m11-test/run_k521_seed2.txt",
+   "sha256": "1f33f06a7cbb1074a24b21bc23c9a01a51fa4879795f37e296dc6fde1c445b58",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 125,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m11-test/run_k520_seed3.txt",
+   "sha256": "52e6d0108c3bfdcd4c3137f8315f6a9708a87a8d76a7f4f2190a01c98acfd39e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=12 test of predicted k*(12)=2^10+b*(12)+2 needs a faster (C) search; Lean for the class-7 counting argument (mod-3 lemma T^k r not div by 3)"
+ ],
+ "not_claimed": [
+  "Lean check of m=11",
+  "m>=12",
+  "independent verification",
+  "closed formula"
+ ],
+ "parent_commit": "ec354b8665c61e697405e587ed6ad8c2790e5dd9",
+ "summary": "k*(11)=521: all 1048576 keys at k=521 have verified witnesses; at k=520 class 7 has at most 1365+520=1885<2048 keys (mod-3 and size argument), so Full fails for k<=520. Matches the prediction 2^(m-2)+b*+2.",
+ "topic": "m11-threshold-521"
+}

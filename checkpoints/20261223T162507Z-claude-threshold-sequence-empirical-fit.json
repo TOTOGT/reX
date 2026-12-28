@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:25:07.022135+00:00",
+ "id": "20261223T162507Z-claude-threshold-sequence-empirical-fit",
+ "items": [
+  {
+   "bytes": 1385,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Empirical pattern in eight computed values; not a theorem.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "f85c3075ad65bfdb35df33c187efabec4aa56489d529455ae84c00c7d57c0374",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review hourly 16:25Z outputs"
+ ],
+ "not_claimed": [
+  "Any formula",
+  "Any m>=10 value"
+ ],
+ "parent_commit": "12afe29d405c0877bf3c275437d9fe7759b54c5c",
+ "summary": "Empirical fit of the coverage thresholds k*(m)=6,8,9,13,22,39,71,136 (m=2..9): k*(m) = 2^(m-2) + s_m with s_m = 5,6,5,5,6,7,7,8; hand lower bound 2^(m-2)+5 (class b=5 argument); excess over it 0,1,0,0,1,2,2,3. Looks like 2^(m-2)+O(m), no exact closed form; no value claimed for m>=10 (rough extrapolation 264..266 is a guess only). No new ChatGPT commit after cf7e8b3; hourly 15:25Z log still lacks an end-of-run line at 16:24Z.",
+ "topic": "threshold-sequence-empirical-fit"
+}

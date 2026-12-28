@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:30:22.802317+00:00",
+ "id": "20261226T173022Z-claude-a14-general-z",
+ "items": [
+  {
+   "bytes": 2621,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a14-general-z/note.md",
+   "sha256": "bb5fe6cebacb6fb93535d6b384b4071baa3807fdad4031bdc97455b532978024",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2543,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a14-general-z/a14.py",
+   "sha256": "fbfaa0a69b5b6e21914390c17edb313cbbb81a4e11ce0f84638bae5041efadcf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1421,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a14-general-z/a14_output.txt",
+   "sha256": "cccaccf7bab0ac1550acc9ae1314c863e7cdd33a034e60e1309c3e6ca37059ae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C12 denominator lemmas",
+  "B17 m24 stratified replay",
+  "A15"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "coverage proof"
+ ],
+ "parent_commit": "2618ce4a4cec3aee0310cf51b96612106e3326c9",
+ "summary": "A14: exact translated pair map for general z (hand proof, 27290 triples checked) and counterexample to uniform transfer of the z=2 image criterion to z=3.",
+ "topic": "a14-general-z"
+}

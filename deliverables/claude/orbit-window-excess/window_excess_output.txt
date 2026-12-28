@@ -1,0 +1,23 @@
+n= 2  argmax x=       3  L=  2  max excess=   1.0  excess/n=0.500
+n= 3  argmax x=       7  L=  3  max excess=   1.5  excess/n=0.500
+n= 4  argmax x=      15  L=  4  max excess=   2.0  excess/n=0.500
+n= 5  argmax x=      27  L= 45  max excess=  10.5  excess/n=2.100
+n= 6  argmax x=      41  L= 44  max excess=  10.0  excess/n=1.667
+n= 7  argmax x=      73  L= 48  max excess=  10.0  excess/n=1.429
+n= 8  argmax x=     129  L= 52  max excess=  10.0  excess/n=1.250
+n= 9  argmax x=     327  L= 66  max excess=  11.0  excess/n=1.222
+n=10  argmax x=     703  L= 72  max excess=  13.0  excess/n=1.300
+n=11  argmax x=    1161  L= 90  max excess=  13.0  excess/n=1.182
+n=12  argmax x=    3711  L=125  max excess=  16.5  excess/n=1.375
+n=13  argmax x=    6171  L=140  max excess=  18.0  excess/n=1.385
+n=14  argmax x=   13255  L=149  max excess=  18.5  excess/n=1.321
+n=15  argmax x=   26623  L=169  max excess=  20.5  excess/n=1.367
+n=16  argmax x=   52527  L=189  max excess=  22.5  excess/n=1.406
+n=17  argmax x=   77031  L=189  max excess=  23.5  excess/n=1.382
+n=18  argmax x=  230631  L=253  max excess=  29.5  excess/n=1.639
+n=19  argmax x=  511935  L=270  max excess=  31.0  excess/n=1.632
+n=20  argmax x=  837799  L=304  max excess=  35.0  excess/n=1.750
+n=21  argmax x= 1723519  L=324  max excess=  37.0  excess/n=1.762
+n=22  argmax x= 3732423  L=342  max excess=  40.0  excess/n=1.818
+n=23  argmax x= 6649279  L=365  max excess=  44.5  excess/n=1.935
+n=24  argmax x=15733191  L=416  max excess=  47.0  excess/n=1.958

@@ -1,0 +1,121 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:55:31.873293+00:00",
+ "id": "20261223T195531Z-claude-c2e-window-descent-size-conditioned",
+ "items": [
+  {
+   "bytes": 2845,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Note; hand proof of sufficient threshold, computations.",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "01def6291a2f656ba63c11462d817467b8b68e9404affd52ca827ef6f6051388",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 974,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct iteration.",
+   "path": "deliverables/claude/c2e-window-descent/direct.py",
+   "sha256": "de5937906f3b4019c3304ee37659edeec50f641569cb9b15fe28dcefe8904b85",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1915,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c2e-window-descent/direct_output.txt",
+   "sha256": "86bc3e8fd4e800bc94819f58728d9aaf735e19997c8082211efd8caefcf29d41",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 786,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Gap inequality b<=20000.",
+   "path": "deliverables/claude/c2e-window-descent/gap_check.py",
+   "sha256": "20b65dbeafcced4392aebf825f4dc23a827dee049f522bcbab6a9399e94e0ada",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 76,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c2e-window-descent/gap_check_output.txt",
+   "sha256": "123d60d1491e72cc6e175003fe8b97f2b01cfb24e5f38a1e37eaf809397318f1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 611,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Size-free counterexamples.",
+   "path": "deliverables/claude/c2e-window-descent/small_x.py",
+   "sha256": "34afa0bbc8da300005803a29649b151d735f3757a70c82680afb4b87ab650861",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 916,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c2e-window-descent/small_x_output.txt",
+   "sha256": "b6d279f002dd9cc9493859441ce87aab81dc1f96bde7aea50b78a093574a3251",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 415,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Sufficient threshold.",
+   "path": "deliverables/claude/c2e-window-descent/nstar.py",
+   "sha256": "db9fff705849be508de9a343315887a467e13ae94d2fc9dfef9462aa7e7e0eec",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1075,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c2e-window-descent/nstar_output.txt",
+   "sha256": "27263ffeae29d73a2f3218e40f5b3c64fd16d803b1cc3c7ab4c7651fc00afc3d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Two-block overlap search (C2-E remainder)",
+  "C1-B two-zero endpoint formula",
+  "Lean statement of the sufficient threshold lemma"
+ ],
+ "not_claimed": [
+  "x>=2^L iff 3^b<2^L for all L",
+  "any orbit-level descent theorem",
+  "Collatz convergence"
+ ],
+ "parent_commit": "581f11fe3c7307734af43820fd54185b5457d668",
+ "summary": "C2-E: size-conditioned single-window descent. Hand-proved sufficient threshold x > 2^(L-b)(3^b-2^b)/(2^L-3^b); 'x>=2^L iff 3^b<2^L' verified by direct iteration over all x in [2^L,2^(L+1)) for L=2..24 (zero mismatches) and by exact gap inequality for b<=20000 (all b would need a Baker-type bound, not proved). Smallest nontrivial counterexample to the size-free claim: x=25, L=8 (b=5, x_8=26). Own computation (same worker as the C1 lane items); not an independent review.",
+ "topic": "c2e-window-descent-size-conditioned"
+}

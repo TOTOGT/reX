@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T08:36:13.670677+00:00",
+ "id": "20261227T083613Z-claude-a18-lean-casts",
+ "items": [
+  {
+   "bytes": 1757,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/CastBounds.lean",
+   "sha256": "e32f2905999747abde949b677c651632d95c528c78a28e9375273c8d3ca633bd",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5376,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "726edc5e928a89a76f83f327875971ed176d7d07ca69fe06798615ede43f2ad2",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "C++ source behaviour",
+  "endpoint restriction and transfer premises"
+ ],
+ "parent_commit": "65e34b4c360094608c389b7f9af27c144f1c4700",
+ "summary": "Lean: uint32/uint64/128-bit cast and product bounds and prefilter scale lemma for the m24 certificate; compiled, no sorry, standard axioms. Same model; not independent.",
+ "topic": "a18-lean-casts"
+}

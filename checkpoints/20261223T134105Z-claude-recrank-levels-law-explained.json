@@ -1,0 +1,41 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:41:05.450516+00:00",
+ "id": "20261223T134105Z-claude-recrank-levels-law-explained",
+ "items": [
+  {
+   "bytes": 682,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Per-level deficiency.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank_levels.py",
+   "sha256": "df8ea52e900c47ef7ccb71fb3209d1f11b1a6a26587c87fa53eb602b93779894",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5208,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Section on levels and the law.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "727669132898caea2ceaaf3603dec8452ddd5628ff9737809c062f2904720e31",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove P' saturation for itinerary key sets",
+  "Lean formalization of the identity"
+ ],
+ "not_claimed": [
+  "proof that P' is saturated for itinerary key sets"
+ ],
+ "parent_commit": "3bb83bf28f0595ff053f3b6735e2356e02dcc2b3",
+ "summary": "Unrolled identity: rank = sum_l c_l, deficiency = missing top-level classes summed over levels. On all recorded key sets all deficiency is at the top level and P' is (almost always entirely) full, so the earlier empirical top-level law is equivalent to saturation of P'. Explains why the last missing rows are redundant. Proof that P' is saturated for itinerary key sets remains open.",
+ "topic": "recrank-levels-law-explained"
+}

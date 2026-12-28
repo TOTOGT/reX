@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:11:36.063762+00:00",
+ "id": "20261226T071136Z-claude-n39-slices10-11",
+ "items": [
+  {
+   "bytes": 13773,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "0a5f163cbbd59d9eba580ed72915268e30d7e8c61ab1fa03c8807f312774502a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 192,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n39_slices10_11_output.txt",
+   "sha256": "63023c2a3bc3478eacdd9d7864efec5921c0a7ac9a9bf77e82a4061b8e4ac37f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "verify Gouillon Cor 2.3 from PDF (D, b definitions)",
+  "paper section audit C17",
+  "n=39 slices 12-16 only if nothing better"
+ ],
+ "not_claimed": [
+  "E(39) exact",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "f24507c58dad8901dfbf2d30c299e474a5910ca9",
+ "summary": "n=39 window-excess slices 10-11: maxima 87.5 and 86.5 (rechecked); E(39)>=88.0 lower bound only; 11/16 slices searched.",
+ "topic": "n39-slices10-11"
+}

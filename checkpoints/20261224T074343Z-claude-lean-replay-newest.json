@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:43:43.318011+00:00",
+ "id": "20261224T074343Z-claude-lean-replay-newest",
+ "items": [
+  {
+   "bytes": 1570,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261224b/note.md",
+   "sha256": "8e073a1300dc58d635fe2a6ecd62e6025d45340cd86ca8099ea431845f620c37",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1059,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261224b/axioms-audit-output.txt",
+   "sha256": "c90ba9c22416ce176ca0a295e405729747e4e5b66fbecabce2886847e80d34a0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2076,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261224b/build-log.txt",
+   "sha256": "095ee506d967972e2c3144604c72d90f53e858276adda9d6bdeb9654f8c8f14b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1392,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261224b/build.py",
+   "sha256": "40e96301654a79efcb087e80f3726239ec7b798175b6e8a8d3ea767d40ba2ec8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 681,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261224b/AxAudit.lean",
+   "sha256": "2e63cb1c0bf0e1fbe99f8f47621a3f2acd17e082511134fab9c755d882027864",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U8: P' fullness proof (open)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity",
+  "CutMatWit7/8, PiLawBridge, EnclosureBridge"
+ ],
+ "parent_commit": "97829629d76ac77c1e0511ad2abe479c407d0b25",
+ "summary": "Clean Lean 4.38.0-rc2 / Mathlib replay of 68 files incl. newest (RecRank*, PfullGeneric, NonFullGeneric, Label*): 0 errors, no sorry; key theorems use standard axioms only. Replay by the same author, not independent verification.",
+ "topic": "lean-replay-newest"
+}

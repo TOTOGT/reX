@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:32:16.377011+00:00",
+ "id": "20261223T163216Z-claude-sharp-lower-bound-lean",
+ "items": [
+  {
+   "bytes": 4762,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "not_Full_of_lt: Full k m fails for k<2^(m-2)+5, m>=8. Compiled with no sorry, own build only.",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower.lean",
+   "sha256": "7453eb12da579f4ac1bd86104c42a13331414df0d01ce495c541fd4f2b17eafd",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 171,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axiom audit",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower-axioms-report.txt",
+   "sha256": "878c690d4c1af1a64e13e00709a9cbefc08f15651cedcda7743dad9f1ce18861",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6378,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "rows T24, U7",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "d582c71345c8f3b952ba0c685a2df07fddcae898e38d5cb8ced2969bb1aee57a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U7 upper bound: prove or find a counterexample to k*(m) <= 2^(m-2)+O(m); m=10 witness search",
+  "U2/U4 offset distribution"
+ ],
+ "not_claimed": [
+  "Any upper bound on k*(m)",
+  "Any m>=10 exact value",
+  "Independent verification"
+ ],
+ "parent_commit": "5ed2cd8a15ff8f7ef34c133d96f8cde4584449bf",
+ "summary": "Lean proof that the coverage threshold satisfies k*(m) >= 2^(m-2)+5 for m>=8 (class b=5: only 5 odd steps possible, T^k r <= 249 < 255, key (5,255) never occurs). Uses orderOf_three and an offset bound off w <= 2^(len-odd)(3^odd-2^odd). Replaces the hand bound in threshold-fit/note.md for m>=8. Upper bound still open.",
+ "topic": "sharp-lower-bound-lean"
+}

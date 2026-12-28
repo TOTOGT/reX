@@ -1,0 +1,1 @@
+m=12 b=8 k=1033 |A|=3561 lifted itineraries=1033 distinct lifted y=932 outside A=113  union<=3674  2^m=4096  NOT Full (rigorous given SharpLower+Mod3)

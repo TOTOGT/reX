@@ -1,0 +1,8 @@
+1 argmax 2 (N-1=2) max 0.666667 second/max 0.5000
+2 argmax 8 (N-1=8) max 0.349206 second/max 0.7273
+3 argmax 26 (N-1=26) max 0.177651 second/max 0.7414
+4 argmax 80 (N-1=80) max 0.089735 second/max 0.7499
+5 argmax 242 (N-1=242) max 0.045176 second/max 0.7508
+6 argmax 728 (N-1=728) max 0.022671 second/max 0.7520
+7 argmax 2186 (N-1=2186) max 0.011362 second/max 0.7520
+8 argmax 6560 (N-1=6560) max 0.005690 second/max 0.7525

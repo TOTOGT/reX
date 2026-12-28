@@ -1,0 +1,109 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:32:57.802924+00:00",
+ "id": "20261223T233257Z-claude-m9-rank-exact-134-135",
+ "items": [
+  {
+   "bytes": 1894,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "7e9d2ccb527af7e69bbc87eaaea1eb6d239ea917dfbc5a613bf6518cccc2f496",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1028,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/rank_exact_m9.py",
+   "sha256": "7360d06bf09193089095c92e82874c843c6cfee7903a0504100465a8c8f9d5de",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 136,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/rank_exact_m9_output.txt",
+   "sha256": "17fb6bb7a0aed24c6285ac8cbd9a5b7b46fa8d15cbcc59f8c6bbab59309f91cc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1654,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m9_witness_dump.py",
+   "sha256": "007da5c9d410a9e456c37fa5f78c8f93bafe7a70fd34b72e06aee565ca367175",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 995,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-replay/m9_absence_k134.py",
+   "sha256": "9200a7eb38ec0d0760b87147733f4aaa1c1f43c3569ada1dcbb4b5c8a411a0fd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1804,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-replay/m9_absent_k134.json",
+   "sha256": "26d3c2d4e737ee42abf440f9a38ea00b3f28c6fcc9121b89f6f47c91abe39836",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1399,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-replay/m9_b5_k134.txt",
+   "sha256": "5cc57f9f541f33f6260b7db639997fa4306152a5b0364c0e7b57ab520b4508d8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 428,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/fullness-replay/m9_b6_k134.txt",
+   "sha256": "a832906303625d7417441a409a6fea2593b34deb4971c9e8e07854fdaef4d655",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Decide monotonicity of key sets in k (or rank), then m=9 rank threshold for k<134; or C2-E2 orbit bridge falsification"
+ ],
+ "not_claimed": [
+  "monotonicity of rank in k",
+  "rank for k<134",
+  "Lean proof of recrank identity",
+  "independent verification"
+ ],
+ "parent_commit": "455bbf7f057f2d95b88a5992b68b102a9f333ade",
+ "summary": "m=9 exact ranks: rank(cutMat 135 9)=43694 (saturated), rank(cutMat 134 9)=43643, via witness sets equal to full minus exhaustively certified absent keys (365 absent at k=134: classes 5 and 6). Rank saturation at k=135 (assuming monotone in k) vs coverage threshold 136.",
+ "topic": "m9-rank-exact-134-135"
+}

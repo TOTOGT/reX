@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T05:06:58.932408+00:00",
+ "id": "20261227T050658Z-claude-a12-three-zero-m19",
+ "items": [
+  {
+   "bytes": 4178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "7580b057f9f60416c491de481afd06c0069d70a07b22a4932f66c84442eb5d9e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1540,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m19_z3.txt",
+   "sha256": "5efcf3d1d07f2995f45176142d1ee6de051019f428d39ce338eba2b2e986dd5d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "z=3 hand argument via run-sum formula",
+  "C20",
+  "A15"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "b40ebce4280f582070d29b9b3a665cd842175a23",
+ "summary": "z=3 image last gap m=19: k=361 (scan 330..399).",
+ "topic": "a12-three-zero-m19"
+}

@@ -1,0 +1,8 @@
+s=4095 b=4095 zeros=12 targeted=16384 found=16384 remaining=0 attempts=172386
+s=4094 b=4094 zeros=13 targeted=16384 found=16384 remaining=0 attempts=184499
+s=4093 b=4093 zeros=14 targeted=16384 found=16384 remaining=0 attempts=197848
+ok True
+
+real	6m24.786s
+user	6m23.698s
+sys	0m0.007s

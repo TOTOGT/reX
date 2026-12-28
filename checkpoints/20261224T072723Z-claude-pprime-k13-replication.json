@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:27:23.392604+00:00",
+ "id": "20261224T072723Z-claude-pprime-k13-replication",
+ "items": [
+  {
+   "bytes": 2680,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m13/note.md",
+   "sha256": "1dfb8c90e33831265a98bd20485a2a753728ca04531b963cfdf6a3ea2cbb2b1a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3540,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m13/pprime-wit-big17.cpp",
+   "sha256": "98f00f95b109d48b1246d42dde54eeb92253eb7e8222b9fbf16e3d084a5a7501",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 66,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m13/aggregate-k1034-output.txt",
+   "sha256": "356e9df1c45e9ebc140534ebe3e12117aff65c19cc8a8c74e42b2f6aa33e6b1c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 11802,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m13/verify-main.log",
+   "sha256": "b3cd7d90cb614cd36556b9802917002be3f36eee2e1230e9b67245cbf3d0308a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1899,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m13/verify-redo.log",
+   "sha256": "4e292914e5b5cf2943e4a0440d3cd38c9c69b42183c875527d72b66c14e3cfd7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(14) upper bound (needs >=18-limb generator, W>=2068 bits; counting lower bound K(14)>=2059)",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean proof of the upper bound"
+ ],
+ "parent_commit": "2a1e0437cc7804cfaa13d25751ed9db11a5365f6",
+ "summary": "Second run of the K(13)<=1034 witness sweep (8.7e6 verified witness lines, 1024/1024 labels full), same conclusion as ledger O18; duplicate of a parallel session, recorded as agreement of two runs, not independent verification. Lean unavailable.",
+ "topic": "pprime-k13-replication"
+}

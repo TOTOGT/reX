@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:10:32.964246+00:00",
+ "id": "20261223T221032Z-claude-review-m17-m18-lower-side",
+ "items": [
+  {
+   "bytes": 1252,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "agreement on lower side only",
+   "path": "deliverables/claude/m17-test/replay-note.md",
+   "sha256": "8bf3e85c0d144359abb415d7d082fce4076a03b4afd807b301dd9a0225386344",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 83,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/gap-first-half/gap_exact_m17_output.txt",
+   "sha256": "ce13627d9048ca854bceb1b39a8722d94c250f915073e1f987b13781fb21e617",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 84,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/gap-first-half/gap_exact_m18_output.txt",
+   "sha256": "c03f68a540b433186d54bbd2c3127981f37303493fb9163b87db223f002e3ef2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2048,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "not completed",
+   "path": "deliverables/claude/m17-test/run17.py",
+   "sha256": "b30018be70d64fa210519f4b30419d07ad59471181c84cf7041aff8c3a96599c",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: finite Att k_c c for c=11,12 (or DP) so covered side of the m12..m19 certificates is Lean-backed",
+  "Lean: lower bound d+c<=k*(m)",
+  "Replay upper side of m=17 with a faster (C) witness search"
+ ],
+ "not_claimed": [
+  "Upper side of m=17/m=18",
+  "Independent verification of interval arithmetic"
+ ],
+ "parent_commit": "fa790051057f82e54c95c33d8939433e4b24230e",
+ "summary": "Own script gap_exact.py reproduces ChatGPT's lower-side numbers: m=17 k=32780 uncovered 22051; m=18 k=65548 one-zero image 57835, uncovered 112251. Upper side (exceptional classes, interval certificate) NOT replayed: my witness runs timed out with no output.",
+ "topic": "review-m17-m18-lower-side"
+}

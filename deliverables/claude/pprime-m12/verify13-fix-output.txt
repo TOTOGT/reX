@@ -1,0 +1,2 @@
+verified 57344 witnesses K=1034 MM=13
+verified 32768 witnesses K=1034 MM=13

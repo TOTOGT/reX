@@ -1,0 +1,9 @@
+a=1 M=3 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=2 M=9 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=3 M=27 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=4 M=81 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=5 M=243 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=6 M=729 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=7 M=2187 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=8 M=6561 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True
+a=9 M=19683 piP==pi:True support_units:True sum==D==2^(2*3^(a-1))-1:True unique_max_at_-1:True

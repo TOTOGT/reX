@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:26:14.691932+00:00",
+ "id": "20261224T012614Z-claude-lean-mod-3n-endpoint-identity",
+ "items": [
+  {
+   "bytes": 2352,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports ShortcutSelection, TnUpperBound, SparseZero; no sorry",
+   "path": "deliverables/claude/collatz-shortcut/ModThree.lean",
+   "sha256": "450081928357ac5367d88c7a2ae0947d7c49adae3529bd41f8c47e01dddccba8",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 263,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "standard axioms only",
+   "path": "deliverables/claude/collatz-shortcut/ModThree-axioms-report.txt",
+   "sha256": "9a80f46c5cf7c9e9ef06fba218b9c75f2ed3def9a8abd2af6b47639974a9df6e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 8211,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "proved-identity update",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "6c9444428989c8964b54bb4691306cb90ce08ab525ea5f857f557ee0bc555233",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A7 exact interval-certificate arithmetic; then structural attacks on the map F_{m,k} (neighbour differences, order of 2 mod 3^n).",
+ "not_claimed": [
+  "Covering lemma L2",
+  "H(m)",
+  "Independent kernel replay"
+ ],
+ "parent_commit": "becb1060adf0e68536c7a6c4d3b2e6a11a77e2d9",
+ "summary": "Lean module ModThree proves 0<=Tn k r<3^n and 3^n | 2^k*Tn k r - off(itin k r) (from Tn_le and affine_composition), uniqueness in [0,3^n), and the two-zero specialisation via SparseZero. This upgrades the mod-3^n endpoint identity from computationally supported to compiled. Covering lemma L2 still open.",
+ "topic": "lean-mod-3n-endpoint-identity"
+}

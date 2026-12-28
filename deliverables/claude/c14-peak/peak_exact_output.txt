@@ -1,0 +1,12 @@
+   peak: argmax z = 8 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.396825396825397
+   peak: argmax z = 26 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.421209034763469
+   peak: argmax z = 80 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.435760728329134
+   peak: argmax z = 242 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.445633242240234
+   peak: argmax z = 728 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.450928542875484
+   peak: argmax z = 2186 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.454330459212533
+   peak: argmax z = 6560 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.456745729837718
+   peak: argmax z = 19682 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.458667837221739
+   peak: argmax z = 59048 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.459756875844932
+   peak: argmax z = 177146 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.460612882907342
+   peak: argmax z = 531440 (= -1 mod 3^a: True), c_a = 2^a max pi = 1.461263346340522
+real	1m32.885s

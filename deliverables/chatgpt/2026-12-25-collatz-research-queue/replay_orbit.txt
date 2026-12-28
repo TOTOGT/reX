@@ -1,0 +1,10 @@
+x=13371194527 bits=34 g=84 first_peak=716 claimed_peak=716 at_1=755
+x=31694683323 bits=35 g=84 first_peak=722 claimed_peak=722 at_1=761
+x=35656518739 bits=36 g=167/2 first_peak=719 claimed_peak=719 at_1=758
+x=75128138247 bits=37 g=84 first_peak=728 claimed_peak=728 at_1=767
+x=133561134663 bits=37 g=84 first_peak=732 claimed_peak=732 at_1=771
+x=142626074959 bits=38 g=165/2 first_peak=721 claimed_peak=721 at_1=760
+x=150256276495 bits=38 g=167/2 first_peak=729 claimed_peak=729 at_1=768
+x=277625049031 bits=39 g=87 first_peak=760 claimed_peak=760 at_1=799
+x=296467764763 bits=39 g=171/2 first_peak=749 claimed_peak=749 at_1=788
+a=1 stationary= [Fraction(0, 1), Fraction(1, 3), Fraction(2, 3)] TV(cycle law,stationary)= 1/6

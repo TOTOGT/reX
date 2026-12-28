@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T03:37:52.817306+00:00",
+ "id": "20261228T033752Z-claude-replay-b1-b4-lean432",
+ "items": [
+  {
+   "bytes": 2249,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "replay record B1/B2/B3/B4/B5",
+   "path": "deliverables/claude/stationary-review/note.md",
+   "sha256": "f8d3ac8c8faede80dedf21898d2a84da5443480f67ae1f9ae28d578ba92aa7bc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1828,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "exact Gauss-Jordan stationary law a<=5",
+   "path": "deliverables/claude/stationary-review/independent_stationary.py",
+   "sha256": "d62cb94aba21a77c4fd85d64e9c91aaf0dfb3c8e28a32991003c761dcfb10269",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 637,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/stationary-review/out5.txt",
+   "sha256": "396dca50963c32ef74d769ef84c0a887dcd914b84e2bb4cf75b9cbb3e2e55b0e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 601,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/stationary-review/independent_witness.py",
+   "sha256": "fa474e6e14e098b7ddaadb6e1ede033675d7b561b7ff9993e5b57b9cb7af0b2e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 z=3 scan below k=4116 (running in this session)",
+  "B6 further obligation from SLU ledger",
+  "B3 if fetch becomes possible"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "B3 replay vs geometry (fetch refused)",
+  "m=8 fullness threshold",
+  "anything for positive-cycle note"
+ ],
+ "parent_commit": "330371ae9e55bbbf7d3294e89c4f16ed5fe03a4b",
+ "summary": "Replay of HaarRank.folded_rank_eq on Lean 4.32.0/Mathlib v4.32.0 (compiled, no sorry); independent exact recompute of stationary law a=1..5 and nine orbit witnesses agrees with ChatGPT; B3 blocked by fetch refusal.",
+ "topic": "replay-b1-b4-lean432"
+}

@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:57:32.353192+00:00",
+ "id": "20261224T015732Z-claude-recrank-real-keysets-and-cutmat-end-to-end",
+ "items": [
+  {
+   "bytes": 2122,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum real key sets",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "4133ce203070a3985d8d02c12f0e2c13d2e830945a1d6ec837bd115e21c39d20",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1953,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/recrank-replay/recrank_real.py",
+   "sha256": "11201ded9b562cb6548b6b755721b6bed14e835a1e13ecd78d665473ff48354a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1786,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/recrank-replay/recrank_real_output.txt",
+   "sha256": "3e987a3e652c1fc3b0eaa0f2fd82e4b66d71c0733bf8b74fc91119779ba7d0da",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B6: Lean for recursive rank identity T21, or m=11 rank saturation (k=520)"
+ ],
+ "not_claimed": [
+  "proof",
+  "exact (non-float) ranks",
+  "m>=7"
+ ],
+ "parent_commit": "be83e43f009686a44c11a35da41b2136409760bd",
+ "summary": "Real itinerary key sets m=3..6 (30 cases): recursive rank identity equals float graph rank in all; for 11 small cases the actual itinerary cut matrix rank equals it too. Numerical, small parameters, no proof.",
+ "topic": "recrank-real-keysets-and-cutmat-end-to-end"
+}

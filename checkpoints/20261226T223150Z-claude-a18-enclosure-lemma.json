@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T22:31:50.979429+00:00",
+ "id": "20261226T223150Z-claude-a18-enclosure-lemma",
+ "items": [
+  {
+   "bytes": 4676,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/A18Params.lean",
+   "sha256": "bf09e6793f51152cc39744dd8f0c3cb7c11816f310b16bcc0f558f0ff0e6e2b4",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 512,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/A18Params-axioms-report.txt",
+   "sha256": "84f1f275cacec8acb10490699d82604a8eb6448b488bd0526243251dffbd9ce1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "A18 link: real value X equals c+sum 3^h a_h from ZeroSum for a concrete class",
+  "G2 p!=3 prove c!=0",
+  "A15 hand argument",
+  "a=20 streaming chain"
+ ],
+ "not_claimed": [
+  "link of the real values to the true transfer/ZeroSum quantities",
+  "verification of the C++",
+  "independent verification"
+ ],
+ "parent_commit": "483d10bd326ed1937a5b9160bd4c20ee07cc884e",
+ "summary": "A18: added A18Params.enclosure (compiled, no sorry): floor-truncated sum lo=floor(c)+sum 3^h floor(a_h) satisfies lo <= X < lo+E, E=1+sum 3^h, over Q. With certified_ceil this closes the arithmetic side of the acceptance test in Lean. Not proved: that the real values are the true table values (ZeroSum/transfer link).",
+ "topic": "a18-enclosure-lemma"
+}

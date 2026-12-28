@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:43:40.387294+00:00",
+ "id": "20261226T114340Z-claude-c13-denominators",
+ "items": [
+  {
+   "bytes": 1045,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/c13-note.md",
+   "sha256": "3ab4c54a2712778130cd7f6162bc26970297219df30456503efaadd2f6b511b2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 956,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_check.py",
+   "sha256": "34008972ab3b1888dec1c7c30d2c80fb513327db91617f47e07232036e71bb90",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 756,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c13-denominators/denom_check_output.txt",
+   "sha256": "8d090e911ce1972f931aee155fd30ad605b1941d3da81d4e716cedf04ab988c7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "a=6 exact via structured solver (729 states)",
+  "A15",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "a>=6",
+  "general equality lcm=D_a",
+  "independent verification"
+ ],
+ "parent_commit": "82d3e1aee935a1962f401c94ad475d7c334c5e2b",
+ "summary": "C13: lcm of reduced denominators of pi_a equals D_a=2^(2*3^(a-1))-1 exactly for a=1..5; support 2*3^(a-1).",
+ "topic": "c13-denominators"
+}

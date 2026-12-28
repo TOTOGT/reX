@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:57:21.675221+00:00",
+ "id": "20261224T035721Z-claude-pprime-m10-lower-bound",
+ "items": [
+  {
+   "bytes": 2439,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "validated vs 64-bit/full DP at m=8",
+   "path": "deliverables/claude/pprime-m8/pprime-tail128.cpp",
+   "sha256": "3280584b2c431dfdb8fafef5614d09da0a9dbc9a47ac3f4410e34d5b918d2089",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 155,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m10-tail-k136-BL8-EL4.txt",
+   "sha256": "a9e44a3b1a6fa404cee6705f6fb4a5443269cbd55a9900f4526409a312bea0c9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 131,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m10-tail-k137-BL8-EL4.txt",
+   "sha256": "1f1da956ef7e0c6c635938b0312dcf465ab26255ae12d9e6825cbe343fa9638d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m10-tail-k135-BL8-EL4.txt",
+   "sha256": "dfc84c585de87fe61aac9a418eaf209511764bc1b4575a2880ee1365a65dea77",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 8817,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=10 section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "7d88ce61b13d75dd6e9b5ed246af049bb4c1be1e7ed3d603e0d3daf31a5a9ff2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "m=10 labels 0..4 and middle fibres at k=137 (needs 192-bit witness search and heavier DP)"
+ ],
+ "not_claimed": [
+  "K(10)=137",
+  "fullness of labels 0..4 and 9..127 at k=137",
+  "independent verification"
+ ],
+ "parent_commit": "b0f6f286e237a9edd2840624efad7991e75df962",
+ "summary": "Exact tail-fibre DP at m=10 (128-bit states): P' not full at k=136 (label 6 misses 1 of 512 classes), so K(10)>=137; labels 5..8 full at k=137; other labels not computed.",
+ "topic": "pprime-m10-lower-bound"
+}

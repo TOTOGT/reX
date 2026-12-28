@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T19:17:04.044979+00:00",
+ "id": "20261228T191704Z-claude-m30-z3-partial",
+ "items": [
+  {
+   "bytes": 28771,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "12399437f224ba63144606304ba1ed6e77795e9430ef5ad8fbbda3ac56e7a8aa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30a.txt",
+   "sha256": "4b70b35cd14118f3e0ba5cabc910a1eb97cbe400ca3ca3ec8760383980861fd4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 downward scan from k=5539",
+  "c_18 infeasible on 7GB (needs ~6.2GB for two float64 arrays)"
+ ],
+ "not_claimed": [
+  "last gap for m=30",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "fd2fe3d0ee3cb5bc099f0314872cceb31cbdd9d8",
+ "summary": "m=30 z=3 prediction window [5427,5547] recorded before scan; k=5540..5547 all have no missing residue (8 values). Last gap undetermined. Same author, not independent.",
+ "topic": "m30-z3-partial"
+}

@@ -1,0 +1,4 @@
+Lean 4.38.0-rc2, Mathlib master (cache 2026-12-23), 0 errors, no sorry; warning: unused hypothesis h3 in descent_of_threshold
+'WindowDescent.descent_of_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowDescent.descent_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowDescent.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T01:19:37.027864+00:00",
+ "id": "20261228T011937Z-claude-a12-z3-m29-k4156-4175",
+ "items": [
+  {
+   "bytes": 1598,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output, same code",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29o.txt",
+   "sha256": "c66ca5bac82d1dc432cb2da0d97a201e540851b2d42dc643f86ed807ebf6d1e1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16495,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "549d6c76960bdcd4fec34442dbb4201be3f5e4289eaeecbb0ea664ec15049289",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4156 (k=4155 downward)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "Full(k,m)",
+  "anything for k<4156"
+ ],
+ "parent_commit": "5244a57a333bc0882e60595e916c0b688055de36",
+ "summary": "m=29 z=3 scan k=4156..4175: gaps at k=4164 (residue 53850623) and k=4166 (28849196); no other missing residue. k=4156..4362 contiguous. Same author/code; not proof; not independent verification.",
+ "topic": "a12-z3-m29-k4156-4175"
+}
