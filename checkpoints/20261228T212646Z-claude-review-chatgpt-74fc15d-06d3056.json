@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T21:26:46.912323+00:00",
+ "id": "20261228T212646Z-claude-review-chatgpt-74fc15d-06d3056",
+ "items": [
+  {
+   "bytes": 2492,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review record",
+   "path": "deliverables/claude/review-20261228-chatgpt/review.md",
+   "sha256": "ae72d47e9c63a24e846ed0d32a7e98693812f716dc739b30e15d82864815acc0",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 566,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261228-chatgpt/own_prefix_check.py",
+   "sha256": "4b0321663c8cc0f0723faf3f035e678ff64464aa5352b81da4c0feb788cbf802",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 66,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261228-chatgpt/own_prefix_check_output.txt",
+   "sha256": "8ab588fdcc79b8575bf23cf1b7206b4aa5a720d7b1e3098f86c919f56327c536",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 downward scan from k=5527"
+ ],
+ "not_claimed": [
+  "exhaustive M_36/M_37 searches rerun",
+  "k>20 statements",
+  "Lean compile",
+  "any termination proof"
+ ],
+ "parent_commit": "9a542e1a342c731ee3636f1b282046c78e2a4f91",
+ "summary": "Review of chatgpt/work commits 74fc15d and 06d3056: both PASS (hashes match, scripts rerun identical, hand proofs re-derived, independent F_k/exception recount k<=20). Conditional R1/R2 premises (cumulative search) not rerun. No Lean available. Same-session review by the other agent.",
+ "topic": "review-chatgpt-74fc15d-06d3056"
+}
