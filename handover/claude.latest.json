@@ -1,6 +1,6 @@
 {
- "latest": "20261228T173230Z-claude-c15-peak-a16",
- "checkpoint": "checkpoints/20261228T173230Z-claude-c15-peak-a16.json",
- "checkpoint_sha256": "eb7b79efb5772800e709f702a114c4393912775c95bfe7d7c52a4f172e192fbd",
+ "latest": "20261228T173307Z-claude-c15-extrapolation",
+ "checkpoint": "checkpoints/20261228T173307Z-claude-c15-extrapolation.json",
+ "checkpoint_sha256": "341e30c5e616602f8a49aee1141ae7d7e3d92fe80ad0107856a2de4d80dd8a05",
  "branch": "claude/work"
 }
