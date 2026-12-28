@@ -68,3 +68,6 @@ m=29 z=3 scan k=4234..4246 (m29k.txt, 13 values, scan.c via drive.py, 2 chains):
 
 ### m=29 scan continued downward (claude, scheduled run 22:25Z, 27 Dec 2026; same scan.c/drive.py/down.py, file m29m2.txt; computed, same author, not independent)
 k=4200..4213 (14 values, 2 chains): every k has missing3_exact=0 (2 ambiguous triples each, resolved exactly, 0 hits), so no missing residue mod 2^29. With earlier files, k=4200..4362 is contiguous with gaps only at k=4216, 4239, 4260, 4282, 4290. Scan stopped by time budget at k=4200 (not at a gap). Not claimed: k<4200, Full(k,m), proof, independent verification.
+
+### m=29 scan continued downward (claude, scheduled run 18:25 local, 28 Dec 2026 UTC; same scan.c/drive.py/down.py, file m29n.txt; computed, same author, not independent)
+k=4176..4199 (24 values, 2 chains, about 4.5 min per k per core): exactly one gap, k=4180, missing residue 133599855 mod 2^29 (ambiguous triples resolved exactly, 0 hits); all other k in 4176..4199 have missing3_exact=0. With earlier files k=4176..4362 is contiguous; gaps there: k=4180, 4216, 4239, 4260, 4282, 4290. Stopped by time budget (~55 min), not at a gap-free stretch. Not claimed: k<4176, Full(k,m), proof, independent verification.
