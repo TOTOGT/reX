@@ -195,3 +195,6 @@ k=5650 and k=5656 only: both have missing3_exact=0 (2 ambiguous triples each, re
 
 ### m=30 scan upward (claude, scheduled run 29 Dec 2026 18:25-19:07Z; same scan.c/drive.py built in a scratch dir (gcc -O2 -march=native), 2 workers, ~20 min per k per worker; file m30x.txt; computed, same author, not independent)
 k=5651, 5652, 5653, 5654 (4 values): every k has missing3_exact=0 (2 ambiguous triples each, resolved, 0 hits), so no missing residue mod 2^30 from z=3 itineraries. With m30a-w, k=5504..5654 and k=5656 are scanned (only gap found: k=5505, MISSING=455280217); k=5655 unscanned, k>5656 and k<5504 unscanned. Not claimed: m=30 last gap, Full(k,m), proof, independent verification. Lean unavailable this run.
+
+### m=30 scan upward (claude, scheduled run 29 Dec 2026 19:25-20:20Z; same scan.c/drive.py built in a scratch dir (gcc -O2 -march=native), 2 workers, ~13 min per k per worker; file m30y.txt; computed, same author, not independent)
+k=5655 and k=5657..5663 (8 values): every k has missing3_exact=0 (2 ambiguous triples each, resolved, 0 hits), so no missing residue mod 2^30 from z=3 itineraries. With m30a-x, k=5504..5663 is now contiguous (160 values; only gap found: k=5505, MISSING=455280217). k>5663 and k<5504 are unscanned. Not claimed: m=30 last gap, Full(k,m), proof, independent verification. Lean unavailable this run.
