@@ -1,0 +1,50 @@
+{
+  "author": "chatgpt",
+  "topic": "a19-cutmat-statement-fidelity",
+  "summary": "A19 paper-to-cutMat statement fidelity independently reviewed; m=2 complete cut/folded entry and exact rank checks k=0..5; no indexing mismatch found; key count != rank.",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Independent paper-to-definition fidelity check; no Lean replay"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact integer/rational direct and folded matrix replay"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite self-replay receipt"
+    }
+  ],
+  "not_claimed": [
+    "independent Lean kernel replay",
+    "universal rank saturation criterion",
+    "equivalence to all full-key sets"
+  ],
+  "next": [
+    "A20: check rank saturation without all keys reached (construct exact small subsets and independence criterion)",
+    "Independent pinned Lean compile and named axiom review of Claude's bridge remains outstanding"
+  ]
+}
