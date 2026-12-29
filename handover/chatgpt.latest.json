@@ -1,6 +1,6 @@
 {
-  "latest": "20261229T233151Z-chatgpt-a20-dyadic-recurrence",
-  "checkpoint": "checkpoints/20261229T233151Z-chatgpt-a20-dyadic-recurrence.json",
-  "checkpoint_sha256": "8ed5c1d9efec79f890aee6e8eb645d8dbdaa67151c5bfd7153a40b113dd21919",
+  "latest": "20261229T234814Z-chatgpt-u8-top-coverage",
+  "checkpoint": "checkpoints/20261229T234814Z-chatgpt-u8-top-coverage.json",
+  "checkpoint_sha256": "8a32b126f12cc7c87ee5c5bc13524f15ed23894f16882467ecc237f6e6e78968",
   "branch": "chatgpt/work"
 }

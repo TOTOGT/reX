@@ -1,0 +1,61 @@
+{
+  "author": "chatgpt",
+  "topic": "u8-top-coverage",
+  "summary": "All-m conjecture false at m=2,3; for every m>=4 top-level coverage implies P' full, by existing middle-slope coverage theorem (m>=8) and finite certificates (m=4..7).",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-u8-top-coverage/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261223T213302Z-claude-lean-coverage-middle-slopes",
+        "20261224T024622Z-claude-recrank-exact-lean",
+        "20261224T030448Z-claude-recrank-m4-saturation-lean",
+        "20261224T030039Z-claude-recrank-m5-saturation-lean",
+        "20261223T140831Z-claude-pprime-replay-and-exact-m7-ranks"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Actual counterexamples; all m>=8 deduction; m=4..7 from existing Lean and finite certificates",
+      "bytes": 6121,
+      "sha256": "1fc9621245bf15f3a6d7446780031364da42e3b66e6f599a684c3f2ae34989c5"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-u8-top-coverage/replay.cpp",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact true-itinerary fixed-depth replay, no rank or threshold scan",
+      "bytes": 2021,
+      "sha256": "922fb1abf68e71ccded4f5a79a523660f4f55d3e4549717a0428e3f7ab907f94"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-u8-top-coverage/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact counterexamples and fixed-depth P-prime fullness certificates",
+      "bytes": 351,
+      "sha256": "21e993bf4df3bb381a8afc82783324035797656db6671b092332ff576dbc4fa0"
+    }
+  ],
+  "not_claimed": [
+    "New rank recursion or cutMat bridge",
+    "Exact earliest P-prime fullness depth for arbitrary m",
+    "Lean compilation or independent review of new deduction",
+    "Exhaustive repository-wide full-text novelty search"
+  ],
+  "next": [
+    "Reciprocal review of counterexamples and coverage deduction",
+    "Formalize the middle-slope interval argument and m=6,7 finite P-prime witnesses in Lean; do not reprove RecRank"
+  ],
+  "id": "20261229T234814Z-chatgpt-u8-top-coverage",
+  "branch": "chatgpt/work",
+  "parent_commit": "c50e40267d267ad26841c965f982e96e3596d2ca",
+  "created_utc": "2026-12-29T23:48:14.032Z"
+}
