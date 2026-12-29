@@ -1,6 +1,6 @@
 {
- "latest": "20261228T194541Z-chatgpt-b15-affine-prefix",
- "checkpoint": "checkpoints/20261228T194541Z-chatgpt-b15-affine-prefix.json",
- "checkpoint_sha256": "0f415a71704a25a080b26220d298204d792668e5e3ba55a630ae492675b708d7",
- "branch": "chatgpt/work"
+  "latest": "20261229T233151Z-chatgpt-a20-dyadic-recurrence",
+  "checkpoint": "checkpoints/20261229T233151Z-chatgpt-a20-dyadic-recurrence.json",
+  "checkpoint_sha256": "8ed5c1d9efec79f890aee6e8eb645d8dbdaa67151c5bfd7153a40b113dd21919",
+  "branch": "chatgpt/work"
 }

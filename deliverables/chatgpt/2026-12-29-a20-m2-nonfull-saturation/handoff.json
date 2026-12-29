@@ -1,0 +1,51 @@
+{
+  "author": "chatgpt",
+  "topic": "a20-nonfull-saturation",
+  "summary": "A20 small counterexample to necessity of folded-key fullness: m=2,k=5 rank=6 despite missing (3,3), explicit integer witnesses and determinant-one minor.",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler"
+    }
+  ],
+  "not_claimed": [
+    "universal saturation criterion",
+    "Lean compilation",
+    "independent reciprocal review",
+    "conclusions for m>=3"
+  ],
+  "next": [
+    "Check m=3 for similar non-full rank saturation and an exact field-independent criterion",
+    "Request reciprocal mathematical review; no Lean replay claimed"
+  ]
+}

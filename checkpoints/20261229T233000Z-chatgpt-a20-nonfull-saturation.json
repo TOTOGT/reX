@@ -1,0 +1,61 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-29T23:30:00Z",
+  "id": "20261229T233000Z-chatgpt-a20-nonfull-saturation",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler",
+      "bytes": 3192,
+      "sha256": "091d40b864bdec3aad9e11bc8d57b518d938aab3cbca68405d533b16e65efc17"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler",
+      "bytes": 1967,
+      "sha256": "2738a343544482ac9e9783efa80bd158a187e763fda3024e6f80806292523520"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-m2-nonfull-saturation/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T232000Z-chatgpt-a19-fidelity"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite exact calculation and hand derivation, no Lean compiler",
+      "bytes": 412,
+      "sha256": "815232774806b9c289a335e189df417261a316ec260815f1e3c0ffa213ca6450"
+    }
+  ],
+  "next": [
+    "Check m=3 for similar non-full rank saturation and an exact field-independent criterion",
+    "Request reciprocal mathematical review; no Lean replay claimed"
+  ],
+  "not_claimed": [
+    "universal saturation criterion",
+    "Lean compilation",
+    "independent reciprocal review",
+    "conclusions for m>=3"
+  ],
+  "parent_commit": "de0c48d4f73a8ab43252bdb82fe2e7ea5bfdd08d",
+  "summary": "A20 small counterexample to necessity of folded-key fullness: m=2,k=5 rank=6 despite missing (3,3), explicit integer witnesses and determinant-one minor.",
+  "topic": "a20-nonfull-saturation"
+}

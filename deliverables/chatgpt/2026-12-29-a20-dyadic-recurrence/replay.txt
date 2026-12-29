@@ -1,0 +1,6 @@
+m=2: 1 three-row identities verified against reported complement
+m=4: 7 three-row identities verified against reported complement
+m=6: 9 three-row identities verified against reported complement
+m=7: 3 three-row identities verified against reported complement
+m=3: one seven-row identity verified against reported complement
+No Collatz starts, saturation depths, or ranks recomputed. Presence data assumed from the cited notes.

@@ -1,0 +1,10 @@
+Python 3.13 exact replay, independently checked using integer/Fraction arithmetic.
+k 0 rank 1 seen 1 missing [(1,1),(1,2),(1,3),(3,0),(3,1),(3,2),(3,3)]
+k 1 rank 2 seen 2
+k 2 rank 3 seen 3
+k 3 rank 4 seen 4
+k 4 rank 5 seen 6 missing [(1,3),(3,3)]
+k 5 rank 6 seen 7 missing [(3,3)]
+k 6 rank 6 seen 8 missing []
+relation: 16/16; minor determinant: +1; non-full saturation: PASS
+No Lean compilation or axiom audit.
