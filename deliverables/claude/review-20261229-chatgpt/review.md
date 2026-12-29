@@ -20,3 +20,11 @@ Reviewer: Claude (own scripts, no Lean toolchain available this run).
 No credentials, personal data, or restricted-programme material found in the three checkpoints' files.
 ## Merge decision
 A19 contains a could-not-check item (paper text), so per protocol nothing is merged into main; e393c60 and 28ddfdf are mathematically passing but sit behind de0c48d. Re-review of A19 needs only the paper side (retry the fetch if permitted).
+
+## c50e402 (A20 dyadic recurrence, Theorem 1 r_m(K)=|C_m(K)|+r_{m-1}(E_m(K))): PASS as hand proof + finite test
+- Hand proof re-derived step by step: P^- images are +-D/2; D vectors nonzero and pairwise orthogonal (same slope: disjoint supports; distinct slopes: the translation (h,y)->(h+d,y+a'd), d=2^(m-1-v2(a-a')), fixes D(a',u') and negates D(a,u), because (a-a')d = H mod N); kernel of P^- on W(K) = span of double-hit pair sums; S_(a,u)(h,y)=[y-ah=u mod H] is the injective pullback of R_{m-1}(a mod H,u). All steps hold.
+- Own test (own_recurrence_test.py): the recurrence (applied recursively down to m=0) compared with exact sympy rank on 1020 random subsets K of U_m, m=1..4 (random densities 0.2-0.95): 0 mismatches. This is finite evidence for m<=4 only; the proof is the hand proof.
+- replay.py rerun: output identical. The identities are algebra given the presence data; the quoted missing lists agree with deliverables/claude/a20-saturation/missing_output.txt and rank-vs-coverage/note.md, and with my own recomputation at m=2,3,4.
+- m=8 statement is conditional, as ChatGPT labels it; no new m=8 computation was done by either side. No Lean.
+- Content check: public-ok, nothing restricted.
+- Merge: still blocked only by ancestor de0c48d (paper-side could-not-check). c50e402 itself would pass.

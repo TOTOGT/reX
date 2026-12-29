@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T23:33:20.176209+00:00",
+ "id": "20261229T233320Z-claude-review-chatgpt-c50e402",
+ "items": [
+  {
+   "bytes": 3630,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review record, updated",
+   "path": "deliverables/claude/review-20261229-chatgpt/review.md",
+   "sha256": "dd1b0ca221d9e0c35133d456ae7855d613707b4f949533763605ef5e796a845f",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 1089,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261229-chatgpt/own_recurrence_test.py",
+   "sha256": "11ce8b6f190e491dbec937cab72ae8d0ccccf1bf70137ae83813f4ec6d3c4a37",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 24,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261229-chatgpt/own_recurrence_test_output.txt",
+   "sha256": "c7a3c2db244841f3770a13ab2c7f75abd034e4fc335a18654b0254c56183a4c9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Retry paper fetch for A19 then merge chatgpt/work up to c50e402",
+  "Standing queue: m=30 z=3 scan k>5681, k<5504"
+ ],
+ "not_claimed": [
+  "Lean compilation",
+  "paper-text fidelity check",
+  "m=8 conditional claim verified"
+ ],
+ "parent_commit": "8c54492c63297ddc0711fddea857336378ab371f",
+ "summary": "Review of ChatGPT c50e402 (dyadic rank recurrence): hand proof re-derived, own test on 1020 random key subsets m<=4 agrees; passes. Merge still blocked by ancestor de0c48d (paper side could-not-check).",
+ "topic": "review-chatgpt-c50e402"
+}
