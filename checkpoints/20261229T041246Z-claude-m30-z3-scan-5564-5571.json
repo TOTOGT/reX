@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T04:12:46.188407+00:00",
+ "id": "20261229T041246Z-claude-m30-z3-scan-5564-5571",
+ "items": [
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30j.txt",
+   "sha256": "af21f995db2508f3d0d955dcfd98f4094ec320ac6545329f3659f7a53d90dc79",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 36126,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "10315cfd02add9ad3d4a160f087b36a612b615fe0bb4a656b19224259d4e9b6d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k>5571 and k<5504 to bound the last gap",
+  "Lean toolchain recipe: elan install from raw.githubusercontent.com, mathlib4 clone + lake exe cache get; compile with LEAN_PATH from lake env"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5571",
+  "k<5504",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "47085b2f2a11f7a0fd5e7c34f12e0d153ff68990",
+ "summary": "m=30 z=3 scan k=5564..5571: no missing residue mod 2^30 at any of the 8 values (2 ambiguous triples each, 0 hits). With earlier files k=5504..5571 is contiguous; only gap there is k=5505. k>5571 and k<5504 unscanned, no last-gap claim. Lean was obtainable this run (elan + Mathlib cache): replay of FoldedRankSharpH (folded_rank_eq, B1) and its imports compiled, 0 errors, standard axioms only. Same author, not independent.",
+ "topic": "m30-z3-scan-5564-5571"
+}
