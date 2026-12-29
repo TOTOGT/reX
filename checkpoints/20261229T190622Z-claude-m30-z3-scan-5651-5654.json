@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T19:06:22.863846+00:00",
+ "id": "20261229T190622Z-claude-m30-z3-scan-5651-5654",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30x.txt",
+   "sha256": "87a243cfb85af2861c3d75e8d9389cd52cb7defa7612402261bc47b518dc433f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 46149,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ad9dcd5b4e1fe6a7d0880211ba740405594e45fa732554058631d30b5fb5cfff",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k=5655 and k>5656, and k<5504 to bound the last gap"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k=5655",
+  "k>5656",
+  "k<5504",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "464dfd65ec0755c43c0420de4ddeeb3448f284cf",
+ "summary": "m=30 z=3 scan k=5651..5654: all missing3_exact=0 (2 ambiguous triples each, 0 hits). k=5504..5654 contiguous (only gap k=5505) plus k=5656; k=5655, k>5656, k<5504 unscanned, no last-gap claim. Same author and scan.c; not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5651-5654"
+}
