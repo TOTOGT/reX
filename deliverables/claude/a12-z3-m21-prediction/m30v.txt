@@ -1,0 +1,6 @@
+m=30 k=5644 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5645 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5646 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5647 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5648 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5649 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
