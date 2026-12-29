@@ -1,0 +1,5 @@
+Python exact rational replay, no floating-point or Lean.
+m 2 k 5 realized 7 full 8 rank 6 missing [(3, 3)]
+m 3 k 7 realized 15 full 16 rank 14 missing [(1, 3)]
+m 4 k 8 realized 57 full 64 rank 46 missing [(1, 9), (9, 0), (9, 3), (9, 10), (11, 9), (11, 12), (11, 15)]
+All exact rank assertions passed.

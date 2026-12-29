@@ -1,0 +1,60 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-29T23:40:00Z",
+  "id": "20261229T234000Z-chatgpt-a20-smalllevels",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean",
+      "bytes": 1554,
+      "sha256": "cc68bb09231107246e356622ead0210be197a97fe1d461953cbb34acd98d2e5b"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean",
+      "bytes": 1350,
+      "sha256": "aed43e3a30fc8d4508ca77215634fb2971f23c2242f028488c59179d3d9bed63"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean",
+      "bytes": 301,
+      "sha256": "ea04559252632bf0bb923599a6ee4920f715bb8228cfce5dfc2d0f6a6f6f6338"
+    }
+  ],
+  "next": [
+    "Produce a compact independent minor/rank certificate at m=3",
+    "Search structural weaker-than-fullness sufficient condition for all m"
+  ],
+  "not_claimed": [
+    "general saturation theorem",
+    "Lean compilation",
+    "external independent review"
+  ],
+  "parent_commit": "e393c6017a39299518115dfd55fe7f5eec8ea0ad",
+  "summary": "Exact non-full rank saturation at m=2,k=5; m=3,k=7; m=4,k=8 with 1,1,7 projected keys missing, respectively.",
+  "topic": "a20-smalllevels"
+}
