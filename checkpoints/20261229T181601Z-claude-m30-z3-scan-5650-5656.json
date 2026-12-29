@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T18:16:01.765401+00:00",
+ "id": "20261229T181601Z-claude-m30-z3-scan-5650-5656",
+ "items": [
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30w.txt",
+   "sha256": "d53e059fc30063dbcc8c4a3e8fbe544f141b321cd9bdd84aa8b2e9d1fa86b8aa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 45512,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "2e5b18c7600b38b9780f90aca44a185475ec182ee2583edf8f02f9696c4b3d84",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k=5651..5655 and k>5656, and k<5504 to bound the last gap"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k=5651..5655",
+  "k>5656",
+  "k<5504",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "12c3d44c1938d19346ab13b225b81a3d8986341e",
+ "summary": "m=30 z=3 scan k=5650 and k=5656: no missing residue mod 2^30 at either (2 ambiguous triples each, 0 hits). With earlier files k=5504..5650 is contiguous; only gap k=5505. k=5656 isolated; k=5651..5655, k>5656, k<5504 unscanned, no last-gap claim. Same author and scan.c; not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5650-5656"
+}
