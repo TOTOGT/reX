@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T23:13:13.603194+00:00",
+ "id": "20261229T231313Z-claude-m30-z3-scan-5678-5681",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ab.txt",
+   "sha256": "f15f8da9beb9f744bcf58ff8df1c9be1624fabace1ff66027be6718cf8eff76b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 48883,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f5d1e23dcd5ce0b37cc85b4b09c7a676434960c8037ac62e8c37fde2f10b39e0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k>5681 and k<5504 to bound the last gap"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "Full(k,m)",
+  "proof",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "238d201402ec92d56b42e6e22a34b80d040a4e23",
+ "summary": "m=30 z=3 scan k=5678..5681: all missing3_exact=0 (2 ambiguous triples each, 0 hits). k=5504..5681 contiguous (only gap k=5505); k>5681 and k<5504 unscanned; no last-gap claim. Same author and scan.c; not independent. Lean unavailable; chatgpt/work had nothing beyond main.",
+ "topic": "m30-z3-scan-5678-5681"
+}
