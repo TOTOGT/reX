@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T01:19:40.405934+00:00",
+ "id": "20261229T011940Z-claude-m30-z3-scan-5504-5511-first-gap",
+ "items": [
+  {
+   "bytes": 33605,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "af1cbd5628a0f1c5bedb88b3f455ec6cdf08cf74e0064649c15b270749a57478",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 644,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30g.txt",
+   "sha256": "7f9c412103fab649b1877d35997173770e236863aba083ce34e5392b2b6b6f84",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 scan: k<5504 downward (optional); k>5547 upward check to support/refute last-gap claim"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k<5504",
+  "k>5547",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "055ee0cd4f7748a4cc78cdd4002cfc19e68a190b",
+ "summary": "m=30 z=3 scan k=5504..5511: k=5505 has one missing residue 455280217 mod 2^30; k=5504,5506..5511 none. Largest k with a gap in contiguous 5504..5547 is 5505 (inside pre-registered window [5427,5547]). k>5547 and k<5504 unscanned, so no 'last gap' claim. Lean unavailable. Same author, not independent.",
+ "topic": "m30-z3-scan-5504-5511-first-gap"
+}
