@@ -1,0 +1,37 @@
+Lean 4.32.0 / Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997
+Command for every module: lean -o Name.olean Name.lean (LEAN_PATH includes Mathlib and package caches plus local source directory).
+Original RecRank build blocked:
+RecRank.lean:235:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+RecRank.lean:252:4: error: Type mismatch: After simplification, term
+RecRank.lean:323:6: error: (kernel) unknown constant 'RecRank.U_le_V'
+'RecRank.recrank' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound, RecRank.lower]
+'RecRank.recrank_pow2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound, RecRank.lower]
+Local compatibility patch applied; dependency rebuild and U8 final invocation returned exit code 0.
+Verified output objects:
+Attain.olean
+Coverage.olean
+CutMatExact.olean
+CutMatFolded.olean
+FoldedCount.olean
+FoldedRankBound.olean
+LiftChildren.olean
+OrderThree.olean
+RecRank.olean
+RecRankBridge.olean
+ShortcutSelection.olean
+TransferCore.olean
+TransferLemma.olean
+TransferStep.olean
+U8ProjectedFull.olean
+RecRank axiom report after patch:
+'RecRank.recrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecRank.recrank_pow2' depends on axioms: [propext, Classical.choice, Quot.sound]
+U8 final axiom report:
+'CutFolded.u8_projected_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final source and artifact SHA-256:
+50eced2839c7ceb1cab5865c9746d258b7b2336f476e87096b09e8e3cd99ea5c  u8-lean/src/U8ProjectedFull.lean
+e23346a4cc2dcc098f54794eac563a85d00d817203d3c81810164db22fcb8705  u8-lean/src/U8ProjectedFull.olean
+Conditional diagnostic (separate):
+'_private.«u8-lean».src.U8ConditionalCheck.0.CutFolded.u8_projected_full_of_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
