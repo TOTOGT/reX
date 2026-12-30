@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T02:14:36.694728+00:00",
+ "id": "20261230T021436Z-claude-m30-z3-scan-5692-5695",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ae.txt",
+   "sha256": "1b6ddd172643acbccf4ce795d543d89cd5770d67e677dce1ee4d976fd06dedcc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 50945,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "appended entry",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "15babdfddc057b65655e49b643e9cd80b99377dc315702075379749d6ac5a822",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5695 (and k<5504)",
+ "not_claimed": [],
+ "parent_commit": "f06f28ede420f593b2b599ca7ed3d54199c330fa",
+ "summary": "m=30 z=3 scan k=5692..5695: all missing3_exact=0. Computed, same author, not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5692-5695"
+}

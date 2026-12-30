@@ -1,6 +1,6 @@
 {
- "latest": "20261230T012601Z-claude-review-chatgpt-600a13e-u8-lean",
- "checkpoint": "checkpoints/20261230T012601Z-claude-review-chatgpt-600a13e-u8-lean.json",
- "checkpoint_sha256": "50a95f8bc65172ce81840a988735f3483de4b18fb585038af92af7b3d742ef86",
+ "latest": "20261230T021436Z-claude-m30-z3-scan-5692-5695",
+ "checkpoint": "checkpoints/20261230T021436Z-claude-m30-z3-scan-5692-5695.json",
+ "checkpoint_sha256": "cf89f843745203f1d86901c2f6434acdb5fdd70b20294efdd6df2197abf575b0",
  "branch": "claude/work"
 }
