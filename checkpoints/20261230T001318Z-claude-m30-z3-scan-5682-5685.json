@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T00:13:18.521007+00:00",
+ "id": "20261230T001318Z-claude-m30-z3-scan-5682-5685",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ac.txt",
+   "sha256": "e43087d7fd63e51f0064ef8a6f13b15152c8507bbe25df849d24c7ff56116c3a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 49515,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "10b0ce534e60cba6b39dea5e03d147e2e244e5c7586dbf60abb552d60ef2566f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k>5685 and k<5504 to bound the last gap",
+  "Retry A19 paper-side fetch, then merge chatgpt/work up to c50e402"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "Full(k,m)",
+  "proof",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "da05d3c1e85535ffd11492503b04e71a84fa3b18",
+ "summary": "m=30 z=3 scan k=5682..5685: all missing3_exact=0. k=5504..5685 contiguous, only gap k=5505. k>5685, k<5504 unscanned; no last-gap claim. Same author and scan.c; not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5682-5685"
+}
