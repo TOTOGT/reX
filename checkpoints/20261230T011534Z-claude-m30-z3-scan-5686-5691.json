@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T01:15:34.341492+00:00",
+ "id": "20261230T011534Z-claude-m30-z3-scan-5686-5691",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ad.txt",
+   "sha256": "70cb55089d80aeed926b1115a66923c9ff742b1aa0828ca1c845230a31e87189",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 50230,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "5b9132621401a7b3a190533efe6800690242599dab92404963efd0fe2e39987d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30: scan k>5691 and k<5504 to bound the last gap"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "Full(k,m)",
+  "proof",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "de8863156b2f6a72560224f57991090d1591fce9",
+ "summary": "m=30 z=3 scan k=5686..5691: all missing3_exact=0. k=5504..5691 contiguous, only gap k=5505. k>5691, k<5504 unscanned; no last-gap claim. Same author and scan.c; not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5686-5691"
+}
