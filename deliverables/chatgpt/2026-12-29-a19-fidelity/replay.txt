@@ -1,0 +1,9 @@
+Exact Python 3.13 independent calculation. Algorithm uses integer arithmetic and Fraction elimination.
+k,m,cut_rank,folded_rank,distinct_keys,active:
+(0,2,1,1,1,1)
+(1,2,2,2,2,2)
+(2,2,3,3,4,4)
+(3,2,4,4,7,8)
+(4,2,5,5,12,16)
+(5,2,6,6,21,32)
+All entry comparisons and rank equalities passed. No Lean build or axiom replay.

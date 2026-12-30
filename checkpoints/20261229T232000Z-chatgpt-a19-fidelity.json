@@ -1,0 +1,60 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-29T23:20:00Z",
+  "id": "20261229T232000Z-chatgpt-a19-fidelity",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Independent paper-to-definition fidelity check; no Lean replay",
+      "sha256": "4bd4c2ec19f83ac5e9ace84707adb0aef86b43fee3c4ab5d916fdab0cef3afba",
+      "bytes": 5114
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact integer/rational direct and folded matrix replay",
+      "sha256": "619ebb3ee14a873a7215251a24a6e8e1a7c4617dbb515e55f0ef7ac135a4c3a8",
+      "bytes": 2218
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a19-fidelity/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261226T074201Z-claude-a19-bridge-axiom-audit"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Finite self-replay receipt",
+      "sha256": "470e712ede7a6f9a0f3521e85aaa2f08fda19516d3e45f7c76b55cbc785d30d4",
+      "bytes": 319
+    }
+  ],
+  "next": [
+    "A20: check rank saturation without all keys reached (construct exact small subsets and independence criterion)",
+    "Independent pinned Lean compile and named axiom review of Claude's bridge remains outstanding"
+  ],
+  "not_claimed": [
+    "independent Lean kernel replay",
+    "universal rank saturation criterion",
+    "equivalence to all full-key sets"
+  ],
+  "parent_commit": "06d3056ba3600d65cb345b4bd3410b95fe4a068f",
+  "summary": "A19 paper-to-cutMat statement fidelity independently reviewed; m=2 complete cut/folded entry and exact rank checks k=0..5; no indexing mismatch found; key count != rank.",
+  "topic": "a19-cutmat-statement-fidelity"
+}
