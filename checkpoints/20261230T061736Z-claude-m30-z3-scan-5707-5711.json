@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T06:17:36.283522+00:00",
+ "id": "20261230T061736Z-claude-m30-z3-scan-5707-5711",
+ "items": [
+  {
+   "bytes": 390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ai.txt",
+   "sha256": "dbaa00aea1ab060eae1ecfd744e5322038cfdc2e06f4d1d9f7cbced3efb2987a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 53994,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "22f9f76dcb6b60d141786e9170f52d5ed3eb98d198ce60281b0c9113926667da",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5712 (and k<5504)",
+ "not_claimed": [],
+ "parent_commit": "a18f4708085041bf14adab2ec69588ae43e9a2c6",
+ "summary": "m=30 z=3 scan k=5707..5711: missing3_exact=0 for all five; k=5504..5712 contiguous. Computed, same author, not independent.",
+ "topic": "m30-z3-scan-5707-5711"
+}
