@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T03:13:23.356729+00:00",
+ "id": "20261230T031323Z-claude-m30-z3-scan-5696-5699",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30af.txt",
+   "sha256": "44757e531e433a2235a75f6ea3e3861fb2005a0f5cb121e0fabf13cb7308bf53",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 51708,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8890e27acedbd599c034deb70a1cfb47554efc083f20b27ddedeebd356d69e4c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5699 (and k<5504); B1 etc. done earlier",
+ "not_claimed": [],
+ "parent_commit": "cf0c901386b97d48d820cb24dc13f8fbfc18ff8a",
+ "summary": "m=30 z=3 scan k=5696..5699: all missing3_exact=0. Computed, same author, not independent.",
+ "topic": "m30-z3-scan-5696-5699"
+}
