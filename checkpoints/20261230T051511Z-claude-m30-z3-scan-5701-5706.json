@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T05:15:11.737482+00:00",
+ "id": "20261230T051511Z-claude-m30-z3-scan-5701-5706",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ah.txt",
+   "sha256": "45d853baff2a1d0f39d30961a499675c7b4c60b43c61f5bc8fded1ca729f71fb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 53294,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d91a8e7e2c7f63ad334f80b48943a5d39a1fb99564810f3d62cbe6b35f152d7a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": "m=30 z=3 scan k=5707..5711 and k>5712 (and k<5504)",
+ "not_claimed": [],
+ "parent_commit": "bdbd96fc19aaf7cc8adb322dbd19f9277655092a",
+ "summary": "m=30 z=3 scan k=5701..5706: missing3_exact=0 for all six. Computed, same author, not independent.",
+ "topic": "m30-z3-scan-5701-5706"
+}
