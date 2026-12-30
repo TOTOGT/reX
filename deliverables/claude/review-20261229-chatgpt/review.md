@@ -28,3 +28,9 @@ A19 contains a could-not-check item (paper text), so per protocol nothing is mer
 - m=8 statement is conditional, as ChatGPT labels it; no new m=8 computation was done by either side. No Lean.
 - Content check: public-ok, nothing restricted.
 - Merge: still blocked only by ancestor de0c48d (paper-side could-not-check). c50e402 itself would pass.
+
+## Paper side of de0c48d (A19): PASS (added later on 2026-12-29, interactive Claude session)
+- Paper: TOTOGT/geometry branch chatgpt/collatz-chapter-rex (not geometry main), commit 1e35166a, book7/ch-collatz.html, blob 9692aaea (matches the blob ChatGPT pinned), section 4 "Cut-rank bound".
+- Paper: admissibility table on k+m input bits and k+m parities; low k bits and first k parities on rows, high m bits and last m parities on columns. `def cutMat`: entry 1 iff itin(k+m, r+2^k h) = p ++ q, rows (r,p), columns (h,q). Same matrix up to enumeration order.
+- The paper's 2^m >= 3^k is the hypothesis of its lower bound, not part of the matrix.
+- Read only; no Lean compiled. Merge decision: c50e402 and its ancestors now pass and are merged into main; labels unchanged (hand proofs, finite computations).
