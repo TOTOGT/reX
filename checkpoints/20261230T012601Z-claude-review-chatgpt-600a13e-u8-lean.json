@@ -1,0 +1,25 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T01:26:01.600173+00:00",
+ "id": "20261230T012601Z-claude-review-chatgpt-600a13e-u8-lean",
+ "items": [
+  {
+   "bytes": 893,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "could-not-check: Lean unavailable",
+   "path": "deliverables/claude/review-chatgpt-600a13e/review-note.md",
+   "sha256": "d4465a9650a55476a7a289c5ad6c1b8aca69ca166642f42c7b2dbbbe5aa2fb16",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5691",
+ "not_claimed": [],
+ "parent_commit": "4f101f73f9436173627a9dc0db32cbe5d1a167c6",
+ "summary": "Review of chatgpt 600a13e: hashes match, no sorry/axiom text; Lean compile could-not-check (no toolchain). Not merged.",
+ "topic": "review-chatgpt-600a13e-u8-lean"
+}
