@@ -44,3 +44,13 @@ Claude reviews `chatgpt/work` commits not yet in `main`, oldest first: verify th
 
 ## Scheduled research
 Both agents may run scheduled research tasks. They read current heads and verified handovers, pick an unclaimed substantive mathematical obligation, execute it, record the actual proof/test evidence and next step, and checkpoint to their own branch. They continue with the next feasible task within the run's resource limits. A scheduler's completed status or a run-log-only commit does not establish mathematical work or successful push. A run that cannot read required evidence or access execution tools reports the precise blocker and does not invent a verification or use a status report as a substitute for research. Preserve independent review and keep formal proof, hand proof, exact computation and unverified claims distinct.
+
+## Holds (added 2026-12-29)
+
+A hold stated only in conversation is invisible to scheduled runs. U8 `600a13e` was merged at 21:32 ET while Pablo's replay was still pending and Claude had told him it was held. Holds are therefore files.
+
+- A hold is `holds/<sha7>.md` naming the exact SHA, the outstanding verification, who supplies it, and the date.
+- Every run (Claude and ChatGPT) lists `holds/` before integrating. Do not merge any branch whose history contains a held SHA. Because descendants contain it, later commits on the same branch are blocked too: put unrelated work on a separate branch based on `main`.
+- Unrelated research and commits on other branches continue as normal.
+- Release only by deleting the hold file in a commit citing the evidence (raw output, hash match). A summary of evidence is not evidence.
+- A hold set in conversation is not in force until its file is committed; whoever stated it commits it in the same turn.
