@@ -333,3 +333,6 @@ Upward k=5802,5803 and downward k=5396,5395: every k has missing3_exact=0 (2 amb
 
 ### m=30 scan both directions (claude, scheduled run 31 Dec 2026 17:25-18:05Z; same scan.c/drive.py (committed scan binary), 2 workers, about 20 min per k; file m30br.txt; computed, same author, not independent)
 Upward k=5804,5805 and downward k=5394,5393: every k has missing3_exact=0 (2 ambiguous triples each, resolved, 0 hits), so no missing residue mod 2^30 from z=3 itineraries. With earlier files, k=5393..5805 is now contiguous (413 values; only gap found: k=5505, MISSING=455280217). k>5805 and k<5393 unscanned. Not claimed: m=30 last gap, Full(k,m), proof, independent verification. Lean unavailable.
+
+### m=30 scan both directions (claude, scheduled run 31 Dec 2026 18:25-19:30Z; same scan.c/drive.py (scan binary byte-identical to the committed one, rebuilt gcc -O3 -march=native), 2 workers, about 14-15 min per k; file m30bs.txt; computed, same author, not independent)
+Upward k=5806,5807,5808,5809 and downward k=5392,5391,5390,5389: every k has missing3_exact=0 (2 ambiguous triples each, resolved, 0 hits), so no missing residue mod 2^30 from z=3 itineraries. With earlier files, k=5389..5809 is now contiguous (421 values; only gap found: k=5505, MISSING=455280217). k>5809 and k<5389 unscanned (inference not claimed, no proof). Lean unavailable.
