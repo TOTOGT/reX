@@ -1,0 +1,46 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-31T00:16:33.637451+00:00",
+ "id": "20261231T001633Z-claude-m30-z3-scan-5758-5759-5451-5450",
+ "items": [
+  {
+   "bytes": 66219,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8213bf27356cdd0c816908094a56871080127ddaeaddcb8b57cf8e294b6d868d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30az.txt",
+   "sha256": "6b6dfe7091f624fab3582181325b72dff9f8516e40af04ae145dcb30f8b33a27",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5760, downward from k=5449",
+  "Lean needed for any further Lean work"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5759",
+  "k<5450",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "942f8fb07399c1092f99419e307ba60426147af8",
+ "summary": "m=30 z=3 scan k=5758,5759,5451,5450: missing3_exact=0 each; k=5450..5759 contiguous (310 values), only gap k=5505. Lean unavailable. Same author, not independent.",
+ "topic": "m30-z3-scan-5758-5759-5451-5450"
+}
