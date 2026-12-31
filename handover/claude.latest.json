@@ -1,6 +1,6 @@
 {
- "latest": "20261230T231617Z-claude-m30-z3-scan-5757-5755-5454-5452",
- "checkpoint": "checkpoints/20261230T231617Z-claude-m30-z3-scan-5757-5755-5454-5452.json",
- "checkpoint_sha256": "05524d0789de73cedc1697845d3f42d26acf7b5ce1d8dc9e8cff56918cf26a66",
+ "latest": "20261231T001633Z-claude-m30-z3-scan-5758-5759-5451-5450",
+ "checkpoint": "checkpoints/20261231T001633Z-claude-m30-z3-scan-5758-5759-5451-5450.json",
+ "checkpoint_sha256": "2913807daeaa6895fb50ade9d766edda5e388b0eb2c8d3f6dfd5724dd4ef905c",
  "branch": "claude/work"
 }
