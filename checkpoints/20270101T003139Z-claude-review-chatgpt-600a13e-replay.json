@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T00:31:39.209919+00:00",
+ "id": "20270101T003139Z-claude-review-chatgpt-600a13e-replay",
+ "items": [
+  {
+   "bytes": 3185,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20270101/review-chatgpt-600a13e.md",
+   "sha256": "31ca2e4ff88a74666c30df3c4398b1f470bbe299b5860431d1aafeeeb6e13b95",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5822, k<=5372"
+ ],
+ "not_claimed": [
+  "independent verification beyond own replay",
+  "proof of A20/U8 hand proofs by Lean beyond U8ProjectedFull",
+  "contents of ch7 zip"
+ ],
+ "parent_commit": "2ecfbc107b397b4ff2c0e99d01e41b86f0e9f0ed",
+ "summary": "Review of chatgpt/work 06d3056..600a13e: hashes OK, scripts reproduce, own check of A20 recurrence (360 random subsets m<=3) and U8 counterexamples, U8ProjectedFull compiled on Lean 4.38.0-rc2 with standard axioms. PASS. Not merged: unrelated history, content already in main. Same author as earlier Claude reviews.",
+ "topic": "review-chatgpt-600a13e-replay"
+}
