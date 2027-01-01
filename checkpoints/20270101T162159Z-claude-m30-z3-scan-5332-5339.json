@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T16:21:59.114793+00:00",
+ "id": "20270101T162159Z-claude-m30-z3-scan-5332-5339",
+ "items": [
+  {
+   "bytes": 624,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan.c output k=5332-5339; range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cr.txt",
+   "sha256": "dcb032ff57e0a791c27b18d6ee5190107ed7ab09ce1f6aee38b1c37e2997b243",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5340 (about 12 min per k per core)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond scanned k",
+  "Full(k,m)"
+ ],
+ "parent_commit": "8c890fe92fdc531e78fa5d63c55c89ace44f4745",
+ "summary": "m=30 z=3 scan.c (same code as earlier runs) k=5332..5339: missing3=0 at every k (2 ambiguous triples each, none resolve to a hit; no gap). Finite computation over the scanned k only; same author, not independent verification.",
+ "topic": "m30-z3-scan-5332-5339"
+}
