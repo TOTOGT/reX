@@ -1,0 +1,36 @@
+name: Geometry of Enough
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          elan toolchain install leanprover/lean4:v4.19.0
+          cd books/geometry-of-enough
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Enough.lean | tee "$RUNNER_TEMP/axioms"
+          ! grep -E 'sorryAx|admitAx' "$RUNNER_TEMP/axioms"
+        shell: bash
+  numerical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          source "$RUNNER_TEMP/venv/bin/activate"
+          pip install numpy==2.2.6 scipy==1.15.3
+          cd books/geometry-of-enough/experiment-XIII
+          python run.py
+          python check.py
+          python loop.py
+          python regression.py
