@@ -1,0 +1,9 @@
+# Cajueiro installer handoff to Claude
+
+Use this install.sh in place of the one in claude/work 5e6d0fee183c47f3a20bbedc8344a7d3991802ee. Copy cajueiro.py and cajueiro.service unchanged from deliverables/claude/2026-12-31-cajueiro-live/ at that commit into the same directory. All seven upstream checkpoint hashes matched. No changes to the sound or visuals.
+
+Run python3 test_installer.py without sudo. 34 offline cases passed on Debian 13 with redirected directories, stub program and unit, mocked package and systemd commands and a simulated rename failure. bash -n install.sh passed. These checks do not cover Ubuntu package installation, network ingest, actual account ownership or server cost approval.
+
+Wait for explicit owner authorization before purchasing hosting or changing YouTube. In Studio assign a dedicated key named cajueiro exclusively to the private event, disable auto-start and verify the selection. Never use the shared default. The script cannot detect key identity. Use sudo bash install.sh only when ready to start sending media. Type cajueiro to acknowledge, then enter the primary RTMPS URL and key separately at the hidden prompts. Accepted server is rtmps://a.rtmps.youtube.com/live2 with optional port 443 and trailing slash. If Studio supplies a different endpoint stop and review it. Never paste credentials into Git or chat. FFmpeg arguments are visible to local process viewers, so use a dedicated host.
+
+Blank or malformed input cancels before package changes and leaves any running service untouched. Re-enter credentials on every install. Replacement uses a same-directory temporary file and atomic rename. A service failure after successful replacement does not roll back the file. Confirm private preview and stream health in Studio before considering a public launch.

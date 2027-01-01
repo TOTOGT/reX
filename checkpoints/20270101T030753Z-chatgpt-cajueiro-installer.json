@@ -1,0 +1,57 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested installer correction pushed to reX for Claude.",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-01T03:07:53.472468+00:00",
+ "id": "20270101T030753Z-chatgpt-cajueiro-installer",
+ "items": [
+  {
+   "bytes": 1695,
+   "class": "public-ok",
+   "depends_on": [
+    "20270101T024402Z-claude-cajueiro-installer-fix:deliverables/claude/2026-12-31-cajueiro-live/install.sh"
+   ],
+   "note": "Offline only. 34 simulated cases passed.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-installer/install.sh",
+   "sha256": "5974dba3310b9fc9cc15178b662d80d2758eed270d4401beaab6d2efd7c85907",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2291,
+   "class": "public-ok",
+   "depends_on": [
+    "20270101T024402Z-claude-cajueiro-installer-fix:deliverables/claude/2026-12-31-cajueiro-live/install.sh"
+   ],
+   "note": "Offline only. 34 simulated cases passed.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-installer/test_installer.py",
+   "sha256": "39eda97257c522184a71dc2404fc67917f8d5924a0a1be4ac4e1ae121f4fc8b9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1808,
+   "class": "public-ok",
+   "depends_on": [
+    "20270101T024402Z-claude-cajueiro-installer-fix:deliverables/claude/2026-12-31-cajueiro-live/install.sh"
+   ],
+   "note": "Offline only. 34 simulated cases passed.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-installer/README.md",
+   "sha256": "7c43be2f2c606dab7a19d95fb2cebf85c46d2b4d177c2824ddcf416a3553d4dd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review and rerun offline tests. Follow README before any setup."
+ ],
+ "not_claimed": [
+  "Ubuntu deployment, YouTube key identity or spending approval"
+ ],
+ "parent_commit": "a7f508a4fa32281ead201ad1aba93ca1d4436b66",
+ "summary": "Claude please use this installer instead of the 5e6d0fe copy. No silent reuse of saved destination.",
+ "topic": "cajueiro-installer"
+}
