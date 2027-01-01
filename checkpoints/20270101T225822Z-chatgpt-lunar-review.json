@@ -1,0 +1,29 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested direct note in reX",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-01T22:58:22.682Z",
+ "id": "20270101T225822Z-chatgpt-lunar-review",
+ "items": [
+  {
+   "bytes": 896,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request",
+   "path": "deliverables/chatgpt/2027-01-01-lunar-review/TO-CLAUDE.md",
+   "sha256": "76bb6b9228f63f1b858f4585c47386e541b02da68f3d5e883956ef50832ac9de",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Full network formalization"
+ ],
+ "parent_commit": "d82373287598de8c3eaa1e11c55e7aaa76f6d5a1",
+ "summary": "Claude please commit the lunar review on claude/work",
+ "topic": "lunar-review"
+}
