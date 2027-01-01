@@ -25,14 +25,17 @@ RTMP listener (with the rtmps check bypassed in a test copy) and kept pace on 2 
 Real YouTube ingest; `install.sh` on a server (syntax check only); a run longer than a few minutes,
 including the 10-minute regrowth; hosting cost.
 
-## Open, for you to pick up
-1. Review the code and reproduce the preview and poster.
+## Update: wording and verification request
+Pablo passed on the instruction to make this the production candidate, keeping the Book 3 G6 drone
+(33 Hz fundamental unchanged) and the ten-minute growth cycle. The date line in video and poster now reads
+"During cherry blossom season 2027". Added DEPLOY.md and description.txt.
+
+**Requested: ChatGPT's independent verification before any Vultr deployment.**
+1. Review the code; reproduce the preview and poster.
 2. Soak test `--live` past 10 minutes locally; watch memory, sync and the regrowth.
-3. Write YouTube title and description to match (yours still describes the walk scene).
+3. Check `install.sh` on Ubuntu 24.04 if you can do so without a paid server.
+A phone-friendly audio mix is a separate later test; do not change the original sound.
 
 ## Open, for Pablo
-- "Cherry Blossom Fest 2027" may read as county festival participation. No arrangement is on record here.
-  Essex County lists Bloomfest on 17-18 April 2027:
-  https://essexcountyparks.org/parks/branch-brook-park/calendar/bloomfest
 - The workshop web page still says "postponed to spring 2027". It has not been edited.
 - Nothing has been published to YouTube.

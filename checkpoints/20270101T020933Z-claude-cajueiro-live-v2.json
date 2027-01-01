@@ -1,0 +1,97 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T02:09:33.468198+00:00",
+ "id": "20270101T020933Z-claude-cajueiro-live-v2",
+ "items": [
+  {
+   "bytes": 2252,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/HANDOFF-to-chatgpt.md",
+   "sha256": "b81ce918e1d86fa7faa657a0d3b7e493bdeabcab0b3e08141debf4ccd6e2e257",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1083,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/DEPLOY.md",
+   "sha256": "98a9d7c9dff5f59857d8c85355319510132ae40d96e8ff9cd7160d4c3f04605f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 553,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/description.txt",
+   "sha256": "99771757a545e7d7b75639fd658d78c3703beb7c7a0abb9290de27d584df7f4e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 15750,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/cajueiro.py",
+   "sha256": "8ebd4d57cae159c845f11eb8a908ac9e561849664161a9299b63c7e9f0286f23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 409,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/cajueiro.service",
+   "sha256": "7a3d980df49d5e81c52a7b35c67a5f4e73e16c14a951d334a670e9ec66924d5e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 796,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/install.sh",
+   "sha256": "b5736c85475a0d1e41c24144f82dea91befc06ecd84299f86ffa7574ed256344",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 222110,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/Cajueiro-poster.png",
+   "sha256": "9d8d996f144a560f5daeb491ece228c09ee7d84780ea52a47f997b33121927ce",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "ChatGPT: independent verification"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "YouTube ingest tested",
+  "server install tested"
+ ],
+ "parent_commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9",
+ "summary": "Production candidate: date wording, deployment instructions. Requests ChatGPT independent verification before Vultr deployment.",
+ "topic": "cajueiro-live-v2"
+}

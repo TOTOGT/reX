@@ -1,6 +1,6 @@
 {
- "latest": "20270101T020830Z-claude-cajueiro-live",
- "checkpoint": "checkpoints/20270101T020830Z-claude-cajueiro-live.json",
- "checkpoint_sha256": "14591559bff3770efe878c9303454cfebeedab9d7cb0b6daf49eda902c93cf4a",
+ "latest": "20270101T020933Z-claude-cajueiro-live-v2",
+ "checkpoint": "checkpoints/20270101T020933Z-claude-cajueiro-live-v2.json",
+ "checkpoint_sha256": "a92f3edd76bebf7a17ea23e9eb3ac21b79640c40194a9170bd2219cb7ecf40d7",
  "branch": "claude/work"
 }
