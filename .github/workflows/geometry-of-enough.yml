@@ -17,6 +17,8 @@ jobs:
           cd books/geometry-of-enough
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Enough.lean | tee "$RUNNER_TEMP/axioms"
           python3 axiom_gate.py "$RUNNER_TEMP/axioms" 5
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Inheritance.lean | tee "$RUNNER_TEMP/inheritance"
+          python3 axiom_gate.py "$RUNNER_TEMP/inheritance" 4
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
@@ -34,3 +36,7 @@ jobs:
           python check.py
           python loop.py
           python regression.py
+          cd ../experiment-XIV
+          python inheritance.py
+          python summarize.py
+          git diff --exit-code -- results.csv
