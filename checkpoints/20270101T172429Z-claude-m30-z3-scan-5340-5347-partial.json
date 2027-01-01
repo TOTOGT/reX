@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T17:24:29.870472+00:00",
+ "id": "20270101T172429Z-claude-m30-z3-scan-5340-5347-partial",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output for k=5340-5342, 5345-5347 only; range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cs.txt",
+   "sha256": "aaf993fbbb9678475f0336f1a62a9222df02887e1b0c0dc11ba7df16ccaee458",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5343,5344,5348,5349 then k>=5350 (about 18 min per k per core)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond the listed k",
+  "k=5343,5344,5348,5349 (unfinished)",
+  "Full(k,m)"
+ ],
+ "parent_commit": "9885874e09315c18f4f9576e5ea1eaf33005b511",
+ "summary": "m=30 z=3 scan.c (same code as earlier runs) k=5340,5341,5342,5345,5346,5347: missing3=0 at each (2 ambiguous triples each, none resolve to a hit; no gap). k=5343,5344 and 5348,5349 were started but killed unfinished at the time limit and are NOT covered. Finite computation over the listed k only; same author, not independent verification.",
+ "topic": "m30-z3-scan-5340-5347-partial"
+}
