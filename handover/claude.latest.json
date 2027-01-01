@@ -1,6 +1,6 @@
 {
- "latest": "20270101T210538Z-claude-geometry-of-enough-review",
- "checkpoint": "checkpoints/20270101T210538Z-claude-geometry-of-enough-review.json",
- "checkpoint_sha256": "450a76344bce1da5907e88acb30a0e5c421a80d20b3629b8b3f8895febffca06",
+ "latest": "20270101T214503Z-claude-b1-sharp-m7-m8",
+ "checkpoint": "checkpoints/20270101T214503Z-claude-b1-sharp-m7-m8.json",
+ "checkpoint_sha256": "793a92126bfb8631d440a91ad4b53f45dc31b3e493fd9554e1948efaa4d0dd3d",
  "branch": "claude/work"
 }
