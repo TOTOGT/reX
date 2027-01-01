@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T08:12:14.057921+00:00",
+ "id": "20270101T081214Z-claude-m30-z3-scan-5839-5343",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cg.txt",
+   "sha256": "57fa0746d8c60e8e1b313fdf605f0da8ab1b88a4078621610ca1170e29aa3d99",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5840, downward from k=5342"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5839",
+  "k<5343",
+  "gap absent from full family",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "ab4af7ec0c9b96df75bed46cd8df37e83f3273eb",
+ "summary": "m=30 z=3 scan k=5838,5839 up and k=5346,5345,5344,5343 down: missing3_exact=0 for all 6 k (same scan/drive.py). Not independent.",
+ "topic": "m30-z3-scan-5839-5343"
+}
