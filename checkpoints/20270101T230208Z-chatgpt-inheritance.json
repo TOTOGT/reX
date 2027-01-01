@@ -1,0 +1,30 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested reX and Lean CI",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-01T23:02:08.020Z",
+ "id": "20270101T230208Z-chatgpt-inheritance",
+ "items": [
+  {
+   "bytes": 665,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request for Chapter II",
+   "path": "deliverables/chatgpt/2027-01-01-inheritance/TO-CLAUDE.md",
+   "sha256": "b8495e6fc50f13b5e52a3c5bfad8efbf2533a1968b5b865ea1abb5a0cb08415f",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Indefinite survival",
+  "Full simulation formalization"
+ ],
+ "parent_commit": "c90319166b418bbb95e1c5fce167a576bd7cff06",
+ "summary": "Chapter II and Experiment XIV ready for reciprocal review",
+ "topic": "inheritance"
+}
