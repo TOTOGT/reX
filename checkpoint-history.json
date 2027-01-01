@@ -1,0 +1,2585 @@
+{
+ "about": "Versions that older checkpoints hashed, for files that changed afterwards. Checkpoints and ledgers are unchanged. An entry counts only if git content at 'commit' has the checkpoint's sha256. 'unrecovered' entries match no committed version and still fail verification.",
+ "versions": [
+  {
+   "checkpoint": "checkpoints/20261222T202750Z-claude-collatz-shortcut-selection.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "6db517eace5d9cf9f8bd464c0992488081295c5f345d00cb426196213745e10a",
+   "commit": "655cffb0246f0b86c1227c0b2fd8a5387b95aa6b"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T202750Z-claude-collatz-shortcut-selection.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "b353c19953c0c6bf734c5eb39fc8be76e94b3bf02b140d675cd8a74fc2f4f1ae",
+   "commit": "655cffb0246f0b86c1227c0b2fd8a5387b95aa6b"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T202750Z-claude-collatz-shortcut-selection.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.json",
+   "sha256": "1f5fdc7baa6c829ac1eba0380976920918f02890a37621d7fbb0533b93612bce",
+   "commit": "655cffb0246f0b86c1227c0b2fd8a5387b95aa6b"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T202750Z-claude-collatz-shortcut-selection.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "0f9660ad32d2666964449559480ac1ed496cc4700931c133ffa85e85c1cdb810",
+   "commit": "655cffb0246f0b86c1227c0b2fd8a5387b95aa6b"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T203343Z-claude-collatz-shortcut-correction.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "14a6faaa7e15b36ce9cd390abd803a013272dc1ab8fef90704bebf866590f069",
+   "commit": "1cb346fe57c98ba315cba0d77cb5677cf4b41508"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T203343Z-claude-collatz-shortcut-correction.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "7c08a53e313bdbc1884729c565eebdcadaa71dfdb501672fc78e05018ffface1",
+   "commit": "1cb346fe57c98ba315cba0d77cb5677cf4b41508"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T203454Z-claude-cut-matrix-and-ledger-split.json",
+   "path": "deliverables/claude/collatz-shortcut/cut-matrix-definition.md",
+   "sha256": "9b739078074b1b15dd50993d0254da21708d2f3d7f22b84587467a0be4334b5b",
+   "commit": "c1dfafa979c4ea0e1dad9025fb9e631449670cbb"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T204026Z-claude-block-tv-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "c590137aba0a4edde883ca5b0057765f2343a280cb93c342e6b19a6b7cc06b0a",
+   "commit": "86197536602a1f54ba6fb9b57dc19c19eff0b53f"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T204026Z-claude-block-tv-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "dd813af1282b61ee67c1af6396338a6a5591f7d033c1982a7cdf6a3544b0ab00",
+   "commit": "86197536602a1f54ba6fb9b57dc19c19eff0b53f"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T210002Z-claude-cut-rank-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "0c3a27c4cd3830b1808c4a1e83512e07967a9a42ee4302cc03cf5143e95e168d",
+   "commit": "e2593e3677d968fceaf5b890e3d5d75ec7bbd80a"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T210002Z-claude-cut-rank-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "e9ea9d4177dd742acdd21c87e11dbde211a65c5a1ddb4caec1362b54d7dfcffc",
+   "commit": "e2593e3677d968fceaf5b890e3d5d75ec7bbd80a"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T211347Z-claude-pilaw-bridge.json",
+   "path": "deliverables/claude/collatz-shortcut/PiLawBridge.lean",
+   "sha256": "2cef93ab87446f53d80b133426aef3deba7fddcd51a4e13c24670f19a2256345",
+   "commit": "cf7c8e2ed737fd7da81a9dd4294b1fd4fd9036f6"
+  },
+  {
+   "checkpoint": "checkpoints/20261222T232900Z-claude-slu-ledger-update.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "dafa3788bac6ecbb87256f5335b56f71b9e92e10aa703a9bbf1d6f72f96c1596",
+   "commit": "791d730663813fad6c5e7ab0f2e8e60d9790d4fd"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T002953Z-chatgpt-u6.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "sha256": "2eb15c18cdf02b8cca07f04b5a8e2f60ad7d918d5b2cd93497633c4b62239d94",
+   "commit": "622f04902891900bac811cd1f322183ebb304e84"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T003213Z-chatgpt-u6-review-guide.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "sha256": "2eb15c18cdf02b8cca07f04b5a8e2f60ad7d918d5b2cd93497633c4b62239d94",
+   "commit": "622f04902891900bac811cd1f322183ebb304e84"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T041235Z-chatgpt-hourly-math-queue.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "sha256": "d872927ee6fb1f251f0d55099cc63405cd7a01b7f4dd0da9883f66061bfffd07",
+   "commit": "9f175552a757e4c6e75623165b3f8347307149e7"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T063752Z-claude-periodic-link-lean.json",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink.lean",
+   "sha256": "6cbf8de25193ba4aaa566721804b52203f61c3d212d10a646fd2db22c64767ef",
+   "commit": "7a943d7fcc6130ce08920b84dee6243319017625"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T063752Z-claude-periodic-link-lean.json",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink-axioms-report.txt",
+   "sha256": "6a9a778ab2b0fdcd6a46818e26895718043e80d9ebe7bb623c6d5bd2a1525fb6",
+   "commit": "7a943d7fcc6130ce08920b84dee6243319017625"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T063957Z-claude-periodic-return-lean.json",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink.lean",
+   "sha256": "90a88eb1a16204dd393b626013a87b1b3a875e176ab333f6cb768f9a20677842",
+   "commit": "87043a698e56b5389c5db5e474757fdca3b6c916"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T063957Z-claude-periodic-return-lean.json",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink-axioms-report.txt",
+   "sha256": "919aa854ea7dc59204f904d712cf80276c39d86b737e260a0e11f4cd50c57538",
+   "commit": "87043a698e56b5389c5db5e474757fdca3b6c916"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T073620Z-claude-cutmat-folded-bridge.json",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-folded-bridge-note.md",
+   "sha256": "6e5ad182289e2bb7f000f4730ea36719c2870df65b89af25ad469c66482c8f19",
+   "commit": "df03aeeccf000fa81659d1c1bb23c32a14ef22c1"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T112334Z-claude-sharpness-exact-rank-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp3.lean",
+   "sha256": "07db3b5ee2a3fd5137b33e61e327b352b003b026fdad2d179273b1d64c7624b6",
+   "commit": "57c2a4542bff45abe4fdc3814b711bfdf80f3677"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T114342Z-claude-b5-population-to-orbit-counterexamples.json",
+   "path": "deliverables/claude/orbit-counterexamples/population-to-orbit-counterexamples.md",
+   "sha256": "a3e08fd7753bbbac8c146b4066dd5a58e8cfd0b02b77d62f00fbebaca34ad1e8",
+   "commit": "199d72f571f3384e1c6a03bf31ba43ade7b7db48"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T114944Z-claude-cutmat-concrete-exact-ranks-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/CutMatInst.lean",
+   "sha256": "f201db7d2a1a5bd6d093741cabcdd52a14d140246836d77e335cc9c3101421d4",
+   "commit": "7a588e1651cb54e4fb327e8de9045c962bd1a5e3"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T120003Z-claude-cutmat-exact-rank-m5-m6-m7-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit5.lean",
+   "sha256": "d92bbd11cd92ef8af9fdd9ebbb12d0466fe5ebf707fed1dc8f707f34a10d22c7",
+   "commit": "df148851e7a9acf91a72be2b14c76b5961f6ad24"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T120003Z-claude-cutmat-exact-rank-m5-m6-m7-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit6.lean",
+   "sha256": "c235a07d5c45de97bdcc6cbbd260b07d838fe635fa8d3aa03dcbc7f4d440008c",
+   "commit": "df148851e7a9acf91a72be2b14c76b5961f6ad24"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T120003Z-claude-cutmat-exact-rank-m5-m6-m7-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit7.lean",
+   "sha256": "ea2f2fec9eb9b79ddf57a7051665f4802c33e62ec286a617bb29c6007bb4e12a",
+   "commit": "df148851e7a9acf91a72be2b14c76b5961f6ad24"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T122813Z-claude-cutmat-witness-and-denominator-review.json",
+   "path": "deliverables/claude/cutmat-witness-review/wit_check.py",
+   "sha256": "a430956c44639c2f0a51d69df4f7aef429934b1a6b9329ecf85dab41e4916b24",
+   "commit": "d694547b472e94208b7edb44d283f2d60b735098"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T125936Z-claude-rank-saturation-before-coverage.json",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "394defc493f6aa66388e5fd96874511e2ecce632600944a9c56a69523a8dba3c",
+   "commit": "6376d178006789de2bc53c3ea1b221466b1f2bea"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T130049Z-claude-fullness-m8-threshold-71.json",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "c3e4b331abc9c9a3cbcd77691e0bd6bfd8037e7ee1bb1918ea660cffa1590136",
+   "commit": "214bb221e67f5a7af176e139df13684fa8359a0a"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T130912Z-claude-missing-keys-structure.json",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "560d22cf6d72a4658025230b2473739b43550125d994d8f1eb59cd1464ee928c",
+   "commit": "e644177fbec2abe95b979b468d51718886359055"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T131432Z-claude-cutmat-rank-m8-lean.json",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "f5631ae22e1f22cbf9763efb1678870efaf66a4e221041fe1160a8d85649b57d",
+   "commit": "626a7ed5115c15a4006d80a89d77974eec7a8cc6"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T131432Z-claude-cutmat-rank-m8-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "6a3ff2a0b4495202f297fff5ab71d244500f78dc4b9e381cac46909b27c68f56",
+   "commit": "626a7ed5115c15a4006d80a89d77974eec7a8cc6"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T132955Z-claude-rank-deficiency-equals-missing-top-classes.json",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "55ad47679f5c8c3a3fb3180041a6494afbef21ee350d38c39a797c37abc9246d",
+   "commit": "54f9a41f5026fb26c29c5c78a84e4eaf06013478"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T133853Z-claude-recursive-rank-identity-m8-saturation.json",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "249702705d5b9caee7e502a951a503e21e2f198ce6293065c461c6fa82642193",
+   "commit": "0cf9e371068dfd8155a0e47c0305cde0c6150efa"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T133953Z-claude-recrank-identity-tests-m5-m7.json",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "52f0cbd381cb7c150e4a26073e21e8c820127c7f8666c08b75badb1358805e3f",
+   "commit": "3bb83bf28f0595ff053f3b6735e2356e02dcc2b3"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T134105Z-claude-recrank-levels-law-explained.json",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "727669132898caea2ceaaf3603dec8452ddd5628ff9737809c062f2904720e31",
+   "commit": "44f1baf0746ac27ba91163663e8adfcb88c276c2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T134250Z-claude-recrank-identity-more-tests.json",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "f8188f74b86674d3ff71a2f7f1303e4e7a0156e37e7fa575407b6f1c6ed81a46",
+   "commit": "e5eae6ad540179932a3c32689f49707aa5b75d4d"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T141757Z-claude-pprime-fullness-mechanism-negative.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "2a61fe78d20a1fa51b39cc61eafbd1a24956bdb22ce6ddb4a669aa984f188261",
+   "commit": "e10ed7ec666fc81d993afd2fd84e1d2dd5f9f501"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T142834Z-claude-pprime-swap-family-empirical.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "ef7632b7397c764220d07ae6409b6e91e22c6112e578100e60da51aeedda4c58",
+   "commit": "63af529760735312a554cf5d2143efdc48af48c3"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T144839Z-claude-pprime-swap-correction.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "4000a56a78ebbc01040e00d298b3677a94632830f50c3c8479c3847a39cd0be1",
+   "commit": "a3490e496a0a08232c9fd63e820a69d4e01375b2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T150805Z-claude-endpoint-closed-form-parity-vector.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "acb997f80a13f5782e62be059b02e91dec6f0b8549aefdaff24aafdaee9818ad",
+   "commit": "50ec668219b44bec50a4d33983e9e0fd720a5179"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T151908Z-claude-pprime-single-one-move-family.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "bedb09c9e0fd676026de0fceb148ed4ad7ab93b45be5923e0fc6cb7b81bcf136",
+   "commit": "798d542f6c802ebb11f545858f1a5d00eb818c86"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T152849Z-claude-pprime-displacement-scan-no-pattern.json",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "356eb6fc7ebfb845fa12712e77627f27897a7777fd5641e83282555d83b36012",
+   "commit": "1764d3209ac404cb2510421aac1e063ce6fb4fa1"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T160432Z-claude-replay-m9-lower-bound-k135.json",
+   "path": "deliverables/claude/m9-replay/replay-note.md",
+   "sha256": "ed0652a7144965cd4873bde1229401b89710101b48b8f69dbe5ecdbe4137f96c",
+   "commit": "09289ec2c6b63f016e17331ff4c1201ce59bff30"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T162507Z-claude-threshold-sequence-empirical-fit.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "f85c3075ad65bfdb35df33c187efabec4aa56489d529455ae84c00c7d57c0374",
+   "commit": "ced921a66754fd3e8a518ee9df0bfd76b680dae0"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T163216Z-claude-sharp-lower-bound-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower.lean",
+   "sha256": "7453eb12da579f4ac1bd86104c42a13331414df0d01ce495c541fd4f2b17eafd",
+   "commit": "c565041b50ba10c5d2f8690de6d5431ad4923172"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T163216Z-claude-sharp-lower-bound-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower-axioms-report.txt",
+   "sha256": "878c690d4c1af1a64e13e00709a9cbefc08f15651cedcda7743dad9f1ce18861",
+   "commit": "c565041b50ba10c5d2f8690de6d5431ad4923172"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T163216Z-claude-sharp-lower-bound-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "d582c71345c8f3b952ba0c685a2df07fddcae898e38d5cb8ced2969bb1aee57a",
+   "commit": "c565041b50ba10c5d2f8690de6d5431ad4923172"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T163316Z-claude-class-c-lower-bound-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "83b163adf3747b95339f3f3957e542a9d9fadc0738354c188af8054b9cc0147b",
+   "commit": "f97b2306cf0ed2735c9d541a6dee407a98d19442"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "1226f828f74b02562acf4d4381c4aaa1cc4d6158c33518e223ae0c610405156c",
+   "commit": "d432bbac5e51fc9da7c4ab46b220125efd653442"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T164426Z-claude-threshold-formula-two-mechanisms.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5af45d87b5c4e1927c0098cec54de106f8b734e3b2f173cd60975727d3c3b60b",
+   "commit": "e3fde04b8ea1a91706ca519a9c9500e4fc8c4102"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T165557Z-claude-plus2-verified-and-sharplower-replayed.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "c4887304da20c8c402d78e78c0648bcbeefaa46061933d91e711c5c9ba892f44",
+   "commit": "55cfcbe8fc1b40ab0e4d27a86282d467d08e8481"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T170656Z-claude-threshold-conjecture-explained-mod3-value-set.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "d79ab58959e081925adfbbd78c7bcc28386d9a0c6f78b3ff1b30e578de4a5a43",
+   "commit": "a8c6c8bf87206741b49bc20d0d38b02fd9429e06"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T171116Z-claude-threshold-m10.json",
+   "path": "deliverables/claude/m10-upper/m10-threshold-note.md",
+   "sha256": "63065e0aa6e286cd51516da91a3221d59785b1df525b5175b37556eaea81bcbc",
+   "commit": "000fe04580af849718ce6f13349a331f7dd8f6de"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T171116Z-claude-threshold-m10.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "826ac82500cbff8722c43f2b6e00d24555891f8640ec67af6e4e78d99d1a247e",
+   "commit": "000fe04580af849718ce6f13349a331f7dd8f6de"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T173104Z-claude-replay-m10-threshold-264-and-value-set-b67.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "f407c81f763f163829ba2cce6994c4111ee53ba8f8757004ed20618d909d31b8",
+   "commit": "ec354b8665c61e697405e587ed6ad8c2790e5dd9"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T175433Z-claude-m11-threshold-521.json",
+   "path": "deliverables/claude/m11-test/m11-threshold-note.md",
+   "sha256": "703ddce6570ed9e9c7af99a4ea28245a7800297e684f97ac363970a12aebf041",
+   "commit": "c3b4ecab7ac194e2a7bfc611ede874ec31a2d639"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T182655Z-claude-m12-m13-counting-lower-bounds.json",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "50aefa60df933fab70c62e55e46612f9112b5c8a845724d45b9d0a08723ab9bc",
+   "commit": "f78af3a4d2a956f98d5cbf0dd8997924fc120890"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T182924Z-claude-m12-lower-bound-1034.json",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "5bc2dcd593bf74cd7da630e816db808e5db6806b0a88b2997fa137398936b4a2",
+   "commit": "67a60a2b62a622d48239ebd2f8e5051f1969cc6b"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T183649Z-claude-m12-class8-two-zero-coverage.json",
+   "path": "deliverables/claude/m12-test/m12-lower-note.md",
+   "sha256": "11b08eb1b20cf7792b86cd516cc4007085879db8d3228560ae353a1b3da506eb",
+   "commit": "594a1d7e3c256971000410f024a60f02429db20e"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T184630Z-claude-mod3-lemma-replay-and-hand-upper-bound.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5803f4cba8c04ae28ebeab5488752938eaec98cf8a22f32f656ece291588a82d",
+   "commit": "0c9642efc73271ea7e3586cef278a4f944f05ec4"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T185634Z-claude-attainment-of-value-set-proved-for-large-k.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "3353b240676e84ccf3ee5b5e28258a4562553162498591a78358bd2ffaf2644c",
+   "commit": "72238e1a0c5c826af891877c9d9967337f3bedd9"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T190504Z-chatgpt-collatz-continuation-20h.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/CONTINUATION-20H.md",
+   "sha256": "4526b331d25d82b246b7f9dbab23348ccdf67a0da7df1c163a114b5b84d96cc4",
+   "commit": "7f6227c1899a91edf77db5824d276f31f3c6560b"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T190504Z-chatgpt-collatz-continuation-20h.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "sha256": "f1fad2973a1aee3791e8a3aaeb46618ee203da24b43b2d66b315446c3ba50434",
+   "commit": "7f6227c1899a91edf77db5824d276f31f3c6560b"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T191738Z-claude-attainment-first-k-b7-b8.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "5293a9bdd23441aeb4c423d835289b84313a7d0b879fd5dd2a2711f5ecf9d4de",
+   "commit": "0f47e3200b446de3c3efb59ec9326794a4ee19f6"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T192653Z-claude-attainment-witness-structure-negative.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "9b8b867fab00e07c0d4db3b8e7f277c0ed7068553627d512fec65e8b6edca9fc",
+   "commit": "bdc95a1233860c5f69811f29974254cb1af44b34"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T192952Z-claude-attainment-k_b-b9-13-and-sharp-replay.json",
+   "path": "deliverables/claude/threshold-fit/minattain_c.c",
+   "sha256": "e548fdf45a8cafa707546f775847800c2152a81b9f4d401a70088a99de05876f",
+   "commit": "e81e4dee822d0736165fed79abf661651e0f6d38"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T192952Z-claude-attainment-k_b-b9-13-and-sharp-replay.json",
+   "path": "deliverables/claude/threshold-fit/attain-b9-13-note.md",
+   "sha256": "a5829ed33205d93ad6cfe70e1a58fff9d5bbae9508c059eaada36eda44530091",
+   "commit": "e81e4dee822d0736165fed79abf661651e0f6d38"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T193541Z-claude-b8-value-set-replay-via-persistence.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "e0461dbc20d396ff11c3e600d307f377213695a796a75e3f8068ff257c890a8a",
+   "commit": "21e06cfa42967dd229cc319411cb7d497a36ce32"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T194522Z-claude-c1a-explicit-attainment-bound.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "c0987b17a175727d9fe337ef9f859282c36e17e4ea2979f8fcb6cd65bfdb9c08",
+   "commit": "b8128541b005e326a17d0479894a5af78a50be14"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T195531Z-claude-c2e-window-descent-size-conditioned.json",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "01def6291a2f656ba63c11462d817467b8b68e9404affd52ca827ef6f6051388",
+   "commit": "72f7316dc7f999f3d1d61a4c719efec4b399ea24"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T195732Z-claude-c2e-sliding-ascent-runs.json",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "9629925ab9d9ca808facadcf59dfd60b89c2ab2d0a5b96e6355a91129f381e0b",
+   "commit": "bde5d0ea8a85c4a4ad898cd9ee2eee8c2e2fa4a9"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T195748Z-claude-c1b-two-zero-last-class-coverage.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "70e09042e2eb01ac5c1bbef402bf2d9a8e63d9adb7a6344d472e273b6f71a049",
+   "commit": "418ea97c65fc6ac73f6b55e8c422ff1e88b12a6c"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T195845Z-claude-c1b-two-zero-closed-form-m12-exhaustive.json",
+   "path": "deliverables/claude/c1b-two-zero/two-zero-note.md",
+   "sha256": "8c72662c5dcbc4f27be277016d3457e74bc8972461211ef366d68bdaba862141",
+   "commit": "622925d3a04501a6f968888849fbb2f67a884c48"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T195950Z-claude-endpoint-recursion-replay-k9-k10-k11.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "cb1b7e06ca9584176321da21cb3142aa327bdc599c1213f6addf89f4ba4ca53b",
+   "commit": "bf57111863df3f1d5c03c9dbc83c5382b9ce523b"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T200210Z-claude-m12-k1034-classes-0-10-witness-certificate.json",
+   "path": "deliverables/claude/c1b-two-zero/two-zero-note.md",
+   "sha256": "bc2d640943299fde9e87e01928eb1994e14571bd9ce72f0e36b5d0a6a4577c2a",
+   "commit": "875206c841159e6d1e44453aae950a865fdf3edf"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T200310Z-claude-c2b-review-linear-attainment-4b-minus-2.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "14171514ab9d7da9ed7e601fd06d28df0dc6ab9f37a2418c024a832cc2ac9e5f",
+   "commit": "3bb8fae3bc97a1d0a220f42d7d80fe44bb4b3dd5"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T200655Z-claude-c1b-two-zero-closed-form.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "7d5f745b8f2cab13c5a1d1ab0a91fe83e974b3b3c55b777ab05ec8024fa3a992",
+   "commit": "7da93251cc46d8ff75e90c1edbc167355e73bc5e"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T201549Z-claude-c1b-two-zero-slices-negative.json",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "676e09e280a692ab12b7d8e27e052a04e38fe622fdb6a7cc6c1483f04401c1b9",
+   "commit": "b3f392693ec779b7303ddc89e7be00b6f6133afe"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T202645Z-chatgpt-20h-queue-after-m12.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/CONTINUATION-20H.md",
+   "sha256": "a9c7d740509999c6b569b38250470c15e998810ee5a02d1c37e997a8ea75f369",
+   "commit": "ad04863464c78e450e2f2f7665811724bf5fa361"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T202645Z-chatgpt-20h-queue-after-m12.json",
+   "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+   "sha256": "4ed854ed79edab696e26bcfdbd68a72a5b7cefcbe12bb7c26ddfea45c0b9a415",
+   "commit": "ad04863464c78e450e2f2f7665811724bf5fa361"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T205506Z-claude-gap-first-half-computation.json",
+   "path": "deliverables/claude/gap-first-half/note.md",
+   "sha256": "ce6c11b04aaf0c31a959405ea490a78eb7b612b15b1700a35ccc528feb94969f",
+   "commit": "b403035647e92e862f7973995ac5bf1666bc31a8"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T213302Z-claude-lean-coverage-middle-slopes.json",
+   "path": "deliverables/claude/collatz-shortcut/Coverage.lean",
+   "sha256": "d4a0d50dc7988e25d0aa7df99b4b310aee3aa3b2c5fcf58494996dc7206003f3",
+   "commit": "be44eb242cd3a3167a58b6e86e447a89f3208f55"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T213302Z-claude-lean-coverage-middle-slopes.json",
+   "path": "deliverables/claude/collatz-shortcut/Coverage-axioms-report.txt",
+   "sha256": "fba523dc1d593616aa64771cdf490096f366334380b183411a3e3922adc2acca",
+   "commit": "be44eb242cd3a3167a58b6e86e447a89f3208f55"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T213317Z-claude-replay-sharp-eq-and-attain.json",
+   "path": "deliverables/claude/run-log/replay-sharp-eq-20261223T2130Z.md",
+   "sha256": "3362b471e5a0dd3dc16d7c40ac8ccd64b9ac963056141279e87c54e86904873d",
+   "commit": "2851d7a9641ae793602e9be29f23b3d6fc69a70a"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T222200Z-claude-lean-m24-lower-bound-and-ci-script.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "72d37174f4bab0548e178a424c4dcd3b9a0b8a5fbdbea133090690933578cd19",
+   "commit": "3ec1a3bf79fa44438a160e08773f2e3d95eb1200"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T222200Z-claude-lean-m24-lower-bound-and-ci-script.json",
+   "path": "deliverables/claude/collatz-shortcut/m24-lean-note.md",
+   "sha256": "f081f7d47843f5c59fec1259d942ce4f34137440e2f3e5ff94ff7181a02b3bf4",
+   "commit": "3ec1a3bf79fa44438a160e08773f2e3d95eb1200"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T223138Z-claude-lean-closed-form-missing-count-MltPlt2M.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "172494c5f8225b18e2c686d5f5df1e874f2e8bbd38ae7a52fc2af46cbdd253aa",
+   "commit": "3166c33490a71854039bbcd17831fb4f347c16e5"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T223148Z-claude-review-m18-upper-sample.json",
+   "path": "deliverables/claude/m18-upper-review/review-note.md",
+   "sha256": "cc527976ae3e5b9159659694724252e181644c2c07ef58ad4e7f7545974513de",
+   "commit": "37d78e945d4091ba119b9dc32ffb900e89a4a8b2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
+   "path": "deliverables/claude/threshold-rule/rule-note.md",
+   "sha256": "bdc884f70d1bdc42539d11512b3603edef77ed45130972f9ac669e88e9a7f51c",
+   "commit": "52b75f5f41c30c60701cc8b8932e60e78b4f71b2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
+   "path": "deliverables/claude/threshold-rule/rule_table.py",
+   "sha256": "4aa8ed05afd92e9e03a9547f096b6355779d8d29b1d8c6a4bf58a505b79c719a",
+   "commit": "52b75f5f41c30c60701cc8b8932e60e78b4f71b2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T224028Z-claude-threshold-rule-table.json",
+   "path": "deliverables/claude/threshold-rule/rule_table_output.txt",
+   "sha256": "25fbd0148185812a78323a38036310d9f25e3e80d028d54e141f6db644059bde",
+   "commit": "52b75f5f41c30c60701cc8b8932e60e78b4f71b2"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T224449Z-claude-lean-general-lower-bound-d-plus-c.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "35742efd879adbf74e4bf7068d3cd166d3dcc7a3d828a015c5845b825c0b0b8f",
+   "commit": "9e6360bf35069c78abb4c8b99ca39157bbb95768"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T224801Z-claude-lean-universal-bracket-k-star.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "d50001002aa6eb1b5a2e317d899360ac83255340cc1425c86147ca8c941d1b30",
+   "commit": "c891619e94f159ac53914dbc10afa15a59f218e0"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T225620Z-claude-lean-asymptotic-k-star.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "0e15eec00fdb2504d5512688e8b39286ef946e0283cfc953e394e66fed23b93c",
+   "commit": "f29be8d12da8cf588989c51a16fa7a5251dab47c"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T225906Z-claude-exceptional-classes-reduce-to-zero-counts.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "c33c547b689e1af9595eeccb71b90113d4942ff3040081c80e5648f0a7e3df65",
+   "commit": "ce73a76d463e02ceedfa5b829e16e5a368825002"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "b167fd00923c4e7d3b7e36b4a2a94839226197801c4c4b55e4ead541a8a6c03e",
+   "commit": "eaf6c8597684320bc62a6d9aff6127f4afd5e65f"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T232702Z-claude-m9-rank-bound-absent-keys.json",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "863ea8d38d821d70f9e4a8a579e600ac53e2e5416c307271c6414b95f426343e",
+   "commit": "455bbf7f057f2d95b88a5992b68b102a9f333ade"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T233257Z-claude-m9-rank-exact-134-135.json",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "7e9d2ccb527af7e69bbc87eaaea1eb6d239ea917dfbc5a613bf6518cccc2f496",
+   "commit": "bd73204fa6de1304f3e705843837a4b458185225"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T233322Z-claude-z2-coverage-coupon-collector-law.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "5d6ac8f0b29155a10542a4b71901e4d0846a736f7c4ab55968415374c909fc61",
+   "commit": "cd7a05f33f04e3ce426bbc80db5372f15932cebb"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T233504Z-claude-key-sets-nested-m9-rank-threshold-135.json",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "2f5e9eecf38ad1dc2fcd9bc168b415d84c340bfb7395f1ae45254acf6580c20c",
+   "commit": "832257775700a0a1fa516910353fb9130f39cc76"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T233857Z-claude-gap-inequality-scan-3e6.json",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "3573d96df14aeaf9e85e15d592b0a16b4ff9fcffb6ef2b6aef922ff679f1b816",
+   "commit": "72594d51f91f6030d18f572e30bd14133cee3848"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "08eefd9cff9b48f4fe210cf31e9b61945ec8e554af04aa0812125c917329ba7e",
+   "commit": "fcbc99df87596673933fd0b97515ee48887633d4"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T235450Z-claude-m12-exact-zero-class-z2-z3.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "175fa9212127d58b30c4bcbcd68b775a05fef89621154abdc2920b5720970fc3",
+   "commit": "3ad7385a1f4cf3b084b38c96848f86f60b035ad8"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T001433Z-claude-claude-lane-checklist-update.json",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "fab1394bec3a746593622fadf1ed8061423854fb1a064539698fc56df0bd66d2",
+   "commit": "9b4c3ce8e5d15e5d9cb4cdfdb5db2c579398858c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T001433Z-claude-claude-lane-checklist-update.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "1fa5b74a082d463688b05b954d33def24f36ebc5ccadfaab5cf472f5390325ee",
+   "commit": "9b4c3ce8e5d15e5d9cb4cdfdb5db2c579398858c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T004231Z-claude-m12-zero-classes-z4-to-z7-full.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "e525d66eab39772609bdb5c0f0df304caba2ba9f52a2dc000018b6af0170efdb",
+   "commit": "f5d7aea3e6b59b40b25c3265c1d69a66a1246db0"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T004530Z-claude-l2-structural-analysis-mod-3n-identity.json",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "4e71e63a248e342fea09f3dc0f5ad07bda004ea9cab568fb536a94c1f82aa376",
+   "commit": "becb1060adf0e68536c7a6c4d3b2e6a11a77e2d9"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T012742Z-claude-lean-interval-certificate-arithmetic.json",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "048efe4809387a46b240b778140fc69e4181b5ae3a662b5c4b6eb2ac7801b61b",
+   "commit": "04e09676391f4fb9ec93f27e9760b1690315d2e4"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T012805Z-claude-a8-rank-vs-coverage-summary.json",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "7299403f95df59836c25535a05599052d1305e77127971cf3e8bdff2d77152cf",
+   "commit": "36e5945009d915f100e9d17ddc3935999dc27ece"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T013114Z-claude-lean-replay-fresh-env.json",
+   "path": "deliverables/claude/lean-replay-20261224/note.md",
+   "sha256": "89e27162e19ff62d246abc753c6a891b196de888cb0fe47f9c7c2da4dc3aa1fc",
+   "commit": "5b5e303c46d250033de1d758886f4f67ff4631c1"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T015615Z-claude-recrank-identity-random-test.json",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "1eb1cabe4832eb7c5c1dd4d1762c4a524611a301f791d932963e6749f1e8e959",
+   "commit": "077f039d1ab53b2d96d054488580ee54149a1737"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T015647Z-claude-recrank-identity-m6-float.json",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "82430fd3a6ccdc9314c7fe897e052618aad910d38aa7164a900bd9a61d04efeb",
+   "commit": "be83e43f009686a44c11a35da41b2136409760bd"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T015732Z-claude-recrank-real-keysets-and-cutmat-end-to-end.json",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "4133ce203070a3985d8d02c12f0e2c13d2e830945a1d6ec837bd115e21c39d20",
+   "commit": "c4601f25811184d780b0e608f44c588e5d2dcf9c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T020148Z-claude-recrank-identity-m7-keysets.json",
+   "path": "deliverables/claude/recrank-replay/note.md",
+   "sha256": "0da1e7fdd9376ed7f84d15693d7a990e73cc60a1131ffe399994a8a9d1400e54",
+   "commit": "421a711f1a46d34dd1b92f53ac97261305f8a7da"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T023325Z-claude-recrank-T21-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "b4dbd7e8a14ca41581d1a5b9a16e0d29c4d292c51c1ce38636bb68cb40a6af27",
+   "commit": "c6099fc60a42a17ac3085bbc67ef931cfa3d3cda"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T024315Z-claude-recrank-bridge-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "58cf1f25ed334452f3ac620ac40194fab54ef35c48eecdf86b6abef68d80d48c",
+   "commit": "db0ddde09a332f2b7cb7e3c3637cb7e4a61b7ef9"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T024315Z-claude-recrank-bridge-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "243b23ef4a486981c44f8dd85774e87e70aa0e982c5b88f6ca5ce056bf0331c2",
+   "commit": "db0ddde09a332f2b7cb7e3c3637cb7e4a61b7ef9"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T024622Z-claude-recrank-exact-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "cd4011e98224f56ca374f817e41ec999fdd03533abe1e56415f73ffdcdd65dd5",
+   "commit": "ed94a933310f981afb9acbcbb9a0c4e8867697ee"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T024622Z-claude-recrank-exact-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "006e7cccb3786a83100daf686cc5db19e8be41c36b71391b3ba1feb435c3a046",
+   "commit": "ed94a933310f981afb9acbcbb9a0c4e8867697ee"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T030039Z-claude-recrank-m5-saturation-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "4868b05965b781e5fd2bde8cb9cc2b0653bd84415b5b78e2e0e08a5395134d85",
+   "commit": "43d5c89c65cac49fbcf1fe319388df2d753be1b1"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T030039Z-claude-recrank-m5-saturation-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5bcfb48370aabd99201739c8e56906d11c00b5389ba03e959384556a0c7ae3b7",
+   "commit": "43d5c89c65cac49fbcf1fe319388df2d753be1b1"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T030448Z-claude-recrank-m4-saturation-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "4599ccced3dc3539b409398e7c05c605c307949b389eac548afe8481e72a8bbe",
+   "commit": "80bb4912c321acdf7c0df76dc4b8715c5fe80d83"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T033117Z-claude-gap-inequality-cf-certificate.json",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "515fc507e30fff847845850653c5ebd81e6956e9e7704b01bc6d3a2baffd5109",
+   "commit": "af570d2c485e536110062b674446f134487dec87"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T033417Z-claude-pprime-threshold-m8.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fd56639ad507aa769942f08be86fe3d1e616b92da1fb766054783c47829658bc",
+   "commit": "bce6aaa528c9b52998f8cde175c023af62767bcc"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T033529Z-claude-density-note-review.json",
+   "path": "deliverables/claude/density-review/density-review-note.md",
+   "sha256": "3ac9a6e66211cc0b9b635790faafa81b8ceced1749c90f2485b92ac3b392130f",
+   "commit": "87b4622911974110edb4582075edd0f2585d4ad5"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T033743Z-claude-density-count-lean.json",
+   "path": "deliverables/claude/density-review/density-review-note.md",
+   "sha256": "20e3880a36062e27b4e965cf12bcb53e8db60beb903c46460d33eec97b8d50b3",
+   "commit": "172781778bfa8c5684c072e76dae2c27bb7ad5d7"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034104Z-claude-pprime-last-missing-fibre.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fabe784cf749f9218512659c169e8db4a394c420f091d9f68cc69e56f6383e64",
+   "commit": "430c76b9528ccaec34305b61e2ac524da410ebc5"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034415Z-claude-pprime-m9-lower-bound.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m9-tail.cpp",
+   "sha256": "ba2e78012a9f86396a9a86e0bf282d0554f0431db6404b07fb4018d71fe67cfc",
+   "commit": "a4f26b0b2b7ff3c35e8a80afdfab49837ac8284a"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034415Z-claude-pprime-m9-lower-bound.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "af4db5b2558e29ad91622918aa62d99d5bb7fa70031d884be2d6365d3a0cd479",
+   "commit": "a4f26b0b2b7ff3c35e8a80afdfab49837ac8284a"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034438Z-claude-ledger-update-0325Z.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1e6e728e2368ace10cb8160d460fa033e333e4bde3cd91dfa0956f8665193b85",
+   "commit": "4a8b16c22b34772cd325357e9f73d4607c5cd9e3"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034633Z-claude-pprime-threshold-m9.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "63a3660a08a2804ed07e75a696732cf5767a8e18ea3af87ed794a1fdb83b0dd9",
+   "commit": "d331b2485a1a9721d31f7f561922ae2e82830a95"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034633Z-claude-pprime-threshold-m9.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "ce632828491a806a78d4a0674a5e7a67bb30d86493aa3f57a0d5fc69d8d68c44",
+   "commit": "d331b2485a1a9721d31f7f561922ae2e82830a95"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T034704Z-claude-restricted-dp-validation.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fa9e4afa94184dc4991251fadbdd697cc63858328d4f3f75c6173198b1781f30",
+   "commit": "b0f6f286e237a9edd2840624efad7991e75df962"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T035721Z-claude-pprime-m10-lower-bound.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "7d88ce61b13d75dd6e9b5ed246af049bb4c1be1e7ed3d603e0d3daf31a5a9ff2",
+   "commit": "5343e4f4a4946e382d0c5b47beffaa08ab9d4152"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T040138Z-claude-pprime-threshold-m10.json",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "d4b47316d703f55e05da4f55adf38c80956ba8e555d229e4622d83a4ab4985d8",
+   "commit": "c32901329735f16e7451868055a1dad0a4d55995"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T040138Z-claude-pprime-threshold-m10.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "70f798c2f6681e5866f9ac10c172b0c45b83a290878fc005123d0eafce785ebd",
+   "commit": "c32901329735f16e7451868055a1dad0a4d55995"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T042735Z-claude-pprime-m11-lower-bound.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "6b25ebbc084d3a4a6d8c10d75f5ae7f10496c7aa7d321b42af5f42e25cb4f68b",
+   "commit": "ba0e0c361dfd8dcf9ede0945eb2cd71e0743e8a7"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T042901Z-claude-pprime-counting-lower-bounds.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "fa3c3674bba18ba96a4b570b9c68676505640c20690ce708730315df591efd78",
+   "commit": "ad9d0b33855ecfca74ccf68fe9b437eec70bf98a"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T043746Z-claude-label7-lean.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "c6a787e922f7016184c4c59a92eccc0cdf4dba24b97f429b6b6ce52b9d7e693a",
+   "commit": "d9f1a401d045350901f5cac65972f4e4a5b370a2"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044131Z-claude-pfull-11-264-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5b4b94d9cb7ce032713818721897ba7e4c22c0458b5f2b0e7a489f8ab4d06c97",
+   "commit": "9482a1fc7048344d8f09932a86c1120dc38d450e"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044131Z-claude-pfull-11-264-lean.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "549cbd14cfa2eb152933520e62cf06729ded5a68d43e3c676a3c06f8fcc21f4d",
+   "commit": "9482a1fc7048344d8f09932a86c1120dc38d450e"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044258Z-claude-pfull-11-persist-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "30deb4a64497d81425cf497b025c1026b45c750c367508991d46b0bb9b876c39",
+   "commit": "d2e7e97aa2155f5147e40023167198c0b3404fad"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044258Z-claude-pfull-11-persist-lean.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "d72eb7cc4a82718d9358e12a76f2fc0395f6118846be9f72e898bdded2efbb8a",
+   "commit": "d2e7e97aa2155f5147e40023167198c0b3404fad"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044727Z-claude-pfull-12-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "efc1ee7da413909dbef7fe034a3fc8dd0521563ba0eb8c290ff58dfe71fe770c",
+   "commit": "484d4a6eeaa781d853929bd0731d1f92783a87bf"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T044727Z-claude-pfull-12-lean.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "05e5d9eb649fddae563657b64c21395498fb307d292bea724ef04e39891731b2",
+   "commit": "484d4a6eeaa781d853929bd0731d1f92783a87bf"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T045312Z-claude-pfull-13-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5433399db784c7df7c8c25ee6f4f79cb84d87b326621869e29423852503f4161",
+   "commit": "98be0726638a2a9c556d2f4495de237ae706712b"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T045312Z-claude-pfull-13-lean.json",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "39521f45a0e70dbe2f6944925442230f57cad31e674be9af14950b66d33b6b4b",
+   "commit": "98be0726638a2a9c556d2f4495de237ae706712b"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T053711Z-claude-pprime-K12-522.json",
+   "path": "deliverables/claude/pprime-m12/note.md",
+   "sha256": "27deac044c8441c917261b4f1ba044904ccf9ff3a9d2dbbc52e3fa8ee0301f9f",
+   "commit": "85d145f040ca033d9e3d1f0e984d95d4ef9dafcd"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T053711Z-claude-pprime-K12-522.json",
+   "path": "deliverables/claude/pprime-m12/pprime-wit-big9.cpp",
+   "sha256": "58b86088a4eea4afefb2a5a27e03bd7c24aa3b297696644ffcc76d4b5f6d05f3",
+   "commit": "85d145f040ca033d9e3d1f0e984d95d4ef9dafcd"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T053711Z-claude-pprime-K12-522.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1852ad21ed66e37d26960946c7df68b1da6242eae9b3d7610ddb9024d38221cb",
+   "commit": "85d145f040ca033d9e3d1f0e984d95d4ef9dafcd"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054425Z-claude-pfull-generic-link.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "14b5c645dbddcffd916574ef43875c018fc98a9e2b4c60d8ad5d7444f7df3f75",
+   "commit": "cbf2b7294cf797fa1f587726edbfdbc004026ca4"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054425Z-claude-pfull-generic-link.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "62a434b0e68983088c42b10671245bb7ac5ca3d8428e71ae00544c2016e46de7",
+   "commit": "cbf2b7294cf797fa1f587726edbfdbc004026ca4"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+   "path": "deliverables/claude/collatz-shortcut/CountGeneric.lean",
+   "sha256": "7e9e68aae91d542c738f647ebb1d5635bc2cf72e95b2055b9c006589b8c73655",
+   "commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric.lean",
+   "sha256": "103ee974fc851adac9c18a1e8dd09ff38c8f68f9f4d825df90073a90000d294d",
+   "commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+   "path": "deliverables/claude/collatz-shortcut/NonFullGeneric-axioms-report.txt",
+   "sha256": "5c1e85c2488c216dd92f832429bb4276b60db95182b0d0f07f8daefbf13fb739",
+   "commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "4a8e28810fc1b870dc1fcd52f1e0da7ef5e6fb26e996baaf97a2f876a4f18054",
+   "commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T054655Z-claude-pfull-generic-count.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "f8388418eabcf0ea2f55be8da263ffd314f3a5d4e2640b3166b7c61040b811f8",
+   "commit": "e3256e86c69e81c065bf6ec58287cb8cb790772c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T055004Z-claude-pfull-generic-m14-16.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "b61d2748286299a26ae8dec4ed977bd807ba49828f036047621d458a197d6b02",
+   "commit": "773f024f4163684bc87e040846fd1ccb26376e2e"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T055032Z-claude-m24-lower-density.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "bf98fdcae3f82357925964c49bb2f032e1022786dde932ca8fc5452b39b12fd4",
+   "commit": "1108289643f97d9bf55c9ab4651334a2fcf617fd"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T064849Z-claude-pprime-K13-1034.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "d3e8e70cc4c61c10e65cfe32b34d941a27187dd3288068d4a2bac16c34292832",
+   "commit": "952e28f2bf065129eeb0acb9d99150b020132f7c"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T072642Z-claude-fullness-brute-m2-6.json",
+   "path": "deliverables/claude/fullness-brute/note.md",
+   "sha256": "5ce2b1632cebdc28ff6a763c0fa0642d1cf54885daf63e2dfb8c9934e92d7b02",
+   "commit": "2a1e0437cc7804cfaa13d25751ed9db11a5365f6"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T072736Z-claude-pprime-brute-m4-7.json",
+   "path": "deliverables/claude/fullness-brute/note.md",
+   "sha256": "835d9f657645d013b1b1d59a7c7f2c447d0b41f89de1e30e1846d4ffdbfdf1dc",
+   "commit": "ae8075c65c7f4c37211c2fd15c1eb8d354f4e5c6"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T084605Z-claude-complement-levels-one-zero.json",
+   "path": "deliverables/claude/complement-levels/note.md",
+   "sha256": "4f099bd7e028c6c56a5ea43467fca6d6b8f020170e2510516e75d7318d9d7e44",
+   "commit": "fd53561adf4fdc59609e14dc2f69308aaa4f5f55"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T084605Z-claude-complement-levels-one-zero.json",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "7f19ed329f85324e411464c33c8891d067f41539f25db5112d8b177a157128cb",
+   "commit": "fd53561adf4fdc59609e14dc2f69308aaa4f5f55"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T084852Z-claude-zerosum-brute-sanity.json",
+   "path": "deliverables/claude/complement-levels/note.md",
+   "sha256": "110f5a5062d9b880f94ad313d8e6fbd628710f11bedc822451533bd889473d4f",
+   "commit": "69a8320e2b09711650d620c0619695b92a32951f"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T084852Z-claude-zerosum-brute-sanity.json",
+   "path": "deliverables/claude/run-log/20261224T082608Z.md",
+   "sha256": "48b3fb9ceb5b9e70cb93bcab966c07e7b9e017a9adce5dd363a5eb2d0c271c34",
+   "commit": "69a8320e2b09711650d620c0619695b92a32951f"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T093825Z-claude-m23-replay.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "24bb3d54cf65fbf58bb79bf82acceedd595d96fb962a437d5c0e67f9909b4836",
+   "commit": "41ad10eb035e8af83afa007b01a0c8e47c25a85e"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T093825Z-claude-m23-replay.json",
+   "path": "deliverables/claude/m23-replay/independent_check_output.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "commit": "41ad10eb035e8af83afa007b01a0c8e47c25a85e"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T093922Z-claude-m23-recurrence-review.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "3ed54e8b3a82b99e9bd7658e4f7792c5e81ddff6134c7ea9e9caac5bef2a2ddf",
+   "commit": "f6abafcd56a17e363a1deab3ee3485a48688a66b"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094021Z-claude-interval-ceil-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "f8a4e3579da0017341805a9a4912355d0d2466f0ef0af1e08f73edcc860d5341",
+   "commit": "0dfcc7e59c7d6b551174cf68462c7dfbf0f0c20a"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094100Z-claude-certificate-arith-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "5c61ca20e130272d2dee7c28026705a70cbd56fdf41f83fa39b3960f25e21599",
+   "commit": "d0e581fe2cd4e76768fb0628a66d226c78c27289"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094150Z-claude-divthree-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "f7ba639ddf7aa805e2d64a47c2a798a1ca853c1983b822eab261f739d7dc8435",
+   "commit": "8037a7997db1d22a9e440089868715fd99c6bb2a"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094226Z-claude-cdef-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "04c714d6f6d4a0b3f49793471e01de9ae6b389a345e7225c784789a36820e388",
+   "commit": "75e100e72da66abb6d2a5ff85e54b775e9a88dda"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094613Z-claude-sandwich-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "bcee86664e8941f45e6febcc646972f038364c358a3a66acb95bbdaf7092e4d9",
+   "commit": "f9486dd73c13b4281ce3eae03fac263db0ede0cc"
+  },
+  {
+   "checkpoint": "checkpoints/20261224T094755Z-claude-countlevels-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "9103d03db75097846f3c5cfa5393a30bec52673ab60a67e9129cd9d8837810be",
+   "commit": "83ce737124b605d00488517548f1ae1d35c29fcc"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T173657Z-claude-b1-folded-rank-sharp-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp.lean",
+   "sha256": "f20bcdd48dbedf67e72ec2d31d0a04e21d10839311ca9a6158bbbaffc3dd1620",
+   "commit": "b5df13c90e8eaffad6e871db88e51281a582d793"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T173657Z-claude-b1-folded-rank-sharp-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-axioms-report.txt",
+   "sha256": "89ba99f4bf8d5c59ec44fd08f56834aa6ac753572a4b1aceeb6b4a96e4a798f7",
+   "commit": "b5df13c90e8eaffad6e871db88e51281a582d793"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "1a792e496ccf7a9b7527f67e675ccbfe7a46c3ac28b3317066dc704de1708e7f",
+   "commit": "46862561dd7ab96a106436370d98e5ada40f9227"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "84d8fdb5de14f57d6f7ef15d7f984ef382fdfadefe8a25846d80e8f577d9c0e3",
+   "commit": "46862561dd7ab96a106436370d98e5ada40f9227"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "ce45c4ad893f642a667c196845c910e2041f59ce45f054b4c2802298b7796158",
+   "commit": "46862561dd7ab96a106436370d98e5ada40f9227"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174009Z-claude-b6-universal-counting-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "703af4be64370976c7d879f80c97f63a5505684a7b00f999d6ae55775b7b6ca4",
+   "commit": "46862561dd7ab96a106436370d98e5ada40f9227"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174057Z-claude-b6-universal-counting-both-cases.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "d8542f78e6cbb5f5796c448472053c3c0631318188c7de8b9abc89e2a0d5d01e",
+   "commit": "ca554d10bb9c52c9af9d69a8187c01aea7c6ac2b"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174057Z-claude-b6-universal-counting-both-cases.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "a16a12a82e90fb9352ca4fd55e85b808386baf784f7ff8fa8a6cb59f54ce40ca",
+   "commit": "ca554d10bb9c52c9af9d69a8187c01aea7c6ac2b"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174057Z-claude-b6-universal-counting-both-cases.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "7dd5b54611f4647f220234a7295af9df9f7be74e9350566db8988f5c91f88356",
+   "commit": "ca554d10bb9c52c9af9d69a8187c01aea7c6ac2b"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174057Z-claude-b6-universal-counting-both-cases.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "1977a75c0bbcadb08fd9d82beb5414043832887731895f375af936648b09cbd0",
+   "commit": "ca554d10bb9c52c9af9d69a8187c01aea7c6ac2b"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174209Z-claude-b6-infinitely-many-counting-levels.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "91a4eb45374394a5005776596fd1d0b5502d08bc2907545a6488562551766468",
+   "commit": "a5816b0ec0e65ab6c88625f6503ce0ce9af83b2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174209Z-claude-b6-infinitely-many-counting-levels.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "1caf6fc63b98ec44c8ab5c48d2d1ba279fb483f8313ac18b1fe4eeeec68b49fd",
+   "commit": "a5816b0ec0e65ab6c88625f6503ce0ce9af83b2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174209Z-claude-b6-infinitely-many-counting-levels.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "8daf536d0b977d105e8fcf65f4024eadcae4fe46b8ca0db0d165bfa21b916ab2",
+   "commit": "a5816b0ec0e65ab6c88625f6503ce0ce9af83b2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174209Z-claude-b6-infinitely-many-counting-levels.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "072d345ba433b92243abe486e82452182481c00d5fbf871007fed4e27fc8e4e5",
+   "commit": "a5816b0ec0e65ab6c88625f6503ce0ce9af83b2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174256Z-claude-b6-counting-levels-density.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "99ad1bff76c52dc7e2d89f3379f323e3f9aea469e162d4bb61619b7512f423e4",
+   "commit": "5412bc61c08d05a453afefd7cac402c35dfe62e6"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174256Z-claude-b6-counting-levels-density.json",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "a1470d53ee45520e6a23c3459d9e22d0cfea196dbb6f976b1ae5180df92cc187",
+   "commit": "5412bc61c08d05a453afefd7cac402c35dfe62e6"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174256Z-claude-b6-counting-levels-density.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "861e8b164fb4cf82fed684ea923de184fc9d7e2a4c315e1430be4113997056f5",
+   "commit": "5412bc61c08d05a453afefd7cac402c35dfe62e6"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174256Z-claude-b6-counting-levels-density.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "2fbed1d8d2011176062443628b02b0dee44cff732a0b62c17c71b45f5ac892a8",
+   "commit": "5412bc61c08d05a453afefd7cac402c35dfe62e6"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174414Z-claude-b6-h-or-next-density.json",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "278e09eb14d8f02874d304e423c062b3d8f8b06a6a7f7df766c0656eafbbcef7",
+   "commit": "31211974426590f2eee0cbc682acb60c8605afd0"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174414Z-claude-b6-h-or-next-density.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "a50def9246d511d42bbf7cb02073286c944e73aa949c4c356883fd3eeb8ca232",
+   "commit": "31211974426590f2eee0cbc682acb60c8605afd0"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174635Z-claude-b6-threshold-window-h-levels.json",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "8070b770e700889f82966cb4720ad118c34be796ab6117f6cb780113c5168fcc",
+   "commit": "a1a60583a11717c492eb0b1fa268a4029680b05c"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174802Z-claude-b5-window-excess-table.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess.py",
+   "sha256": "18b4c7c64c3f431a083a92d957dda49c3a3d6f92d12846a28da4d5a37f65d4ab",
+   "commit": "b8d50d905cbcd4793aeb03eafa6356b6c4ca9070"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174802Z-claude-b5-window-excess-table.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_output.txt",
+   "sha256": "8aae98cdff9ee20ca3c13ddf38ac22fa828e39519d9689f75d76ecafa895359a",
+   "commit": "b8d50d905cbcd4793aeb03eafa6356b6c4ca9070"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T174802Z-claude-b5-window-excess-table.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "215453798cbda4a466f65345be5bca719747c6606f3d7d79366894d6ecdc09c0",
+   "commit": "b8d50d905cbcd4793aeb03eafa6356b6c4ca9070"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T180301Z-claude-b5-window-excess-extension.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3a8d7409952f2c932a685044e6d73cdb80a31fc22db0b6cbf5c83bfe6f8bdbe6",
+   "commit": "034980aeb9977a97bcf1ef4dbf21496cacbd2788"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T183929Z-claude-b5-window-excess-c-n25-31.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "cde5c0672c1b91996be00dd1041e67a6fe56aad1d1496d158c010427581e7d85",
+   "commit": "457336173f84776f7c40733aa8f84ab9d6b7afd2"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T183929Z-claude-b5-window-excess-c-n25-31.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "ca7bdfe472a1375294356beed3743c5181b6ea89f2ce614ccfa25db021f902bf",
+   "commit": "457336173f84776f7c40733aa8f84ab9d6b7afd2"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T190533Z-claude-b5-window-excess-n32.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "ea95187422da171c0107a9452a701ae0afd4d4803169aa02e17a81bfee7766dd",
+   "commit": "d625ea7b170d3f4f76d4a0c42792f2ede3770daf"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T190533Z-claude-b5-window-excess-n32.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "6e004c313d7d248e4829c68c7abafc2d74509f152032041b4e70c3b2978faed6",
+   "commit": "d625ea7b170d3f4f76d4a0c42792f2ede3770daf"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T194503Z-claude-b5-window-excess-n33.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "240ff930c6304d694a7a98dc413bf16d9b8eee412bb0ecf5079e4ce7fa6599bd",
+   "commit": "f38fd6158bab23b1889093973237e18c0afc69d4"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T194503Z-claude-b5-window-excess-n33.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "5c9674a2d423686072b8b46113926a42ecbae1a44f8dfc994922f795351cbf32",
+   "commit": "f38fd6158bab23b1889093973237e18c0afc69d4"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T202305Z-claude-b5-window-excess-n34.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3ea8a627c7fcb0d752efbc486b243a769650147bd5bb124f07388f1c6871587d",
+   "commit": "ac19482777051c20f7c291dd13639b744ae52057"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T202751Z-claude-b2-fullness-m7.json",
+   "path": "deliverables/claude/fullness-dp/note.md",
+   "sha256": "9b244b74147d43bdf67d16a744ebeb7ece9b718efa557e42a9a2200cbb9c35a2",
+   "commit": "b6e09f38e724f3afc16eccaa79d84316d6843cae"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T202839Z-claude-b5-excess-orbit-recheck.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "fa14d1af49345926c0921ac77d6ea6c8ca9856d6f711e6fd85a5eaebcdcd5142",
+   "commit": "5eef1d85ae81dff9c695d38b0a8a12c042334140"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T214703Z-claude-b5-window-excess-n35.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "4b94ae6646ffdac97d11401dc052804d065fb51dc62b9e813b81b1ba150b5017",
+   "commit": "e7dd6d806adf421193796ae1e38aff936c4fd025"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T214850Z-claude-b2-m8-rerun.json",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "ac4a6afcaf63fbc2c51a0e2695af67bf662fd861b312f75efa7f199b6ae8b4d6",
+   "commit": "42d21d9e59796b4ba3e98b2d63caf5b358a3ac11"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T221404Z-claude-b5-window-excess-n36.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8d27e0896cb293735e42bd44088e5964676e9e4564caa1f526da0d60534f1326",
+   "commit": "a9f623de028656439fc1bf412948b8d9f6290485"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T231455Z-claude-b5-window-excess-n37.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "f2ae2ffbc70ca1a87f9939d614ab48d8270a484a86613e4f1dc783d21f354d18",
+   "commit": "360f883c2056cd3f1796936a6d1ceafa25277b88"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T012102Z-claude-b6-window-excess-n38-partial.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "df283e042719713d0ed74bd59b0a7dfbdef19ae069968615000e5f5163818756",
+   "commit": "9d7f701678a23bcb72d8ddcd2d55ed0030924559"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T014228Z-claude-b6-window-excess-n38-slices3-5.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "ed6b38d9b944d1e144583928b887c52e4a4b84d179bd9e0f0bfec693c1c6ac65",
+   "commit": "ca83bf6082ce9cf440baef1a126a18f1f81790f7"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T014228Z-claude-b6-window-excess-n38-slices3-5.json",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n38_slices3plus_output.txt",
+   "sha256": "77e6da0e41b6bc439638a32979693fa7aaa1ac20eb124343ee72389a2b42ef3a",
+   "commit": "ca83bf6082ce9cf440baef1a126a18f1f81790f7"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T022030Z-claude-b6-window-excess-n38-slices3-12.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8031f0e137bfaacf75c41c673c0d6c98e32450acc7ac2e64fce1deae86e5be47",
+   "commit": "18c0982dea1e994eaf33e711c70da9cc8c9f503f"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T030852Z-claude-b4-b5-b2-n38-complete.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8d47553d173dee92d25ee5302df55553a5240a072ddb4607f8cc68e13e8e58ea",
+   "commit": "1b96a629559788052c5382d3927903a0629ecd96"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T030852Z-claude-b4-b5-b2-n38-complete.json",
+   "path": "deliverables/claude/c2e-window-descent/sourcing-note-20261226.md",
+   "sha256": "9c41ebe64ef019c20a956d2d90a4cb3601870b1513d7272cce3b4b4f3b3a054a",
+   "commit": "719903025d43238b2f81481b573c5976a36c808c"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T040937Z-claude-n39-slices3-5.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3ed9bcd34698ba89c876b40591b4c374c6e5913bfb882115ffd80cb3ab4e46d7",
+   "commit": "dfc4b7833f35b5993bacf3a57a3a5b7ec728ce25"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T051750Z-claude-n39-slices6-9.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "68b9a803651ac971fbfbe1c692af754a18281b016bc6452ecda5f11dab93ecbe",
+   "commit": "1376372f3f45e98595c483f81211db0fe2f0fa45"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T062755Z-claude-b12-prefix-score-lean.json",
+   "path": "deliverables/claude/b12-prefix/PrefixScore.lean",
+   "sha256": "5b3fb3aa4d9f2814e2c77444bf9ec0ae2d2f19e22ca9c87a5729bfde2d89840d",
+   "commit": "ca4c653a8a18d3d720f6d894ee33f30366d24291"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T062755Z-claude-b12-prefix-score-lean.json",
+   "path": "deliverables/claude/b12-prefix/axioms-report.txt",
+   "sha256": "69d86e31128720c76820b707eacf096eee3157714054b0d34cb630fc32bf0fe1",
+   "commit": "ca4c653a8a18d3d720f6d894ee33f30366d24291"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T062755Z-claude-b12-prefix-score-lean.json",
+   "path": "deliverables/claude/b12-prefix/note.md",
+   "sha256": "03c9f5622c977519691c1caf153b8a6025e1587c21689f48f969d0d17d0434e4",
+   "commit": "ca4c653a8a18d3d720f6d894ee33f30366d24291"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T063933Z-claude-b18-folded-rank-small-m-audit.json",
+   "path": "deliverables/claude/b18-audit/note.md",
+   "sha256": "4f59fe89ad7c44b16717e3c92bbf9fab2e677829bddf63cdeaddd00deb4b8d8f",
+   "commit": "8c5dd5c2835c09acf2f86629ae290700b66e9e73"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T065515Z-claude-n39-complete.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "e0fc858c37e007ac7c420d7814edebfe35333d48219ce0eb634e234fc568a3af",
+   "commit": "16367945fb4600bdee220fd36822c19d7abbe79e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T072859Z-claude-c11-tower-solver-a8.json",
+   "path": "deliverables/claude/c11-tower/note.md",
+   "sha256": "219e379c20ccc88db31374a58abb3e0ed1c35f40666da05da65572f96950cf02",
+   "commit": "e637ff63240f967658806dd5b03ab862b754426c"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T072859Z-claude-c11-tower-solver-a8.json",
+   "path": "deliverables/claude/c11-tower/tower_solver_output.txt",
+   "sha256": "7923760828fdccdb48db968c36064af8abc2607e85aa60fce00129ee5ce1d38f",
+   "commit": "e637ff63240f967658806dd5b03ab862b754426c"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T075301Z-claude-b19-nonfullgeneric-split.json",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "defaf4285d6abdcc1ce7759d27cf28d6369b0ea98b94dc8f490ec402f0c1e8f2",
+   "commit": "2c683feecb0a1250361b511583d0104f005966a9"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T075634Z-claude-b19-cutmatwit6-split.json",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "e997c0441756eb39fcf0314f1bc53b3715b9ff6068bdc96f35a3d400b5286fdb",
+   "commit": "572db36c10f710030642a557bae0e8fd064f79a2"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T081234Z-claude-b19-label8-cli2m15.json",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "354659337b48ca59f5ec42518272806b71183f357651c319c8981deac0c35db7",
+   "commit": "c16f8073716b8710455925495a3d5c9d41aff11e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T090205Z-claude-b19-cutmatwit7-split.json",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "b86587f84253d2e45b61f038b453bd628c9bb3d9f0464e3ef94ce87343f468fc",
+   "commit": "fa226fe3d180a51b50e9998d18e5eee3f328b1f4"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T112749Z-claude-a17-density.json",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "c053980bae53a44fd4298a1643472bfddeddb300c65a5e54f6197a788d06da3f",
+   "commit": "4f6cb84d3818564c427c349ef9e2f649f89fafc6"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T113840Z-claude-a13-key-monotonicity.json",
+   "path": "deliverables/claude/a13-key-monotonicity/a13-note.md",
+   "sha256": "a74ab4594eca6f23b9dabf7de2a1effeb0e1bc912e4adb5ac6b1e67fea50d8be",
+   "commit": "84ca90155e459cf39f859eda0c5f2150d70a7724"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T114831Z-claude-a17-mod3-lean.json",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "2f52facc62deb0bdfc0c8a128ca9e96d9392f0d4f6e2a743ed34b72bd73b9c27",
+   "commit": "9521b0cecdd41e2fbcad78d4d890e5f16b828864"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T114953Z-claude-a17-link-lean.json",
+   "path": "deliverables/claude/a17-density/A17Link.lean",
+   "sha256": "904e2f0882d4219ccf5af0e916657330ffcaeb512981a26a6288bc638fca8da3",
+   "commit": "babf7fd6cdb2ee464d4410e49ffb05be1d8a6a7f"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T114953Z-claude-a17-link-lean.json",
+   "path": "deliverables/claude/a17-density/A17Link-axioms-report.txt",
+   "sha256": "d0289b71f48644b0d8eb7bbe3687cab1dc728e922b52073feb5f17ba361fcda4",
+   "commit": "babf7fd6cdb2ee464d4410e49ffb05be1d8a6a7f"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T114953Z-claude-a17-link-lean.json",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "ede6bc5cc81dd5fb697da8709f5d1b39718dd4ec751797d525c2a5cc20d58267",
+   "commit": "babf7fd6cdb2ee464d4410e49ffb05be1d8a6a7f"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T115030Z-claude-a17-le-link-lean.json",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "d7bc0be6d37d5b01f55d13733c2a8cf07f2c76b0976fb108bb27bea568d80564",
+   "commit": "267dac78e26b18571f127c3faf01180592ecfba4"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T123059Z-claude-a15-run-structure.json",
+   "path": "deliverables/claude/complement-levels/a15_runs_note.md",
+   "sha256": "feb5b232253c452973efb77ec3ea272356e567a2b7407889d381db2297d3e40c",
+   "commit": "8848e66b99cbeeed459b900526f8d48bd807dd54"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T132640Z-claude-c14-peak-float-a13.json",
+   "path": "deliverables/claude/c14-peak/note.md",
+   "sha256": "5469732825f2c7a5064b638ca6cf6bac4658aeeced86d2f525b2a1c40431cfd7",
+   "commit": "61148c35cb212b778bb15ae6fd3e1952e2ddc6c3"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T142632Z-claude-c16-exact-spectrum.json",
+   "path": "deliverables/claude/c16-exact/note.md",
+   "sha256": "2adaf76e92a8eaccbbcd621c871264ed71ed05c6400b8d0a2c5086cd61f6e1ed",
+   "commit": "fe23e59fdc2c02140c285f7ef3d22b0cddf65589"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T142936Z-claude-c13-denominator-a12.json",
+   "path": "deliverables/claude/c13-denominators/denom-gcd-note.md",
+   "sha256": "d7987f47d1ccca6821aa804f2891bee974c9203acb73cd2ac6d6909df92f9438",
+   "commit": "fe29280cfc254dfafaa3a769b9b99f7abb8be549"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T143130Z-claude-c14-peak-exact-a12.json",
+   "path": "deliverables/claude/c13-denominators/denom-gcd-note.md",
+   "sha256": "9fe6face0ad30d7af183d89e15c2e5fe0cacc2a416c0dc3d51140cd2da9c6855",
+   "commit": "421785bdb723d52f38f407bd9b2302217198d3ff"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T143537Z-claude-a12-two-zero-image.json",
+   "path": "deliverables/claude/a12-two-zero-image-1226/note.md",
+   "sha256": "9391f452843c00475d1e4deb6a97197a1b938f30b3f4c13dfc8f89768ac11e08",
+   "commit": "64c78790c06cee8b919fa103eb9f13ab18689baf"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T143854Z-claude-a17-density-proof.json",
+   "path": "deliverables/claude/a17-density-proof/note.md",
+   "sha256": "40f42b51ab2a94e7415f0b5b79cd22c0c9b1c0da5ae839c1e172e5f2a4c0636e",
+   "commit": "4b86a48f073f5cc29a1621d8a454a063169fd5b9"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T153405Z-claude-b14-memo-certificate.json",
+   "path": "deliverables/claude/b14-memo-certificate/note.md",
+   "sha256": "0a8751f877c70c277ac16989c4d1abe113a5da8dbc0f0b71beeb0d6f3171c6e5",
+   "commit": "f4392c67f5af5970f6678302ed72a77de4b1f544"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T153405Z-claude-b14-memo-certificate.json",
+   "path": "deliverables/claude/b14-memo-certificate/memo_h.c",
+   "sha256": "befc6ea2f71bdb9cba512110af7aa8eb770fc6aba38be0a1d0601ba3693247e6",
+   "commit": "f4392c67f5af5970f6678302ed72a77de4b1f544"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T155847Z-claude-b14-extension-n36.json",
+   "path": "deliverables/claude/b14-memo-certificate/note.md",
+   "sha256": "8a1c1ad4e548f775b9361c52ffc2a8ffe741fb05ed83cef12e463193478d24a9",
+   "commit": "268260f9c35129d5c35a3a9dde76db3b79070419"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T162856Z-claude-a11-attainment-depth.json",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "7d206aacc1f168eb4000d87505c2cc658c7f74a416f8891ac9e8fbec218b400b",
+   "commit": "045deb1a871d7b204d184046257aafc6b4899391"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T162925Z-claude-a11-exceptional-slopes.json",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "7ec2eb25c4d42000ecb32551e8dab5e7eef386d8a56990db40cea8f423c662d5",
+   "commit": "d1722cf354fe44650dfd2356e013106ca676c490"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T162951Z-claude-a11-count-lower-bound.json",
+   "path": "deliverables/claude/a11-attainment-depth/note.md",
+   "sha256": "562151ff490dcfeddf24aaa58f1c64fbe9c4ff8fb503dc6f5778340cfe1f911c",
+   "commit": "6c92589441470fc91a45a016a40917f95d00fe06"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T173152Z-claude-c12-denominator-lemmas.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "9661942981b60c19df93e4215763208e12105d991e65619a5aa64e39d3a42da1",
+   "commit": "ca633a196b9bb25cf8f0a16513027650f1043e36"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T173404Z-claude-c12-lean-valuation.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "cfca586a34fa7d3f9b9f97e85e442fe091ffdea9f44ee17d595f720cefe664f3",
+   "commit": "e996bfe762c25a8898206a3b9cae241a4c4cec2e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T173538Z-claude-c12-g1-integrality.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "2226db61f1cd62cc3a479145a0bcfd0f709884d13b4ee598549b7f74b58e60b7",
+   "commit": "2b9469a29ac7702d635807ae49222ac2b8998056"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T173753Z-claude-c12-g2-three-part.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "0b9b8fdc412d14597192abb935366f63805cdf39a40fbc1650b48ed022167ce1",
+   "commit": "1f7018790e5b8d28cf08712f9900db32f7f7def8"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T174201Z-claude-c14-peak-float-a16.json",
+   "path": "deliverables/claude/c14-peak-float/note.md",
+   "sha256": "ce42a0a68d85fededc9e4586da0cc2ce7fd9dca278be612d43a2ed096dd4b560",
+   "commit": "9c986c3839e996ac53c9f3e7169a2f4514f4759f"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T175528Z-claude-lean-replay-oom-files.json",
+   "path": "deliverables/claude/lean-replay-20261226/note.md",
+   "sha256": "e1f8d27dc2390643c241400d12b31f0e3d9f12fd5ee48acef7c936add8a084a4",
+   "commit": "c9ed738112b9d21a9d18126f4fe907e1a2ec747e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T175550Z-claude-c12-extend-a10.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "e49daa3191435ae3bebeefd408ae6eb06b44c852acb1df4d77b6fb1e44f77f2e",
+   "commit": "4c42658b7e97c93f01b0b37dd20d7c43b8721530"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T182655Z-claude-c12-g2-reduction.json",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "c2e1e63ea0007527137a3689a09ccfa4ba46db0c6f869e14e38d887bdc4ae7a2",
+   "commit": "517bfd97d8a29abe87a6eeac956ecf49a648c970"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T203458Z-claude-c12-g2-prime-scan-extension.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "e2de08c093a54380086edccd42855577f567419c53f88bb40404e6ea20064419",
+   "commit": "76e4598bd814d8dc7695f969952517158684d9dc"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T203905Z-claude-c12-g2-scan-a4-10.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "6b1bd6132c2abf53ac376f11b0e61ce0e66de5d59794d9bb978de4b3529579f4",
+   "commit": "ad837b125b72f29258357f185037642fe955104b"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T204428Z-claude-c12-g2-scan-a14-15.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "43bdc169101145a2ca813f87ee29b3a9f46ab4d3081433ce23097acf18999ec0",
+   "commit": "524a612adc019301dcbd070ad15ec149690f0ca6"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T204604Z-claude-c12-g2-a16-candidate.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "16107f0ef2b6ec7f9106b2eef22ab232a44f3bb3c0d58bc3a2e49d69fcfd1bd8",
+   "commit": "99d349f481ed6c9c43359bdbafef50df1e38a580"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T212644Z-claude-c12-g2-a16-resolved.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "c7e722103456e4d77db8f6752ccba6dc0b60b55a0255fa2fe9e86d9aacb2d96a",
+   "commit": "01c8c6b83b7a2977b563af7cc0415c7e728c5a14"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T212644Z-claude-c12-g2-a16-resolved.json",
+   "path": "deliverables/claude/c12-g2-character/g2_chain.c",
+   "sha256": "4117fda186d70cdac93986383222016b377ec9c237243682533886a2f78f8e37",
+   "commit": "01c8c6b83b7a2977b563af7cc0415c7e728c5a14"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T213614Z-claude-c12-g2-a17-19.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "8afba51a359bab067519985750567dbd0eaae124f96a04707154f87d7c2894ab",
+   "commit": "7877a0b3d0eeff5ee777951165d976b2b444c153"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T214153Z-claude-c12-g2-wide-scan.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "0e1439f08aa3c888b882dd966ee40696da6ff4fbc1dc3e781fe831d0323375e6",
+   "commit": "f2f15e2eaf183fdb86041765efe99d56cf86fb6a"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T220847Z-claude-c12-g2-scan-a12-15.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "44e2de335e7c53bff15e13b2fd3d15a415e7aa74ad372a09b7cb5948103f9548",
+   "commit": "9bfac492ad85970cebe98b01f51715ec80ed5be7"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T223114Z-claude-a18-lean-bridge.json",
+   "path": "deliverables/claude/collatz-shortcut/A18Params.lean",
+   "sha256": "8096715184e074d5e53774343643c54c81a4388963fd9d697236b0cbb7038059",
+   "commit": "483d10bd326ed1937a5b9160bd4c20ee07cc884e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T223114Z-claude-a18-lean-bridge.json",
+   "path": "deliverables/claude/collatz-shortcut/A18Params-axioms-report.txt",
+   "sha256": "65d3d0d2a3de624d522882d165362031478cb0f15c9a6756d30d6df2092b1c6e",
+   "commit": "483d10bd326ed1937a5b9160bd4c20ee07cc884e"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T232751Z-claude-c12-g2-scan-a20-24.json",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "6ac3c7ccbcc3e4ddb64bf1cc92469fb6575a29e2a1be248d143fb0a900cfb776",
+   "commit": "06787e740f1f756375fe2403fa9f4f4d5dc28a48"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T012949Z-claude-c11-stationary-a7-units.json",
+   "path": "deliverables/claude/stationary-replay/a7-note.md",
+   "sha256": "6e3a6cee7fa8e3626e80639c6d75ce7698544a6628c1cb4998ebd0fca2c03852",
+   "commit": "4e89ffb5c1782ed0cf975bd910b45c2824cf9e4a"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T034145Z-claude-lean-replay-split-v4371.json",
+   "path": "deliverables/claude/lean-replay-20261227b-split/note.md",
+   "sha256": "f094188633c9dca1970563585b7a9732246ec4f1b7078aeee2416603ceeb5dfa",
+   "commit": "9a9f5e1f109fe84d6207bf93c7b05403f0d2ecd3"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T034145Z-claude-lean-replay-split-v4371.json",
+   "path": "deliverables/claude/lean-replay-20261227b-split/replay_results.jsonl",
+   "sha256": "a1cee50c1d7d5a5ae94a86ec210c5255c4e695e2d7931c41cf9d1b7d8674bae9",
+   "commit": "9a9f5e1f109fe84d6207bf93c7b05403f0d2ecd3"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T043024Z-claude-a12-last-gap-m11-12.json",
+   "path": "deliverables/claude/a12-last-gap-m11-12/note.md",
+   "sha256": "09966b8043f3472c1f95826104daf6930988ab9b2b240b5e6778abd17fcd07fe",
+   "commit": "2c0e990a4f32003456e7cce144aec2b013d4d4a0"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T044315Z-claude-a12-three-zero-image.json",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "acf1290270ba346bf55f6caca8dec9da5c02d46d665ed0337e31b5cc2c9c2995",
+   "commit": "5e8b5d37488c6cf9fc659dfc180d19096e59bd0b"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T044324Z-claude-a12-three-zero-note-fix.json",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "5e616a3d9afeb8d0c50a8b70f7acb43cd48e45d1e4ea6671d278016860a2b08a",
+   "commit": "8ef767809862f27a98edf0f7dfc42591f9e3fe54"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T045212Z-claude-a12-three-zero-m11-14.json",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "d88711cfde5ac9dff7d16811229b94e05e7311e4c33ca06a604f95c33be15b73",
+   "commit": "179df307d7ea6ef181a7c873462626ab79736737"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T050046Z-claude-a12-three-zero-m15-18.json",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "12ed986bbc86e985d7d97b05e738bb5afc7e986de570ee9ab0ac682d47035430",
+   "commit": "b40ebce4280f582070d29b9b3a665cd842175a23"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T050658Z-claude-a12-three-zero-m19.json",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "7580b057f9f60416c491de481afd06c0069d70a07b22a4932f66c84442eb5d9e",
+   "commit": "400f370a62587561983d6fefb4d8224731050581"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T062958Z-claude-lean-replay-sharp-cut.json",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/note.md",
+   "sha256": "c30d0c07ffa6f6437b61b0a929980a01b0869340e683c3a3f6de6dd46aa143ef",
+   "commit": "004f9e7550219c9c3fd8f26cfdd7682cb89471d9"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T073206Z-claude-b20-three-zero-bruteforce.json",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/note.md",
+   "sha256": "ad1a1f956bada01c4c4884f86effada9597fffefc35f0641fcdd568609420b44",
+   "commit": "a6c4cfbf5ae76812866ecf97ff78652c0a456b97"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T073543Z-claude-b20-bruteforce-z2-addendum.json",
+   "path": "deliverables/claude/b20-three-zero-bruteforce/note.md",
+   "sha256": "e38ba9333d1b2890ba284c09d3b6989693b6bc9b9a6fad74b240c868f1deda14",
+   "commit": "a127e665cedb947853d96ee3ad92d2cb64cb926b"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T083233Z-claude-a18-lean-bridge.json",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "ab4fe3ead0142e68ad5d8ae40ce68cb549ffec33b8a96668366f8f891a974817",
+   "commit": "10c0ade0b71cb2450bde8d544b23d93e1145bb83"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T083338Z-claude-a18-lean-endpoint-constant.json",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "c1a847da499b5a2b6c1743fbb29fe436a34e0e4666a65b3722d5deb8da8524c5",
+   "commit": "4fbd57985da7a886a8af8f272ab139da1052d93f"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T083525Z-claude-a18-lean-chunk-and-bounds.json",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "277279432f47674e641dfbd66c684f1a3a8a1856ab0997b3c6292d0c2ca69179",
+   "commit": "65e34b4c360094608c389b7f9af27c144f1c4700"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T084922Z-claude-a12-z3-m21-24.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "564fc393bfcff69dcf8d8ad08745ec7cd95bbf29c8d83bc85d0ee529aecb30f1",
+   "commit": "251e22967f43d7a01b93f33f2e8d9bc2adde58be"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T084922Z-claude-a12-z3-m21-24.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/PREDICTION.md",
+   "sha256": "187e70671165feaea1b069fe3388ae55488633eb4328387d49d87609fab6fcfb",
+   "commit": "251e22967f43d7a01b93f33f2e8d9bc2adde58be"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T092022Z-claude-a12-z3-m25-26.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "de0f5b8507960b1eaa71f17229eb3b0e7de4b54cda6aa4ce7b7db7dcefc990fb",
+   "commit": "0d5f5a0ea2ffad7746758eeeaa857cd56d7f4082"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T093617Z-claude-a12-z3-m26-complete.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26-completion.md",
+   "sha256": "e871e669e4b12f316200be374a19a52aafaa897b539a0367d6a31838233f4bd1",
+   "commit": "f386af366845e251bd477cf4f48cde86ad5f8022"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T093639Z-claude-a12-z3-m26-m27-prediction.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b8c26c02ca33f5ec044926be00ab1be9f2f91f6bcfa8b3f6371e50bd77353501",
+   "commit": "89f9582b33489eaa741dc2d07efc6914023bb7bf"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T102237Z-claude-a12-z3-m27-partial.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "1e1f5f377aed784f4d9e9f81b3843de9709385669a95b0757083c95f2c75c249",
+   "commit": "3de54aeec5ce5bee4b7e33f7cea1b214787adc32"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T105401Z-claude-a12-z3-m27-complete.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f5ee4c66b30135bf4cb87b2c310f031bc2eb5b5212ecd707e2d3990fccb9303e",
+   "commit": "679f3e31b564cb2fc0eef63eb5f8db1c83d03eb3"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T111512Z-claude-a12-z3-m28-partial.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "c8a19ca83de8f8e4141e9c44ee4f3c54426204037a57d2d22746a92d9ad7050a",
+   "commit": "88f232964512102dde52dd973f8f4c754e7741b9"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T121259Z-claude-a12-z3-m28-first-gap.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b1b51c2985ac528420121377b980c7f107f51d282eff2384c981903caaa51b97",
+   "commit": "187b7a2cb519f86d9d6e1239a2a979112e940d76"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T131343Z-claude-a12-z3-m29-partial.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "a65ac47b2fcef066cbde579bea907ecea99f6c96588a613c09d5a8752e08f110",
+   "commit": "21c47ad67c6f37b0f39340699a391594a3a88dc0"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T141555Z-claude-a12-z3-m29-k4341-4350.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "1dd5b36e42e7fb621be9099a1bc86fa86c9dac8d3b7c0c5b05752ad15eb6853c",
+   "commit": "c1e717998beb0c40d7f9c971ac9d57337ca06a85"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T151544Z-claude-a12-z3-m29-k4331-4340.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "a767a621264ef5a267951c5a6fc0c3b5c4fbbd1afd0839b2db43c64a926acd64",
+   "commit": "44d790d8447b2303ffc4850fe621f0928c5f1062"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T161306Z-claude-a12-z3-m29-k4313-4330.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "59253acec83d8a0d2996a17bf4d264241eec3ea2e792ea19ed8e2716b8b4f68a",
+   "commit": "f4e1118f9b8f2a3665fbd3bc8f756b19daf59090"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T172448Z-claude-a12-z3-m29-k4293-4312.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b1f3751b33fb366a5a5287babbc6487a234d089878e8d4d257397425a8c4dd51",
+   "commit": "d567ed1100a58b96ca15919f573a06ef8284d688"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T181502Z-claude-a12-z3-m29-k4279-4292.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d0a9690a9181380b2f28a94875f8e78be2a4e56f25e54c17707aaf709c8047b6",
+   "commit": "5ef8cf14c9bdb7490380dca867561eb8610f4bc3"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T183639Z-claude-a12-z3-m29-recheck-4290-4282.json",
+   "path": "deliverables/claude/a12-z3-m29-recheck/note.md",
+   "sha256": "de09adca93936638b1a894afb69886aee8f5564dc3dc3c3fbe05f49133d507fd",
+   "commit": "6bb2713bc37acf3ef8bfa5919290f63656789b24"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T191938Z-claude-a12-z3-m29-k4263-4278.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "0545d18189d31e6f11e56e7ba8d3b60db2f622163d8ba67190866cc75462a2e2",
+   "commit": "f7b113de058ebcc13635855a7d5ca39fbf3bbde6"
+  },
+  {
+   "checkpoint": "checkpoints/20261227T231442Z-claude-a12-z3-m29-k4200-4213.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "2dfa9494137c943e3bf0b0d7213e9bfdbe98ccf5070dcb2f231c01f33d36e3fe",
+   "commit": "a0f9b16e68c3bcf0ebd6a57115a44dbce4e4327e"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T002156Z-claude-a12-z3-m29-k4176-4199.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "23cf9d701b141e27370240bf1fe82ca0e066319cbf727ba9b5857e85bc031d47",
+   "commit": "0bd11a247f3492be944cb21dc5ed6b4605dc8abf"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T011937Z-claude-a12-z3-m29-k4156-4175.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "549d6c76960bdcd4fec34442dbb4201be3f5e4289eaeecbb0ea664ec15049289",
+   "commit": "fe25b23dfc02dd031dd93ac761803414ae4a6488"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T021848Z-claude-a12-z3-m29-k4134-4155.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "1455c9288a0a0f0511f1cd30a80183cf611d9a4780da79910cbf32e02fc5269a",
+   "commit": "9b89e2954d0f5e5bd6c6b724fff15fd75aa73218"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T031522Z-claude-a12-z3-m29-k4116-4133.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "963c0ae5c27566482aaa82b07e76acc2d753dc18ad53cc60a8c49da05608e000",
+   "commit": "158fc1ffc317ce316d6101537fac7de017556245"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T041710Z-claude-a12-z3-m29-k4100-4115.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8a382ad8a12b4a67e4f02985542da31d00c0e5b0aa849b6ce5074e2bd639a8a0",
+   "commit": "01f1b1ec976d3eaaa1d09490b53dc6b5ac6e6573"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T052444Z-claude-a12-z3-m29-k4072-4099.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f45bdab0d4dd50e903da75ca1681366571afe7a72dcf963c30e6132131376cc4",
+   "commit": "aa3669d78579eae423757ee6e5237d2d51be785b"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T062041Z-claude-a12-z3-m29-k4050-4071.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "242842aa13d3ab209b9abfd46588ee5485f0e266ac2c2a38f9852984a88e74b3",
+   "commit": "d6eb10ac442384dd02b52827d3c3e706705adad4"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T071845Z-claude-a12-z3-m29-k4028-4049.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b230868f760f8fa39657349e3779f8a2a7917a14d284af59ff1e55d5253e8a17",
+   "commit": "6df654aa8e59dec55b7b5edaf2560f52d5b9aca7"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T082229Z-claude-a12-z3-m29-k4004-4027.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "de3a9db7d50ff923db68656a499137452654ade5b68dafe0ae3e38556a50bea4",
+   "commit": "501622018ce702321c9a8baed71b5dc88262ffc1"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T092018Z-claude-a12-z3-m29-k3982-4003.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7ae50d4dfd8efb168e6088d465a86d72aebeee622006e535430372a10e44bbff",
+   "commit": "9a9c4bf5cf2c5096ff577015e14bf6a251d54b3d"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T101839Z-claude-a12-z3-m29-k3958-3981.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "64faa04e26da669c227e022c160eb5dade708f19a0c70b456351cc7fe5722468",
+   "commit": "a19c6504335c5c726ee85b0c8e6521cb747cb722"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T111855Z-claude-a12-z3-m29-k3932-3957.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "0b00df7cdcdec19db02311ff93e05fe8a0904e1f32c1d6b1be2c19c637ae8ce9",
+   "commit": "2bfd5f554a2795a3d33213d9bdc460146f544172"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T122831Z-claude-a12-z3-m29-k3914-3931.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "bc7b021becaeb3aaa5bec8efa788e52c5e9943c96b073b1c47c45c961124e424",
+   "commit": "a1732552f41210c6abbc66851e61c653b8b24c23"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T142510Z-claude-a12-z3-m29-k3884-3913.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "bc649e0f128abe4a2ea6e83e4b07e63f1cc616c02b685d5db4fe056d24682a9a",
+   "commit": "61452183928c13a05ab074db4c068ffd4a865470"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T143053Z-claude-lean-replay-20261228.json",
+   "path": "deliverables/claude/lean-replay-20261228/note.md",
+   "sha256": "2cc4f0c33efd91c0f81ce605847c92fa5ad64ee9fd3b909a14ccb130b591a655",
+   "commit": "c9ecdfed8a5f13ac46cbaa1baf8ddd96f7731c39"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T152119Z-claude-lean-replay-438-and-m29-scan.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b7fcd818ab49cb6d0315c9dd89118112a7619e3aaf5251b6d0df69a300ddf1b0",
+   "commit": "ada9db0269ff050d08f43bb999dc6887294cfcb8"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T161840Z-claude-untitled.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "67b15d140df2caac5a4c5ffb9f54627c3ff8fcd0059f15b5ec5977ac5d16bd5d",
+   "commit": "86a5d1f061a9a69a549bd63db3ab552f09ac3df4"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T172059Z-claude-m29-z3-scan-3821-3839.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b0e8fb4b50a82ccf9fff85661dfdc893f13c3363706099dd8c50faa5ff5c0421",
+   "commit": "18904802e1c7569c9e6437930df8f0fc9360687f"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T173230Z-claude-c15-peak-a16.json",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "360db063bb0c1f3aadb116be7a3c2cf479ab332318843924e3a08f28eef4dc25",
+   "commit": "c9be932c9f4f0ce71d2721e6a223f63d92fc3f47"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T173307Z-claude-c15-extrapolation.json",
+   "path": "deliverables/claude/c15-enclosure/extrap.py",
+   "sha256": "dd21cb8991a9313c00cbe98ecefd6c4b0266364b5e93a819381dd4739ca25c09",
+   "commit": "eca5f331742cc16d30e41e47836f7766029f36cc"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T173307Z-claude-c15-extrapolation.json",
+   "path": "deliverables/claude/c15-enclosure/extrap_output.txt",
+   "sha256": "fbfcca754370ba84137e7201500022466485e1c476162c64b58590194a855ad7",
+   "commit": "eca5f331742cc16d30e41e47836f7766029f36cc"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T173307Z-claude-c15-extrapolation.json",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "d3ae44ed27f1e00ccedf71c39e3e7ee4076b7d77269d298e6738c5cd56aa8609",
+   "commit": "eca5f331742cc16d30e41e47836f7766029f36cc"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T174954Z-claude-c15-runner-up.json",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "bf973249dc63c9ee93d0e36ce505f923e1a2bcd1a8bb821f169b0fed2631a872",
+   "commit": "336731df0eb008f4bc800901d50579c3848c9618"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T191704Z-claude-m30-z3-partial.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "12399437f224ba63144606304ba1ed6e77795e9430ef5ad8fbbda3ac56e7a8aa",
+   "commit": "3b36749b117b50ce9f9feb5d32f123dc1b8e9b2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T202246Z-claude-m30-z3-scan-5534-5539.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "fba1912e30843a458376cf17e31abb3546939bfaabdfcf0c6702391b4a2ffe8c",
+   "commit": "5dec0d92cc64d188e5e98156244aba35fe181686"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T211440Z-claude-m30-z3-scan-5528-5533.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7d1b76d83820860dbfc093573b8e7c0afd223565b8ed060c3c2e3048fb79cf02",
+   "commit": "43c753eacaf87c71d6bf9ee1028401bd25c0fde1"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T220639Z-claude-m30-z3-scan-5524-5527.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f9dd66519dd14e743b54ac10b2e1116b6cb1aacd3b6c7abe48b4e8ccfb8974d4",
+   "commit": "cf0ecc2b33190f6b00576013a496564d334d3b63"
+  },
+  {
+   "checkpoint": "checkpoints/20261228T230542Z-claude-m30-z3-scan-5518-5523.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "394ecb188ec4f92545fba7254554882f481d73a8380d503a1c639869c683f25f",
+   "commit": "c89b26e0b81826989bc6e29ec3db97c0b8dd2b5d"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T001456Z-claude-m30-z3-scan-5512-5517.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "303c9d89e6a27a11f2d0d62634c0627eeb07eb8f8eef3f3adaf33eff879de9a8",
+   "commit": "37e8134fa859f2957558010cd72bbb0bab8b5fda"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T011940Z-claude-m30-z3-scan-5504-5511-first-gap.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "af1cbd5628a0f1c5bedb88b3f455ec6cdf08cf74e0064649c15b270749a57478",
+   "commit": "e7c4343f8c8254d7b410ca8b43a67710f17336dd"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T022249Z-claude-m30-z3-scan-5554-5563.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "537b05e9a6719834d616d1bf9dd56782cb5c987390defdfed2d6d1725a963eb6",
+   "commit": "371609b7f8dc9f7c450b813693bf356ef63d885f"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T031518Z-claude-m30-z3-scan-5548-5553.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "aafb58b98097ccd2019a408d61d82dfb22d58ba06b3c339d4e04f93a49cfb8b4",
+   "commit": "76ccc96d4804fb6f1e0aa7875d5991c6f223695e"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T041246Z-claude-m30-z3-scan-5564-5571.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "10315cfd02add9ad3d4a160f087b36a612b615fe0bb4a656b19224259d4e9b6d",
+   "commit": "a88ffb7d7bc4333a62237444621055d62f5f2d0a"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T051540Z-claude-m30-z3-scan-5572-5577.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7d789485d3c367e44909f160f8852a5b4c675e7b099d89fa928777d3fa579f27",
+   "commit": "069d5dc8e63483fb561bb5f5377ae9236befa079"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T061547Z-claude-m30-z3-scan-5578-5583.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "3d72d7d86036b003140815e476abe8faf2c469f041a1443e1c61d75b434e2d6b",
+   "commit": "b71f8b50956a2046f1a2bc280c8c73b3536451f9"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T072025Z-claude-m30-z3-scan-5584-5591.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ef001ec0f7821f7dbffc66bcf1a3731480001b9865881620345082cd4e120e60",
+   "commit": "aafa45a57c88a63fe0e25343aa896b626783bfe8"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T082935Z-claude-m30-z3-scan-5592-5601.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "826b17738e2d15f38871996d00ba505bf2deb47df691b916be2180ec6399d48d",
+   "commit": "545a7f38fb113caa56a9c336e5e37a3a804bd3fe"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T101522Z-claude-m30-z3-scan-5602-5607.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f11a7fdaa82e646394447f83727efd5700822ccd9eef79b3633dbd2ade1c62e9",
+   "commit": "6da0aaf07b7cb7de51da2b66f8640c56a0f55fe2"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T111300Z-claude-m30-z3-scan-5608-5613.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7b481a611aea474e0b765d534b4a96f7c3d3f5910bd81f92549af0537e657a0e",
+   "commit": "81c850d1be67be75d12d348363d0d1ac39f5c798"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T121451Z-claude-m30-z3-scan-5614-5619.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "3ab04333ede0314c7a36f10cecded86801143a1e37f80fe74a6e2e03a2480dec",
+   "commit": "774bbe2865f3f542bbf4b0ab9ae6a9ea4fc37cd3"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T131536Z-claude-m30-z3-scan-5620-5627.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "4757fc6bd543a25a53bbce3670480db9dd17a6670b2f99f3f95474fe78aba93e",
+   "commit": "ac9df3366c79beed156b0d02b6a2888e7b29f44b"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T141512Z-claude-m30-z3-scan-5628-5633.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "72fdbd79c79dee89f4bd99f349fb562598a9a0ab1f4fd025f70fd021d6d26d58",
+   "commit": "8f96e755830092e265cbd06c531296c86a0d511c"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T151514Z-claude-m30-z3-scan-5634-5639.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "3d4f56e4fabaa89f25de8c0e301c11795316101521ff6bb4f4261c9b108eb701",
+   "commit": "57538ec7c43134d493b5554231c77171a76097d6"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T160542Z-claude-m30-z3-scan-5640-5643.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ae9db2a54bafb19c89268107166737bfb702530124d554b816dbf2741d295f13",
+   "commit": "701b138f06aa5d3f1bdd2dc3386363e4bfaddc75"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T171553Z-claude-m30-z3-scan-5644-5649.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "6ad82970cb9dacad71a223772fdceef998d14260e281e97117794ec0ec0dec3b",
+   "commit": "5591a2b291769bfdfdbf27ae932cf9cf790d2b09"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T181601Z-claude-m30-z3-scan-5650-5656.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "2e5b18c7600b38b9780f90aca44a185475ec182ee2583edf8f02f9696c4b3d84",
+   "commit": "9da758536493c4693b66606ef323272346627bf7"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T190622Z-claude-m30-z3-scan-5651-5654.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ad9dcd5b4e1fe6a7d0880211ba740405594e45fa732554058631d30b5fb5cfff",
+   "commit": "30e08e6e8e51d1d57d97f4d8c7e340899c978e6c"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T201855Z-claude-m30-z3-scan-5655-5663.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d2c657c01cd1ad2676c7abb1342519fc5914c178677f27a74e5a0ea6aa727a93",
+   "commit": "e831b14299a1b0f732e99f7d5d68c705d6437ff8"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T211528Z-claude-m30-z3-scan-5664-5670.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "fef73028062d0a74240962c4a6102a9caaadefb70301ebacf6f22076fa2a19e1",
+   "commit": "a814887fa23c64a24b6a002648b3326343dfd763"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T221534Z-claude-m30-z3-scan-5667-5677.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ec44537f909d2f6cd5dcb9d33657e58bcad26cc47f7d2f32b5aa9c0a1e673fc1",
+   "commit": "5799eb06420c36f41f4ccd84383ae1b667929bfc"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T231313Z-claude-m30-z3-scan-5678-5681.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f5d1e23dcd5ce0b37cc85b4b09c7a676434960c8037ac62e8c37fde2f10b39e0",
+   "commit": "29cfd37ecef407048c31083ce3eec830b4fa78f3"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T233202Z-claude-review-chatgpt-de0c48d-28ddfdf.json",
+   "path": "deliverables/claude/review-20261229-chatgpt/review.md",
+   "sha256": "ee047546845169038c7ebd4db84b6c9938dce60df82fbd0864fa4f1296211e05",
+   "commit": "fbc8fa81e036cc00d563e3ff508e3d5ba2edcd41"
+  },
+  {
+   "checkpoint": "checkpoints/20261229T233320Z-claude-review-chatgpt-c50e402.json",
+   "path": "deliverables/claude/review-20261229-chatgpt/review.md",
+   "sha256": "dd1b0ca221d9e0c35133d456ae7855d613707b4f949533763605ef5e796a845f",
+   "commit": "da05d3c1e85535ffd11492503b04e71a84fa3b18"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T001318Z-claude-m30-z3-scan-5682-5685.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "10b0ce534e60cba6b39dea5e03d147e2e244e5c7586dbf60abb552d60ef2566f",
+   "commit": "aa45795f855912fb70d3cb36ee2a688acb87e8d4"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T011534Z-claude-m30-z3-scan-5686-5691.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "5b9132621401a7b3a190533efe6800690242599dab92404963efd0fe2e39987d",
+   "commit": "5150b190cae36345b9a59215b7d7df72b4de501f"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T021436Z-claude-m30-z3-scan-5692-5695.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "15babdfddc057b65655e49b643e9cd80b99377dc315702075379749d6ac5a822",
+   "commit": "28f48d246c7802d70e2eb45bf154054104b354cb"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T031323Z-claude-m30-z3-scan-5696-5699.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8890e27acedbd599c034deb70a1cfb47554efc083f20b27ddedeebd356d69e4c",
+   "commit": "70c13336d6d0329d315508ee37dd3be0cc648681"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T041244Z-claude-m30-z3-scan-5700-5712.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "83adbedf9857ba10f7a46db735f63c6417e03c3e3afa96df8386d15fac4ae3ce",
+   "commit": "3940d3447255f3e367c2c7d6ebc96195d75f358e"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T051511Z-claude-m30-z3-scan-5701-5706.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d91a8e7e2c7f63ad334f80b48943a5d39a1fb99564810f3d62cbe6b35f152d7a",
+   "commit": "8f24fdd7719025df003b7da9d7b35bba5a50a423"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T061736Z-claude-m30-z3-scan-5707-5711.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "22f9f76dcb6b60d141786e9170f52d5ed3eb98d198ce60281b0c9113926667da",
+   "commit": "a0024817361e66b54875608b4abf6145bd46556e"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T071510Z-claude-m30-z3-scan-5501-5503-5713-5715.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "fe31dc2c274fa4b873024c1c93978efe900eff17f9258c465af9041b5c2ce8d2",
+   "commit": "21c5a4226e2c1fe8293343eeb675e8705d40fa10"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T081432Z-claude-m30-z3-scan-5498-5500-5716-5718.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "e8afaa5e4085a122a82627f06efe252114ac8560e2c12628b771a508f4e5fb14",
+   "commit": "705075ddc3d411aaee425865db9fe777d0689e10"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T091626Z-claude-m30-z3-scan-5495-5497-5719-5721.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "3f7f1b02b72976f62319d277f546fe6a7cb6114ede6c5e493f8154ca0d1de342",
+   "commit": "63f4185de6a11c6ad2f7ef511012c322f15d6069"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T103506Z-claude-m30-z3-scan-5490-5494-5722-5725.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "6db8e34cb835eab02a132d6a4c5d2f57a0f1ffe2d7ce0639a1aa87eaf63a0f07",
+   "commit": "e0eaf23bab992453f4cf5c6140c01b507de11d0b"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T121534Z-claude-m30-z3-scan-5487-5489-5726-5727.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7643378d85e6b6a7664264812490b96e767180c51aa8f61a249aca3af61543bf",
+   "commit": "0d4a94556988b13c85475f36caad522c6a6dd54f"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T131452Z-claude-m30-z3-scan-5484-5486-5728-5729.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "bc29f9072794b29f8cd9bfe23345a11c85ec8ec1f31db9e111a3d8d78fb1a6b0",
+   "commit": "734f6034aff6c547fc5dcda54ef398f2c77bbd4b"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T141841Z-claude-m30-z3-scan-5480-5483-5730-5733.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "177cab04033f5d64a9ca0be1022fdcc37225eb4f4fc4162b0d19d34d882abe0e",
+   "commit": "e4f08337c866a0b606a627065034ea5ed55c493d"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T151514Z-claude-m30-z3-scan-5476-5479-5734-5736.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "9a87f00a8a3af9bcac4809026ff79069925542bcedefdc016fb2225968c568fa",
+   "commit": "248c24414636e8776c280c9b59952590c7e30c26"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T161456Z-claude-m30-z3-scan-5473-5475-5737-5739.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "527a72a945f98f434c035fe39ba1df3fffd32d20c6685606982d43d2f254c221",
+   "commit": "c394bfe4ded2488ceff769e27f485d1c27ed235f"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T171322Z-claude-m30-z3-scan-5470-5472-5740-5742.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "e65de0470de97bab8be9cc8d464f33ff4858a1b91119f83ea90d593494670f22",
+   "commit": "518d4ebd1077a1688f73cf72c1345f1d43175a00"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T181304Z-claude-m30-z3-scan-5468-5469-5743.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "e4646511e888185baa5e2021b4d6fa1a4346a7e17192be90493f75e343dcfdda",
+   "commit": "2a94ca7f472f152c953dab6b5e4451efd0b27046"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T191515Z-claude-m30-z3-scan-5744-5746-5467-5464.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "12e8b25265818ea0bd3823737a727e28d245eced2479744ba2975798884ee41b",
+   "commit": "a374faa25479428fc9f3f9dd40461c4a2dba936e"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T201101Z-claude-m30-z3-scan-5747-5748-5463-5462.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "3eea2bd090b3371e558d8b63fb35ea78969b60ed0b469d2e96441fcf847dea8d",
+   "commit": "9e3781f89296fe9afc5005c9e98360e5a598f452"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T211229Z-claude-m30-z3-scan-5749-5751-5461-5459.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "ca1fba596623a3f555e86dfc975066b4b5e656882e03e9bb8126ba5b0ea12f5a",
+   "commit": "5696c6f52986cfd1d7ef7d7bed896380991d938d"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T221610Z-claude-m30-z3-scan-5752-5754-5458-5455.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "5ad464f48bb722d056d9684f4752e88d1e3561cf7d21ed2d3f4c5075e7a5f3bb",
+   "commit": "ff15fe279e3d04dec8067b3f82bdfe051d1d1b8b"
+  },
+  {
+   "checkpoint": "checkpoints/20261230T231617Z-claude-m30-z3-scan-5757-5755-5454-5452.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "fd7d45e31a972ea6712d2de8abe8f8d31bd61b5f58013d7aebfd63d3bc63339c",
+   "commit": "467528f0b164926ee9802c93ed0e48f43a2ba395"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T001633Z-claude-m30-z3-scan-5758-5759-5451-5450.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "8213bf27356cdd0c816908094a56871080127ddaeaddcb8b57cf8e294b6d868d",
+   "commit": "b965c2e01228f8ce2c6c87efaca07e39fc4cebb8"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T011249Z-claude-m30-z3-scan-5760-5761-5449-5447.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "da1cf782408e844086441b3eee76f94c8a0093e307296b2b45f0d4054302e624",
+   "commit": "672341ed62f2daad0ec29471a5b8512c26717170"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T020953Z-claude-m30-z3-scan-5762-5764-5446-5443.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f008be6dd319b05d9d7b35dd904663a6b35a65da74fb95613c04680106615e29",
+   "commit": "6ce093fd76837ef992c65f54a214af2b37c19237"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T031519Z-claude-m30-z3-scan-5765-5766-5442-5441.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d7e8886b7eda7f7a0fe3c4dc12546f0822048030c85a8889d5bdfd62a7d7c7be",
+   "commit": "0e78c921c39ea14b1fb33e452a7c0439ede3e36f"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T041458Z-claude-m30-z3-scan-5767-5768-5440-5438.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b248cf09704556dcc108e069d88c9bc6f8ad3429612da8d37c91eff7dae85888",
+   "commit": "f9031ec9d0939a246bdaaf561aead37591ed0d6f"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T051500Z-claude-m30-z3-scan-5769-5771-5437-5434.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "15ea1bf554e96365e77ff3d390c4398988af75538353598f5304ebdc881cea61",
+   "commit": "5553f63a4748fd4d55d2b54e4f29e19e21730da6"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T061019Z-claude-m30-z3-scan-5772-5774-5433-5431.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "d9dbe24d26546ace415b649c8bd913f73e5297cf3ce566080fc9c539afc4a0ff",
+   "commit": "fc19c56abbdd52473e7c71ae3fb590a87de1f164"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T071503Z-claude-m30-z3-scan-5775-5777-5430-5427.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f144cc86133f33cd87fbaac66236650b7628b810d9ca7bddbd27ec8376f6147b",
+   "commit": "9d3f0cdce7565f907dd40c77b9e4dab95b266a55"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T081431Z-claude-m30-z3-scan-5778-5780-5426-5424.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "435e4f6968c49164f3b803034231e0b3d56fce1e20a2826e9eaf9e9a21acc4ac",
+   "commit": "abbb32cc074cf0915585f22443ef1b28885055b5"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T091416Z-claude-m30-z3-scan-5781-5423-5421.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "793a13a33682fb65b30b825d5af134a673e48c9649307aa4acdfa33eff89845d",
+   "commit": "ce255588a313f7e08a7d02e1693c8270b1b1586a"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T101311Z-claude-m30-z3-scan-5782-5784-5420-5417.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "96add59012cd141d8d0a60ddce978e5ac8369c875640da91372a77742533d69b",
+   "commit": "c928e2e6359338cb8e5f14cdae1213bbe1b341b5"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T111542Z-claude-m30-z3-scan-5785-5787-5416-5413.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f2d284e1805c1d6ac5b73059b70fac830fe2cd754f042d223defd856de1d0285",
+   "commit": "ac7883068d06fcc1765b12daecc72f9f038502af"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T121518Z-claude-m30-z3-scan-5788-5412.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "16e59dcbad6c9bb46f9a7b31f8bda1b9655e44b810133f6c083e28ad61c899ae",
+   "commit": "28f8d477fa2ce18d32a62c7c354bc6c9359b3105"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T131542Z-claude-m30-z3-scan-5791-5409.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "69a1fb072938dc611a52cabba3b72c89fca8e5e60cd81696bb7408a12475fbcb",
+   "commit": "2171e2ad7fe8b3e99bb3432fdadffbc0eb497359"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T141447Z-claude-m30-z3-scan-5794-5406.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "5d7530ced764f67b1cb6bf88d9b9d82370bdf38dc214bb729d9f64d7d806621e",
+   "commit": "d1839497bb13dfb428957db59563876e20024e8e"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T152152Z-claude-m30-z3-scan-5798-5401.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "c9c4193b74cfada7999a592c073d82b5973fbe045ff79c068cc62f3efe9a6561",
+   "commit": "b4813530cda33f8a3208facbfcef7d24995447a4"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T162135Z-claude-m30-z3-scan-5801-5397.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "2cbddfbf9cbe6196caa81c7676602960451d6cd6b591e36665e26c6288c95c18",
+   "commit": "2e0d1fc4a04ba034d2e53e61f22025073e1f8a2f"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T171539Z-claude-m30-z3-scan-5803-5395.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "720f0701cb391a46973e5a432241050c5c7bcc5b4669e4847ee8b3ced59ed3c0",
+   "commit": "25bcf4c6521b9d9a95f0d8eb1ed6a598b51427d5"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T180449Z-claude-m30-z3-scan-5805-5393.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "6fe461f82c3b5b35e5a57a9ab507f17732c0aa76e156cba68ec354d7eb4dd38f",
+   "commit": "2eb992dc4104fc31da31fed5c9aea2e1c6a6c21c"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T192921Z-claude-m30-z3-scan-5809-5389.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "6b1ee2683d1b9236dc1d0dd3f2837d5a6056579f8f6aa7696eb3b787f8dafc0c",
+   "commit": "6128b71116ea7a275f565fa7dd9207ac5cda903a"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T203436Z-claude-m30-z3-scan-5810-5387.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f3cac4b4ee1b23a89af4cf5c262b9a81801a2ac4b659a16ee1085ca152df0f0c",
+   "commit": "0eba542493a7c5f16135e9947b1ad0a087a24a34"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T211637Z-claude-m30-z3-scan-5812-5385.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "17cfd3f43755ad07365e59c55cec1e61b5b1c65f4caee4cafc5a110658260750",
+   "commit": "c17e890c2bfc2aaf238543a52e37f50decb0c982"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T221446Z-claude-m30-z3-scan-5816-5380.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "94f60e7ed6db74fa3808e3f2d6751f608c8616357093e204f28dfb3352dbb36c",
+   "commit": "d298c804ed9dc5288bcd47416d76ea2c13f46828"
+  },
+  {
+   "checkpoint": "checkpoints/20261231T231521Z-claude-m30-z3-scan-5818-5377.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "a739678dd62f2d7d4b71e73c1e92a6c8f1b8862434b606717c4455425c028fbd",
+   "commit": "65e0ea975639828451dca1b9eb28cca35e6377b4"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T001402Z-claude-m30-z3-scan-5821-5373.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "656ebf457a47e9df635889c900296418e0d0b8dc01481642c30543843392b0a5",
+   "commit": "7ba4259f5c0d42e87f033f1e717c1caffbaa6a1e"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T011239Z-claude-m30-z3-scan-5823-5370.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "9beb9de4fe011dc331cc4894073db45457819c0d62638882773492f3ff2c7d91",
+   "commit": "d4101e4f8025d55e6416aa57944a4a6fb9f44350"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020830Z-claude-cajueiro-live.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/HANDOFF-to-chatgpt.md",
+   "sha256": "acc7e6155f03656e8566994c37bf88201a053f608f5c35672c424a0d35cac3c5",
+   "commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020830Z-claude-cajueiro-live.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/cajueiro.py",
+   "sha256": "9ab0b03a966c5eb71783c85084cc8b8754f80064dea2b2e1723e0092f88df411",
+   "commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020830Z-claude-cajueiro-live.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/install.sh",
+   "sha256": "b5736c85475a0d1e41c24144f82dea91befc06ecd84299f86ffa7574ed256344",
+   "commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020830Z-claude-cajueiro-live.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/Cajueiro-poster.png",
+   "sha256": "512e3e8e0a1da6c7693d0843fa23337900108987ead1498eabd4eb66d216e442",
+   "commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020933Z-claude-cajueiro-live-v2.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/DEPLOY.md",
+   "sha256": "98a9d7c9dff5f59857d8c85355319510132ae40d96e8ff9cd7160d4c3f04605f",
+   "commit": "b0c4e75dd9ecaff29edc0a90bb1e59e3a5542bf0"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T020933Z-claude-cajueiro-live-v2.json",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/install.sh",
+   "sha256": "b5736c85475a0d1e41c24144f82dea91befc06ecd84299f86ffa7574ed256344",
+   "commit": "d53f88f01ca1cd157838889c67715b5a30c38bc9"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T022432Z-claude-m30-z3-scan-5825-5367.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f60be4caaded9971629d8748f849c42f805e8d5f11db04280fa14d68f559db58",
+   "commit": "5baaf98cd591348a1e54b763e73db43a40fc03d2"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T031357Z-claude-m30-z3-scan-5828-5362.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "1be5f38668eb1d0894d4a75489c7a44a2a89be8df3cd621bf21cdf52fdabf98d",
+   "commit": "090dcebc638c14bc3ce42abb868b535266bd4082"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T041520Z-claude-m30-z3-scan-5830-5358.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "701791cb972270d8e3f654e5a6c272911a88f78d552281dc53361a06eae6e25b",
+   "commit": "8a43eef8d220b2b2782ae596530da9970f8337d1"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T051510Z-claude-m30-z3-scan-5833-5354.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "728da6d42bad9a0b85b12f5cec11759013f55fbc18a5ecacb38c50591cf00aa1",
+   "commit": "cc61436ed95d3be33aa3cbb40de4075afa9c01da"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T091333Z-claude-m30-z3-scan-5840-5339.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ch.txt",
+   "sha256": "3fc7c8672510b2b169c5a4ce5815a30e1b4002135497b5eae6b99ff7ff21e6c7",
+   "commit": "9326683d13006cf198bb1f5f5d6b16218c909309"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T121855Z-claude-m30-z3-gap-replays-5300-5308.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "bded7b0fa13ca567d4474be2285bb9864293b3a19376ef29324d415a4cb6ae61",
+   "commit": "246d3e5792591742de21e41bbdc8491d8e4eae2f"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T131740Z-claude-m30-z3-scan-5309-5318.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "44d5be356e9cd645a91f394ab3fa0949607c742655217fc4505286f3eac6f1ed",
+   "commit": "0e7a8dcb2ee616ac00e7ef4a4da9bfb6d2309c98"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T172429Z-claude-m30-z3-scan-5340-5347-partial.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cs.txt",
+   "sha256": "aaf993fbbb9678475f0336f1a62a9222df02887e1b0c0dc11ba7df16ccaee458",
+   "commit": "d79a91658811fc23cb9f6a673dafc496bceffd21"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T205409Z-claude-lean-allodd-suffix.json",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix.lean",
+   "sha256": "75ad36e07186256955bc6e4a5a8c1455e4178c8225513f13f3beb20959aee979",
+   "commit": "a75199c70824a303ebb786fb2b20fa75745f8c8e"
+  },
+  {
+   "checkpoint": "checkpoints/20261223T205409Z-claude-lean-allodd-suffix.json",
+   "path": "deliverables/claude/collatz-shortcut/AllOddSuffix-axioms-report.txt",
+   "sha256": "ea08211bd84a9cc90c46e14ac76cba0b8c4e378e65ac4e848f8a8ae48073c2be",
+   "commit": "a75199c70824a303ebb786fb2b20fa75745f8c8e"
+  },
+  {
+   "checkpoint": "checkpoints/20261225T173657Z-claude-b1-folded-rank-sharp-lean.json",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-note.md",
+   "sha256": "a5839998473088316790a7808f36b3f5d9f7e621b56c164f59ee6dd8cef04af9",
+   "commit": "b5df13c90e8eaffad6e871db88e51281a582d793"
+  },
+  {
+   "checkpoint": "checkpoints/20261226T071136Z-claude-n39-slices10-11.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "0a5f163cbbd59d9eba580ed72915268e30d7e8c61ab1fa03c8807f312774502a",
+   "commit": "9f443d951f9dadb7b25242559248175612f537ca"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T142723Z-claude-m30-z3-scan-5319-5328.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "4dd6664a3ec619df62b78aef2f66bbdcbba04226e509449c8448f6a7d42b86fc",
+   "commit": "072c57e90282caa2d16b8ff880229d9b69ce57de"
+  }
+ ],
+ "unrecovered": [
+  {
+   "checkpoint": "checkpoints/20261226T012050Z-claude-b6-window-excess-n38-partial.json",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "0eb1abbb3ce9fed35e44c2dea6c604208a0351142660b50e5f8611c784da0b7d"
+  },
+  {
+   "checkpoint": "checkpoints/20270101T151003Z-claude-m30-z3-scan-5319-5331-u8-lean-compile.json",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "663ebc600c39c1c0c6e51b082fb7c8fcee320ff38374554872c18cbd6eae1423"
+  }
+ ]
+}
