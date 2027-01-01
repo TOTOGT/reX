@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T04:15:20.105771+00:00",
+ "id": "20270101T041520Z-claude-m30-z3-scan-5830-5358",
+ "items": [
+  {
+   "bytes": 86470,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "701791cb972270d8e3f654e5a6c272911a88f78d552281dc53361a06eae6e25b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 508,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cb.txt",
+   "sha256": "61c9491953d0bccd326db74c47c6c806b7a6ce93453315365137ec370ebc0ea1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5831, downward from k=5357"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5830",
+  "k<5358",
+  "gap absent from full family",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "8a2f29ebdff90d1dd8ce7c98c93c56a17a4ff318",
+ "summary": "m=30 z=3 scan k=5829,5830 up and k=5361..5358 down: missing3_exact=0 except new gaps k=5361 (MISSING=901659406) and k=5358 (MISSING=335063539). Gaps now k=5358,5361,5363,5505 within k=5358..5830. Same author, not independent.",
+ "topic": "m30-z3-scan-5830-5358"
+}
