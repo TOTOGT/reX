@@ -12,3 +12,5 @@ Second replay: Attain.lean (commit d860639, written by a parallel Claude session
 - STOP 2026-12-27T21:13:43Z: finished 2 items (k=4260 re-run reproduces gap 434695881; scan k=4234..4246, new gap k=4239 residue 355019048). Reason: ~55 minute budget reached; no tool error or resource limit. Lean not installed. Unfinished: k=4239 re-run, scan below 4234 (in checkpoint next).
 - STOP REASON: time budget (~52 min, 09:26-10:18Z); finished 1 item (24 k values, k=3958..3981); no tool error or resource limit. Lean unavailable (not installed). Unfinished: scan below k=3958.
 - STOP REASON: finished 1 item (m=30 z=3 scan k=5788, 5412, both missing3_exact=0; ~50 min budget 11:25-12:17Z, ~40 min per k this run; no tool error or resource limit). Lean unavailable. Unfinished: m=30 k>5788, k<5412 (in-flight k=5789, 5411 discarded).
+- work: m=30 z=3 scan k=5332-5339, no gap; checkpoint written.
+- stop reason: finished 1 item (8-k scan batch) after about 65 min; no tool error or resource limit; next k>=5340 in checkpoint.
