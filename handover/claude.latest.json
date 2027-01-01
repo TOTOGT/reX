@@ -1,6 +1,6 @@
 {
- "latest": "20270101T172429Z-claude-m30-z3-scan-5340-5347-partial",
- "checkpoint": "checkpoints/20270101T172429Z-claude-m30-z3-scan-5340-5347-partial.json",
- "checkpoint_sha256": "a5267d459ff567180cd676c43c841f5beb3f9a3f69ef1a7520a3435108bc63a3",
+ "latest": "20270101T172648Z-claude-review-chatgpt-cajueiro-not-merged",
+ "checkpoint": "checkpoints/20270101T172648Z-claude-review-chatgpt-cajueiro-not-merged.json",
+ "checkpoint_sha256": "1ca100f733ebbf9d706649fe641e646c327bd050f3fa5270e9350545b866047f",
  "branch": "claude/work"
 }
