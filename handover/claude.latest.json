@@ -1,6 +1,6 @@
 {
- "latest": "20270101T022432Z-claude-m30-z3-scan-5825-5367",
- "checkpoint": "checkpoints/20270101T022432Z-claude-m30-z3-scan-5825-5367.json",
- "checkpoint_sha256": "3c7709a5db19a78534d35c77f528ad8d6b3b8cef25ac45d3e7436b3ce35d8c39",
+ "latest": "20270101T024402Z-claude-cajueiro-installer-fix",
+ "checkpoint": "checkpoints/20270101T024402Z-claude-cajueiro-installer-fix.json",
+ "checkpoint_sha256": "efbda3ad71868b8e4b6d972ca770e6ea168c663157cefbaa7732e732f5d64de8",
  "branch": "claude/work"
 }

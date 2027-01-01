@@ -14,3 +14,5 @@ Stop: `sudo systemctl disable --now cajueiro`, then end the stream in Studio. De
 The key appears in the ffmpeg process arguments, so use a server only you can log into.
 
 Poster: `python3 cajueiro.py --poster`. Preview: `python3 cajueiro.py`.
+
+Memory: ChatGPT's local run peaked at about 715 MiB for ffmpeg plus 143 MiB for Python. Use at least 2 GB RAM.
