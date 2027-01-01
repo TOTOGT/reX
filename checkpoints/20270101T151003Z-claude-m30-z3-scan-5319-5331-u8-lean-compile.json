@@ -2,27 +2,27 @@
  "author": "claude",
  "authorization": "",
  "branch": "claude/work",
- "created_utc": "2027-01-01T15:09:31.515555+00:00",
- "id": "20270101T150931Z-claude-m30-z3-scan-5319-5331-u8-lean-compile",
+ "created_utc": "2027-01-01T15:10:03.320388+00:00",
+ "id": "20270101T151003Z-claude-m30-z3-scan-5319-5331-u8-lean-compile",
  "items": [
   {
    "bytes": 489,
    "class": "public-ok",
    "depends_on": [],
    "note": "scan.c output; finite computation, range only",
-   "path": "deliverables/claude/a12-z3-m21-prediction/m30cm.txt",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cn.txt",
    "sha256": "bb02bed20d2866918cd7936517bb1586ac45d16759cc8e578ededd9ac6488039",
    "status": "computed",
    "vctx": null,
    "verified_by": "none"
   },
   {
-   "bytes": 2107,
+   "bytes": 2434,
    "class": "public-ok",
    "depends_on": [],
    "note": "adds k=5319 replay",
    "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
-   "sha256": "375c21c41b757995c67e5da418e4df4389b8bd84d53d7149bdad56e3d6fda51c",
+   "sha256": "663ebc600c39c1c0c6e51b082fb7c8fcee320ff38374554872c18cbd6eae1423",
    "status": "computed",
    "vctx": null,
    "verified_by": "none"
@@ -62,7 +62,7 @@
   }
  ],
  "next": [
-  "m=30 z=3 scan k=5322..5328 and k>=5332 (about 12 min per k per core)",
+  "m=30 z=3 scan k>=5332 (k=5319..5328 done by a concurrent run, see 20270101T142723Z checkpoint; about 12 min per k per core)",
   "Lean now installable in-session (elan + Mathlib clone + cache get ~5 min); use it for B1-type compile work"
  ],
  "not_claimed": [
@@ -71,7 +71,7 @@
   "Full(k,m)",
   "mathematical fidelity of U8 statement"
  ],
- "parent_commit": "7228c0943caf12d893e9f1a07a824d576601a8fb",
- "summary": "(1) m=30 z=3 scan.c k=5319,5320,5321,5329,5330,5331: gap only at k=5319 (residue 1059958344); no gap at the others; k=5322..5328 and k>=5332 (except earlier ranges) not scanned this run. hit.c replay (90 fractional bits) reproduces the k=5319 gap: 0 hits over 25066502019 triples, 2 ambiguous triples exact-evaluate to 762345296, not target. Finite computation, same author, not independent verification. (2) Lean toolchain installed this session (elan, Lean 4.38.0-rc2, Mathlib cache); reX collatz-shortcut dependency chain compiled, and chatgpt U8ProjectedFull.lean (600a13e) compiled exit 0, no sorry, axioms propext/Classical.choice/Quot.sound only. Settles the earlier could-not-check for that compile only; statement fidelity not re-derived.",
+ "parent_commit": "c66a7ebfec7afab7f9c83ae49a6377302371458f",
+ "summary": "(1) m=30 z=3 scan.c k=5319,5320,5321,5329,5330,5331: gap only at k=5319 (residue 1059958344); no gap at the others; k=5319-5321 duplicate the concurrent run 20270101T142723Z and agree with it (same code). hit.c replay (90 fractional bits) reproduces the k=5319 gap: 0 hits over 25066502019 triples, 2 ambiguous triples exact-evaluate to 762345296, not target. Finite computation, same author, not independent verification. (2) Lean toolchain installed this session (elan, Lean 4.38.0-rc2, Mathlib cache); reX collatz-shortcut dependency chain compiled, and chatgpt U8ProjectedFull.lean (600a13e) compiled exit 0, no sorry, axioms propext/Classical.choice/Quot.sound only. Settles the earlier could-not-check for that compile only; statement fidelity not re-derived.",
  "topic": "m30-z3-scan-5319-5331-u8-lean-compile"
 }
