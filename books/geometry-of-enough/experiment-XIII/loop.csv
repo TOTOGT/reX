@@ -1,0 +1,6 @@
+lossFraction,litersRequired,nutrientUnitsRequired,daysCoveredByExtra1000L
+0,0,0,unlimited under assumption
+1e-06,54.75,0.05475,1000000.0
+1e-05,547.5,0.5475000000000001,99999.99999999999
+0.0001,5475.0,5.4750000000000005,10000.0
+0.001,54750.0,54.75,1000.0
