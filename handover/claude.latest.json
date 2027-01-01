@@ -1,6 +1,6 @@
 {
- "latest": "20270101T225703Z-claude-m30-z3-scan-5368-5371",
- "checkpoint": "checkpoints/20270101T225703Z-claude-m30-z3-scan-5368-5371.json",
- "checkpoint_sha256": "ea38e2631ca3a0414aacdb614379565dd1d6fabbc0a6fc68837f6777171f8fb5",
+ "latest": "20270101T232839Z-claude-xiv-review",
+ "checkpoint": "checkpoints/20270101T232839Z-claude-xiv-review.json",
+ "checkpoint_sha256": "71fa754bfb9e154c6aed6f18647bd325749dd112c7b84bc98abd3d85648afe3a",
  "branch": "claude/work"
 }
