@@ -54,3 +54,5 @@ For the next experiment let the grandmother retire. Leave her tools, the tank, t
 [Experiment XIII and its assumptions](experiment-XIII/README.md) · [Lean statements](Enough.lean)
 
 Background on root uptake and transpiration: [NASA, How Do You Water Plants in Space?](https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/how-do-you-water-plants-in-space/). The lunar scene is fictional. Numerical examples are model outputs.
+
+[Continue to Chapter II · The inheritance of knowledge](chapter-II.md)
