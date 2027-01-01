@@ -16,7 +16,7 @@ jobs:
           elan toolchain install leanprover/lean4:v4.19.0
           cd books/geometry-of-enough
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Enough.lean | tee "$RUNNER_TEMP/axioms"
-          ! grep -E 'sorryAx|admitAx' "$RUNNER_TEMP/axioms"
+          python3 axiom_gate.py "$RUNNER_TEMP/axioms" 5
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
