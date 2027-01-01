@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T10:05:42.355173+00:00",
+ "id": "20270101T100542Z-claude-m30-z3-scan-5842-5337",
+ "items": [
+  {
+   "bytes": 702,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "finite computation, proves nothing beyond scanned k",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ch.txt",
+   "sha256": "84b9af8e97eabb8214b51227e3f44a96b5d51d2b0d2ce2d4213834fe6eaa1fae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5843, downward from k=5336"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond scanned k"
+ ],
+ "parent_commit": "36ca5f427a4d849e456e6b7c6f77061f744ed48f",
+ "summary": "m=30 z=3 scan k=5841,5842 up and k=5338,5337 down: missing3_exact=0 for all 4 k (same scan/drive.py). Not independent.",
+ "topic": "m30-z3-scan-5842-5337"
+}
