@@ -1,6 +1,6 @@
 {
-  "latest": "20261230T011530Z-chatgpt-u8-lean",
-  "checkpoint": "checkpoints/20261230T011530Z-chatgpt-u8-lean.json",
-  "checkpoint_sha256": "165882c3df0bd46b781a83f1bdc9d9591db1696820c4df621a729b056a7a3ab0",
-  "branch": "chatgpt/work"
+ "branch": "chatgpt/work",
+ "checkpoint": "checkpoints/20270101T015844Z-chatgpt-cajueiro-live.json",
+ "checkpoint_sha256": "cc5c2985bfb506585d8b54814dded41bdd37e969bc174c31f170216bfdb8196d",
+ "latest": "20270101T015844Z-chatgpt-cajueiro-live"
 }

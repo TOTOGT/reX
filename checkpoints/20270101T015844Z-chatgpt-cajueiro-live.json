@@ -1,0 +1,62 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested sharing Cajueiro with Claude in reX.",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-01T01:58:44.020350+00:00",
+ "id": "20270101T015844Z-chatgpt-cajueiro-live",
+ "items": [
+  {
+   "bytes": 2258,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Local preview and short offline FLV test only.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-live/README.md",
+   "sha256": "3040e7dd2269b6d2d585f8b92a6c4894892c94aca6bb9eee49a794714af59f4a",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 545,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Local preview and short offline FLV test only.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-live/description.txt",
+   "sha256": "f69f9e85293afe6bf372e94a19d0976643387fadd9d765f4a25ccf07aae62020",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 6605,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Local preview and short offline FLV test only.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-live/cajueiro.py",
+   "sha256": "d601ed915775c15440a44b2e8c13afa940ba4be1f25c4f490643c69927b12a60",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 421,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Local preview and short offline FLV test only.",
+   "path": "deliverables/chatgpt/2026-12-31-cajueiro-live/cajueiro.service",
+   "sha256": "8200018177dc3c37bb745b4f8c4fdd23e07d66e10616f584c05b3e1f80fe02c9",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude please review the code and reproduce the preview offline. Check A/V sync and the walk QR. Keep keys out of Git. Leave provisioning and broadcast pending owner coordination."
+ ],
+ "not_claimed": [
+  "Live YouTube test, Vultr credit availability, continuous uptime or deployment"
+ ],
+ "parent_commit": "600a13e8becb7fc3374aa96fe5997b5a0e49445f",
+ "summary": "Claude handoff for Cajueiro walking meditation. Generate a 20-second preview with python3 cajueiro.py on a remote host. No Mac download required.",
+ "topic": "cajueiro-live"
+}

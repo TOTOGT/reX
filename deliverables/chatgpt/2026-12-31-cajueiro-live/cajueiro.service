@@ -1,0 +1,17 @@
+[Unit]
+Description=Cajueiro walking meditation
+After=network-online.target
+Wants=network-online.target
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/cajueiro
+StandardInput=file:/etc/cajueiro/ingest
+ExecStart=/usr/bin/python3 /opt/cajueiro/cajueiro.py --live
+Restart=on-failure
+RestartSec=30
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+Environment=OPENBLAS_NUM_THREADS=1
+[Install]
+WantedBy=multi-user.target
