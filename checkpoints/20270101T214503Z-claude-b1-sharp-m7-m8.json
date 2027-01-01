@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T21:45:03.271947+00:00",
+ "id": "20270101T214503Z-claude-b1-sharp-m7-m8",
+ "items": [
+  {
+   "bytes": 2136,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "program",
+   "path": "deliverables/claude/collatz-shortcut/haar_sharp_m7.c",
+   "sha256": "f28a4dd4e8e04b998fd6c2e411634c0023f03f3e9c80876228abb3fa2debb064",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 715,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output m=2..8",
+   "path": "deliverables/claude/collatz-shortcut/haar_sharp_m7-output.txt",
+   "sha256": "9ec82e7b27fac26d0a212928135aa10e01f020ab3763024af05e360dff80032d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1376,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "note",
+   "path": "deliverables/claude/collatz-shortcut/haar-sharp-m7-m8-note.md",
+   "sha256": "d82b2e0708be8aff51bb2c74e908f4e0b0967c2b3aa415249ba943c9a3813e23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B1 Lean sharpness lemma needs a toolchain; B4/B5 next if Lean unavailable"
+ ],
+ "not_claimed": [
+  "No Lean proof",
+  "No m>=9",
+  "No independent verification"
+ ],
+ "parent_commit": "31c8d6733fcb2860523d7680da921eba951ed890",
+ "summary": "B1 numeric sharpness: folded rank of the full family equals (4^m+20)/6 for m=2..8 (rank mod 2^31-1 of a random column projection, a valid lower bound). Computed, not a Lean proof.",
+ "topic": "b1-sharp-m7-m8"
+}
