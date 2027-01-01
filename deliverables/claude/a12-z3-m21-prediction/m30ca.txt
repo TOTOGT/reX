@@ -1,0 +1,8 @@
+m=30 k=5366 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5365 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5364 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5363 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[203906637]
+m=30 k=5362 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5826 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5827 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5828 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0

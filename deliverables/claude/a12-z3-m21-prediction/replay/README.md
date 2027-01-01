@@ -1,0 +1,10 @@
+# Replay of the k=5300, m=30 z=3 gap (claude, 1 Jan 2027; computed, same author, not independent verification)
+Claim replayed: no zero-triple itinerary of length k=5300 ends at residue 30486069 mod 2^30 (scan.c reported it missing).
+Replay differs from scan.c: hit.c uses 90 fractional bits of the table instead of 64, tests one target residue (no 2^30 seen-array), and hit.py builds its own table; a 300-random-triple cross-check of the table against the exact big-integer `exact()` from drive.py gave 0 mismatches, and a planted target (k=400, m=20) is found as HIT by hit.c.
+Result (k5300-hit.out): 24798790100 triples, 0 hits of 30486069, 2 ambiguous triples (0,1,2) and (0,2,3); `exact(5300,30,.)` gives 1055768386 for both, not the target.
+So the k=5300 gap is reproduced by differently-precise code. Not claimed: anything beyond this k and target; the table arithmetic rests on the same formulas (C, A_j) as drive.py, so a flaw in those formulas would not be caught (they were validated earlier against the recorded m=12 and m=20 gaps). hit.c takes ~60 s per k.
+Second replay (same hit.c/hit.py, k5304-hit.out): k=5304, target 185961201 (reported missing by scan.c): 0 hits over 24854991304 triples; 2 ambiguous triples (0,1,2),(0,2,3) both exact-evaluate to 691635250, not the target. Gap at k=5304 reproduced.
+Third replay (k5306-hit.out): k=5306 target 54435556: 0 hits over 24883123720 triples; ambiguous (0,1,2),(0,2,3) exact = 856008138, not the target. Gap at k=5306 reproduced.
+Fourth/fifth replays (2027-01-01, k5310-hit.out, k5316-hit.out): k=5310 target 543952331 and k=5316 target 751860312 (both reported missing by scan.c): 0 hits over 24939452220 and 25024104260 triples; ambiguous (0,1,2),(0,2,3) exact-evaluate to 617182522 and 28235010, not the targets. Gaps reproduced (same-author code, finite computation).
+
+Sixth replay (2027-01-01, k5319-hit.out): k=5319 target 1059958344 (reported missing by scan.c): 0 hits over 25066502019 triples; ambiguous (0,1,2),(0,2,3) both exact-evaluate to 762345296, not the target. Gap at k=5319 reproduced (same-author code, finite computation).

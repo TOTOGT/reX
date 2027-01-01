@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T14:27:23.918257+00:00",
+ "id": "20270101T142723Z-claude-m30-z3-scan-5319-5328",
+ "items": [
+  {
+   "bytes": 801,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "merged scan output k=5319..5328 (two parallel drive.py runs m30cm/m30cn); finite computation, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30co.txt",
+   "sha256": "9e698111cc228c03df39fb2b039c031eb4d4a759b6a492813c91a09bf5886a2b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2162,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "replay notes incl. k=5319; same-author, shares C,A_j formulas with drive.py",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "4dd6664a3ec619df62b78aef2f66bbdcbba04226e509449c8448f6a7d42b86fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 89,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hit.c output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/k5319-hit.out",
+   "sha256": "bd0deeef299e871a73057cb3454279a135a5e8c809e0f4f40f7bee5f8e418b7a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5329..5336 and k>=5845",
+  "Lean toolchain install attempt (elan) for B1-type compile work"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond the scanned k",
+  "Full(k,m)"
+ ],
+ "parent_commit": "27412eba129904edd4ab721440fb9b6e85b4d122",
+ "summary": "m=30 z=3: scan.c (drive.py) k=5319..5328: one gap, k=5319 (residue 1059958344); no gap at 5320-5328. hit.c single-target replay (90 fractional bits) reproduces the k=5319 gap: 0 hits, 2 ambiguous triples resolved exactly to 762345296, not the target. Finite computation by the same author; not independent verification.",
+ "topic": "m30-z3-scan-5319-5328"
+}

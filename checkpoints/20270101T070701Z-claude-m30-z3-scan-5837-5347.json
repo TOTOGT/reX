@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T07:07:01.257441+00:00",
+ "id": "20270101T070701Z-claude-m30-z3-scan-5837-5347",
+ "items": [
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ce.txt",
+   "sha256": "c421c272a50bc31a9ace457c1d52825996ea6e81c4aeb3eafe4734902d1b064e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 234,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cf.txt",
+   "sha256": "e535da3d89f2240af48449a65e9ed59881f13c1e2749a60d657ee22fb396b397",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5838, downward from k=5346"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5837",
+  "k<5347",
+  "gap absent from full family",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "78452e2c269a3ae9eb54f7a2b8df16efc1148a88",
+ "summary": "m=30 z=3 scan k=5836,5837 up and k=5349,5348,5347 down: missing3_exact=0 for all 5 k (same scan/drive.py). Not independent.",
+ "topic": "m30-z3-scan-5837-5347"
+}

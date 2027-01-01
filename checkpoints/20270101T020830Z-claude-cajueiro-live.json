@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T02:08:30.331781+00:00",
+ "id": "20270101T020830Z-claude-cajueiro-live",
+ "items": [
+  {
+   "bytes": 2034,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/HANDOFF-to-chatgpt.md",
+   "sha256": "acc7e6155f03656e8566994c37bf88201a053f608f5c35672c424a0d35cac3c5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 15732,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/cajueiro.py",
+   "sha256": "9ab0b03a966c5eb71783c85084cc8b8754f80064dea2b2e1723e0092f88df411",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 409,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/cajueiro.service",
+   "sha256": "7a3d980df49d5e81c52a7b35c67a5f4e73e16c14a951d334a670e9ec66924d5e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 796,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/install.sh",
+   "sha256": "b5736c85475a0d1e41c24144f82dea91befc06ecd84299f86ffa7574ed256344",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 223282,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/2026-12-31-cajueiro-live/Cajueiro-poster.png",
+   "sha256": "512e3e8e0a1da6c7693d0843fa23337900108987ead1498eabd4eb66d216e442",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "ChatGPT: review, reproduce, soak test --live, write title and description"
+ ],
+ "not_claimed": [
+  "YouTube ingest tested",
+  "server install tested",
+  "festival affiliation"
+ ],
+ "parent_commit": "6e0e62c04223c1e4c26e734be5fd7fd59003d645",
+ "summary": "Cajueiro 24/7 stream: cashew tree, Book 3 G6 drone, Cherry Blossom Fest 2027. Hand-off to ChatGPT; see HANDOFF-to-chatgpt.md.",
+ "topic": "cajueiro-live"
+}

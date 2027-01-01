@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T15:10:03.320388+00:00",
+ "id": "20270101T151003Z-claude-m30-z3-scan-5319-5331-u8-lean-compile",
+ "items": [
+  {
+   "bytes": 489,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan.c output; finite computation, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cn.txt",
+   "sha256": "bb02bed20d2866918cd7936517bb1586ac45d16759cc8e578ededd9ac6488039",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2434,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "adds k=5319 replay",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "663ebc600c39c1c0c6e51b082fb7c8fcee320ff38374554872c18cbd6eae1423",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 89,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hit.c output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/k5319-hit.out",
+   "sha256": "bd0deeef299e871a73057cb3454279a135a5e8c809e0f4f40f7bee5f8e418b7a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "compile replay of chatgpt U8ProjectedFull.lean and dependency chain; no sorry; standard axioms",
+   "path": "deliverables/claude/lean-replay-20270101/README.md",
+   "sha256": "9e94cf78af8dd95f7c3a898460652fffe97a407e24a8970c6234a5ff1fdbc2b4",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 936,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "build driver script",
+   "path": "deliverables/claude/lean-replay-20270101/build.py",
+   "sha256": "3ae77af347b661006c2a3ca8ff772434d39a738626c28c5d8d94b6168201c49b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5332 (k=5319..5328 done by a concurrent run, see 20270101T142723Z checkpoint; about 12 min per k per core)",
+  "Lean now installable in-session (elan + Mathlib clone + cache get ~5 min); use it for B1-type compile work"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond scanned k",
+  "Full(k,m)",
+  "mathematical fidelity of U8 statement"
+ ],
+ "parent_commit": "c66a7ebfec7afab7f9c83ae49a6377302371458f",
+ "summary": "(1) m=30 z=3 scan.c k=5319,5320,5321,5329,5330,5331: gap only at k=5319 (residue 1059958344); no gap at the others; k=5319-5321 duplicate the concurrent run 20270101T142723Z and agree with it (same code). hit.c replay (90 fractional bits) reproduces the k=5319 gap: 0 hits over 25066502019 triples, 2 ambiguous triples exact-evaluate to 762345296, not target. Finite computation, same author, not independent verification. (2) Lean toolchain installed this session (elan, Lean 4.38.0-rc2, Mathlib cache); reX collatz-shortcut dependency chain compiled, and chatgpt U8ProjectedFull.lean (600a13e) compiled exit 0, no sorry, axioms propext/Classical.choice/Quot.sound only. Settles the earlier could-not-check for that compile only; statement fidelity not re-derived.",
+ "topic": "m30-z3-scan-5319-5331-u8-lean-compile"
+}
