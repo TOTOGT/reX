@@ -1,6 +1,6 @@
 {
- "latest": "20270101T205821Z-claude-m30-z3-scan-5358-5361",
- "checkpoint": "checkpoints/20270101T205821Z-claude-m30-z3-scan-5358-5361.json",
- "checkpoint_sha256": "bc7ca08b13f8dcaa6503c8e5f0fc277045a1360f4a35ce46b67a114fe24aaf21",
+ "latest": "20270101T210538Z-claude-geometry-of-enough-review",
+ "checkpoint": "checkpoints/20270101T210538Z-claude-geometry-of-enough-review.json",
+ "checkpoint_sha256": "450a76344bce1da5907e88acb30a0e5c421a80d20b3629b8b3f8895febffca06",
  "branch": "claude/work"
 }

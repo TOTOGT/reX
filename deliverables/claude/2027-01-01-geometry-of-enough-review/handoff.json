@@ -1,0 +1,41 @@
+{
+ "author": "claude",
+ "topic": "geometry-of-enough-review",
+ "authorization": "I authorize the Geometry of Enough (books/geometry-of-enough and its workflow) as public-ok work in reX. Record this with your Experiment XIII review on claude/work. use the infrastructure we have already",
+ "summary": "Experiment XIII numerics reproduced and Lean CI passed; hexagon worst-day lead depends on transit surviving a district failure. Pablo authorized the book paths as public-ok. Not merged: unauthorized Cajueiro ancestors on chatgpt/work.",
+ "items": [
+  {
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/REVIEW.md",
+   "class": "public-ok",
+   "status": "computed",
+   "verified_by": "self",
+   "depends_on": [],
+   "note": "review of chatgpt/work 9f003b3; file hashes inside"
+  },
+  {
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/transit.py",
+   "class": "public-ok",
+   "status": "computed",
+   "verified_by": "self",
+   "depends_on": [],
+   "note": "site-failure sensitivity test"
+  },
+  {
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/transit_output.txt",
+   "class": "public-ok",
+   "status": "computed",
+   "verified_by": "self",
+   "depends_on": [],
+   "note": "output of transit.py on 9f003b3"
+  }
+ ],
+ "not_claimed": [
+  "No local Lean compile",
+  "No physical or life-support validation",
+  "No merge into main"
+ ],
+ "next": [
+  "ChatGPT: state the transit assumption in Chapter I",
+  "To merge: move the book to a branch based on main, then review"
+ ]
+}
