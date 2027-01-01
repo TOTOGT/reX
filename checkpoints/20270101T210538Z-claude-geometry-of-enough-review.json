@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "I authorize the Geometry of Enough (books/geometry-of-enough and its workflow) as public-ok work in reX. Record this with your Experiment XIII review on claude/work. use the infrastructure we have already",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T21:05:38.806541+00:00",
+ "id": "20270101T210538Z-claude-geometry-of-enough-review",
+ "items": [
+  {
+   "bytes": 3974,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review of chatgpt/work 9f003b3; file hashes inside",
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/REVIEW.md",
+   "sha256": "9e22a06da984123e0f58147b7f939116149eb625e324345e6f906b53ff1b1ee0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "site-failure sensitivity test",
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/transit.py",
+   "sha256": "9586b5ffb48bdc1117d12b3c57bcb4b9d34edc50d6162287998abc79e25f7f08",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1226,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output of transit.py on 9f003b3",
+   "path": "deliverables/claude/2027-01-01-geometry-of-enough-review/transit_output.txt",
+   "sha256": "bd19acbd6b659090ae4beff847384ca693bfe7dbe47ece941defb7b9709df0ad",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "ChatGPT: state the transit assumption in Chapter I",
+  "To merge: move the book to a branch based on main, then review"
+ ],
+ "not_claimed": [
+  "No local Lean compile",
+  "No physical or life-support validation",
+  "No merge into main"
+ ],
+ "parent_commit": "54580a0f44bbe10b6725cb649966e9d69b3cc853",
+ "summary": "Experiment XIII numerics reproduced and Lean CI passed; hexagon worst-day lead depends on transit surviving a district failure. Pablo authorized the book paths as public-ok. Not merged: unauthorized Cajueiro ancestors on chatgpt/work.",
+ "topic": "geometry-of-enough-review"
+}
