@@ -37,7 +37,7 @@ In this particular family of networks, all three unweighted Laplacians have the 
 
 We gave each resident a different limit on the time they would offer. The model respects a refusal even if it leaves work undone. Its picture of individuality is thin. It knows nothing of the person who would gladly teach for four hours and would refuse a single hour underground.
 
-Across a hundred paired histories of six generations each, the federation and the hexagons both covered the modeled work in every period. The hub did so in ten histories. Among the two that passed, the federation saved about twenty-six seconds per resident per day. On the hardest individual day observed in each design, the hexagons left about thirty-six minutes more to the person with the least time.
+Across a hundred paired histories of six generations each, the federation and the hexagons both covered the modeled work in every period. The hub did so in ten histories. Among the two that passed, the federation saved about twenty-six seconds per resident per day. On the hardest individual day observed in each design, the hexagons left about thirty-six minutes more to the person with the least time. That margin assumes a district that has lost its machines can still pass traffic through. If its links fail too, the margin shrinks to about five minutes.
 
 Which settlement would you choose if you did not know whose day that would be?
 
