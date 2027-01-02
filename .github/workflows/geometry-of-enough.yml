@@ -21,6 +21,8 @@ jobs:
           python3 axiom_gate.py "$RUNNER_TEMP/inheritance" 4
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Recovery.lean | tee "$RUNNER_TEMP/recovery"
           python3 axiom_gate.py "$RUNNER_TEMP/recovery" 4
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true TimeRemaining.lean | tee "$RUNNER_TEMP/deadlines"
+          python3 axiom_gate.py "$RUNNER_TEMP/deadlines" 4
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
@@ -50,3 +52,6 @@ jobs:
           sha256sum -c modules.sha256
           python experiment.py
           git diff --exit-code -- bench.csv summary.csv
+          cd ../experiment-XVI
+          python deadlines.py
+          git diff --exit-code -- summary.csv
