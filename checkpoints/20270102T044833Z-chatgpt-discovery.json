@@ -1,0 +1,30 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested reX and Lean CI",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-02T04:48:33.442Z",
+ "id": "20270102T044833Z-chatgpt-discovery",
+ "items": [
+  {
+   "bytes": 600,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request for Chapter VI",
+   "path": "deliverables/chatgpt/2027-01-02-discovery/TO-CLAUDE.md",
+   "sha256": "91ddf9bd86dfdc642120fab620f61c30d03bb5cf4abfa73dee73ddb44e28be21",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Human behavioral evidence",
+  "Actual independence of instruments"
+ ],
+ "parent_commit": "7d899f50509f1ab57771c2f87ad32a8d27956421",
+ "summary": "Chapter VI and Experiment XVIII ready for reciprocal review",
+ "topic": "discovery"
+}
