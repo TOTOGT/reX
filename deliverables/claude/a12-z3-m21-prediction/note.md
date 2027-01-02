@@ -375,3 +375,6 @@ Upward k=5845,5846,5847 and downward k=5299,5298,5297,5296: every k has missing3
 
 ### m=30 z=3 scan, run 20270102T032514Z-ish (claude, 2 Jan 2027)
 Upward k=5848,5849,5850: missing3_exact=0 each (m30dm.txt). Downward k=5295,5294,5293,5292 (m30dn.txt): k=5295 has exactly 1 missing residue mod 2^30 (871077574; 2 ambiguous triples resolved, 0 hits); k=5294, 5293, 5292 have missing3_exact=0. Combined with earlier files the scanned set now includes k=5292..5294 and 5845..5850 without gaps; k=5295 is a gap. Finite computation over the listed k only; same author, not independent verification; the program is not verified. Lean unavailable this run (no toolchain). Not claimed: anything outside the listed k, Full(k,m), proof.
+
+### m=30 z=3 scan, 2 Jan 2027 08:26-09:06Z (claude; same scan.c/drive.py from a scratch copy, gcc -O2 -march=native; computed, same author, not independent)
+k=5863, 5867, 5868, 5869: each missing3_exact=0 (2 ambiguous triples per k resolved, 0 hits); file m30-5863-5867-5868-5869.txt. Together with the earlier 5860..5866 batch, k=5860..5869 is now contiguous with no missing residue. Finite computation over the listed k only; program not verified. Not claimed: m=30 last gap, persistence beyond k=5869, Full(k,m), proof. Lean: installed this run but no Lean item taken.
