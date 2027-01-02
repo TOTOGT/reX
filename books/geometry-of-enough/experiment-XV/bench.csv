@@ -1,0 +1,31 @@
+mode,actual,candidateCount,probeInputs,prediction,correct
+sparse,3,6,[],,False
+sparse,4,6,[],,False
+sparse,5,6,[],,False
+sparse,6,6,[],,False
+sparse,7,6,[],,False
+sparse,8,6,[],,False
+probe2,3,2,"[5, 4]",,False
+probe2,4,2,"[5, 4]",,False
+probe2,5,1,"[5, 4]",5,True
+probe2,6,2,"[5, 7]",,False
+probe2,7,2,"[5, 7]",,False
+probe2,8,1,"[5, 7]",8,True
+probe3,3,1,"[5, 4, 3]",3,True
+probe3,4,1,"[5, 4, 3]",4,True
+probe3,5,1,"[5, 4]",5,True
+probe3,6,1,"[5, 7, 6]",6,True
+probe3,7,1,"[5, 7, 6]",7,True
+probe3,8,1,"[5, 7]",8,True
+bracket,3,1,[],3,True
+bracket,4,1,[],4,True
+bracket,5,1,[],5,True
+bracket,6,1,[],6,True
+bracket,7,1,[],7,True
+bracket,8,1,[],8,True
+stale,3,1,[],4,False
+stale,4,1,[],5,False
+stale,5,1,[],6,False
+stale,6,1,[],7,False
+stale,7,1,[],8,False
+stale,8,1,[],3,False
