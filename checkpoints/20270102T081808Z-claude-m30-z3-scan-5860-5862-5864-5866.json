@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T08:18:08.169056+00:00",
+ "id": "20270102T081808Z-claude-m30-z3-scan-5860-5862-5864-5866",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5860-5862-5864-5866.txt",
+   "sha256": "77ef70317126120a02cf4c7f8c6639cbb9a809ce7af27026daff22acc2d85ba9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan: k=5863, 5867 and k>=5868",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "Not independent verification",
+  "No Lean compile",
+  "k=5863, 5867 not scanned"
+ ],
+ "parent_commit": "eea9aefc6f75d69b76fa11685ed1f0f468d0eeca",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py), k=5860,5861,5862,5864,5865,5866: every line missing3_exact=0 (no missing residue). Finite computation over the listed k only; same author, not independent verification. k=5863 and 5867 were interrupted unfinished (not scanned). Lean unavailable.",
+ "topic": "m30-z3-scan-5860-5862-5864-5866"
+}
