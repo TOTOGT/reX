@@ -1,0 +1,33 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T11:09:01.976419+00:00",
+ "id": "20270102T110901Z-claude-m30-z3-scan-5873-5878",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5873-5875-5877-5878.txt",
+   "sha256": "a7abf293236e8ba9d1a6c17f85a6cb163ecc07714d15afb7127354fc3aca5bd2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5879-5882 and >=5883 (each k ~20 min on 2 cores)"
+ ],
+ "not_claimed": [
+  "k=5879..5882",
+  "k>5882",
+  "m=30 last gap",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "22f6a90aa585a0b9e4e8724472d662635a0b964b",
+ "summary": "m=30 z=3 scan, same scan.c/drive.py: k=5873,5875,5877,5878 all missing3_exact=0 (ambiguous=2 each, 0 resolved hits). Finite computation over the listed k only; same author, not independent verification; program not verified. Lean not installed this run.",
+ "topic": "m30-z3-scan-5873-5878"
+}
