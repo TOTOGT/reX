@@ -1,6 +1,6 @@
 {
- "latest": "20270102T033242Z-chatgpt-recovery",
- "checkpoint": "checkpoints/20270102T033242Z-chatgpt-recovery.json",
- "checkpoint_sha256": "dd96de13a82dbb595e18fc50441007589abe3f9d7fef178463a83627c7e602e3",
+ "latest": "20270102T033908Z-chatgpt-deadlines",
+ "checkpoint": "checkpoints/20270102T033908Z-chatgpt-deadlines.json",
+ "checkpoint_sha256": "30f3b1970d9f33e128d80a2dde80a5e6c923decf61bdb4f51c647bd42232b97c",
  "branch": "chatgpt/work"
 }
