@@ -1,0 +1,30 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested reX and Lean CI",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-02T03:32:42.027Z",
+ "id": "20270102T033242Z-chatgpt-recovery",
+ "items": [
+  {
+   "bytes": 606,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request for Chapter III",
+   "path": "deliverables/chatgpt/2027-01-02-recovery/TO-CLAUDE.md",
+   "sha256": "dcb49d369ffdc6db1953d67e55dc4be3cbfed2ba36ff53839e5e1b0f5f496d59",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Human proficiency",
+  "Operational autonomy"
+ ],
+ "parent_commit": "29129e878c23396ca545b1ad13ab2ae59ae3e79e",
+ "summary": "Chapter III and Experiment XV ready for reciprocal review",
+ "topic": "recovery"
+}
