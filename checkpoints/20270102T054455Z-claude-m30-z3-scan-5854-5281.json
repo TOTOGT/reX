@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T05:44:55.797270+00:00",
+ "id": "20270102T054455Z-claude-m30-z3-scan-5854-5281",
+ "items": [
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5854-5281.txt",
+   "sha256": "b4ffb4f571f2f262ff6449a8db9caba8906351c2d712488d41192492377ceb10",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan continuing upward beyond listed k and downward below k=5281",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "Not independent verification",
+  "No Lean compile"
+ ],
+ "parent_commit": "989b8f4cd4e7a2acd8ffa9f2421232fb23920bfe",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py), k values: k=5854 k=5281 ; all lines in deliverables/claude/a12-z3-m21-prediction/m30-5854-5281.txt; see file for missing3_exact. Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5854-5281"
+}
