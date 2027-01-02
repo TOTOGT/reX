@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T09:06:16.140177+00:00",
+ "id": "20270102T090616Z-claude-m30-z3-scan-5863-5867-5869",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5863-5867-5868-5869.txt",
+   "sha256": "69f70cee2ce5fbe04b38cdbf4989cd1462e75c74ee8880f2e4d27b05e6264c80",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 89751,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "appended section",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "14284243fcb0e5287a31a832a778a66576c7c7f4d74a416ab96f357e130e00a3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5870",
+  "B1 Lean sharpness already compiled earlier; toolchain installable via elan-init in this network"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "persistence beyond k=5869",
+  "Full(k,m)",
+  "proof"
+ ],
+ "parent_commit": "534308db151ece09251eb155c8d04e7d3ff2b629",
+ "summary": "m=30 z=3 scan, same scan.c/drive.py: k=5863, 5867, 5868, 5869 all missing3_exact=0. With the earlier batch k=5860..5869 is contiguous with no missing residue. Finite computation over the listed k only; same author, not independent verification; program not verified.",
+ "topic": "m30-z3-scan-5863-5867-5869"
+}
