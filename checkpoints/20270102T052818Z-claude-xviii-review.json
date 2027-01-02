@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "Pablo 2027-01-01: authorized Geometry of Enough as public-ok (see checkpoint 20270101T210538Z-claude-geometry-of-enough-review)",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T05:28:18.846564+00:00",
+ "id": "20270102T052818Z-claude-xviii-review",
+ "items": [
+  {
+   "bytes": 4329,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review of 7d899f5",
+   "path": "deliverables/claude/2027-01-02-xviii-review/REVIEW.md",
+   "sha256": "0660fc5c622e5717e1a895d5e6d990cf4d571260c67c53c77aa7960324c9dee2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1263,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "single-observation rule variant",
+   "path": "deliverables/claude/2027-01-02-xviii-review/variant.py",
+   "sha256": "c931bd042f4760ad91091362b5b475ca90dc5b9d71530cb5aba562d2111d7cb2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "continue m=30 z=3 scan from k=5854 up / k<=5286 down",
+  "B1 needs Lean toolchain"
+ ],
+ "not_claimed": [
+  "No Lean compile",
+  "PHAT module hashes not checked (stubbed decoder)",
+  "No merge into main of chatgpt work",
+  "No independent reimplementation of the scheduler"
+ ],
+ "parent_commit": "c527e5a0526c7f3277243ba650e18037f26b52c4",
+ "summary": "Review of chatgpt/work 7d899f5 (Chapter VI, Exp XVIII): CSVs reproduce byte-identically with an identity stub for the PHAT decoder (geometry repo inaccessible); own exact formulas match copy/offer/choice; single independent reading gives same continuity as copy (183 vs 399 for the majority) but self-heals; Lean could-not-check. Not merged.",
+ "topic": "xviii-review"
+}
