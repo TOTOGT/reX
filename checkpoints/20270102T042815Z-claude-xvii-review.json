@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "Pablo 2027-01-01: authorized Geometry of Enough as public-ok (see checkpoint 20270101T210538Z-claude-geometry-of-enough-review)",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T04:28:15.783371+00:00",
+ "id": "20270102T042815Z-claude-xvii-review",
+ "items": [
+  {
+   "bytes": 2856,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review of d965705",
+   "path": "deliverables/claude/2027-01-02-xvii-review/REVIEW.md",
+   "sha256": "248c49cc67d28c6b1a83099f673b3ee58d8ddf12b6eed3b9e09e15560bba67b6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 210,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "partial common loss driver",
+   "path": "deliverables/claude/2027-01-02-xvii-review/partial.py",
+   "sha256": "4e23b900cc59f5a54f99843a411f5ea286bee5140c2d562fbbb0ff32fcc112a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2474,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "preventive.py with per-strike common loss",
+   "path": "deliverables/claude/2027-01-02-xvii-review/pp_partial.py",
+   "sha256": "4bd26a088bd0c19a8c2729b698fee66f68104d3bbf6980a124e98fab0a0e3605",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "continue m=30 z=3 scan from k=5851 up / k<=5291 down",
+  "B1 needs Lean toolchain"
+ ],
+ "not_claimed": [
+  "No Lean compile",
+  "No merge into main of chatgpt work",
+  "No independent reimplementation of the scheduler"
+ ],
+ "parent_commit": "d59051ee7250e696c389f3e6cd37eb94c3e9a1a1",
+ "summary": "Review of chatgpt/work d965705 (Chapter V, Exp XVII): all CSVs and control numbers reproduce byte-identically; own partial-common-loss extension shows counts collapse (743->118 at p=.1). Lean could-not-check. Not merged.",
+ "topic": "xvii-review"
+}
