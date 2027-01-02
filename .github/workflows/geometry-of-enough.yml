@@ -19,6 +19,8 @@ jobs:
           python3 axiom_gate.py "$RUNNER_TEMP/axioms" 5
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Inheritance.lean | tee "$RUNNER_TEMP/inheritance"
           python3 axiom_gate.py "$RUNNER_TEMP/inheritance" 4
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Recovery.lean | tee "$RUNNER_TEMP/recovery"
+          python3 axiom_gate.py "$RUNNER_TEMP/recovery" 4
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
@@ -40,3 +42,11 @@ jobs:
           python inheritance.py
           python summarize.py
           git diff --exit-code -- results.csv
+          cd ../experiment-XV
+          mkdir -p phat
+          for module in ast errors expr registry slu; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/TOTOGT/geometry/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/phat/spec-v0.2/phat/$module.py" -o "phat/$module.py"
+          done
+          sha256sum -c modules.sha256
+          python experiment.py
+          git diff --exit-code -- bench.csv summary.csv
