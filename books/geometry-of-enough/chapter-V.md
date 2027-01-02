@@ -49,3 +49,5 @@ We imposed that fate on every struck skill. No history kept all twelve lights on
 The volunteer brings a second stool over to the pump. She has brought her own notebook. Before her grandmother opens hers, she asks to try the machine herself.
 
 [Experiment and limits](experiment-XVII/README.md) · [Continuity results](experiment-XVII/prevention.csv) · [Deadline controls](experiment-XVII/summary.csv) · [Lean statements](Anticipation.lean)
+
+[Continue to Chapter VI · The geometry of independent discovery](chapter-VI.md)
