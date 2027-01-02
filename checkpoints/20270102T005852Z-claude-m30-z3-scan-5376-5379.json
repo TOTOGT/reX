@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T00:58:52.817277+00:00",
+ "id": "20270102T005852Z-claude-m30-z3-scan-5376-5379",
+ "items": [
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30da.txt",
+   "sha256": "85a6a792b66cdfaff314f2a5618144155f9155eeb6305e960293fdcb89355dba",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30db.txt",
+   "sha256": "5505d58e3b1ea596e06f18d8f863a25c5d46b2a62661472b3e9f01e7c4de036c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30dc.txt",
+   "sha256": "c66f0afbca10fb0126be184e0454ab299a5fdbdcfeffc1ae6da014be4950c3f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30dd.txt",
+   "sha256": "21789935293f1a8b1a2201d0087bc94954802d83d69513420856a9c16c58043b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5380",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "No Lean proof",
+  "No claim beyond the listed k",
+  "No independent verification"
+ ],
+ "parent_commit": "1390b77be8bb5f4370755c26d46d94b6f3f6edb7",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py) k=5376..5379: missing3=0 at each (2 ambiguous triples each, none resolve to a hit). Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5376-5379"
+}
