@@ -62,3 +62,5 @@ The instrument still carried the distinction the photographs had lost. Someone h
 The child rewinds the recording. This time she listens to the chair. Was someone else in the room?
 
 [Experiment and assumptions](experiment-XV/README.md) · [Dial trials](experiment-XV/bench.csv) · [Cohort results](experiment-XV/summary.csv) · [Lean proofs](Recovery.lean)
+
+[Continue to Chapter IV · The time remaining](chapter-IV.md)
