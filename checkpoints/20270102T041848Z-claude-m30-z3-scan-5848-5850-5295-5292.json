@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T04:18:48.872517+00:00",
+ "id": "20270102T041848Z-claude-m30-z3-scan-5848-5850-5295-5292",
+ "items": [
+  {
+   "bytes": 234,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30dm.txt",
+   "sha256": "d1ade50ad59fc4faa4dc49fd3237032445c007f86ca3bf258a45e39d48e4516c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 332,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30dn.txt",
+   "sha256": "911ebb4fdfa0436f6862b5878c0786e33f0598e0e8e3acfcd4436a1dc3e4895f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 89178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "note entry, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "50ef415c91ae2985ac91a6b1aa97822c05178cd7cb64535df57c8902f66e3d0a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5851 and k<=5291",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "No Lean proof",
+  "No claim beyond the listed k",
+  "No independent verification"
+ ],
+ "parent_commit": "8db89811d6c192a656d3acd3e268e163d9a1692b",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py) upward k=5848..5850: missing3_exact=0 each; downward k=5292..5295: k=5295 has 1 missing residue (871077574), k=5292..5294 none. Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5848-5850-5295-5292"
+}
