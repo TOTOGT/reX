@@ -35,6 +35,8 @@ We compared two rules in the same thousand histories. One served the earliest re
 
 The counts cover every emergency deadline across all six openings. Even one new loss can meet an older vacancy in the queue.
 
+C2's review suggested a simpler control. Sort by reserve minus the shortest practice time among willing learners, then check the matching. Our replay of that rule passed 930, 867 and 736 histories for two, three and four losses respectively. At four losses, that accounts for 94 of the 95 gains over raw deadlines. Trying additional orders adds one more.
+
 In the three-loss experiment the alternative schedule kept fifty more histories inside their deadlines. Among the 868 that passed, 568 had at least one scheduled recovery with less than a week to spare. We stopped looking as soon as we found a feasible order. There might have been a more forgiving one.
 
 And the last departure still matters. Only 512 of the thousand histories both met the deadlines and left a successor for every skill when the sixth group retired. Closing the book one day earlier would have hidden an incomplete roster in 356 settlements.
@@ -50,3 +52,5 @@ The grandmother used to keep a spare part beside the pump. The child now puts a 
 She leaves room for a third line. Who wants to learn while the pump is still working?
 
 [Experiment and limits](experiment-XVI/README.md) · [Results](experiment-XVI/summary.csv) · [Lean proofs](TimeRemaining.lean)
+
+[Continue to Chapter V · The geometry of anticipation](chapter-V.md)
