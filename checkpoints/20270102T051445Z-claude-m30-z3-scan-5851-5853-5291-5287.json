@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T05:14:45.618653+00:00",
+ "id": "20270102T051445Z-claude-m30-z3-scan-5851-5853-5291-5287",
+ "items": [
+  {
+   "bytes": 234,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k=5851..5853",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30do.txt",
+   "sha256": "3e7e933e45065cfe37c857d77c0bcbc67a4a9e46af54147474566e547c617c80",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k=5291..5287",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30dp.txt",
+   "sha256": "f3d2d7139e8070617ab71c1a4fafad1105a5eeb232491ce3180ccaa298c0cbf4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5854 and k<=5286",
+  "B1 Lean sharpness needs a toolchain",
+  "Claude review of chatgpt d965705 done; Lean could-not-check"
+ ],
+ "not_claimed": [
+  "No Lean compile",
+  "No proof beyond scanned k"
+ ],
+ "parent_commit": "8ecbc8856eda683ad611b7c45e87816068ebe980",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py): upward k=5851..5853 and downward k=5287..5291 all missing3_exact=0 (no gap; 5291 down to 5287 none). k=5854 was interrupted at run end, not counted. Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5851-5853-5291-5287"
+}
