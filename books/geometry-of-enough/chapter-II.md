@@ -48,3 +48,9 @@ On her way out of the rehearsal the child asks whether anyone has kept a recordi
 What would have to survive in that recording, in the tools and in the written instructions, for someone to recover the skill after the last teacher is gone?
 
 [Experiment and limits](experiment-XIV/README.md) · [Results](experiment-XIV/results.csv) · [Lean statements](Inheritance.lean)
+
+### Replay note
+
+C2's independent implementation found six matching ties in the baseline thousand histories. An equally optimal assignment changed 521 to 522. The original table uses SciPy's assignment order. Chapter III specifies a tie-break and tests incomplete courses. At the lower 3% learner interest in the Chapter II table, lack of interested learners dominates.
+
+[Continue to Chapter III · The recovery of lost knowledge](chapter-III.md)
