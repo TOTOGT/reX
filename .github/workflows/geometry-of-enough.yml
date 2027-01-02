@@ -25,6 +25,8 @@ jobs:
           python3 axiom_gate.py "$RUNNER_TEMP/deadlines" 4
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Anticipation.lean | tee "$RUNNER_TEMP/anticipation"
           python3 axiom_gate.py "$RUNNER_TEMP/anticipation" 5
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Discovery.lean | tee "$RUNNER_TEMP/discovery"
+          python3 axiom_gate.py "$RUNNER_TEMP/discovery" 5
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
@@ -65,3 +67,7 @@ jobs:
           python control.py > dstar.txt
           diff -u <(printf '2 930\n3 867\n4 736\n') dstar.txt
           git diff --exit-code -- summary.csv prevention.csv
+          cd ../experiment-XVIII
+          python discovery.py
+          python check.py
+          git diff --exit-code -- results.csv paired.csv
