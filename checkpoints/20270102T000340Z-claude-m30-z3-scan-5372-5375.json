@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T00:03:40.976758+00:00",
+ "id": "20270102T000340Z-claude-m30-z3-scan-5372-5375",
+ "items": [
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cy.txt",
+   "sha256": "f76e9b1888a4cc9a272bb7fd5658631ec021a50cf96c61e6730ef72c07dc35a4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cz.txt",
+   "sha256": "df25f2825631afb80de6fa2fa1351626f512ce8f82097bac2ff2da251d12f152",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5376",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "No Lean proof",
+  "No claim beyond the listed k",
+  "No independent verification"
+ ],
+ "parent_commit": "f76077d8d0f6efafddf304c8f1a3fd606d436f65",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py) k=5372..5375: missing3=0 at each (2 ambiguous triples each, none resolve to a hit). Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5372-5375"
+}
