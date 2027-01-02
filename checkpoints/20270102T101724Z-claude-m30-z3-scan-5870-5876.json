@@ -1,0 +1,34 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T10:17:24.426087+00:00",
+ "id": "20270102T101724Z-claude-m30-z3-scan-5870-5876",
+ "items": [
+  {
+   "bytes": 390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5870-5872-5874-5876.txt",
+   "sha256": "a01ee7475a83e4456d36168bbbf31af80973c4f8b541e8ebbfb1b6ea1bdbd61f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5873, 5875, >=5877"
+ ],
+ "not_claimed": [
+  "k=5873",
+  "k=5875",
+  "k>5876",
+  "m=30 last gap",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "81d262ce0a97fafbfb7ad5423be995ed2ab7607c",
+ "summary": "m=30 z=3 scan, same scan.c/drive.py: k=5870,5871,5872,5874,5876 all missing3_exact=0. k=5873 and 5875 were skipped by a scheduling slip (not computed). Finite computation over the listed k only; same author, not independent verification; program not verified. Lean not installed this run.",
+ "topic": "m30-z3-scan-5870-5876"
+}
