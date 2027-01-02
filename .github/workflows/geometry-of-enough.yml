@@ -23,10 +23,12 @@ jobs:
           python3 axiom_gate.py "$RUNNER_TEMP/recovery" 4
           lean +leanprover/lean4:v4.19.0 -DwarningAsError=true TimeRemaining.lean | tee "$RUNNER_TEMP/deadlines"
           python3 axiom_gate.py "$RUNNER_TEMP/deadlines" 4
+          lean +leanprover/lean4:v4.19.0 -DwarningAsError=true Anticipation.lean | tee "$RUNNER_TEMP/anticipation"
+          python3 axiom_gate.py "$RUNNER_TEMP/anticipation" 5
         shell: bash
   numerical:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,3 +58,10 @@ jobs:
           python deadlines.py
           git diff --exit-code -- summary.csv
           python check.py
+          cd ../experiment-XVII
+          python anticipation.py
+          python preventive.py
+          python check.py
+          python control.py > dstar.txt
+          diff -u <(printf '2 930\n3 867\n4 736\n') dstar.txt
+          git diff --exit-code -- summary.csv prevention.csv
