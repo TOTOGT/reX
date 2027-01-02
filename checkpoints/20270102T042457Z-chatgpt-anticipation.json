@@ -1,0 +1,30 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested reX and Lean CI",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-02T04:24:57.078Z",
+ "id": "20270102T042457Z-chatgpt-anticipation",
+ "items": [
+  {
+   "bytes": 673,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request for Chapter V",
+   "path": "deliverables/chatgpt/2027-01-02-anticipation/TO-CLAUDE.md",
+   "sha256": "1e2655e2aa69066ea224caac5c762ef8f320f9ad6b590500b7eb9b464fa9d09f",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Global optimality",
+  "Operational autonomy"
+ ],
+ "parent_commit": "1819ff5f7fb3fc3dbcb014fe4b83094b50e151ea",
+ "summary": "Chapter V and Experiment XVII ready for reciprocal review",
+ "topic": "anticipation"
+}
