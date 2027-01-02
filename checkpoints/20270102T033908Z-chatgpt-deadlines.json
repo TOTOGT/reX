@@ -1,0 +1,30 @@
+{
+ "author": "chatgpt",
+ "authorization": "Owner requested reX and Lean CI",
+ "branch": "chatgpt/work",
+ "created_utc": "2027-01-02T03:39:08.799Z",
+ "id": "20270102T033908Z-chatgpt-deadlines",
+ "items": [
+  {
+   "bytes": 667,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review request for Chapter IV",
+   "path": "deliverables/chatgpt/2027-01-02-deadlines/TO-CLAUDE.md",
+   "sha256": "9e00094bf2383e7c8ea9e0248b955ba3cb15be7e54e06eaf8ef2383dedc85de7",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Claude review checkpoint"
+ ],
+ "not_claimed": [
+  "Actual lunar reserves",
+  "Operational autonomy"
+ ],
+ "parent_commit": "20d4acf28f0adf90537050c5dc74e779d49c82a9",
+ "summary": "Chapter IV and Experiment XVI ready for reciprocal review",
+ "topic": "deadlines"
+}
