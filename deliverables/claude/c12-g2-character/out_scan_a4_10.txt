@@ -1,0 +1,15 @@
+4 22906579627 composite: skipped
+5 9631859527 composite: skipped
+5 15922791757 composite: skipped
+5 30059085421 composite: skipped
+5 44337786643 composite: skipped
+5 57241976347 composite: skipped
+6 99107274439 composite: skipped
+a=8 p=184318815979 prime c=77554678198 zeros=0 charlaw=True formula_match=True
+8 213345008029 composite: skipped
+8 238140549181 composite: skipped
+a=8 p=263196614521 prime c=141357741532 zeros=0 charlaw=True formula_match=True
+a=8 p=529063556041 prime c=278588097940 zeros=0 charlaw=True formula_match=True
+a=9 p=526084074721 prime c=417415208204 zeros=0 charlaw=True formula_match=True
+9 1518717303379 composite: skipped
+9 6074782411483 composite: skipped

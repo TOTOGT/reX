@@ -1,0 +1,7 @@
+m=2 sigmas=2 rows=8 cols=16 projwidth=206 rank_of_projection_mod_P=6 bound=(4^m+20)/6=6 EQUAL
+m=3 sigmas=2 rows=16 cols=64 projwidth=214 rank_of_projection_mod_P=14 bound=(4^m+20)/6=14 EQUAL
+m=4 sigmas=4 rows=64 cols=256 projwidth=246 rank_of_projection_mod_P=46 bound=(4^m+20)/6=46 EQUAL
+m=5 sigmas=8 rows=256 cols=1024 projwidth=374 rank_of_projection_mod_P=174 bound=(4^m+20)/6=174 EQUAL
+m=6 sigmas=16 rows=1024 cols=4096 projwidth=886 rank_of_projection_mod_P=686 bound=(4^m+20)/6=686 EQUAL
+m=7 sigmas=32 rows=4096 cols=16384 projwidth=2934 rank_of_projection_mod_P=2734 bound=(4^m+20)/6=2734 EQUAL
+m=8 sigmas=64 rows=16384 cols=65536 projwidth=11126 rank_of_projection_mod_P=10926 bound=(4^m+20)/6=10926 EQUAL

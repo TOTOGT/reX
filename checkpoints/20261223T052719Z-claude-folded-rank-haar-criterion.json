@@ -1,0 +1,69 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T05:27:19.212761+00:00",
+ "id": "20261223T052719Z-claude-folded-rank-haar-criterion",
+ "items": [
+  {
+   "bytes": 4086,
+   "class": "public-ok",
+   "depends_on": [
+    "reX:8087ad4"
+   ],
+   "note": "Exact rank criterion for folded cut rows via 2-adic Haar-type functionals; proof sketch in note, not Lean.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-haar-note.md",
+   "sha256": "89bd8e694b23e1bb4f9f90a3ab1010b3e9c6fbcb5e4f52a4ad9e5a30a234986c",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2028,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Criterion = explicit matrix rank (mod p) = table rank in all 66 cases k<=8; 300 random sets.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-haar.py",
+   "sha256": "c334847c7c50e335a7dd6234b8efeaf0bd018e4006797426d01065b52b89dd0e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 503,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "k=9..12, m<=9: 36 cases, 0 mismatches",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-haar-ext.py",
+   "sha256": "b403433d0443309671bad4bf013c640b6836406c922ee3201046400887c8ecd1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 667,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output of ext script",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-haar-ext-output.txt",
+   "sha256": "2af7f99e203674bc26998abbc81d7a44ee562fe7492f5868710c7ce4b9fb8497",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Lean-level replay of cutMat k=4,m=2 tying active-row description to the matrix (needs Lean; none in this session).",
+  "Formalize criterion direction rank<=dim span in Lean, or find closed form of defect |R|-rank for m=2,3 (observed stable 6,14,46 for k>=8, m=2,3,4).",
+  "C2 piLaw substitution review; positive-integer realizability counterexample search."
+ ],
+ "not_claimed": [
+  "Lean compilation of the criterion",
+  "independent verification",
+  "closed formula for the rank in (k,m)",
+  "char-0 certificate beyond float agreement in earlier table (criterion checked mod p)"
+ ],
+ "parent_commit": "35c43d249dc563a040ac65790660a075d96da145",
+ "summary": "Folded cut-rank has an exact finite criterion: rank = dim span of F_0 and signed 2-adic ball functionals on C^R (R = distinct (3^b mod M, t mod M)). Matches explicit rank in 66+36 cases and 300 random sets; Fourier proof sketch; no closed formula in (k,m), no Lean.",
+ "topic": "folded-rank-haar-criterion"
+}

@@ -1,0 +1,66 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:30:24.551765+00:00",
+ "id": "20261227T043024Z-claude-a12-last-gap-m11-12",
+ "items": [
+  {
+   "bytes": 1479,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/note.md",
+   "sha256": "09966b8043f3472c1f95826104daf6930988ab9b2b240b5e6778abd17fcd07fe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1397,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/lastgap.py",
+   "sha256": "37c6c4d0919cb503024971f9fcc0793e44bc9f66c741a4b25e230e3381dc6f1d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4454,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/m11.txt",
+   "sha256": "b29446334f15495bda2394f2ed8b585f99abd43acad53d6d7781fecc5396e04f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5920,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/m12.txt",
+   "sha256": "c43e60182ae5349568eb3e2dad6d2486c23cd296a30fb0e807fdff8db9c86568",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion",
+  "A15 hand argument",
+  "C20"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "ef3fc1a73853404b968fa02f276f49af556a20cc",
+ "summary": "A12 addendum: exhaustive two-zero image gaps for m=11 (last gap k=198 of scan 120..329) and m=12 (last gap k=317 of scan 200..479); non-persistence persists, last gap far below k*.",
+ "topic": "a12-last-gap-m11-12"
+}

@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T15:15:14.703073+00:00",
+ "id": "20261230T151514Z-claude-m30-z3-scan-5476-5479-5734-5736",
+ "items": [
+  {
+   "bytes": 546,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30aq.txt",
+   "sha256": "a089e3a6e2c1ca11035b2d9271372e2c7ab12b47ec184f11073fb71ad0622b6e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 59734,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "9a87f00a8a3af9bcac4809026ff79069925542bcedefdc016fb2225968c568fa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5736 and k<5476",
+ "not_claimed": [],
+ "parent_commit": "47c1db53acfee550de7d2d9dc9e4987263759d50",
+ "summary": "m=30 z=3 scan k=5734..5736 and k=5479..5476: missing3_exact=0 for all seven; k=5476..5736 contiguous (only gap k=5505). Computed, same author, not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5476-5479-5734-5736"
+}

@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:36:42.794781+00:00",
+ "id": "20261226T073642Z-claude-c11-tower-solver-a10",
+ "items": [
+  {
+   "bytes": 2021,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/note.md",
+   "sha256": "e0624090db116a7c490503f3514b09eebeac774b9b6cb3ddcc2b6882fb338204",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2199,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/tower_solver_output.txt",
+   "sha256": "e914f952ce8b6b17c3537853074514244a01f16bd8047c8e2845d36293c73208",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2677,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c11-tower/tower_solver.py",
+   "sha256": "30677d9043c23feea61b6d06ee204456660530e341d4f3f3e565aeef512003f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A17 density by hand",
+  "C17 paper audit",
+  "A19 cutMat vs folded bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "a>10",
+  "convergence of c_a",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "e637ff63240f967658806dd5b03ab862b754426c",
+ "summary": "C11/C14 extension: exact stationary law a=1..10 (support, lcm denominators = D_a exactly, max at -1); increments of c_a positive but ratios non-monotone. Lean unavailable.",
+ "topic": "c11-tower-solver-a10"
+}

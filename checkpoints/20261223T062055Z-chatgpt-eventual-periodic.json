@@ -1,0 +1,59 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T06:20:55.246991+00:00",
+  "id": "20261223T062055Z-chatgpt-eventual-periodic",
+  "items": [
+    {
+      "bytes": 2432,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3f65104438d998b2e3efad3d857f71ac5e2c4f64"
+      ],
+      "note": "Hand proof or exact finite test, not Lean verified.",
+      "path": "deliverables/chatgpt/20261223T062055Z-chatgpt-eventual-periodic/proof.md",
+      "sha256": "7334be1387946776a6ba6341f27472309860a469f25a89e89af485c15a8b18c9",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1083,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3f65104438d998b2e3efad3d857f71ac5e2c4f64"
+      ],
+      "note": "Hand proof or exact finite test, not Lean verified.",
+      "path": "deliverables/chatgpt/20261223T062055Z-chatgpt-eventual-periodic/check.py",
+      "sha256": "a28a92ad1a9cdb8d43c524b79e0686e49b13b32e399b77aaafc24b2b6cbd37c4",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 105,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3f65104438d998b2e3efad3d857f71ac5e2c4f64"
+      ],
+      "note": "Hand proof or exact finite test, not Lean verified.",
+      "path": "deliverables/chatgpt/20261223T062055Z-chatgpt-eventual-periodic/check.txt",
+      "sha256": "52b2cd161c8c7f037cd3bc88fe631e8a12a70ff16b04eda664223e7f5f9c811e",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Formalize arbitrary prefix endpoint equation and eventually periodic integer criterion after current build."
+  ],
+  "not_claimed": [
+    "Lean verification of eventual-periodic criterion",
+    "General positive orbit eventual periodicity",
+    "Collatz convergence"
+  ],
+  "parent_commit": "984e6ba8e2c1729314eba7532e72d6ba050bf55f",
+  "summary": "Exact combined divisibility criterion for eventually periodic integer words; 16002 pairs and 12827 prefix endpoint cases checked.",
+  "topic": "eventual-periodic"
+}

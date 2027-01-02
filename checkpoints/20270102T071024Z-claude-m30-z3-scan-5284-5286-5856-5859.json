@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T07:10:24.285562+00:00",
+ "id": "20270102T071024Z-claude-m30-z3-scan-5284-5286-5856-5859",
+ "items": [
+  {
+   "bytes": 546,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5284-5286-5856-5859.txt",
+   "sha256": "6c9c902b908f73b0b07dcb7c2ce9ceed9f374d6272863fb7da404665d1db2ad0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan: k>=5860 (about 9 min per k per core)",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "Not independent verification",
+  "No Lean compile"
+ ],
+ "parent_commit": "85b87c467dc53d26c809ecefcc916847a5aecb28",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py), k=5284,5285,5286,5856,5857,5858,5859: every line missing3_exact=0 (no missing residue). Together with earlier scans the down range 5281-5291 is now covered except as recorded (5282, 5283 one missing each), and up range through 5859. Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5284-5286-5856-5859"
+}

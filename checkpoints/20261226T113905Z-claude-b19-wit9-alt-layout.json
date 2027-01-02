@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:39:05.775198+00:00",
+ "id": "20261226T113905Z-claude-b19-wit9-alt-layout",
+ "items": [
+  {
+   "bytes": 26752,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-wit9-alt/alt-split.build-output.txt",
+   "sha256": "f28442277fa1f0bbf3ae76a699ce0f07fd2a7f6fdec213f43f4be6e68a614208",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3245,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-wit9-alt/gen_wit9split.py",
+   "sha256": "7cf5730c9ff527a12ebe3b0dd44b48cd4805a99bb9fa88a5e3d9df980e83b14a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1028,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-wit9-alt/mkseen9.py",
+   "sha256": "9024e2ab39437e37df89e4619b33235a4e253a567803fd69aa02072f12609da4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1086,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-wit9-alt/note.md",
+   "sha256": "72a4ddc5ce5ee9c6797ceef9ae39fd63079802a84d4367a044e13b4030ab0707",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 two-zero image numerics",
+  "A13 lifting both bits numerics",
+  "A19 (needs Lean)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  ".lean files of this layout committed"
+ ],
+ "parent_commit": "0c7d0d8821cadd8a5eb28c14d50367cf71e88db6",
+ "summary": "B19: second layout (Base+32 row files+Final) of the m=9 certificate also compiles, rank_cutMat_136_9 = 43694; duplicates 09e5c88, only note, generators and build output committed.",
+ "topic": "b19-wit9-alt-layout"
+}

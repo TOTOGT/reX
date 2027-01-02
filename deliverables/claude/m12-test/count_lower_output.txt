@@ -1,0 +1,35 @@
+m=9 class b*=6 (largest b with 3^b < 2^m+3*floor((2^m-1)/3)+1)
+  k=132 allowed_y=418 lifted_itins=0 total<=418  2^m=512  NOT Full (bound proves)
+  k=133 allowed_y=418 lifted_itins=0 total<=418  2^m=512  NOT Full (bound proves)
+  k=134 allowed_y=418 lifted_itins=1 total<=419  2^m=512  NOT Full (bound proves)
+  k=135 allowed_y=418 lifted_itins=135 total<=553  2^m=512  bound inconclusive
+  k=136 allowed_y=418 lifted_itins=9180 total<=9598  2^m=512  bound inconclusive
+  k=137 allowed_y=418 lifted_itins=419220 total<=419638  2^m=512  bound inconclusive
+m=10 class b*=6 (largest b with 3^b < 2^m+3*floor((2^m-1)/3)+1)
+  k=260 allowed_y=494 lifted_itins=0 total<=494  2^m=1024  NOT Full (bound proves)
+  k=261 allowed_y=494 lifted_itins=0 total<=494  2^m=1024  NOT Full (bound proves)
+  k=262 allowed_y=494 lifted_itins=1 total<=495  2^m=1024  NOT Full (bound proves)
+  k=263 allowed_y=494 lifted_itins=263 total<=757  2^m=1024  NOT Full (bound proves)
+  k=264 allowed_y=494 lifted_itins=34716 total<=35210  2^m=1024  bound inconclusive
+  k=265 allowed_y=494 lifted_itins=3066580 total<=3067074  2^m=1024  bound inconclusive
+m=11 class b*=7 (largest b with 3^b < 2^m+3*floor((2^m-1)/3)+1)
+  k=517 allowed_y=1418 lifted_itins=0 total<=1418  2^m=2048  NOT Full (bound proves)
+  k=518 allowed_y=1418 lifted_itins=0 total<=1418  2^m=2048  NOT Full (bound proves)
+  k=519 allowed_y=1418 lifted_itins=1 total<=1419  2^m=2048  NOT Full (bound proves)
+  k=520 allowed_y=1418 lifted_itins=520 total<=1938  2^m=2048  NOT Full (bound proves)
+  k=521 allowed_y=1418 lifted_itins=135460 total<=136878  2^m=2048  bound inconclusive
+  k=522 allowed_y=1418 lifted_itins=23570040 total<=23571458  2^m=2048  bound inconclusive
+m=12 class b*=8 (largest b with 3^b < 2^m+3*floor((2^m-1)/3)+1)
+  k=1030 allowed_y=3561 lifted_itins=0 total<=3561  2^m=4096  NOT Full (bound proves)
+  k=1031 allowed_y=3561 lifted_itins=0 total<=3561  2^m=4096  NOT Full (bound proves)
+  k=1032 allowed_y=3561 lifted_itins=1 total<=3562  2^m=4096  NOT Full (bound proves)
+  k=1033 allowed_y=3561 lifted_itins=1033 total<=4594  2^m=4096  bound inconclusive
+  k=1034 allowed_y=3561 lifted_itins=534061 total<=537622  2^m=4096  bound inconclusive
+  k=1035 allowed_y=3561 lifted_itins=184251045 total<=184254606  2^m=4096  bound inconclusive
+m=13 class b*=8 (largest b with 3^b < 2^m+3*floor((2^m-1)/3)+1)
+  k=2054 allowed_y=4392 lifted_itins=0 total<=4392  2^m=8192  NOT Full (bound proves)
+  k=2055 allowed_y=4392 lifted_itins=0 total<=4392  2^m=8192  NOT Full (bound proves)
+  k=2056 allowed_y=4392 lifted_itins=1 total<=4393  2^m=8192  NOT Full (bound proves)
+  k=2057 allowed_y=4392 lifted_itins=2057 total<=6449  2^m=8192  NOT Full (bound proves)
+  k=2058 allowed_y=4392 lifted_itins=2116653 total<=2121045  2^m=8192  bound inconclusive
+  k=2059 allowed_y=4392 lifted_itins=1452729509 total<=1452733901  2^m=8192  bound inconclusive

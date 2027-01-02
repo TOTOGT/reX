@@ -1,0 +1,20 @@
+--- RecRank.lean.orig
++++ RecRank.lean
+@@ -232,6 +232,7 @@
+ 
+ variable (S : Finset (ZMod (2 * h) × ZMod (2 * h)))
+ 
++set_option maxHeartbeats 4000000 in
+ lemma U_le_V : (V h (Pp h S)).map (Pb h) ≤ V (2 * h) S := by
+   unfold V
+   rw [Submodule.map_span, Submodule.span_le]
+@@ -248,8 +249,7 @@
+ lemma exists_rep : ∃ g : (cls h S) → ZMod (2 * h) × ZMod (2 * h),
+     ∀ p, g p ∈ S ∧ ((g p).1, π h (g p).2) = p.1 := by
+   have : ∀ p : cls h S, ∃ k, k ∈ S ∧ (k.1, π h k.2) = p.1 := fun p => by
+-    have := p.2
+-    simpa [cls] using this
++    exact Finset.mem_image.mp p.property
+   choose g hg using this
+   exact ⟨g, fun p => hg p⟩
+ 

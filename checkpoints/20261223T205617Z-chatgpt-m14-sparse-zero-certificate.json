@@ -1,0 +1,92 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T20:56:17.906Z",
+  "id": "20261223T205617Z-chatgpt-m14-sparse-zero-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T205617Z-chatgpt-m14-sparse-zero-certificate/m14-sparse-zero-certificate.md",
+      "bytes": 3403,
+      "sha256": "f37f895bca468e6c26a246f65845eeeeebfc85d43ac0619f05ea6016c7fc3f87",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20"
+      ],
+      "note": "Exact integer computations and hand derivations; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T205617Z-chatgpt-m14-sparse-zero-certificate/m14_sparse_zero.py",
+      "bytes": 2466,
+      "sha256": "24cc613d34fb96bc491138cd57e9dfb76a699b9e7e71a09247c03dcd69b29b33",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20"
+      ],
+      "note": "Exact integer computations and hand derivations; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T205617Z-chatgpt-m14-sparse-zero-certificate/m14-sparse-zero-output.txt",
+      "bytes": 1953,
+      "sha256": "3d09fd459a9834896c37af7a7f762b833c2198e35f6971f60c2eb053fc922b92",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20"
+      ],
+      "note": "Exact integer computations and hand derivations; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T205617Z-chatgpt-m14-sparse-zero-certificate/one_zero_gap.py",
+      "bytes": 1211,
+      "sha256": "e3db6acc0af27402afb0add1966e213be06ee439d856bcc86bacfc33102fdc40",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20"
+      ],
+      "note": "Exact integer computations and hand derivations; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T205617Z-chatgpt-m14-sparse-zero-certificate/one-zero-gap-output.txt",
+      "bytes": 439,
+      "sha256": "9b8ae31f62388c4531cdc466c56334274665cf4772c614e3c850610658b736a6",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20"
+      ],
+      "note": "Exact integer computations and hand derivations; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Independently replay compact m14 upper and lower certificates; do not repeat giant sweeps.",
+    "Use sparse-zero recurrence for m15 onward and one-zero gap proof; prove or falsify general missing residue statement.",
+    "Continue Lean recurrence and independent individual-orbit constraints."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "f9cb4990e354732d74715bb1112076044e207376",
+  "summary": "m14 full-key threshold 4107: all 13 exceptional classes checked, transfer covers 4083; at 4106 3422 missing, one-zero lower checks through m18. Fast exact sparse-zero inverse-3 recurrence. Geometry f0d4c7bddb2887813ddd8ae2297dbe0128e3754b",
+  "topic": "m14-sparse-zero-certificate"
+}

@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:30:19.778201+00:00",
+ "id": "20261223T063019Z-claude-review-eventual-periodic-and-independence-replay",
+ "items": [
+  {
+   "bytes": 1198,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Finite exact replay of chatgpt checkpoint 20261223T062055Z; no Lean.",
+   "path": "deliverables/claude/review-c2-eventual-periodic/note.md",
+   "sha256": "f4763e30637f5ab957296a0788951510ba3903e8689bc3c57b831a2f449f0af3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 2508,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Written from definition of T.",
+   "path": "deliverables/claude/review-c2-eventual-periodic/check.py",
+   "sha256": "f837ad79e2e6144cd33752f4887f12970f647566125cac962e8805377e655704",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 146,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-c2-eventual-periodic/check-output.txt",
+   "sha256": "e3b23dfaa554cda0e48f0606e15d58c1cb998ca9815118ada38544c6ac6b8ee0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 1184,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact integers, m<=8; supports but does not prove the bound.",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-independence-replay.py",
+   "sha256": "48d665c6fbd459ec44b4ae67638166fd1573ef2c2890fa9274768895e15ed9df",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 397,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-independence-replay-output.txt",
+   "sha256": "6f882eaba412596700696be2d5e0d0bab514f232b5b242ba04f5ed85980913ab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean toolchain works in this environment (elan + Mathlib cache from GitHub): formalize eventually-periodic criterion if ChatGPT has not, or the combinatorial route to rank <= key count.",
+  "Positive-integer realizability: counterexample search on overlapping-block conditions.",
+  "C2 piLaw substitution review."
+ ],
+ "not_claimed": [
+  "Lean verification of either result",
+  "the Haar/Fourier rank criterion",
+  "general positive-orbit eventual periodicity",
+  "independence of the folded-rank replay (own work)"
+ ],
+ "parent_commit": "e3413afe4eb6f0bf41bf2d388193e81c480c4dae",
+ "summary": "Independent exact check of ChatGPT's eventually-periodic divisibility criterion (12001 real orbits, 60000 random pairs, no failure) and an exact integer replay of the folded-rank independence step for m<=8 (functional counts equal (4^m+20)/6, all pairwise orthogonal).",
+ "topic": "review-eventual-periodic-and-independence-replay"
+}

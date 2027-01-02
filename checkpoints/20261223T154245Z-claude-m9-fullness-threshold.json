@@ -1,0 +1,122 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T15:42:45.855730+00:00",
+ "id": "20261223T154245Z-claude-m9-fullness-threshold",
+ "items": [
+  {
+   "bytes": 1812,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=9 threshold",
+   "path": "deliverables/claude/fullness-replay/m9-threshold-note.md",
+   "sha256": "c27d16e54d8f3d1ffd82a3e8c7657b033f982341f4d57c9c363298669ef610e0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1579,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "witness search with re-verification",
+   "path": "deliverables/claude/fullness-replay/m9_witness.py",
+   "sha256": "f0451f626cd1279ffd81388012fca000aa7b10ba4d4b4c715d29b91a27881d27",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1568,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "exhaustive small-b y-set",
+   "path": "deliverables/claude/fullness-replay/m9_small_b.c",
+   "sha256": "b50ddc6ab7690b6360e4785fb8cd5a679df7c0faead56c241adfd745c6a949f8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 640,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "absence certificate",
+   "path": "deliverables/claude/fullness-replay/m9_absence_k135.py",
+   "sha256": "ab31090411a3a8362472aa14a1d1c1d28e7136d3a2c8bc2d50e7169073a828f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 437,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "74 absent keys",
+   "path": "deliverables/claude/fullness-replay/m9_absence_k135_output.txt",
+   "sha256": "b9da854f2f965dd54b185e8a0d34be9189aa13a00b55ea342fd87f5579733e38",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 425,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "b=6 exhaustive output",
+   "path": "deliverables/claude/fullness-replay/m9_b6_k135.txt",
+   "sha256": "082c6f7686e466b52d2c47ebd27a2696a2802605dd7f6ca281f9a9e563c49b59",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 448,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan incl k=136 full",
+   "path": "deliverables/claude/fullness-replay/m9_scan_output.txt",
+   "sha256": "91a5687113019d3cec977c34c9495df4d83eb15b49b87e9d6859e2a495e71804",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 186,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "sampled scan",
+   "path": "deliverables/claude/fullness-replay/m9_scan2_output.txt",
+   "sha256": "b61819def51e6a34f18b3609b6692e62e213a2be269eccd60f59270ab39e382f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 166,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "sampled scan k=133,135",
+   "path": "deliverables/claude/fullness-replay/m9_scan3_output.txt",
+   "sha256": "446562962d3a6eabc61e7c3e5f43e22321b148bca15821fa239e631600414b30",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for recursive rank identity T21",
+  "explicit k0 bound in CutMatGeneral",
+  "Lean certificate for Full 136 9 if feasible"
+ ],
+ "not_claimed": [
+  "Lean witnesses for m=9",
+  "rank saturation threshold at m=9",
+  "m>=10",
+  "independent verification"
+ ],
+ "parent_commit": "5f7850a510308096dee3bb98ee4ed622d5b3f736",
+ "summary": "k*(9)=136: Full(136,9) by 65536 verified witnesses; Full(135,9) fails (74 keys (6,y) absent; class 6 has only b=6 (exhaustive, 7.7e9 subsets in C) and b=134 (exhaustive)). Coverage thresholds m=2..9: 6,8,9,13,22,39,71,136. Computation, not Lean, not independently verified.",
+ "topic": "m9-fullness-threshold"
+}

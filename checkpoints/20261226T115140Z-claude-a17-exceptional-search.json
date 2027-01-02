@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:51:40.607674+00:00",
+ "id": "20261226T115140Z-claude-a17-exceptional-search",
+ "items": [
+  {
+   "bytes": 854,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/exceptional_eq_search.py",
+   "sha256": "c826663e5a6a76bf5ba2a68d35b617136e40f32763cfd322e4a52ef5e26cc4be",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 65,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/exceptional_eq_search_output.txt",
+   "sha256": "a8667b78f163953971b56aaef62e8117756d58f44a45600cb99b065b3449b61c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 7240,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "dac7660653ef7d341ebd9e44e2eabbd1c3a0ebd75e119e009f17aaa62da482de",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A16 one-zero window lemma (Lean)",
+  "A15 structured targets",
+  "Weyl density in Lean (if Mathlib supports)"
+ ],
+ "not_claimed": [
+  "nonexistence for all m",
+  "independent verification"
+ ],
+ "parent_commit": "bb3aa73f653852b929dc2df36c13c6c6a1417bec",
+ "summary": "A17: no solution of 3^n+3n+5=5*2^(m-2) for even m in [8,6e6] (modular filter, n within 1 of log estimate); sanity finds (m,n)=(4,2).",
+ "topic": "a17-exceptional-search"
+}

@@ -1,0 +1,65 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:51:01.263Z",
+  "id": "20261223T115101Z-chatgpt-rstar-survival",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T115101Z-chatgpt-rstar-survival/prime-rstar-survival.md",
+      "bytes": 4322,
+      "sha256": "50a701ddaa4a9635989e3fbfd963992ce7c87cecdcf5afd1c2725a6624e98080",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf",
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Hand proof and integer DP; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T115101Z-chatgpt-rstar-survival/prime_rstar_survival.py",
+      "bytes": 1205,
+      "sha256": "62c0e74f219e853a57a6fad4861341fd596227f07a83381ef2e92641a8a5a842",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf",
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Hand proof and integer DP; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T115101Z-chatgpt-rstar-survival/prime-rstar-survival-output.txt",
+      "bytes": 472,
+      "sha256": "74333ac0dbab81037d3580d4270badaec6d15e6ae4388070c05dedf4ebf91c96",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:2c69578c654648636ed89174f2e9f8a6ba5de9cf",
+        "geometry:bec3d46674c8853b912f2e0df8cd555f87b6875f"
+      ],
+      "note": "Hand proof and integer DP; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Review finite-horizon natural-density equivalence, order of limits, and positive-drift supermartingale bound.",
+    "Formalize generalized affine and selection identities, then finite-prefix survival DP.",
+    "Investigate geometric rstar dictionary without inferring individual divergence."
+  ],
+  "not_claimed": [
+    "Individual trajectory convergence or divergence",
+    "Positive density of infinitely surviving integers",
+    "Identification with geometric rstar",
+    "Lean verification"
+  ],
+  "parent_commit": "7a6ba72cf434907579d5b23578ecbae715ad34e7",
+  "summary": "Arithmetic rstar gives a genuine finite-stopping ensemble phase distinction: lim D_n zero below and positive above, exact DP finite counts. Geometry 2c69578c654648636ed89174f2e9f8a6ba5de9cf",
+  "topic": "rstar-survival"
+}

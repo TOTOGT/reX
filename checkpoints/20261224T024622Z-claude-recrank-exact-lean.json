@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T02:46:22.242227+00:00",
+ "id": "20261224T024622Z-claude-recrank-exact-lean",
+ "items": [
+  {
+   "bytes": 7640,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/RecRankBridge.lean",
+    "deliverables/claude/collatz-shortcut/FoldedRankSharp3.lean"
+   ],
+   "note": "lake env lean, Lean 4.38.0-rc2 + Mathlib, no error, no sorry; standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/RecRankExact.lean",
+   "sha256": "178db8a58aac70e5f5698b1e9b7d53be27267760bb9893989a35ec2e78343bb1",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 183,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/RecRankExact-axioms-report.txt",
+   "sha256": "aa87f9893e1954802922b9d1f782b120d286c9dae097a3a7e3fe28de7fd42f30",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5427,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum 2",
+   "path": "deliverables/claude/collatz-shortcut/RecRank-note.md",
+   "sha256": "cd4011e98224f56ca374f817e41ec999fdd03533abe1e56415f73ffdcdd65dd5",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 9396,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "T29 appended",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "006e7cccb3786a83100daf686cc5db19e8be41c36b71391b3ba1feb435c3a046",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "prove P' fullness for itinerary key sets (U8)",
+  "m=11 saturation computation using T28/T29"
+ ],
+ "not_claimed": [
+  "P' fullness for itinerary key sets is not proved; the hypothesis of rank_cutMat_eq_of_full is checked only by computation for m<=7",
+  "no independent review"
+ ],
+ "parent_commit": "db0ddde09a332f2b7cb7e3c3637cb7e4a61b7ef9",
+ "summary": "Lean (compiled, no sorry): rank (cutMat k m) = rational rank of the key set for all k,m, and the exact formula rank = #classes + (4^j+20)/6 whenever the pair set P' contains all level-j keys (3^b,t). Uses Mathlib's algebraMap linear-independence result for Q->R. Ledger T29 added.",
+ "topic": "recrank-exact-lean"
+}

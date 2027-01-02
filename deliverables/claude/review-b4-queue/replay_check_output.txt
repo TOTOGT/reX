@@ -1,0 +1,11 @@
+13371194527 34 mine 84 claimed 84 OK
+31694683323 35 mine 84 claimed 84 OK
+35656518739 36 mine 167/2 claimed 167/2 OK
+75128138247 37 mine 84 claimed 84 OK
+133561134663 37 mine 84 claimed 84 OK
+142626074959 38 mine 165/2 claimed 165/2 OK
+150256276495 38 mine 167/2 claimed 167/2 OK
+277625049031 39 mine 87 claimed 87 OK
+296467764763 39 mine 171/2 claimed 171/2 OK
+all agree: True
+a=1 stationary: True TV(cycle(0,1/2,1/2), pi_1) = 1/6

@@ -1,0 +1,33 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T11:07:38.208251+00:00",
+ "id": "20270101T110738Z-claude-m30-z3-scan-5843-5844-5300-5302",
+ "items": [
+  {
+   "bytes": 409,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "finite computation, proves nothing beyond scanned k; not independently verified",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ci.txt",
+   "sha256": "381c5376b1d078a2b8d1bae48a8d6e1f1660fb1a3f30e1cec214cd3ddfa26b62",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "replay k=5300 with independent script to confirm or refute missing residue 30486069",
+  "m=30 z=3 scan k=5303..5336 and k>=5845"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond scanned k",
+  "that k=5300 gap is genuine (unreplayed)",
+  "k=5303..5336 status"
+ ],
+ "parent_commit": "9c254d27dbe57a6ae0fa27508332fcb974d1c915",
+ "summary": "m=30 z=3 scan k=5843,5844 up and k=5300,5301,5302 down (same scan/drive.py). missing3_exact=0 for k=5843,5844,5301,5302; k=5300 has missing3_exact=1 (residue 30486069 not reached, no ambiguous resolution). Gap at k=5300 not independently re-checked. k=5303..5336 not scanned this run.",
+ "topic": "m30-z3-scan-5843-5844-5300-5302"
+}

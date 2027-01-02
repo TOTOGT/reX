@@ -1,0 +1,4 @@
+'A17Link.odd_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A17Link.even_link_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A17Link.even_link_exc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A17Link.le_link' depends on axioms: [propext, Classical.choice, Quot.sound]

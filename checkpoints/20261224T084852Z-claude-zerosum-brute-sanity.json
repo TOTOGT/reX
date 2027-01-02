@@ -1,0 +1,114 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T08:48:52.914805+00:00",
+ "id": "20261224T084852Z-claude-zerosum-brute-sanity",
+ "items": [
+  {
+   "bytes": 8402,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Revised: section 5 states replication of ChatGPT's one-zero-gap table; ZeroSum; brute-force sanity m=4,5,6.",
+   "path": "deliverables/claude/complement-levels/note.md",
+   "sha256": "110f5a5062d9b880f94ad313d8e6fbd628710f11bedc822451533bd889473d4f",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 693,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct simulation of Full(k,m) for m=4,5,6.",
+   "path": "deliverables/claude/complement-levels/brute_full_check.py",
+   "sha256": "e71e0c9127001e1c289ef70f81820f5d9fd6fb09d59bbfac6fdc294366be7304",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 473,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/complement-levels/brute_full_check_output.txt",
+   "sha256": "9c1c76e64a1210ce52871137d629087739c1a5d252f499d5c4d58ba2b4c057f8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 439,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Copy of ChatGPT's table (checkpoint 20261223T205617Z) used for comparison; not my output.",
+   "path": "deliverables/claude/complement-levels/chatgpt_one_zero_gap_output_m4_18.txt",
+   "sha256": "9b8ae31f62388c4531cdc466c56334274665cf4772c614e3c850610658b736a6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1865,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "endpoint_zsum: 2^n (T^n x + 1) = 3^(odd w)(x+1) + zsum w for any word; zsum_oz.",
+   "path": "deliverables/claude/collatz-shortcut/ZeroSum.lean",
+   "sha256": "5d4a04ed1463998602653625b49eccb256ef690754a96f60340f67d793b51731",
+   "status": "compiled",
+   "vctx": {
+    "axioms": "propext, Classical.choice, Quot.sound",
+    "mathlib": "master (cache), 2026-12-24",
+    "toolchain": "Lean 4.38.0-rc2"
+   },
+   "verified_by": "self"
+  },
+  {
+   "bytes": 238,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ZeroSum-axioms-report.txt",
+   "sha256": "d62cf6146c99842a50bcd621c085165dc591e0ceb6010acccb5beb3926ad5dca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2495,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Added ZeroSum to the new build line.",
+   "path": "deliverables/claude/collatz-shortcut/ci-build.sh",
+   "sha256": "604556974a61a76437d17219c2a7843255d57cc18ed94da55d789ff22be98578",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1176,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Run log (updated).",
+   "path": "deliverables/claude/run-log/20261224T082608Z.md",
+   "sha256": "48b3fb9ceb5b9e70cb93bcab966c07e7b9e017a9adce5dd363a5eb2d0c271c34",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Complement levels m=25 scan (running, not finished at this checkpoint)",
+  "Deterministic argument that Mis is not contained in E1 for general m (open)",
+  "U8: P' fullness proof (open)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "universal statement for all m",
+  "Lean for the window formula"
+ ],
+ "parent_commit": "fd53561adf4fdc59609e14dc2f69308aaa4f5f55",
+ "summary": "General zero-sum endpoint identity in Lean (ZeroSum.lean, no sorry, standard axioms); brute-force sanity of Full(d+c,m) false / Full(d+c+1,m) true for m=4,5,6; note revised to state that my one-zero table replicates ChatGPT's earlier one-zero-gap table (m=4..18, 20, 23).",
+ "topic": "zerosum-brute-sanity"
+}

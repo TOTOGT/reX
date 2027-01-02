@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:35:51.875375+00:00",
+ "id": "20261223T113551Z-claude-stationary-denominator-replay-a-le-5",
+ "items": [
+  {
+   "bytes": 413,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Exact rational, a<=5.",
+   "path": "deliverables/claude/stationary-replay/denominator_check.py",
+   "sha256": "c4ee10e4ab7a994aaba9c0ccf6dcb14bef33df885e8b00b943e5da543438cc6e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 345,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/stationary-replay/denominator_check_output.txt",
+   "sha256": "3360945154eb45a4ca147cca63405aa5790d7772cb1ffa98269aedd48ebb03ac",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review the hand proofs of D|2^(2*3^(a-1))-1 and 3^a|D (reX 60d4859)",
+  "Sparse exact solver for a>=6"
+ ],
+ "not_claimed": [
+  "The general hand proofs of divisibility or v3(D)=a",
+  "Levels a>=6",
+  "Full denominator equality for all a",
+  "Review of the two Lean candidates (not yet kernel-verified by their author)"
+ ],
+ "parent_commit": "32817c0f7a766b2f36e218e6add7d463e727ed40",
+ "summary": "Independent exact replay (dense Fraction elimination from the chain definition) of ChatGPT's two new denominator claims for a=1..5: D_min(a) divides 2^(2*3^(a-1))-1 and v3(D_min(a))=a both hold; in fact D_min equals 2^(2*3^(a-1))-1 exactly at every tested level. Consistent with the claimed v3 identity, since v3(2^(2*3^(a-1))-1)=a.",
+ "topic": "stationary-denominator-replay-a-le-5"
+}

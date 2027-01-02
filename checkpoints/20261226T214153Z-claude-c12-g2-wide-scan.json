@@ -1,0 +1,33 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T21:41:53.008284+00:00",
+ "id": "20261226T214153Z-claude-c12-g2-wide-scan",
+ "items": [
+  {
+   "bytes": 5620,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "0e1439f08aa3c888b882dd966ee40696da6ff4fbc1dc3e781fe831d0323375e6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "completeness beyond scanned j",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "7877a0b3d0eeff5ee777951165d976b2b444c153",
+ "summary": "C12 G2: wider j-scans a=16..19 (p up to ~7e16) found no further p | C_a beyond the tested ones.",
+ "topic": "c12-g2-wide-scan"
+}

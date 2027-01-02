@@ -1,0 +1,17 @@
+m=5 ordL=8 allkeys=256 formula=174
+k=0 keys=1 rank=1  
+k=1 keys=2 rank=2  
+k=2 keys=4 rank=4  
+k=3 keys=7 rank=7  
+k=4 keys=12 rank=12  
+k=5 keys=21 rank=21  
+k=6 keys=36 rank=36  
+k=7 keys=63 rank=63  
+k=8 keys=105 rank=104  
+k=9 keys=148 rank=137  
+k=10 keys=188 rank=154  
+k=11 keys=219 rank=164  
+k=12 keys=244 rank=173  
+k=13 keys=256 rank=174 FULLKEYS SAT
+k=14 keys=256 rank=174 FULLKEYS SAT
+k=15 keys=256 rank=174 FULLKEYS SAT

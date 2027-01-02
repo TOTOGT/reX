@@ -1,0 +1,7 @@
+'CutFolded.not_pfull_15_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_16_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_gen_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_11_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_12_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_13_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.not_pfull_14_gen' depends on axioms: [propext, Classical.choice, Quot.sound]

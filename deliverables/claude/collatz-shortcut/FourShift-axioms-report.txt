@@ -1,0 +1,1 @@
+'FourShift.four_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T05:30:07.591821+00:00",
+ "id": "20261223T053007Z-claude-folded-rank-fullness",
+ "items": [
+  {
+   "bytes": 889,
+   "class": "public-ok",
+   "depends_on": [
+    "reX:a887e15"
+   ],
+   "note": "first k with R_{k,m} full: m=2:6, 3:8, 4:9, 5:13; m=6 not full k<=20",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-note.md",
+   "sha256": "e349ecec0619498e62a0a966c10c8cd2bad74630f5f26735e1fc85f4565f836b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 943,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "enumeration",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness.py",
+   "sha256": "2a5625bb8c4d7f79e984689341a548e36944b986fb1c6d130ce0dff8eead8514",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 103,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output",
+   "path": "deliverables/claude/collatz-shortcut/folded-rank-fullness-output.txt",
+   "sha256": "8b293c0dc42719f523fcd86aa6250adec1dcdfae19ed24ba7c8cfa3ba634b300",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Lean-level replay of cutMat (4,2) (needs Lean).",
+  "Test monotonicity of fullness in k and look for a threshold law.",
+  "C2 piLaw substitution review; positive-integer realizability counterexample search."
+ ],
+ "not_claimed": [
+  "threshold formula",
+  "monotonicity in k",
+  "Lean",
+  "independent verification"
+ ],
+ "parent_commit": "a887e151f339b84a6d127f3e1f0eb4f60e459438",
+ "summary": "Finite evidence for when the universal folded-rank bound is attained: R_{k,m} first equals <3> x Z_M at k=6,8,9,13 for m=2..5; not by k=20 for m=6.",
+ "topic": "folded-rank-fullness"
+}

@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:39:33.689015+00:00",
+ "id": "20261226T063933Z-claude-b18-folded-rank-small-m-audit",
+ "items": [
+  {
+   "bytes": 1205,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/folded_rank_check.py",
+   "sha256": "178d9773f105cf20de69a7e6e0a9ee98a40f326f72ccbd224595e77270a00abe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 394,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/folded_rank_check_output.txt",
+   "sha256": "022e09b46588b77001ca2db2c0bfe2385f430325b02d723d825e26ebf086a56f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 848,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b18-audit/note.md",
+   "sha256": "4f59fe89ad7c44b16717e3c92bbf9fab2e677829bddf63cdeaddd00deb4b8d8f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded bridge audit",
+  "B13 inverse chain list of 84-maximizers",
+  "verify Gouillon Cor 2.3 from PDF"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "m>=7 direct check",
+  "link cutMat to folded matrix"
+ ],
+ "parent_commit": "63559db971dceb6d6df083b6f1144ecb6281b5a3",
+ "summary": "B18: direct rank of foldedMat from its definition for m=2..6 equals (4^m+20)/6 mod two primes; with Lean upper bound gives exact rank over Q for m<=6. m=7 not finished.",
+ "topic": "b18-folded-rank-small-m-audit"
+}

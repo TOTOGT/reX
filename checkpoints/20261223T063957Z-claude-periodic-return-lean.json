@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:39:57.141084+00:00",
+ "id": "20261223T063957Z-claude-periodic-return-lean",
+ "items": [
+  {
+   "bytes": 9805,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Supersedes the earlier version: now also eq_of_same_parities and return_of_periodic_parities.",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink.lean",
+   "sha256": "90a88eb1a16204dd393b626013a87b1b3a875e176ab333f6cb768f9a20677842",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 288,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "First line error count 0; axioms propext, Classical.choice, Quot.sound.",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink-axioms-report.txt",
+   "sha256": "919aa854ea7dc59204f904d712cf80276c39d86b737e260a0e11f4cd50c57538",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Package: x has parity sequence u++w^inf iff criterion, as one Lean theorem.",
+  "Overlapping-block admissibility counterexample search.",
+  "Positive-integer sign lemma."
+ ],
+ "not_claimed": [
+  "sign/positivity criterion in Lean",
+  "statement for itineraries 'u then w forever' packaged as a single theorem (pieces are all in the file)",
+  "independent check",
+  "Collatz convergence"
+ ],
+ "parent_commit": "7a943d7fcc6130ce08920b84dee6243319017625",
+ "summary": "Lean (4.32.0/Mathlib, standalone, no sorry): two integers with the same infinite parity sequence under T are equal (2-adic argument, via follows_iff and 2^n | x-z for all n); hence an integer whose parity sequence is periodic with period p satisfies T^p y = y. Added to PeriodicLink.lean, completing the Lean side of the necessity step in ChatGPT's eventually-periodic proof.",
+ "topic": "periodic-return-lean"
+}

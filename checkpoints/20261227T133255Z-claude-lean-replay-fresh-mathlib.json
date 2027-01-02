@@ -1,0 +1,32 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T13:32:55.347333+00:00",
+ "id": "20261227T133255Z-claude-lean-replay-fresh-mathlib",
+ "items": [
+  {
+   "bytes": 1170,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b/note.md",
+   "sha256": "894a8a8e86ce3551853572e766c0fe7f9b155d91c1c750ab7a9846474ebf3341",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 z=3 scan downward from k=4350 (running)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "files not listed in note"
+ ],
+ "parent_commit": "f80013f4e72a3e9008c85703eb9aeea137c9972d",
+ "summary": "Fresh container: installed elan, Lean 4.37.1 and Mathlib v4.37.1 cache (worked); replayed B1 sharpness (HaarRank.folded_rank_eq), cut_rank_le, FoldedCount.totalKeys_eq: compile, no sorry, standard axioms only. Same author, not independent.",
+ "topic": "lean-replay-fresh-mathlib"
+}

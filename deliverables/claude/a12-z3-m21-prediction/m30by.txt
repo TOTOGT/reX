@@ -1,0 +1,13 @@
+m=30 k=5822 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5823 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5372 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5371 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=30 k=5370 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+    for k in range(5372,5350,-1): print(run(k,30,exe,d),flush=True)
+                                        ~~~^^^^^^^^^^^^
+  File "/home/claude/rex/deliverables/claude/a12-z3-m21-prediction/drive.py", line 33, in run
+    summ=[l for l in out if l.startswith("m=")][0]
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

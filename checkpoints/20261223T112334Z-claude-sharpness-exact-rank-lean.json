@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T11:23:34.811714+00:00",
+ "id": "20261223T112334Z-claude-sharpness-exact-rank-lean",
+ "items": [
+  {
+   "bytes": 2151,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Imports FoldedCount, FoldedRankBoundR, FoldedRankSharp2. Sharp.sharp_le and Sharp.sharp_eq.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp3.lean",
+   "sha256": "07db3b5ee2a3fd5137b33e61e327b352b003b026fdad2d179273b1d64c7624b6",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 95,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axiom report.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp3-axioms-report.txt",
+   "sha256": "7aef4c040640d8f759db168789a2c5c4f1538f690ea8a16f1187c298d1f2457d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Fullness thresholds m=7,8 (exact computation in C)",
+  "Relate the full-family matrix to cutMat k m for k at or above the threshold"
+ ],
+ "not_claimed": [
+  "Rank of cutMat k m for a given finite k (the fullness thresholds)",
+  "Any statement about individual Collatz trajectories",
+  "Independent verification"
+ ],
+ "parent_commit": "ad3f65e3c322bde6fea12eefd362ba1caf20ebbe",
+ "summary": "Lean (4.32.0/Mathlib v4.32.0): Sharp.sharp_eq, for m>=2 the full-family folded matrix (rows (b,t), b<ord of 3 mod 2^m, t in ZMod(2^m); entry [t+3^b h=y]) over ZMod(2^m) x ZMod(2^m) has real rank exactly (4^m+20)/6. Lower bound Sharp.sharp_ge (previous checkpoint), upper bound transported from HaarRankR.folded_rank_le_formula via rank_submatrix_le with entrywise match entry_iff'.",
+ "topic": "sharpness-exact-rank-lean"
+}

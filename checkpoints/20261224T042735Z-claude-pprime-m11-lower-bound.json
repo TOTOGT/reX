@@ -1,0 +1,79 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:27:35.299713+00:00",
+ "id": "20261224T042735Z-claude-pprime-m11-lower-bound",
+ "items": [
+  {
+   "bytes": 1227,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/SharpLower.lean",
+    "deliverables/claude/m11-test/Mod3Lemma.lean"
+   ],
+   "note": "hand counting argument plus script; not Lean",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "6b25ebbc084d3a4a6d8c10d75f5ae7f10496c7aa7d321b42af5f42e25cb4f68b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 897,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "counts admissible pair classes",
+   "path": "deliverables/claude/pprime-m11-lower/count_label7.py",
+   "sha256": "cb0e9dde49df01692023ce11b40f441ac7b27cfafaaa6933d471e6aa2b99c259",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 141,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/count_label7_output.txt",
+   "sha256": "89f38ef1248ab764a630c75885dafc1d0c6cc5f5a3e09e052f3e61bc45da8b8e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 402,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "brute-force sanity check of bound and mod 3 fact, k=14,18,20",
+   "path": "deliverables/claude/pprime-m11-lower/check_bound.py",
+   "sha256": "ec1304ec0450b36cfaed7a94a01b2bb9a04bc71016a30083d784a9dbb737e918",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 60,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/check_bound_output.txt",
+   "sha256": "2e4f45018582ff2f1512d3f7fc6e8e2300987f66cb7d71c56562195cde1b18e2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "K(12) lower bound by the same label argument, upper bound by witnesses"
+ ],
+ "not_claimed": [
+  "Lean proof of the counting step",
+  "independent verification",
+  "K(m) for m>=12 or a general formula (U8)"
+ ],
+ "parent_commit": "12ff1a245e3ca6b89c6db0a5e93ff5484b8989fd",
+ "summary": "K(11)>=265 by counting: P' label 7 at k=264 realises at most 394+132=526 of 1024 classes (b=7 fibre bounded by 3^7+(3/2)^7 and mod 3; b=263 fibre has 264 itineraries). With the witness upper bound K(11)<=265 this gives K(11)=265. Counting step is Python/hand, not Lean.",
+ "topic": "pprime-m11-lower-bound"
+}

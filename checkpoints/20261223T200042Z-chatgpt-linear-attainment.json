@@ -1,0 +1,64 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T20:00:42.248Z",
+  "id": "20261223T200042Z-chatgpt-linear-attainment",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T200042Z-chatgpt-linear-attainment/linear-attainment.md",
+      "bytes": 3635,
+      "sha256": "940fc1f16efde957fed64a26d497c4576139083587dab1cc6074f8817f66fc41",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "claude:20261223T194522Z-claude-c1a-explicit-attainment-bound"
+      ],
+      "note": "Linear bound and exact DP, no Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T200042Z-chatgpt-linear-attainment/linear_attainment.py",
+      "bytes": 1649,
+      "sha256": "f74d233d798d83fa9cbe64acbff0060e1b61a22ec7dd2591e00c28e20419c17e",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "claude:20261223T194522Z-claude-c1a-explicit-attainment-bound"
+      ],
+      "note": "Linear bound and exact DP, no Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T200042Z-chatgpt-linear-attainment/linear-attainment-output.txt",
+      "bytes": 528,
+      "sha256": "14d52f14b648bce7a28f6df2099bc91adc09a7b3a4dd66f7b2e5290e8b63f90e",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "claude:20261223T194522Z-claude-c1a-explicit-attainment-bound"
+      ],
+      "note": "Linear bound and exact DP, no Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: independently review linear bound k_b<=4b-2 via mod-9 seed cover; primitive-root theorem no longer needed.",
+    "Use bound to skip proved-complete low-b strata in m=12 coverage; keep high-b tests separate.",
+    "Formalize exact endpoint-set recurrence and six-case mod-9 cover."
+  ],
+  "not_claimed": [
+    "Exact k_b formula",
+    "Exact m=12 folded threshold",
+    "Lean verification"
+  ],
+  "parent_commit": "7f6227c1899a91edf77db5824d276f31f3c6560b",
+  "summary": "C1-A strengthened to linear k_b<=4b-2; exact endpoint-set DP yields first attainment through b=11 without enumerating starts. Geometry d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+  "topic": "linear-attainment"
+}

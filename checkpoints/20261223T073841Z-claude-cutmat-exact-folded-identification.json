@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T07:38:41.733524+00:00",
+ "id": "20261223T073841Z-claude-cutmat-exact-folded-identification",
+ "items": [
+  {
+   "bytes": 3245,
+   "class": "public-ok",
+   "depends_on": [
+    "reX:df03aee (CutMatFolded.lean)"
+   ],
+   "note": "Theorem CutFolded.cutMat_rank_eq. Imports CutMatFolded.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatExact.lean",
+   "sha256": "33cf39890f8ba18ce474f75897ec945b1d1c5f2cb91bfeb1f180e05f57a22c16",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 86,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean #print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatExact-axioms-report.txt",
+   "sha256": "a467b120493dd2f3525f3ddcbc3b1515226e6e37297e2165719b640245ea030c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2561,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Updated with exact identification.",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-folded-bridge-note.md",
+   "sha256": "6f39edf99802abc2a3e51da5e42ce0161a9f56a6abe687fd76d83f6ad8d3801f",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Sharpness: for which (k,m) do the folded rows (3^b,t) realize the full family <3> x Z/2^m (then rank = (4^m+20)/6)",
+  "C2 named piLaw substitution review (needs RamanujanJordan sources, outside reX)",
+  "Positive-integer realizability counterexample search"
+ ],
+ "not_claimed": [
+  "Sharpness of (4^m+20)/6 for any finite k",
+  "Independence/orthogonality",
+  "Independent verification"
+ ],
+ "parent_commit": "df03aeeccf000fa81659d1c1bb23c32a14ef22c1",
+ "summary": "Lean: rank_R(cutMat k m) = finrank of the real span of the folded rows (T^k r, odd(itin k r)), r in [0,2^k): the column map (h,q)->(h,y q) is surjective so pullback is injective. Together with cutMat_rank_le this makes the folded-matrix exact-rank computations statements about the real cut rank. Compiled locally, no sorry, standard axioms.",
+ "topic": "cutmat-exact-folded-identification"
+}

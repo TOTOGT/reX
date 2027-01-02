@@ -1,0 +1,4 @@
+m=9 b=6 k=135 |A|=418 lifted itineraries=135 distinct lifted y=125 outside A=21  union<=439  2^m=512  NOT Full (rigorous given SharpLower+Mod3)
+m=10 b=6 k=263 |A|=494 lifted itineraries=263 distinct lifted y=232 outside A=108  union<=602  2^m=1024  NOT Full (rigorous given SharpLower+Mod3)
+m=11 b=7 k=520 |A|=1418 lifted itineraries=520 distinct lifted y=450 outside A=147  union<=1565  2^m=2048  NOT Full (rigorous given SharpLower+Mod3)
+m=12 b=8 k=1033 |A|=3561 lifted itineraries=1033 distinct lifted y=932 outside A=113  union<=3674  2^m=4096  NOT Full (rigorous given SharpLower+Mod3)

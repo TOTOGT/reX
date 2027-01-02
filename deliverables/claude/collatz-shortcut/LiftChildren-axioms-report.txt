@@ -1,0 +1,1 @@
+LiftChildren.children: propext, Classical.choice, Quot.sound (Lean 4.32.0 / Mathlib, no sorry)

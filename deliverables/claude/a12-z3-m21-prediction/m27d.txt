@@ -1,0 +1,16 @@
+m=27 k=2654 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2655 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2656 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2657 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2658 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2659 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2660 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2661 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2662 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2663 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2664 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2665 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2666 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2667 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2668 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=27 k=2669 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0

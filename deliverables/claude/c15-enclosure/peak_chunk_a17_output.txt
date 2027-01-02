@@ -1,0 +1,10 @@
+it=10 resid*M=4.40e+01 t=92s
+it=20 resid*M=1.37e+02 t=177s
+it=30 resid*M=1.36e+00 t=267s
+it=40 resid*M=1.08e-02 t=356s
+it=50 resid*M=6.78e-05 t=441s
+it=60 resid*M=2.99e-07 t=531s
+it=70 resid*M=9.27e-10 t=619s
+it=80 resid*M=2.57e-12 t=702s
+it=83 resid*M=4.40e-13 t=726s
+a=17 sum=1.000000000000000 argmax=129140162 (M-1=129140162) c_a=1.462122587053 3^a*max=1440.572732682 it=83

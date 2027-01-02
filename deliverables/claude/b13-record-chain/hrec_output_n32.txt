@@ -1,0 +1,33 @@
+n= 1 maxH=  1 (g=0.5) maximizers=1 first=1  by x mod 4 [0,1,2,3]=[0,1,0,0] cumulativeMax=1
+n= 2 maxH=  2 (g=1.0) maximizers=1 first=3  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=2
+n= 3 maxH=  3 (g=1.5) maximizers=1 first=7  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=3
+n= 4 maxH=  4 (g=2.0) maximizers=1 first=15  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=4
+n= 5 maxH= 21 (g=10.5) maximizers=1 first=27  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=21
+n= 6 maxH= 20 (g=10.0) maximizers=3 first=41  by x mod 4 [0,1,2,3]=[0,1,1,1] cumulativeMax=21
+n= 7 maxH= 20 (g=10.0) maximizers=2 first=73  by x mod 4 [0,1,2,3]=[0,2,0,0] cumulativeMax=21
+n= 8 maxH= 20 (g=10.0) maximizers=4 first=129  by x mod 4 [0,1,2,3]=[0,1,0,3] cumulativeMax=21
+n= 9 maxH= 22 (g=11.0) maximizers=1 first=327  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=22
+n=10 maxH= 26 (g=13.0) maximizers=3 first=703  by x mod 4 [0,1,2,3]=[0,1,0,2] cumulativeMax=26
+n=11 maxH= 26 (g=13.0) maximizers=3 first=1161  by x mod 4 [0,1,2,3]=[0,3,0,0] cumulativeMax=26
+n=12 maxH= 33 (g=16.5) maximizers=1 first=3711  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=33
+n=13 maxH= 36 (g=18.0) maximizers=1 first=6171  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=36
+n=14 maxH= 37 (g=18.5) maximizers=1 first=13255  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=37
+n=15 maxH= 41 (g=20.5) maximizers=1 first=26623  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=41
+n=16 maxH= 45 (g=22.5) maximizers=1 first=52527  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=45
+n=17 maxH= 47 (g=23.5) maximizers=1 first=77031  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=47
+n=18 maxH= 59 (g=29.5) maximizers=1 first=230631  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=59
+n=19 maxH= 62 (g=31.0) maximizers=1 first=511935  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=62
+n=20 maxH= 70 (g=35.0) maximizers=1 first=837799  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=70
+n=21 maxH= 74 (g=37.0) maximizers=1 first=1723519  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=74
+n=22 maxH= 80 (g=40.0) maximizers=1 first=3732423  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=80
+n=23 maxH= 89 (g=44.5) maximizers=1 first=6649279  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=89
+n=24 maxH= 94 (g=47.0) maximizers=1 first=15733191  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=94
+n=25 maxH= 93 (g=46.5) maximizers=3 first=23599787  by x mod 4 [0,1,2,3]=[0,0,1,2] cumulativeMax=94
+n=26 maxH=130 (g=65.0) maximizers=1 first=63728127  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=130
+n=27 maxH=129 (g=64.5) maximizers=3 first=95592191  by x mod 4 [0,1,2,3]=[0,0,1,2] cumulativeMax=130
+n=28 maxH=129 (g=64.5) maximizers=2 first=169941673  by x mod 4 [0,1,2,3]=[0,2,0,0] cumulativeMax=130
+n=29 maxH=130 (g=65.0) maximizers=1 first=268549803  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=130
+n=30 maxH=132 (g=66.0) maximizers=1 first=670617279  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=132
+n=31 maxH=134 (g=67.0) maximizers=1 first=1674652263  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=134
+n=32 maxH=140 (g=70.0) maximizers=1 first=2610744987  by x mod 4 [0,1,2,3]=[0,0,0,1] cumulativeMax=140
+1 mod 4 maximizers checked 10, violations of H(x)=H((3x+1)/4): 0

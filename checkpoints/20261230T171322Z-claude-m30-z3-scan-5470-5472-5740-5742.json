@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T17:13:22.254204+00:00",
+ "id": "20261230T171322Z-claude-m30-z3-scan-5470-5472-5740-5742",
+ "items": [
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30as.txt",
+   "sha256": "01a52d055f10c34aa776e6be05cd3dfb845e3463b807e968a7395c24dfc289c2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 61178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "e65de0470de97bab8be9cc8d464f33ff4858a1b91119f83ea90d593494670f22",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "m=30 z=3 scan k>5742 and k<5470",
+ "not_claimed": [
+  "m=30 last gap",
+  "Full(k,m)",
+  "independent verification"
+ ],
+ "parent_commit": "be99753a541667b21f887ae2728bb9408e3f11a7",
+ "summary": "m=30 z=3 scan k=5740..5742 and k=5472..5470: missing3_exact=0 for all six; k=5470..5742 contiguous (only gap k=5505). Computed, same author, not independent. Lean unavailable.",
+ "topic": "m30-z3-scan-5470-5472-5740-5742"
+}

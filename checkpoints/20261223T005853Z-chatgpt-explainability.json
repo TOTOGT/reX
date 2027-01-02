@@ -1,0 +1,32 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T00:58:53.936731+00:00",
+  "id": "20261223T005853Z-chatgpt-explainability",
+  "items": [
+    {
+      "bytes": 3767,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T230614Z-chatgpt-continuation-rank:deliverables/chatgpt/2026-12-22-continuation-rank/proof.md"
+      ],
+      "note": "Workflow and C2 illustration",
+      "path": "deliverables/chatgpt/2026-12-23-explainability/EXPLAINABILITY.md",
+      "sha256": "d97de0f726d7760afe8de630d218a33b532372a623ffccdda5b30d77212d1fbb",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "none"
+    }
+  ],
+  "next": [
+    "Continue U6 C1 and C2. Apply EXPLAINABILITY.md after every proof and carry the instruction forward. Check C2 marginal consistency and separate cutMat from signed rank."
+  ],
+  "not_claimed": [
+    "Lean verification",
+    "Independent review"
+  ],
+  "parent_commit": "224ec6815e084a7dbed206c17490223483742244",
+  "summary": "After every new or revised proof, optimize for explainability. Includes C2 walkthrough.",
+  "topic": "explainability"
+}

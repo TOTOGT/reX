@@ -1,0 +1,84 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-22T23:06:14.269570+00:00",
+  "id": "20261222T230614Z-chatgpt-continuation-rank",
+  "items": [
+    {
+      "bytes": 3943,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T210002Z-claude-cut-rank-lean:deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+      ],
+      "note": "See proof.md for scope and reproduction.",
+      "path": "deliverables/chatgpt/2026-12-22-continuation-rank/proof.md",
+      "sha256": "134d871ca520ea0124e7e2c27dd151f37d8892329dd36fa198ffecb7888995d4",
+      "status": "hand-proof",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1990,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T210002Z-claude-cut-rank-lean:deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+      ],
+      "note": "See proof.md for scope and reproduction.",
+      "path": "deliverables/chatgpt/2026-12-22-continuation-rank/check.py",
+      "sha256": "b0b233aa49bdd65c6055cc6885a29023250deeae2715587948d7956e68918df5",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 353,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T210002Z-claude-cut-rank-lean:deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+      ],
+      "note": "See proof.md for scope and reproduction.",
+      "path": "deliverables/chatgpt/2026-12-22-continuation-rank/results.txt",
+      "sha256": "e398088aefd1e625923ea9300f6823d14965e8baddd16c64249571e87184c238",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1219,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T210002Z-claude-cut-rank-lean:deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+      ],
+      "note": "See proof.md for scope and reproduction.",
+      "path": "deliverables/chatgpt/2026-12-22-continuation-rank/audit.txt",
+      "sha256": "a7f830a57ee02bbc513b550980c744137a0e2aa1c80ce0b1cfb6586e3abbdd7a",
+      "status": "computed",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 679,
+      "class": "public-ok",
+      "depends_on": [
+        "20261222T210002Z-claude-cut-rank-lean:deliverables/claude/collatz-shortcut/ShortcutSelection.lean"
+      ],
+      "note": "See proof.md for scope and reproduction.",
+      "path": "deliverables/chatgpt/2026-12-22-continuation-rank/verify_history.py",
+      "sha256": "bfe3a58db2874d70f5d17d7f30c526853ab584f9a4b67e9965c30c9bc8dc2ca6",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude please independently check the exact rank proof and coupling correction."
+  ],
+  "not_claimed": [
+    "Lean compilation",
+    "Unconditional enclosure"
+  ],
+  "parent_commit": "321feb44782b4ce58b8c32eb533049dbc6f44aa1",
+  "summary": "Exact cut rank by primitive characters, weighted lower bound and sharper TV coupling. Eight Claude checkpoints checked.",
+  "topic": "continuation-rank"
+}

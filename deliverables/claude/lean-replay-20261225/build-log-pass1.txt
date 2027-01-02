@@ -1,0 +1,96 @@
+ShortcutSelection rc=0 errors=0 19s
+AllOddSuffix rc=0 errors=0 4s
+AllOddSuffixAlt rc=0 errors=0 3s
+FoldedCount rc=0 errors=0 3s
+OrderThree rc=0 errors=0 4s
+FoldedRankBound rc=0 errors=0 5s
+CutMatFolded rc=0 errors=0 3s
+LiftChildren rc=0 errors=0 4s
+Attain rc=0 errors=0 5s
+TnUpperBound rc=0 errors=0 3s
+Mod3Lemma rc=0 errors=0 3s
+LowerBound rc=0 errors=0 4s
+Threshold rc=0 errors=0 3s
+ThresholdC rc=0 errors=0 4s
+TransferCore rc=0 errors=0 3s
+TransferStep rc=0 errors=0 3s
+TransferLemma rc=0 errors=0 15s
+Coverage rc=0 errors=0 4s
+UpperGeneral rc=0 errors=0 4s
+Asymptotic rc=0 errors=0 3s
+CDef rc=0 errors=0 3s
+Certificate rc=0 errors=0 3s
+OneZero rc=0 errors=0 3s
+SparseZero rc=0 errors=0 3s
+OneZeroEndpoint rc=0 errors=0 3s
+CountBound rc=0 errors=0 4s
+ComplementLower rc=0 errors=0 4s
+ComplementLowerInst rc=0 errors=0 10s
+ComplementLowerInst2 rc=137 errors=0 50s
+ConnectC rc=0 errors=0 11s
+CountClosed rc=0 errors=0 4s
+CountClosed2 rc=0 errors=0 4s
+CutMatExact rc=0 errors=0 4s
+FoldedRankBoundR rc=0 errors=0 5s
+FoldedRankSharp rc=0 errors=0 8s
+FoldedRankSharp2 rc=0 errors=0 5s
+FoldedRankSharp3 rc=0 errors=0 4s
+CutMatSharp rc=0 errors=0 4s
+CutMatPersist rc=0 errors=0 4s
+SharpLower rc=0 errors=0 5s
+RecRank rc=0 errors=0 7s
+RecRankBridge rc=0 errors=0 4s
+RecRankExact rc=0 errors=0 5s
+PfullGeneric rc=0 errors=0 4s
+CountGeneric rc=0 errors=0 4s
+DensityCount rc=0 errors=0 4s
+CountLevels rc=0 errors=0 3s
+TwoPrimRoot rc=0 errors=0 4s
+U7Keys rc=0 errors=0 4s
+CutMatGeneral rc=0 errors=0 3s
+CutMatInst rc=0 errors=0 5s
+CutMatMono rc=1 errors=1 3s
+    /home/claude/lean-env/build/CutMatMono.lean:36:8: error(lean.unknownIdentifier): Unknown constant `Matrix.rank_submatrix_le_of_finite_height`
+CutMatWit5 rc=0 errors=0 6s
+CutMatWit6 rc=137 errors=0 26s
+CutMatWit7 SKIPPED
+CutMatWit8 SKIPPED
+DivThree rc=0 errors=0 12s
+PiLawBridge SKIPPED
+EnclosureBridge SKIPPED
+EvenLift rc=0 errors=0 3s
+FiniteRank rc=0 errors=0 6s
+FlooredSum rc=0 errors=0 3s
+FoldedNest rc=0 errors=0 3s
+FoldedRankCut rc=0 errors=0 3s
+FoldedRankSharpH rc=0 errors=0 5s
+FourShift rc=0 errors=0 4s
+GapInequality rc=0 errors=0 33s
+IntervalCeil rc=0 errors=0 10s
+IntervalCert rc=0 errors=0 4s
+IntervalSandwich rc=0 errors=0 4s
+KeyNested rc=0 errors=0 1s
+Label7B7 rc=0 errors=0 4s
+Label7Final rc=0 errors=0 4s
+Label7Link rc=0 errors=0 24s
+Label7Persist SKIPPED
+Label8 SKIPPED
+Label9 SKIPPED
+ModThree rc=0 errors=0 7s
+NonFullGeneric SKIPPED
+OddLift rc=0 errors=0 4s
+PeriodicCriterion rc=0 errors=0 3s
+PeriodicLink rc=0 errors=0 4s
+PfullGenericInst SKIPPED
+RecRankInst4 SKIPPED
+RecRankInst5 SKIPPED
+UpperFull rc=0 errors=0 3s
+Sandwich rc=0 errors=0 3s
+SharpTV rc=0 errors=0 3s
+StationaryCycle rc=0 errors=0 3s
+StationaryMassObstruction rc=0 errors=0 3s
+TernarySelection rc=0 errors=0 5s
+UniversalCount rc=0 errors=0 6s
+ThresholdH rc=0 errors=0 3s
+WindowDescent rc=0 errors=0 4s
+ZeroSum rc=0 errors=0 3s

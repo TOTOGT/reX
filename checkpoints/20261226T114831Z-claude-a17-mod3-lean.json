@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:48:31.339972+00:00",
+ "id": "20261226T114831Z-claude-a17-mod3-lean",
+ "items": [
+  {
+   "bytes": 2343,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Mod.lean",
+   "sha256": "5083498eaf97ef13999a7aab9deb6cf75a476ed2b1face4cfd10aad58ffc189f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 160,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Mod-axioms-report.txt",
+   "sha256": "fcf81839e6d51603618fe6aaec2b9ba03780da3b9b8ec7315a1365d96ad0738e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4704,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "2f52facc62deb0bdfc0c8a128ca9e96d9392f0d4f6e2a743ed34b72bd73b9c27",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: even-case instantiation and link to DensityCount.missed_card",
+  "A16 one-zero window lemma",
+  "A15"
+ ],
+ "not_claimed": [
+  "Lean link to DensityCount/UniversalCount definitions",
+  "nonexistence of exceptional equation",
+  "density in Lean",
+  "independent verification"
+ ],
+ "parent_commit": "d70e3bfe840734c12501d8011e803cbaa23dc2d1",
+ "summary": "A17Mod.lean compiles (Lean 4.37.1/Mathlib v4.37.1, no sorry, standard axioms): m odd => (L>d+c <-> Hlev); m even => only the exceptional equation separates them. Closed-form counts taken as hypotheses.",
+ "topic": "a17-mod3-lean"
+}

@@ -1,0 +1,14 @@
+m=4 k=9: level-m keys with j lifts reached: {1: 5, 2: 37, 3: 19, 4: 3}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 24, (0, 1): 10, (1, 0): 55, (1, 1): 59}
+m=4 k=11: level-m keys with j lifts reached: {2: 10, 3: 17, 4: 37}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 50, (0, 1): 41, (1, 0): 64, (1, 1): 64}
+m=4 k=13: level-m keys with j lifts reached: {4: 64}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 64, (0, 1): 64, (1, 0): 64, (1, 1): 64}
+m=4 k=14: level-m keys with j lifts reached: {4: 64}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 64, (0, 1): 64, (1, 0): 64, (1, 1): 64}
+m=4 k=16: level-m keys with j lifts reached: {4: 64}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 64, (0, 1): 64, (1, 0): 64, (1, 1): 64}
+m=4 k=18: level-m keys with j lifts reached: {4: 64}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 64, (0, 1): 64, (1, 0): 64, (1, 1): 64}
+m=5 k=13: level-m keys with j lifts reached: {1: 23, 2: 209, 3: 24}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 150, (0, 1): 117, (1, 0): 125, (1, 1): 121}
+m=5 k=16: level-m keys with j lifts reached: {2: 118, 3: 68, 4: 70}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 150, (0, 1): 117, (1, 0): 228, (1, 1): 225}
+m=5 k=19: level-m keys with j lifts reached: {2: 30, 3: 54, 4: 172}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 215, (0, 1): 183, (1, 0): 256, (1, 1): 256}
+m=5 k=22: level-m keys with j lifts reached: {4: 256}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 256, (0, 1): 256, (1, 0): 256, (1, 1): 256}
+m=5 k=24: level-m keys with j lifts reached: {4: 256}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 256, (0, 1): 256, (1, 0): 256, (1, 1): 256}
+m=6 k=22: level-m keys with j lifts reached: {1: 6, 2: 933, 3: 79, 4: 6}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 773, (0, 1): 712, (1, 0): 322, (1, 1): 326}
+m=6 k=23: level-m keys with j lifts reached: {2: 868, 3: 103, 4: 53}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 773, (0, 1): 712, (1, 0): 385, (1, 1): 387}
+m=6 k=24: level-m keys with j lifts reached: {2: 801, 3: 107, 4: 116}; keys with 0 lifts: 0; lift-type counts (b-bit,t-bit): {(0, 0): 773, (0, 1): 712, (1, 0): 453, (1, 1): 449}

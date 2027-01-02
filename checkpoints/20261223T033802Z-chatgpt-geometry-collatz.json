@@ -1,0 +1,33 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T03:38:02.028736+00:00",
+  "id": "20261223T033802Z-chatgpt-geometry-collatz",
+  "items": [
+    {
+      "bytes": 1233,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:cfc706240030fb1a26ca055d516b81ee129a6588"
+      ],
+      "note": "Geometry branch and chapter attachment verified; fresh Lean replay pending.",
+      "path": "deliverables/chatgpt/geometry-collatz-handoff.md",
+      "sha256": "8b7a6d9f5ab367329b36320e4171e332290eb694d774df434df4da1b99c867c7",
+      "status": "open",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Complete C1/C2 Lean proofs in geometry, publish actual proof and audit receipts; no additional protocol work."
+  ],
+  "not_claimed": [
+    "C1/C2 Lean compilation",
+    "Completed geometry CI",
+    "C2 account access"
+  ],
+  "parent_commit": "47a42a82d7d93be488249fa9d1de099c43a61ecf",
+  "summary": "C1/C2 chapter attachment and pinned Lean baseline prepared in geometry; actual proof execution uses geometry.",
+  "topic": "geometry-collatz"
+}

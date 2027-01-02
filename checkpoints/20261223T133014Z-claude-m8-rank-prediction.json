@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:30:14.232345+00:00",
+ "id": "20261223T133014Z-claude-m8-rank-prediction",
+ "items": [
+  {
+   "bytes": 4961,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended prediction.",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "487f9d7528ab56419b6345b0aec1b4efd29a0a3ef58a5275111fde2e7e6ee0be",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Find the proof of the law",
+  "Gram rank at m=8 would need a faster exact rank method"
+ ],
+ "not_claimed": [
+  "Rank at m=8 k=70 (not computed)",
+  "The law itself"
+ ],
+ "parent_commit": "54f9a41f5026fb26c29c5c78a84e4eaf06013478",
+ "summary": "Prediction from the top-level deficiency law for m=8: at k=70 exactly one top-level class (5,126) is hit by no r<2^70, so rank(cutMat 70 8) would be 10925 and the m=8 rank saturation threshold would be 71 (equal to coverage). Prediction only; depends on the hourly task's count of present keys outside class 5 and on the unproved law.",
+ "topic": "m8-rank-prediction"
+}

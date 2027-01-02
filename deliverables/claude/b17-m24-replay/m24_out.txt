@@ -1,0 +1,26 @@
+19:45:50
+b=4194309 zeros=12 targeted=16777054 found=16777054 remaining=0 attempts=266823905 skipped_ambiguous=0 only64=0 subset=4127 sha256=cd64ce32732a736b61b125b6e0d54c2578f4416459c1bf35898c6ed46207fc33
+b=4194308 zeros=13 targeted=16777162 found=16777162 remaining=0 attempts=281499508 skipped_ambiguous=0 only64=0 subset=4127 sha256=2f512ec8715b5fcdcd36cca7f0cd2b0c6cef3ecd76c464807a7d070ccf9e0f09
+b=4194311 zeros=10 targeted=16775758 found=16775758 remaining=0 attempts=291611094 skipped_ambiguous=0 only64=0 subset=4127 sha256=3fb8991cf9cdec1f210d8c6e341f9a93b8c873a50dcbe8e981aa6087b5211b3f
+b=4194306 zeros=15 targeted=16777210 found=16777210 remaining=0 attempts=290792101 skipped_ambiguous=0 only64=5 subset=4127 sha256=dd7601dbc2d3bd4a9c24dafdf2006dced52e6d3230f6cbd1abb37055fb5032e8
+b=4194305 zeros=16 targeted=16777214 found=16777214 remaining=0 attempts=261604690 skipped_ambiguous=0 only64=22 subset=4127 sha256=69d5789821c594235f867668d52fff7c823fe5f7caddae5f4cbc443855ed34da
+b=4194310 zeros=11 targeted=16776730 found=16776730 remaining=0 attempts=283453856 skipped_ambiguous=0 only64=0 subset=4127 sha256=d459c6a45b11e5f879bfaff9bf2b8aca175c6a6f47a4f41dbda36f772820e799
+b=4194307 zeros=14 targeted=16777198 found=16777198 remaining=0 attempts=301610607 skipped_ambiguous=0 only64=1 subset=4127 sha256=6b9b47fad6235957f292b11c2d78efb8216d41f28fb88a45d16250df6bfceea7
+b=4194304 zeros=17 targeted=16777215 found=16777215 remaining=0 attempts=296668370 skipped_ambiguous=0 only64=82 subset=4127 sha256=0311990f0216b6c319db0242b651a3e0d8a947258908bd031ee20c3b465ac27f
+b=4194312 zeros=9 targeted=16772842 found=16772842 remaining=0 attempts=265692079 skipped_ambiguous=0 only64=0 subset=4126 sha256=96a24a63c0b9c5b516daab5fd37fcb34c44bec8e3e70f0f0d1bdd860d7b3bae5
+b=4194313 zeros=8 targeted=16764094 found=16764094 remaining=0 attempts=276252274 skipped_ambiguous=0 only64=0 subset=4124 sha256=65563137e4030cad2fe7d6791ac55da72338bd975d075e8e90e03de2a28af149
+b=4194315 zeros=6 targeted=16659118 found=16659118 remaining=0 attempts=278251092 skipped_ambiguous=0 only64=0 subset=4099 sha256=2a7aa6fff0132f5d9acccf07871e51e2840a8ab54a821a59aa74b3309bd7ade5
+b=4194318 zeros=3 targeted=13588570 found=13588570 remaining=0 attempts=267543696 skipped_ambiguous=0 only64=0 subset=3349 sha256=4346e8b34b4f0cb7dd8fc44eb7368bf5f5b17f106bc808b4bb0cffe52fe395d6
+b=4194319 zeros=2 targeted=7211278 found=7211278 remaining=0 attempts=250593331 skipped_ambiguous=0 only64=0 subset=1792 sha256=6a4a4d967ec29bb5bdea81501358fc8b4f98fa540194cec6716723caca6fe4b9
+b=4194316 zeros=5 targeted=16422922 found=16422922 remaining=0 attempts=283629805 skipped_ambiguous=0 only64=0 subset=4041 sha256=b55b7306b522e22b2a6b218cd734f22e77fdd403d5f3a5284b1f2bad0831a4c3
+b=4194317 zeros=4 targeted=15714334 found=15714334 remaining=0 attempts=280343942 skipped_ambiguous=0 only64=0 subset=3868 sha256=1c7c9df9e63d3be71d4266b882fcf91cea19f76f66e93f5f39743600bbedf981
+b=4194314 zeros=7 targeted=16737850 found=16737849 remaining=1 attempts=360000000 skipped_ambiguous=0 only64=0 subset=4118 sha256=93fbfb9820964bfeaa056b831d5615d6f5036282882c596d646aff2dd4eccb22
+b=4194301 zeros=20 targeted=16777216 found=16777216 remaining=0 attempts=267076950 skipped_ambiguous=0 only64=1671 subset=4128 sha256=643c2de9188d1eba5c5d864b714a96705fa7b015f589c3b64fcb02df62c505cf
+b=4194302 zeros=19 targeted=16777216 found=16777216 remaining=0 attempts=258679183 skipped_ambiguous=0 only64=510 subset=4128 sha256=8a734027930cd3c20d1978475dde46eb2ba7e5b5db972faf70e97b4d6a877252
+b=4194303 zeros=18 targeted=16777216 found=16777216 remaining=0 attempts=274601092 skipped_ambiguous=0 only64=196 subset=4128 sha256=e201246ab0ed2dc6c51362a576eecd3cd093599fc250c47dd588645014304c0e
+all 4194304 slope classes covered: False
+
+real	7m10.988s
+user	14m19.210s
+sys	0m0.244s
+19:53:01

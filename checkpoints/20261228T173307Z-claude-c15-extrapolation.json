@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T17:33:07.809379+00:00",
+ "id": "20261228T173307Z-claude-c15-extrapolation",
+ "items": [
+  {
+   "bytes": 789,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/extrap.py",
+   "sha256": "dd21cb8991a9313c00cbe98ecefd6c4b0266364b5e93a819381dd4739ca25c09",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 364,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c15-enclosure/extrap_output.txt",
+   "sha256": "fbfcca754370ba84137e7201500022466485e1c476162c64b58590194a855ad7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2795,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "extrapolation section appended",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "d3ae44ed27f1e00ccedf71c39e3e7ee4076b7d77269d298e6738c5cd56aa8609",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C20/A12 deterministic z=3 criterion",
+  "B17 m24 stratified replay",
+  "C12 denominator lemmas"
+ ],
+ "not_claimed": [
+  "a bound on C",
+  "convergence rate",
+  "independent verification"
+ ],
+ "parent_commit": "c9be932c9f4f0ce71d2721e6a223f63d92fc3f47",
+ "summary": "C15 addendum: heuristic extrapolation of C=lim c_a from a<=16 gives about 1.4622 (range 1.4621-1.4624 under assumed ratios 0.3-0.8); labelled heuristic, not a bound.",
+ "topic": "c15-extrapolation"
+}

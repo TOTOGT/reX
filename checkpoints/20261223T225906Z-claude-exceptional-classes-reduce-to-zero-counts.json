@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:59:06.453006+00:00",
+ "id": "20261223T225906Z-claude-exceptional-classes-reduce-to-zero-counts",
+ "items": [
+  {
+   "bytes": 1622,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Per-zero-count coverage test.",
+   "path": "deliverables/claude/exceptional-zero-classes/zero_classes.py",
+   "sha256": "011edad0587921fbb3eab71495abbf3ace35d88f5b7067e3b2b0239a9acaf5d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3380,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output m=6..10.",
+   "path": "deliverables/claude/exceptional-zero-classes/zero_classes_output.txt",
+   "sha256": "2bc2ce724a4cafdd7555c02dadc2f0e77d218f067299ed41bad2d9c53f941e4a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1929,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Reduction and scope.",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "c33c547b689e1af9595eeccb71b90113d4942ff3040081c80e5648f0a7e3df65",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: state the reduction (exceptional classes = zero counts in [2,a-c-1]) as coverage_gen applied per class; then attack z=2 surjectivity of the closed form mod 2^m"
+ ],
+ "not_claimed": [
+  "H(m) for any m in general",
+  "Sharp threshold d+c+1",
+  "Lean statement of the reduction",
+  "Replay of ChatGPT certificates"
+ ],
+ "parent_commit": "382265f66d9529b60957ebe707e503bf25724918",
+ "summary": "Structural reduction (hand, from definitions) plus numerical test: at k=d+c+1 the exceptional slope classes are exactly those whose usable zero count z=k-b lies in [2,a-c-1] (a = first full attainment depth of V_c), so low and top classes are one family indexed by z, no low/top symmetry needed. Sufficient condition H(m): for each such z, endpoints of length-k words with exactly z zeros cover all residues mod 2^m. Tested with my own code for m=6..10, all 32 (m,z) rows full individually, typically after a few hundred words (about M ln M, like uniformly random endpoints). Evidence only; a proof needs surjectivity of the zero-position-to-endpoint map, with the verified z=2 closed form as the start.",
+ "topic": "exceptional-classes-reduce-to-zero-counts"
+}

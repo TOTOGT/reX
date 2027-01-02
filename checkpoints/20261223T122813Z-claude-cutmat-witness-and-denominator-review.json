@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:28:13.586124+00:00",
+ "id": "20261223T122813Z-claude-cutmat-witness-and-denominator-review",
+ "items": [
+  {
+   "bytes": 1192,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Independent table check.",
+   "path": "deliverables/claude/cutmat-witness-review/wit_check.py",
+   "sha256": "a430956c44639c2f0a51d69df4f7aef429934b1a6b9329ecf85dab41e4916b24",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2549,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review notes A and B.",
+   "path": "deliverables/claude/cutmat-witness-review/review-note.md",
+   "sha256": "2ba3b8ef23fa36884fca006c57305acd73025f50c47dce12d842b532e7f1a1df",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Replay Wit6/Wit7 with a smaller-memory split if a larger machine is available",
+  "m=7 k=32..37 per-k table",
+  "B5 counterexample-first"
+ ],
+ "not_claimed": [
+  "Lean replay of CutMatWit6 and CutMatWit7 (memory limit)",
+  "Equality of the reduced stationary denominator with 2^(2*3^(a-1))-1 for all a",
+  "Individual trajectory statements"
+ ],
+ "parent_commit": "54490206434079f455854fa743473bd7422dc594",
+ "summary": "Review of the hourly task's CutMatWit checkpoint and ChatGPT's denominator hand proofs. Witness tables for (13,5),(22,6),(39,7) all check in independent Python (0 bad of 256/1024/4096). On my Lean 4.32/Mathlib v4.32 toolchain the CutMat chain through CutMatWit5 compiles, with rank_cutMat_13_5 depending only on standard axioms; CutMatWit6 was OOM-killed here and Wit7 not attempted (so not replayed in Lean). Hand proofs of D_min | 2^(2*3^(a-1))-1 and 3^a | D_min re-derived step by step: no gap found.",
+ "topic": "cutmat-witness-and-denominator-review"
+}

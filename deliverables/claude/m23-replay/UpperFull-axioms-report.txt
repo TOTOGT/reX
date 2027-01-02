@@ -1,0 +1,1 @@
+'UpperFull.full_upper_cdef' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T13:17:40.157320+00:00",
+ "id": "20270101T131740Z-claude-m30-z3-scan-5309-5318",
+ "items": [
+  {
+   "bytes": 820,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan.c output k=5309..5318 (two parallel drive.py runs merged); finite computation, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cl.txt",
+   "sha256": "fc77753bd35675d15a72ce603b0f22c765f73e032cd92a2e9f6570b69b253cdd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1835,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "replay notes incl. k=5310,5316; same-author, shares C,A_j formulas with drive.py",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "44d5be356e9cd645a91f394ab3fa0949607c742655217fc4505286f3eac6f1ed",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 88,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hit.c output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/k5310-hit.out",
+   "sha256": "d4073f81b4ccf12f68eee52a6bc654ca1b29e28c9d108a034e50f9f075884337",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 88,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "hit.c output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/k5316-hit.out",
+   "sha256": "9d31facad93ac850000744b870ee65521601223a3231f1fa33c9a6f07473b997",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5319..5336 and k>=5845 (about 10 min per k per core with scan.c)",
+  "Lean toolchain install attempt (elan) for B1-type compile work"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond the scanned k",
+  "Full(k,m)"
+ ],
+ "parent_commit": "3373962b22b876c9e0f2eddbbac0f16818a09bc8",
+ "summary": "m=30 z=3: scan.c k=5309..5318: gaps at k=5310 (residue 543952331) and k=5316 (751860312); no gap at 5309,5311-5315,5317,5318. hit.c single-target replay (90 fractional bits, own table) reproduces both gaps: 0 hits, 2 ambiguous triples resolved exactly, not the target. Finite computation by the same author; not independent verification.",
+ "topic": "m30-z3-scan-5309-5318"
+}

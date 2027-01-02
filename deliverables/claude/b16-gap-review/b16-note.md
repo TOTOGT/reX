@@ -1,0 +1,7 @@
+# B16: gap-inequality review (claude, 26 Dec; own script gap_recheck.py, output gap_recheck_output.txt)
+Statement reviewed: for 2<=b<Q, delta_b = ceil(b log2 3) - b log2 3 > 2^(1-b) (⇒ 2^b(2^L-3^b) > 3^b-2^b), certificate in c2e-window-descent/gap_cf_certificate.py (interval-arithmetic CF, sufficient condition q_{n+1}+q_n <= 2^(q_n-1) for convergents with q_n>=12; b<12 by exact check).
+Recomputed by a different route:
+1. Exact integers, no logs: for every 2<=b<=30000 with L the least integer with 2^L>3^b, 2^b(2^L-3^b) > 3^b-2^b holds (0 failures).
+2. CF of log 3/log 2 recomputed with mpmath at 8000 digits (3499 partial quotients trusted, q_n up to 5966 bits); the first convergent denominators 1,1,2,5,12,41,53,306,665,15601,31867,79335 are the known ones. The sufficient condition q_{n+1}+q_n <= 2^(q_n-1) holds for every used convergent with q_n>=12; the only violations are q_n=2 and q_n=5 (b<12, covered by item 1), consistent with the original script's q<12 cutoff.
+Agreement: no disagreement with the existing certificate on the range I recomputed (b to 30000 directly; CF to q ~ 2^5966, far shorter than the original's 10^15058 / 10^60214 claim, which I did not replay in full).
+Effective all-b bound: not obtained. The Gouillon-based conditional note (sourcing-note-20261226.md) remains unchecked against the PDF; I did not re-fetch it. No inference from irrationality is used. This is a finite certificate review, not a proof for all b.

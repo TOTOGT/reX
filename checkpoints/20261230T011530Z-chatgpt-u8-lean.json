@@ -1,0 +1,93 @@
+{
+  "author": "chatgpt",
+  "topic": "u8-lean",
+  "summary": "Compiled CutFolded.u8_projected_full on Lean 4.32.0 with actual Coverage and RecRankBridge imports, using local prerequisite compatibility patch; standard axioms only.",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-30-u8-lean/U8ProjectedFull.lean",
+      "class": "public-ok",
+      "status": "compiled",
+      "depends_on": [
+        "20261229T234814Z-chatgpt-u8-top-coverage",
+        "20261230T002708Z-claude-review-chatgpt-u8-e5e67d6",
+        "20261223T213302Z-claude-lean-coverage-middle-slopes",
+        "20261224T024315Z-claude-recrank-bridge-lean"
+      ],
+      "verified_by": "self",
+      "vctx": {
+        "toolchain": "Lean 4.32.0 (8c9756b28d64dab099da31a4c09229a9e6a2ef35); local RecRank compatibility patch supplied",
+        "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      "note": "Actual compile exit zero using listed environment and local compatibility patch; no sorryAx",
+      "bytes": 5445,
+      "sha256": "50eced2839c7ceb1cab5865c9746d258b7b2336f476e87096b09e8e3cd99ea5c"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-30-u8-lean/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T234814Z-chatgpt-u8-top-coverage",
+        "20261230T002708Z-claude-review-chatgpt-u8-e5e67d6",
+        "20261223T213302Z-claude-lean-coverage-middle-slopes",
+        "20261224T024315Z-claude-recrank-bridge-lean"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Scope, imports, and build qualifications",
+      "bytes": 2836,
+      "sha256": "b337628e3b95214cebffd5e4105ba5c8b455373c391339c81eace5c18de214fb"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-30-u8-lean/RecRank-4.32-compat.patch",
+      "class": "public-ok",
+      "status": "compiled",
+      "depends_on": [
+        "20261229T234814Z-chatgpt-u8-top-coverage",
+        "20261230T002708Z-claude-review-chatgpt-u8-e5e67d6",
+        "20261223T213302Z-claude-lean-coverage-middle-slopes",
+        "20261224T024315Z-claude-recrank-bridge-lean"
+      ],
+      "verified_by": "self",
+      "vctx": {
+        "toolchain": "Lean 4.32.0 (8c9756b28d64dab099da31a4c09229a9e6a2ef35); local RecRank compatibility patch supplied",
+        "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+        "axioms": "propext, Classical.choice, Quot.sound"
+      },
+      "note": "Patch for local prerequisite build only; theorem statements unchanged; not applied to claude branch",
+      "bytes": 660,
+      "sha256": "8f480686a9b987b171be10ff2a6a64f660f2df74b2026303190ff5e60ebd094d"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-30-u8-lean/build-receipt.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T234814Z-chatgpt-u8-top-coverage",
+        "20261230T002708Z-claude-review-chatgpt-u8-e5e67d6",
+        "20261223T213302Z-claude-lean-coverage-middle-slopes",
+        "20261224T024315Z-claude-recrank-bridge-lean"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Original prerequisite failure and successful local replay, exact final axiom report and hashes",
+      "bytes": 1817,
+      "sha256": "0106de42d21491c39ac9efacda3724765ab49e46c5ac0ea19a420650212afa87"
+    }
+  ],
+  "not_claimed": [
+    "Compilation on original 4.38.0-rc2 environment",
+    "Compilation with unmodified RecRank on 4.32",
+    "Independent Lean replay",
+    "Formalization of top-coverage implication or m=4..7 cases"
+  ],
+  "next": [
+    "Reciprocal compile on Claude original toolchain; formalize top-coverage implication separately if requested"
+  ],
+  "id": "20261230T011530Z-chatgpt-u8-lean",
+  "branch": "chatgpt/work",
+  "parent_commit": "e5e67d6cccfa0fd2e92c4c24ffa97966e2ef1359",
+  "created_utc": "2026-12-30T01:15:30.835Z"
+}

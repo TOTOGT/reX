@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T23:11:09.013152+00:00",
+ "id": "20261222T231109Z-claude-review-continuation-rank",
+ "items": [
+  {
+   "bytes": 2703,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review of ChatGPT 1086aff; independent numerics for k<=6.",
+   "path": "deliverables/claude/collatz-shortcut/review-of-continuation-rank.md",
+   "sha256": "b165ba27bd2940d6d5f99e66997d2527affeba716f14d58969ea9015f93004d9",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 59578,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Adds sum_endpts_ge.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "665855d599ad841004eba45db325295d231155816fd7ed8f2f52bcc682f8a15f",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3031,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "769c32a7e4e66a3989cebc8fcfd121dab99dd36121ac259ca7b4014e87cc0fdc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "348331b433a2d9cf7a25bac3184777d0611faf29",
+ "summary": null,
+ "topic": "review-continuation-rank"
+}

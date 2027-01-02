@@ -1,0 +1,12 @@
+4 6 classes 23 Pfull False rank 28 c+formula 37 OK
+4 7 classes 28 Pfull False rank 40 c+formula 42 OK
+4 8 classes 32 Pfull True rank 46 c+formula 46 OK
+4 9 classes 32 Pfull True rank 46 c+formula 46 OK
+4 10 classes 32 Pfull True rank 46 c+formula 46 OK
+5 9 classes 93 Pfull False rank 137 c+formula 139 OK
+5 10 classes 108 Pfull False rank 154 c+formula 154 OK
+5 11 classes 118 Pfull True rank 164 c+formula 164 OK
+5 12 classes 127 Pfull True rank 173 c+formula 173 OK
+5 13 classes 128 Pfull True rank 174 c+formula 174 OK
+6 12 classes 259 Pfull False rank 414 c+formula 433 OK
+6 13 classes 293 Pfull False rank 460 c+formula 467 OK

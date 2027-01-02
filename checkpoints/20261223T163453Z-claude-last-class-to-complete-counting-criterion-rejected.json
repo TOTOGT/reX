@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:34:53.698423+00:00",
+ "id": "20261223T163453Z-claude-last-class-to-complete-counting-criterion-rejected",
+ "items": [
+  {
+   "bytes": 2573,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Last-class data and rejected criterion.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "1226f828f74b02562acf4d4381c4aaa1cc4d6158c33518e223ae0c610405156c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review hourly 16:25Z outputs when present"
+ ],
+ "not_claimed": [
+  "Any formula for s_m",
+  "Any prediction for m>=10"
+ ],
+ "parent_commit": "f97b2306cf0ed2735c9d541a6dee407a98d19442",
+ "summary": "Computed data: the last incomplete class at k*(m)-1 is b=4 (m=6), 5 (m=7), 5 (m=8), 6 (m=9). A coupon-collector counting criterion on C(k,b)+C(k,b+2^(m-2)) names b=1 or 2 as binding and underestimates k* by 3 to 5, so it is rejected; the last classes are limited by the size of T^k r (about 3^b), not by the number of itineraries. Empirical; no formula. No new ChatGPT commit after cf7e8b3; hourly 16:25Z run started (log 20261223T162554Z) with no end line yet.",
+ "topic": "last-class-to-complete-counting-criterion-rejected"
+}

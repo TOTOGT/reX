@@ -1,0 +1,3 @@
+{'m': 19, 'c': 13, 'n': 131085, 'L': 172378, 'counting': True, 'E1': 115984, 'uncovered': 134491, 'w0': 524286, 'w0_in_E1': False, 'first_unc': 7155, 'sec': 2.3}
+{'m': 20, 'c': 14, 'n': 262158, 'L': 167610, 'counting': False, 'E1': 232066, 'uncovered': 130568, 'w0': 1048575, 'w0_in_E1': False, 'first_unc': 545748, 'sec': 8.9}
+{'m': 21, 'c': 14, 'n': 524302, 'L': 1034270, 'counting': True, 'E1': 463667, 'uncovered': 805664, 'w0': 2097150, 'w0_in_E1': True, 'first_unc': 0, 'sec': 33.2}

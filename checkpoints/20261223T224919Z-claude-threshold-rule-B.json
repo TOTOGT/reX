@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:49:19.156184+00:00",
+ "id": "20261223T224919Z-claude-threshold-rule-B",
+ "items": [
+  {
+   "bytes": 1658,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "supersedes earlier Rule A claim",
+   "path": "deliverables/claude/threshold-rule/rule-note.md",
+   "sha256": "cc630085c6f3f4c2659ab3e5a0018b5f599e04ee92c8c51479e48c27a9ae2e0f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 788,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/rule_table.py",
+   "sha256": "ec5d05b77b84ff458e97cf27146772aab6d7573a2464f6a667ef71d34ac31d75",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 599,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/rule_table_output.txt",
+   "sha256": "32ec6837ae05c8b072892e394b0f94da26e848980c2970d7d20063bbf4e41a54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1701,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/two_zero_test.py",
+   "sha256": "2804aabb3e5e5a8d189538c4473fbd37a5436764328730397e65291ba9d043f4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 722,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/two_zero_test_output.txt",
+   "sha256": "ea16845c17d8e18990b0f724e5b233eb98632faf1ac4d627de34d8bf350d7c2a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: define c from m and discharge b=c-1 side conditions",
+  "Prove the two-zero covering of class c-1 at k=d+c+1 (hand proof or Lean)"
+ ],
+ "not_claimed": [
+  "Proof of Rule B",
+  "Upper side for m>=19",
+  "Statement for m<=3"
+ ],
+ "parent_commit": "52b75f5f41c30c60701cc8b8932e60e78b4f71b2",
+ "summary": "Rule B k*=d+c+1 (c least with 3^c>=2*2^m) matches all 15 recorded k*(m), m=4..18; my earlier Rule A (11/14) withdrawn. Own two-zero test: class c-1 alone leaves 0 uncovered at k=d+c+1 for m=5..14. Empirical; no proof.",
+ "topic": "threshold-rule-B"
+}

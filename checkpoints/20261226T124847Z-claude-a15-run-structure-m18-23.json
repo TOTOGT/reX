@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T12:48:47.867085+00:00",
+ "id": "20261226T124847Z-claude-a15-run-structure-m18-23",
+ "items": [
+  {
+   "bytes": 824,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "uses onezero_window_big.level",
+   "path": "deliverables/claude/complement-levels/a15_runs_big.py",
+   "sha256": "df5159f1e5e2e4175755075f7078978f488374d6291520ccbc7ab7e15e4f8f83",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1025,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=18..23 exact",
+   "path": "deliverables/claude/complement-levels/a15_runs_output_m18_23.txt",
+   "sha256": "769950f62b15572879c8485bdcf8d65b47d7ece0371dbbce80d6ebca0176f4fd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2678,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "no general proof",
+   "path": "deliverables/claude/complement-levels/a15_runs_note.md",
+   "sha256": "521c27d05e94da16a64e85d108a8daef871a200a37c1f09c7f92fb79e0ddab4b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument on windows of 3^-j",
+  "A18 certificate bridge",
+  "link A16Window to ComplementLower (needs Lean)"
+ ],
+ "not_claimed": [
+  "general proof Mis not subset E1",
+  "independent verification",
+  "Lean"
+ ],
+ "parent_commit": "8848e66b99cbeeed459b900526f8d48bd807dd54",
+ "summary": "A15 extension to m=18..23 (computed); correction on largest element of Mis.",
+ "topic": "a15-run-structure-m18-23"
+}

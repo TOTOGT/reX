@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:33:16.768700+00:00",
+ "id": "20261223T163316Z-claude-class-c-lower-bound-lean",
+ "items": [
+  {
+   "bytes": 5844,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "general class-c obstruction not_Full_of_lt_gen; not_Full_10 (k*(10)>=262). Own build only, no sorry.",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower.lean",
+   "sha256": "ec86875b9d2245abdc5d70cba712e7a3fed0fc48d35cd10d04dc061068fe189b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1095,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "table of class-c bounds; only m=8,10 instantiated in Lean",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower-note.md",
+   "sha256": "4e47fa10361c93734aee3ab11b1d9f07e144d3e24312d429b7fc78c4b2ed44f1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 203,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axioms",
+   "path": "deliverables/claude/collatz-shortcut/SharpLower-axioms-report.txt",
+   "sha256": "06e7204e7df19a497dc658c271ea7fa7134ffc981f58cf4c62f35d53a006f3c2",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6620,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "row T25",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "83b163adf3747b95339f3f3957e542a9d9fadc0738354c188af8054b9cc0147b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=10 upper-bound witness search (target ~262-270)",
+  "U7 upper bound idea: why excess over class-c bound is 0..3"
+ ],
+ "not_claimed": [
+  "Any upper bound",
+  "Exact k*(10)",
+  "Independent verification"
+ ],
+ "parent_commit": "c565041b50ba10c5d2f8690de6d5431ad4923172",
+ "summary": "Generalised the b=5 lower bound to any class c: k*(m) >= 2^(m-2)+c whenever t=3^c+ceil((3/2)^c) < 2^m (c about 0.63 m). Lean: not_Full_of_lt_gen, not_Full_10 gives k*(10)>=262. All bounds consistent with exact k*(m), m=3..9.",
+ "topic": "class-c-lower-bound-lean"
+}

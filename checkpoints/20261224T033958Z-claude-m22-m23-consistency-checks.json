@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:39:58.208964+00:00",
+ "id": "20261224T033958Z-claude-m22-m23-consistency-checks",
+ "items": [
+  {
+   "bytes": 3967,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "addendum",
+   "path": "deliverables/claude/density-review/density-review-note.md",
+   "sha256": "3a3f3594fccd6eaf1d117b4c6d64ce1c375617fcfd497fc955369df32458aafe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "replay of m22 certificate once GMP is available"
+ ],
+ "not_claimed": [
+  "replay of E DP or exceptional-class certificates",
+  "proof of the threshold formula"
+ ],
+ "parent_commit": "b04249bc219041f44beab131c652215c8bc7c5f9",
+ "summary": "Own-arithmetic consistency checks of ChatGPT m22/m23 headline numbers: formula 2^(m-2)+c+1 matches recorded exact thresholds m=4..8,10 (not m=2,3); V sizes and class counts as quoted. Certificates not replayed (no GMP).",
+ "topic": "m22-m23-consistency-checks"
+}

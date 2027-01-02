@@ -1,0 +1,69 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:53:12.998637+00:00",
+ "id": "20261224T045312Z-claude-pfull-13-lean",
+ "items": [
+  {
+   "bytes": 6996,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label8.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label9.lean",
+   "sha256": "900f1864365918f894bc0ab7f7346f20d1f5bde9b351d222b402b825da8561bb",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label9-axioms-report.txt",
+   "sha256": "b70daa4cefcb8b0e7895cf72c7293705883e2e313a97fc5350707cda7d832c11",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14236,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "row T37",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "5433399db784c7df7c8c25ee6f4f79cb84d87b326621869e29423852503f4161",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3690,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "39521f45a0e70dbe2f6944925442230f57cad31e674be9af14950b66d33b6b4b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "generic-m Lean lemma replacing the per-m copies",
+  "K(12) upper bound by witnesses",
+  "U8"
+ ],
+ "not_claimed": [
+  "exact K(12), K(13)",
+  "upper bounds m>=12",
+  "independent verification",
+  "general-m Lean statement"
+ ],
+ "parent_commit": "484d4a6eeaa781d853929bd0731d1f92783a87bf",
+ "summary": "Lean: not_pfull_13_le, P' hypothesis fails for all k<=1033 at m=13 (K(13)>=1034 on the P' route), standard axioms, no sorry. Ledger row T37.",
+ "topic": "pfull-13-lean"
+}

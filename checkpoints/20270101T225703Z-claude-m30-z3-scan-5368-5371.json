@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T22:57:03.816467+00:00",
+ "id": "20270101T225703Z-claude-m30-z3-scan-5368-5371",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output k=5368-5371, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cx.txt",
+   "sha256": "858f7f47d6b7e8029c038c0e16f07589add5720ac13c94c8b569dc902999545b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5372"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond k=5368..5371",
+  "Full(k,m)"
+ ],
+ "parent_commit": "70ce221a36dcaaff2546da67ed246804521ae2d5",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py) k=5368..5371: missing3=0 at each (2 ambiguous triples each, none resolve to a hit). Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5368-5371"
+}

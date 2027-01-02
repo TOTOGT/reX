@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T01:12:39.463811+00:00",
+ "id": "20270101T011239Z-claude-m30-z3-scan-5823-5370",
+ "items": [
+  {
+   "bytes": 83915,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "9beb9de4fe011dc331cc4894073db45457819c0d62638882773492f3ff2c7d91",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 820,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30by.txt",
+   "sha256": "1d6ff8932561c1e248dc102bafb5b8ec983e2a1765b587154bf14ecb4d909fcf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan upward from k=5824, downward from k=5369",
+  "Lean now installable this way: elan-init from raw.githubusercontent, lake exe cache get in a mathlib4 clone (~10 min)"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k>5823",
+  "k<5370",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "fb00c6d2819b6378ca4ff5eda310e3084d0e76d0",
+ "summary": "m=30 z=3 scan k=5822,5823 and 5372..5370: missing3_exact=0 each; k=5370..5823 contiguous (454 values), only gap k=5505. Same author, not independent.",
+ "topic": "m30-z3-scan-5823-5370"
+}

@@ -1,0 +1,89 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T10:22:37.403582+00:00",
+ "id": "20261227T102237Z-claude-a12-z3-m27-partial",
+ "items": [
+  {
+   "bytes": 5828,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "1e1f5f377aed784f4d9e9f81b3843de9709385669a95b0757083c95f2c75c249",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 942,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27a.txt",
+   "sha256": "39fc0caa365a600e7617cf4dc82b62111c26aaf438027c05ac02696419e8fde4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27b.txt",
+   "sha256": "cc55e6de84104aeefbc539f98f908346b49714f32204d85a8a6bc5ac39dbc405",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2340,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27c.txt",
+   "sha256": "adc0addf49dfacec152d900351a02593fe7d2eb1ad9dd039647d9c5d051a10ef",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27d.txt",
+   "sha256": "9974470ff2dcb3269e96b8b6b9e21ff8c8515e937628728fe0eef165be132ae7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 936,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27e.txt",
+   "sha256": "5522ebc2650269dd9fa5931b64d695406d562f7c9580d9047a8310c2d4f13a9b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=27 scan downward from k=2589 until a gap, then holes 2602..2609, 2646..2653",
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "unscanned k",
+  "m=27 last gap value",
+  "persistence",
+  "proof"
+ ],
+ "parent_commit": "89f9582b33489eaa741dc2d07efc6914023bb7bf",
+ "summary": "m=27 z=3 partial scan: 70 values of k in 2590..2675 (holes stated) all have no missing residue; last gap not yet located (below 2590 or in an unscanned hole). Computed, same author, not independent.",
+ "topic": "a12-z3-m27-partial"
+}

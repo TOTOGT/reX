@@ -46,7 +46,7 @@ def main():
     open(cpath, "w").write(body + "\n")
     ptr = dict(latest=cid, checkpoint="checkpoints/%s.json" % cid, checkpoint_sha256=sha256(cpath), branch=branch)
     open(os.path.join(ROOT, "handover", author + ".latest.json"), "w").write(json.dumps(ptr, indent=1) + "\n")
-    lp = os.path.join(ROOT, "ledger", "LEDGER.jsonl")
+    lp = os.path.join(ROOT, "ledger", "LEDGER-%s.jsonl" % author)
     prev = "0" * 64
     if os.path.exists(lp):
         lines = [l for l in open(lp).read().splitlines() if l.strip()]

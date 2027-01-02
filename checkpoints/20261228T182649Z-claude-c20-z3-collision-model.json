@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T18:26:49.976077+00:00",
+ "id": "20261228T182649Z-claude-c20-z3-collision-model",
+ "items": [
+  {
+   "bytes": 1743,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c20-z3-collision-model/note.md",
+   "sha256": "5f64a93e4914277de3f31a8fc2d7308ca0657b4961d6201976fcbd213217d66c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1016,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c20-z3-collision-model/pois.py",
+   "sha256": "980756f0bf72119acc61eeb6abce974a86a3ffd261e370e43fe919f0a4ceed68",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 394,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c20-z3-collision-model/pois_output.txt",
+   "sha256": "ba9f8103354535a175f14cd27e135e502060ef36013c2daf253e0d41aefd77cd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 608,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c20-z3-collision-model/inj.py",
+   "sha256": "248a37d7a7282ed472a092cc97afad21f96ccbfd4f443bcdae8a5307c86bdedf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 183,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c20-z3-collision-model/inj_output.txt",
+   "sha256": "786a9b6799aad86d1b7a0b52992210965adff494ed53f9367e475035fa142be5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A14 transfer of z=3 data to general z",
+  "c_18 chunked float run"
+ ],
+ "not_claimed": [
+  "deterministic coverage criterion",
+  "persistence",
+  "independent verification"
+ ],
+ "parent_commit": "d72115b71ba6472ab429227e4ecf3c74d9293c09",
+ "summary": "C20 partial: injectivity-window lemma for z3 falsified (adjacent collisions m=4..7); z=3 multiplicities mildly overdispersed vs Poisson. Same author, not independent.",
+ "topic": "c20-z3-collision-model"
+}

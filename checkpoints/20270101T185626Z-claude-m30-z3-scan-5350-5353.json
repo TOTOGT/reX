@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T18:56:26.191300+00:00",
+ "id": "20270101T185626Z-claude-m30-z3-scan-5350-5353",
+ "items": [
+  {
+   "bytes": 312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output k=5350-5353, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30ct.txt",
+   "sha256": "bb37c5e13172e701ee9793ccf690386c1a164794474275e072de1fb468af7f2b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5354 (about 18 min per k per core, 2 cores)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond k=5350..5353",
+  "Full(k,m)"
+ ],
+ "parent_commit": "967011fb9e5011f3813ee84d10e7a741989f08c0",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py as earlier runs) k=5350..5353: missing3=0 at each (2 ambiguous triples each, none resolve to a hit; no gap). Finite computation over the listed k only; same author, not independent verification.",
+ "topic": "m30-z3-scan-5350-5353"
+}

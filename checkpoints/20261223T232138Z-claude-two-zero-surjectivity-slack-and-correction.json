@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:21:38.705312+00:00",
+ "id": "20261223T232138Z-claude-two-zero-surjectivity-slack-and-correction",
+ "items": [
+  {
+   "bytes": 587,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Minimal k for z=2,3.",
+   "path": "deliverables/claude/exceptional-zero-classes/min_k_two_zero.py",
+   "sha256": "faa47231349d279b7efc7639a180b06c6348c334271a813eb6cb2fed16541e98",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 557,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output m=4..10.",
+   "path": "deliverables/claude/exceptional-zero-classes/min_k_output.txt",
+   "sha256": "d16baf749daf94ff59ec6cd0de1a9c6ce93f9bc67878710a6a6bf228f901f320",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3381,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Correction section added.",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "b167fd00923c4e7d3b7e36b4a2a94839226197801c4c4b55e4ead541a8a6c03e",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review new ChatGPT commits; take the next unclaimed item from the live queue"
+ ],
+ "not_claimed": [
+  "Proof of surjectivity of the z=2 map",
+  "The sharp threshold",
+  "H(m) for any m in general"
+ ],
+ "parent_commit": "ce73a76d463e02ceedfa5b829e16e5a368825002",
+ "summary": "Correction to the previous checkpoint: the sufficient condition H(m) (every z in [2,a-c-1] individually full at k=d+c+1) is false at m=5 (z=2 words alone need k=15 > 13) and exactly tight at m=6 (k=22). Measured minimal k for which z=2 (resp. z=3) words alone cover Z/2^m, m=4..10: z=2: 9,15,22,34,54,80,115; z=3: 8,11,13,18,23,30,36. The z=2 values grow like about 2.5*2^(m/2) versus d+c+1 growing like 2^(m-2), so there is exponentially growing slack from m about 7 on; a deterministic proof still needs equidistribution of bit windows of 3^(-z). No proof obtained.",
+ "topic": "two-zero-surjectivity-slack-and-correction"
+}

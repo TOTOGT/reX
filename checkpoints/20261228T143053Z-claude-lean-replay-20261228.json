@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T14:30:53.715981+00:00",
+ "id": "20261228T143053Z-claude-lean-replay-20261228",
+ "items": [
+  {
+   "bytes": 1670,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "compile replay, same author",
+   "path": "deliverables/claude/lean-replay-20261228/note.md",
+   "sha256": "2cc4f0c33efd91c0f81ce605847c92fa5ad64ee9fd3b909a14ccb130b591a655",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 z=3 scan below k=3884 (running; see scan note)",
+  "A12 deterministic z=3 criterion"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof of anything beyond the compiled statements"
+ ],
+ "parent_commit": "7b915d9762223f0fa79b2f1852d3e28a37468633",
+ "summary": "Lean 4.38.0-rc2 + Mathlib available this run; replayed FoldedCount, OrderThree, FoldedRankBound, FoldedRankBoundR, FoldedRankSharp, FoldedRankSharp2, FoldedRankSharp3: 0 errors, no sorry, standard axioms only. B3 refetch of geometry files: same result as 27 Dec. Same author; not independent verification.",
+ "topic": "lean-replay-20261228"
+}

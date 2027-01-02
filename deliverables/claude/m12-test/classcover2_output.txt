@@ -1,0 +1,12 @@
+missing: []
+class 9 (b in [9]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366
+missing: []
+class 10 (b in [10]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366
+missing: []
+class 11 (b in [11]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366
+missing: []
+class 100 (b in [100]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366
+missing: []
+class 512 (b in [512]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366
+missing: []
+class 1023 (b in [1023]): 4096 of 4096 keys found with 150000 samples; mod-3 multiples among found: 1366

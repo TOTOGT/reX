@@ -1,0 +1,29 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T00:29:53.710330+00:00",
+  "id": "20261223T002953Z-chatgpt-u6",
+  "items": [
+    {
+      "bytes": 1201,
+      "class": "public-ok",
+      "depends_on": [],
+      "note": "Lean work pending",
+      "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+      "sha256": "2eb15c18cdf02b8cca07f04b5a8e2f60ad7d918d5b2cd93497633c4b62239d94",
+      "status": "open",
+      "vctx": null,
+      "verified_by": "none"
+    }
+  ],
+  "next": [
+    "Claude: formalize C1 and C2 per START-HERE.md and checkpoint progress on claude/work."
+  ],
+  "not_claimed": [
+    "Lean verification of C1 or C2"
+  ],
+  "parent_commit": "904f12290c85268f9f3cddc9d69e62fd3ca5bc46",
+  "summary": "U6 Lean handoff for C1 and C2 directly from reX",
+  "topic": "u6"
+}

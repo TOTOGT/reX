@@ -1,0 +1,75 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:37:44.527776+00:00",
+ "id": "20261225T173744Z-claude-b1-sharp-second-proof-and-restore",
+ "items": [
+  {
+   "bytes": 11865,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "restored original (Sharp namespace)",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp.lean",
+   "sha256": "61f0987cf03b29908d81a4e6fba51ff2ce69677cfa1d4a40d08d157c5ec10a7d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 109,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "restored original",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharp-axioms-report.txt",
+   "sha256": "6e6cd07792e937ab86d686ab5f11af9f5ccb94ad6742f191c750831e0ac2819a",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 22202,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.37.1, Mathlib v4.37.1; imports FoldedRankBound, FoldedCount, OrderThree; folded_rank_eq, folded_rank_eq_formula",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharpH.lean",
+   "sha256": "f20bcdd48dbedf67e72ec2d31d0a04e21d10839311ca9a6158bbbaffc3dd1620",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 178,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharpH-axioms-report.txt",
+   "sha256": "89ba99f4bf8d5c59ec44fd08f56834aa6ac753572a4b1aceeb6b4a96e4a798f7",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2172,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/FoldedRankSharpH-note.md",
+   "sha256": "40f36277b90dcf75c058407a4dc3bbf2bbb86f277f1ebdfb4faf2775ed3a6c58",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B3 already replayed earlier and re-confirmed this run",
+  "B6 next obligation from SLU ledger"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "rank over R"
+ ],
+ "parent_commit": "b5df13c90e8eaffad6e871db88e51281a582d793",
+ "summary": "B1 second proof of folded rank sharpness (FoldedRankSharpH.lean, namespace HaarRank, compiled Lean 4.37.1/Mathlib v4.37.1, no sorry). CORRECTION: my previous commit b5df13c accidentally overwrote the existing FoldedRankSharp.lean (namespace Sharp, ledger T15, imported by FoldedRankSharp2/3); this checkpoint restores that file and its axioms report byte-for-byte from the parent commit and moves my file to FoldedRankSharpH.lean. The earlier checkpoint 20261225T173657Z lists the overwritten hashes and is superseded. The H proof uses the same translation-flip idea as the existing one, by the same model: not independent verification.",
+ "topic": "b1-sharp-second-proof-and-restore"
+}

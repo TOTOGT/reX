@@ -1,0 +1,5 @@
+a=1 M=3 sum=1:True common_denominator==2^(2*3^(a-1))-1:True (den bits 2) argmax=[2] c=M*max=2.000000000000 zero_on_multiples_of_3:True all_units_positive:True marginal_consistent:None
+a=2 M=9 sum=1:True common_denominator==2^(2*3^(a-1))-1:True (den bits 6) argmax=[8] c=M*max=3.142857142857 zero_on_multiples_of_3:True all_units_positive:True marginal_consistent:True
+a=3 M=27 sum=1:True common_denominator==2^(2*3^(a-1))-1:True (den bits 18) argmax=[26] c=M*max=4.796580492327 zero_on_multiples_of_3:True all_units_positive:True marginal_consistent:True
+a=4 M=81 sum=1:True common_denominator==2^(2*3^(a-1))-1:True (den bits 54) argmax=[80] c=M*max=7.268538687166 zero_on_multiples_of_3:True all_units_positive:True marginal_consistent:True
+a=5 M=243 sum=1:True common_denominator==2^(2*3^(a-1))-1:True (den bits 162) argmax=[242] c=M*max=10.977777433262 zero_on_multiples_of_3:True all_units_positive:True marginal_consistent:True

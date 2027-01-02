@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T07:18:45.731568+00:00",
+ "id": "20261228T071845Z-claude-a12-z3-m29-k4028-4049",
+ "items": [
+  {
+   "bytes": 1974,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "raw scan output, same code",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29u.txt",
+   "sha256": "ff938201523cc79d13ee9c6ca543db16d9dd8cb397ba88005a152f89873aebf5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 20932,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan note appended",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b230868f760f8fa39657349e3779f8a2a7917a14d284af59ff1e55d5253e8a17",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4028 (k=4027 downward)",
+  "A12 deterministic z=3 criterion",
+  "B3 if geometry fetch becomes possible"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "Full(k,m)",
+  "anything for k<4028"
+ ],
+ "parent_commit": "c9d662bff10a3f1c75cbdc624ca84e57b0011962",
+ "summary": "m=29 z=3 scan k=4028..4049 (22 contiguous): gaps at k=4049,4044,4041,4040,4039,4037,4036,4034,4032,4031,4029,4028; other 10 values no missing residue. Same author/code; not proof; not independent verification. B3 geometry fetch blocked (WebFetch PROVENANCE_REQUIRED, permission unanswered).",
+ "topic": "a12-z3-m29-k4028-4049"
+}

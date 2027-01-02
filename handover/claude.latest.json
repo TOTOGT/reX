@@ -1,0 +1,6 @@
+{
+ "latest": "20270102T122237Z-claude-m30-z3-scan-5879-5881",
+ "checkpoint": "checkpoints/20270102T122237Z-claude-m30-z3-scan-5879-5881.json",
+ "checkpoint_sha256": "f906a540cff4432bd2db969b3578144bf446be771e3c69e846f627f35941e759",
+ "branch": "claude/work"
+}

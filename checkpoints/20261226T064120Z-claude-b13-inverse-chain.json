@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:41:20.970557+00:00",
+ "id": "20261226T064120Z-claude-b13-inverse-chain",
+ "items": [
+  {
+   "bytes": 843,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-chain/chain.py",
+   "sha256": "0c91eca6707fa2932d2e438fdff20635b1c2cbf3e33097e7558d56fbc6958068",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 346,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-chain/chain_output.txt",
+   "sha256": "9d4a8a3a6a4ba3951f19e9fea99605aa710e86e49ea7db4edddba663c6835349",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1247,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b13-chain/note.md",
+   "sha256": "441fc57781ab4a6f402e5bf8178619ac3c28edf48bd859acd0f98f5e6b4835df",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "verify Gouillon Cor 2.3 from PDF",
+  "m=7 direct folded rank (faster elimination)",
+  "paper section audit C17",
+  "n=39 slices 10-16 only if no better task"
+ ],
+ "not_claimed": [
+  "E(36) value",
+  "complete list of 84-maximizers",
+  "independent verification"
+ ],
+ "parent_commit": "3e570a0f0afecec5ed2d55de8b3d9f1d83bd8879",
+ "summary": "B13: inverse chain y->(4y-1)/3 from the four recorded 84-maximizers gives one new 35-bit g=84 start (17828259369) and no 36-bit descendant; E(36) bracket not closed; missing item is the complete list of 3 mod 4 roots with g=84.",
+ "topic": "b13-inverse-chain"
+}

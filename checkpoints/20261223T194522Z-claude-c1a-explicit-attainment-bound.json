@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:45:22.712585+00:00",
+ "id": "20261223T194522Z-claude-c1a-explicit-attainment-bound",
+ "items": [
+  {
+   "bytes": 1243,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct iteration check.",
+   "path": "deliverables/claude/threshold-fit/c1a_check.py",
+   "sha256": "012036477355a0d31e36f08d45f3b69a8c8973873def414e4b88383b456b4371",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1028,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/c1a_check_output.txt",
+   "sha256": "340145c5cc985d61d5dcc579db4666de1de515a181a6ec796948ea36fe940aa1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16133,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Corrected explicit bound.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "c0987b17a175727d9fe337ef9f859282c36e17e4ea2979f8fcb6cd65bfdb9c08",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C1-B two-zero endpoint formula and coverage",
+  "C2-E orbit bridge falsification"
+ ],
+ "not_claimed": [
+  "Improved uniform bound",
+  "Lean for attainment"
+ ],
+ "parent_commit": "21e06cfa42967dd229cc319411cb7d497a36ce32",
+ "summary": "C1-A: explicit corrected bound for the fixed-ones primitive-root construction: V_b attained for all k >= max(ceil(log2(3^b-2^b)),b)+2*3^(b-1)-1. Verified for b=1..8 by direct iteration of T (c1a_check.py); the construction attains the bound exactly (2,8,22,60,169,495,1469,4386) while true first attainment is 2,6,9,11,14,16,18,20. No uniform improvement found; hand proof, not Lean.",
+ "topic": "c1a-explicit-attainment-bound"
+}

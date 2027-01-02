@@ -1,0 +1,9 @@
+19:54:05
+REMAINING_TARGET b=4194314 t=15548004
+b=4194314 zeros=7 targeted=16737850 found=16737849 remaining=1 attempts=360000000 skipped_ambiguous=0 only64=0 subset=4118 sha256=93fbfb9820964bfeaa056b831d5615d6f5036282882c596d646aff2dd4eccb22
+all 4194304 slope classes covered: False
+
+real	0m19.178s
+user	0m19.119s
+sys	0m0.052s
+19:54:24

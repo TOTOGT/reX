@@ -1,0 +1,26 @@
+processing only
+  hub mean site-loss deficit 16.7 worst 200
+  hex mean site-loss deficit 0.0 worst 0
+  fed mean site-loss deficit 6.7 worst 20
+  c 0 hub passed 10 mean_h 5.99870 worst_free 2.00
+  c 0 hex passed 100 mean_h 6.00000 worst_free 5.55
+  c 0 fed passed 100 mean_h 5.99728 worst_free 4.94
+  c 1 hub passed 10 mean_h 5.99370 worst_free 2.00
+  c 1 hex passed 100 mean_h 5.97000 worst_free 5.51
+  c 1 fed passed 100 mean_h 5.97728 worst_free 4.91
+  c 4 hub passed 10 mean_h 5.97870 worst_free 2.00
+  c 4 hex passed 100 mean_h 5.88000 worst_free 5.40
+  c 4 fed passed 100 mean_h 5.91728 worst_free 4.84
+processing and transit
+  hub mean site-loss deficit 31.9 worst 200
+  hex mean site-loss deficit 16.7 worst 17
+  fed mean site-loss deficit 17.7 worst 20
+  c 0 hub passed 10 mean_h 5.99215 worst_free 2.00
+  c 0 hex passed 100 mean_h 5.99313 worst_free 5.03
+  c 0 fed passed 100 mean_h 5.99273 worst_free 4.94
+  c 1 hub passed 10 mean_h 5.98715 worst_free 2.00
+  c 1 hex passed 100 mean_h 5.96313 worst_free 4.99
+  c 1 fed passed 100 mean_h 5.97273 worst_free 4.91
+  c 4 hub passed 10 mean_h 5.97215 worst_free 2.00
+  c 4 hex passed 100 mean_h 5.87313 worst_free 4.88
+  c 4 fed passed 100 mean_h 5.91273 worst_free 4.84

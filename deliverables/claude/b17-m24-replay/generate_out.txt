@@ -1,0 +1,9 @@
+19:37:53
+base E[37,16]=V16 count 28697814
+lower k=4194320 low_missing=7211278 one_zero_distinct=3710867 union_missing=5616830 first_missing=0 exact_fallback=1
+transfer covers b=16..4194300 (4194285 classes); 19 exceptions
+
+real	6m29.806s
+user	12m21.015s
+sys	0m0.204s
+19:44:23

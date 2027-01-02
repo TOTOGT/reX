@@ -1,0 +1,5 @@
+witnesses 1048576, distinct keys (b mod 512, t mod 2048) 1048576 of 1048576, failed direct simulation 0
+
+real	5m26.262s
+user	5m25.162s
+sys	0m0.310s

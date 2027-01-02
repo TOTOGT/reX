@@ -1,0 +1,35 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T22:13:02.703312+00:00",
+ "id": "20261227T221302Z-claude-a12-z3-m29-k4214-4219",
+ "items": [
+  {
+   "bytes": 518,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29m.txt",
+   "sha256": "61016a3e099d4ba091d1b9341ccdee7924969cf25b94023effdc3db80c4e5ca6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4214 (k=4213 downward)",
+  "independent-code re-run of m=29 gap k=4239",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4214",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification"
+ ],
+ "parent_commit": "0ba10a1be7b894739124a779938a0b3719834e49",
+ "summary": "A12 z=3 at m=29: scan k=4214..4219 (6 values, scan.c + drive.py, 2 ambiguous accepts per k resolved exactly, 0 hits): no gap. With the previous checkpoint, k=4214..4233 has no gap; contiguous k=4214..4362 has gaps only at k=4239,4260,4282,4290. Computed, same author, not independent verification, not proof.",
+ "topic": "a12-z3-m29-k4214-4219"
+}

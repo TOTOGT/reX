@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T12:12:59.722205+00:00",
+ "id": "20261227T121259Z-claude-a12-z3-m28-first-gap",
+ "items": [
+  {
+   "bytes": 8829,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "b1b51c2985ac528420121377b980c7f107f51d282eff2384c981903caaa51b97",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m28c.txt",
+   "sha256": "7214501344f56d2ff3b53d2fd2a5f69443eed3f0fb853b4c2dd03fa90145ca56",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1267,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m28d.txt",
+   "sha256": "d7aa0d8e0de736c96a0a4d65d2d16005717d7ae051001956ddc57d14fbacd91d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 78,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m28e.txt",
+   "sha256": "22e5ebab9ffc79d7a6368a7200d85b0d49bfd6d3d6e4de99b677e1d268921f80",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic z=3 criterion",
+  "m=29 prediction recorded before scan (tail-sum, window), then scan",
+  "Optional: scan k>3436 for m=28 to test absence of larger gaps"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "k>3436 for m=28",
+  "k<3388 for m=28"
+ ],
+ "parent_commit": "fa0329170f52ac6dd7e3e18e0713731e633b8d3e",
+ "summary": "m=28 z=3 scan k=3388..3436 complete; largest scanned k with a missing residue is 3388 (MISSING=[39927207]); inside predicted window [3304,3436]; computed, not independently verified.",
+ "topic": "a12-z3-m28-first-gap"
+}

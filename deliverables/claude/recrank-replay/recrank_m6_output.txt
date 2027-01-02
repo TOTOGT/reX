@@ -1,0 +1,1 @@
+m=6 float-rank tests: 21 sets, mismatches 0; full set rec=686 formula=686

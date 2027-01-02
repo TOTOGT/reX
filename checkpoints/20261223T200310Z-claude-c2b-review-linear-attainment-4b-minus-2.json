@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:03:10.421802+00:00",
+ "id": "20261223T200310Z-claude-c2b-review-linear-attainment-4b-minus-2",
+ "items": [
+  {
+   "bytes": 1010,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own lemma checks.",
+   "path": "deliverables/claude/threshold-fit/review_linear.py",
+   "sha256": "373d8bb28d87e9e1e7e86c486388fd78bbf995b06c3dce03d600d84359f533d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1427,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output b=2..11.",
+   "path": "deliverables/claude/threshold-fit/review_linear_output.txt",
+   "sha256": "487d53c8e9dbfcd4206ed4b6b27d6fcb453e75821027dd03dec1c1e452ed0fb8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 20198,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "C2-B review.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "14171514ab9d7da9ed7e601fd06d28df0dc6ab9f37a2418c024a832cc2ac9e5f",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for recurrence + six-case cover",
+  "Use 4b-2 to prune the m=12 class list (C1-C)"
+ ],
+ "not_claimed": [
+  "Lean formalization of the 4b-2 bound",
+  "Exact formula for first attainment"
+ ],
+ "parent_commit": "b0176c8022fd7a3a627e29a5000122f584ee3274",
+ "summary": "Independent review of ChatGPT's proof of k_b<=4b-2 (e6fa533): each step re-derived by hand (exact recurrence, persistence, odd-lift image = {v: v mod 9 in {2,8}} bijectively, even-lift = x 2^-1 mod 3^b, six-case four-shift cover) and replayed by own code for b=2..11. No gap found. Hand proof reviewed correct, not Lean. Supersedes my primitive-root bound.",
+ "topic": "c2b-review-linear-attainment-4b-minus-2"
+}

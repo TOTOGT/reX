@@ -1,0 +1,2 @@
+direct exact check 2<=b<=30000: failures []
+convergents used: 3499 max q bits 5966 first 12 q: [1, 1, 2, 5, 12, 41, 53, 306, 665, 15601, 31867, 79335] failures of q_{n+1}+q_n<=2^(q_n-1) for q_n>=2: [(2, 2), (3, 5)]

@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:19:49.064133+00:00",
+ "id": "20261223T211949Z-claude-lean-four-shift-cover",
+ "items": [
+  {
+   "bytes": 701,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Decide over residues mod 9 plus mod reduction.",
+   "path": "deliverables/claude/collatz-shortcut/FourShift.lean",
+   "sha256": "c7f12ce9c6333333687651a17ddb2004b8381567554bf690111ae40ee11c6595",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 82,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Axioms report.",
+   "path": "deliverables/claude/collatz-shortcut/FourShift-axioms-report.txt",
+   "sha256": "64490fbc9fc7690263c11367d1507fb2ac95947cf71a23ada3fc07be4c63273f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: odd-lift image of V_{b-1} equals S_b",
+  "Lean: even lift is multiplication by inverse of 2 mod 3^b"
+ ],
+ "not_claimed": [
+  "Lean proof of the full linear attainment bound",
+  "Any replay of m=14..17 exceptional classes (ChatGPT is on m=17)"
+ ],
+ "parent_commit": "8c7c678f6e2de18878cdc5ccfca119c1b0ec1759",
+ "summary": "Lean 4.32 / Mathlib: FourShift.four_shift. For v with 3 not dividing v, some j<=3 has 2^j*v mod 9 in {2,8}. This is the four-shift cover step of ChatGPT's linear attainment bound k_b<=4b-2. Compiled with propext, Classical.choice, Quot.sound only; no sorry. The rest of the linear attainment proof (odd-lift image equals S_b, even lift is multiplication by 2^-1 mod 3^b, the induction) is still not in Lean.",
+ "topic": "lean-four-shift-cover"
+}

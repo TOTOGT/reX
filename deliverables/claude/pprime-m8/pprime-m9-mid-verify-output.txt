@@ -1,0 +1,1 @@
+verified 27648 witnesses by direct trajectory; fibres b in 10 .. 63 with all 256 pair classes: 54 of 54 ; incomplete: []

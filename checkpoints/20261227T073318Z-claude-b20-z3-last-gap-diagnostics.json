@@ -1,0 +1,110 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T07:33:18.574491+00:00",
+ "id": "20261227T073318Z-claude-b20-z3-last-gap-diagnostics",
+ "items": [
+  {
+   "bytes": 1779,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/note.md",
+   "sha256": "65f325373c510f76b242f0d06d026b1ede8208bd73a478c129ab0fb6b78fb3ba",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1125,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/missing.py",
+   "sha256": "39b0980802e2563849039916b1926499766cc9065e2fef5f2d5f62a5ca2c26c0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1155,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/multiplicity.py",
+   "sha256": "743044bdb13451098e7381d0d355a22636e7383748c1a2c6caf745cb7a8ac3d2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 883,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/poisson_pred.py",
+   "sha256": "a45cca802292e04180a0763f622e6a9098137a2b34a282173c5e9249c2bd7144",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 343,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/out.txt",
+   "sha256": "e2af4ab4cc26a656099cd935c95a6f1193b2cba00654a3d371ebbf4cb2bcbf11",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 511,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/mult_out.txt",
+   "sha256": "8d019c828f876a4fbf734972cf8214fe6eeffa5dbfca0722e6aad0c4ca920386",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 316,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/mult_out2.txt",
+   "sha256": "fb85be862500b895c9f944b709017c6e8c13db83239157dd97d7c605d230c80f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1890,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b20-z3-last-gap-residues/poisson_out.txt",
+   "sha256": "67606f343d850ab73ad01ec7d3624558491cf89dad50c487c1adfaaf975c5033",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "A18 certificate bridge",
+  "Label8/NonFullGeneric OOM retry (needs Lean install; prior retry rc=137)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "any theorem",
+  "prediction for m>=21"
+ ],
+ "parent_commit": "b6d5d9927f3a69f76d6fe0f17d4e9f739787cf1c",
+ "summary": "z=3 last-gap diagnostics m=6..20: missing residues show no pattern; multiplicity variance/mean ~1 (Poisson-like) at m=8..15; Poisson heuristic lands within about 35 of observed last gaps, m=20 in upper tail. Heuristic, no theorem.",
+ "topic": "b20-z3-last-gap-diagnostics"
+}

@@ -1,0 +1,1 @@
+Threshold.full_succ, Threshold.lower_bound: propext, Classical.choice, Quot.sound (Lean 4.32.0 / Mathlib, no sorry; imports Attain, LowerBound)

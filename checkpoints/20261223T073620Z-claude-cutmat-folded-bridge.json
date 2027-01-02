@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T07:36:20.194080+00:00",
+ "id": "20261223T073620Z-claude-cutmat-folded-bridge",
+ "items": [
+  {
+   "bytes": 8139,
+   "class": "public-ok",
+   "depends_on": [
+    "reX:f80e854434fce7d875ea1702271c9fff1e8bcc1f (same statement, separate proof)"
+   ],
+   "note": "Imports ShortcutSelection, FoldedRankBound. Theorem CutFolded.cutMat_rank_le. Axioms propext, Classical.choice, Quot.sound.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatFolded.lean",
+   "sha256": "12045abb59f6206d75ec5b11ae2da1bfd37e5e2bd6ad0bc0f387a32d51240f8d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 86,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean output of #print axioms.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatFolded-axioms-report.txt",
+   "sha256": "a861f9c64c9cb03b6d1f6b2ecbe599efa87958edc60f687de25be62ece0b46de",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1882,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Proof outline and scope.",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-folded-bridge-note.md",
+   "sha256": "6e5ad182289e2bb7f000f4730ea36719c2870df65b89af25ad469c66482c8f19",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Sharpness: exact rank of cutMat k m for small k,m versus (4^m+20)/6 and which (3^b,t) pairs occur",
+  "C2 named piLaw substitution review",
+  "Positive-integer realizability counterexample search"
+ ],
+ "not_claimed": [
+  "Sharpness of the bound for the actual cutMat",
+  "Independence/orthogonality",
+  "Independent verification"
+ ],
+ "parent_commit": "f80e854434fce7d875ea1702271c9fff1e8bcc1f",
+ "summary": "Lean: for every k and m>=2 the real cut matrix cutMat k m has rank <= (4^m+20)/6. Links cutMat rows (r, itin k r) to folded rows (t=T^k r, b=odd count) via T^k(r+2^k h)=T^k r+3^b h; inactive rows zero; rational folded span transported entrywise into R (no rank equality over extensions needed). Compiled in a fresh local Lean 4.32.0/Mathlib v4.32.0 build, no sorry, standard axioms. Second derivation of the same statement as f80e854 (concurrent session); different route (scalar transport).",
+ "topic": "cutmat-folded-bridge"
+}

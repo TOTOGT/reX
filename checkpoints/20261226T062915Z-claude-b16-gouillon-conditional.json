@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T06:29:15.574103+00:00",
+ "id": "20261226T062915Z-claude-b16-gouillon-conditional",
+ "items": [
+  {
+   "bytes": 2163,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/sourcing-note-20261226.md",
+   "sha256": "7bbb14e065a5705f9f31270098b04234319f918e37857055621cee339db5e98c",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 848,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/gouillon_threshold.py",
+   "sha256": "c6058814bd2d456c7dcc7e45c06336b4cfb18254b2d329584c15ff2e44d58066",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 58,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/gouillon_threshold_output.txt",
+   "sha256": "5ae06a8008b23cde9257a46220f83de30dd94c0e3685c16b9b9ae3d0eafbf5aa",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "verify Gouillon Cor 2.3 statement and D, b definitions from PDF",
+  "B13 inverse-chain 84-maximizers",
+  "A19 cutMat vs folded bridge audit"
+ ],
+ "not_claimed": [
+  "gap inequality for all b",
+  "statement checked against PDF",
+  "independent verification"
+ ],
+ "parent_commit": "ca4c653a8a18d3d720f6d894ee33f30366d24291",
+ "summary": "B16: sourced candidate effective bound (Gouillon 2006 Cor 2.3, constants as extracted by a fetch agent, unchecked against PDF). Conditional arithmetic shows threshold ~6e7-1e10 << certified 10^60214, so gap inequality would hold for all b if transcription is right. Conditional only.",
+ "topic": "b16-gouillon-conditional"
+}

@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T22:31:14.094772+00:00",
+ "id": "20261226T223114Z-claude-a18-lean-bridge",
+ "items": [
+  {
+   "bytes": 3000,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports IntervalCert; axioms propext, Classical.choice, Quot.sound",
+   "path": "deliverables/claude/collatz-shortcut/A18Params.lean",
+   "sha256": "8096715184e074d5e53774343643c54c81a4388963fd9d697236b0cbb7038059",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 431,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/A18Params-axioms-report.txt",
+   "sha256": "65d3d0d2a3de624d522882d165362031478cb0f15c9a6756d30d6df2092b1c6e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "A18 link premise X in [lo,lo+E) via ZeroSum for a concrete class",
+  "G2 p!=3 prove c!=0",
+  "A15 hand argument",
+  "a=20 streaming chain"
+ ],
+ "not_claimed": [
+  "premise X in [lo,lo+E)",
+  "verification of the C++",
+  "independent verification"
+ ],
+ "parent_commit": "652af1a5d48bc1b2f29ee61fd7e0d02c92737fa7",
+ "summary": "A18 Lean bridge: A18Params.lean compiled (Lean 4.38.0-rc2, Mathlib master, no sorry): certified_ceil (acceptance soundness given X in [lo,lo+E)), E(20)=1743392201<2^31, 128-bit no-overflow, pm*q<2^128, on-grid rejection. Premise X in [lo,lo+E) NOT proved; ZeroSum+transfer link not done.",
+ "topic": "a18-lean-bridge"
+}

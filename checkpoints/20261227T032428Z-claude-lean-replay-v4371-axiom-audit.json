@@ -1,0 +1,110 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T03:24:28.582821+00:00",
+ "id": "20261227T032428Z-claude-lean-replay-v4371-axiom-audit",
+ "items": [
+  {
+   "bytes": 518,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/audit.sh",
+   "sha256": "79bbf2dc46032118ccb1a114c9beba52d16890127dcd035d487ce0f2aeb386bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2813,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/audit_results.txt",
+   "sha256": "702466f1cf3154e592944dae59f239a78e52d9ffb33accd59f69526307ea9ff4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 674,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/audit_template.lean",
+   "sha256": "b66bcc11c1659104b2c31177b640dbe68da6b8d0b0e7d5513f6202b123c61c8a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2321,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/build.py",
+   "sha256": "ee5714f3bac1709519b83dc3ab0e3b006bce9772c01c552ad31517fe31279424",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2520,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/note.md",
+   "sha256": "2b45e8fde7c975c9c963e970d69adb02a1412480da8babdd30dbe2477a595460",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/rebuild.py",
+   "sha256": "e2fbc9874306a63dd9dfce39a882f5b60fe7a31bbd13793399c8d8ea2d34ca3c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 591,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/replay2_results.jsonl",
+   "sha256": "ba6daadd494e848521cb9bbb8f4ac19bd4e7b0fafd94994495ab3922578990ee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13186,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227-v4371/replay_results.jsonl",
+   "sha256": "d73628b7a787721eb547481c010ca0a83291b5536fb8211b917215e0b7a51726",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "rerun Label8/CutMatWit6/7 split versions on v4.37.1",
+  "G2 a>=21 needs disk-backed chain",
+  "A15 hand argument (open)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity",
+  "audit of memory-killed or missing-import modules"
+ ],
+ "parent_commit": "5a04d07d397dd724c24b239f5e08808c561db8e3",
+ "summary": "Replay of collatz-shortcut + m23-replay on pinned Lean 4.37.1/Mathlib v4.37.1 (toolchain downloadable via elan + mathlib cache): 73/89 first pass; CutMatMono needs a one-line Mathlib rename (rank_submatrix_le); four files killed by cgroup memory; declaration-level axiom audit of 79 modules/1019 declarations: no axiom beyond propext/Classical.choice/Quot.sound, no sorryAx.",
+ "topic": "lean-replay-v4371-axiom-audit"
+}

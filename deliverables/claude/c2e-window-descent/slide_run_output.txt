@@ -1,0 +1,93 @@
+L=8 direct x_{j+L}>x_j record run=1 at x=7
+L=8 direct x_{j+L}>x_j record run=2 at x=18
+L=8 b-criterion record run=12 at x=27 (orbit length 70)
+L=8 direct x_{j+L}>x_j record run=12 at x=27
+L=8 b-criterion record run=13 at x=111 (orbit length 45)
+L=8 direct x_{j+L}>x_j record run=13 at x=111
+L=8 b-criterion record run=14 at x=222 (orbit length 46)
+L=8 direct x_{j+L}>x_j record run=14 at x=222
+L=8 b-criterion record run=15 at x=937 (orbit length 110)
+L=8 direct x_{j+L}>x_j record run=15 at x=937
+L=8 b-criterion record run=17 at x=1249 (orbit length 112)
+L=8 direct x_{j+L}>x_j record run=17 at x=1249
+L=8 b-criterion record run=29 at x=4591 (orbit length 109)
+L=8 direct x_{j+L}>x_j record run=29 at x=4591
+L=8 b-criterion record run=31 at x=6121 (orbit length 111)
+L=8 direct x_{j+L}>x_j record run=31 at x=6121
+L=8 b-criterion record run=32 at x=159487 (orbit length 119)
+L=8 direct x_{j+L}>x_j record run=32 at x=159487
+L=8 b-criterion record run=34 at x=212649 (orbit length 121)
+L=8 direct x_{j+L}>x_j record run=34 at x=212649
+L=8 b-criterion record run=35 at x=378043 (orbit length 125)
+L=8 direct x_{j+L}>x_j record run=35 at x=378043
+L=8 b-criterion record run=36 at x=2655609 (orbit length 150)
+L=8 direct x_{j+L}>x_j record run=36 at x=2655609
+L=8 N=4000000 bmin=6 done; max b-run=36, max direct run=36
+L=16 b-criterion record run=14 at x=27 (orbit length 70)
+L=16 direct x_{j+L}>x_j record run=14 at x=27
+L=16 b-criterion record run=16 at x=1249 (orbit length 112)
+L=16 direct x_{j+L}>x_j record run=16 at x=1249
+L=16 b-criterion record run=18 at x=1665 (orbit length 114)
+L=16 direct x_{j+L}>x_j record run=18 at x=1665
+L=16 b-criterion record run=22 at x=1915 (orbit length 111)
+L=16 direct x_{j+L}>x_j record run=22 at x=1915
+L=16 b-criterion record run=24 at x=2553 (orbit length 113)
+L=16 direct x_{j+L}>x_j record run=24 at x=2553
+L=16 b-criterion record run=25 at x=3499 (orbit length 85)
+L=16 direct x_{j+L}>x_j record run=25 at x=3499
+L=16 b-criterion record run=26 at x=8161 (orbit length 113)
+L=16 direct x_{j+L}>x_j record run=26 at x=8161
+L=16 b-criterion record run=28 at x=10881 (orbit length 115)
+L=16 direct x_{j+L}>x_j record run=28 at x=10881
+L=16 b-criterion record run=29 at x=20895 (orbit length 162)
+L=16 direct x_{j+L}>x_j record run=29 at x=20895
+L=16 b-criterion record run=31 at x=31911 (orbit length 104)
+L=16 direct x_{j+L}>x_j record run=31 at x=31911
+L=16 b-criterion record run=39 at x=35655 (orbit length 204)
+L=16 direct x_{j+L}>x_j record run=39 at x=35655
+L=16 b-criterion record run=41 at x=60975 (orbit length 211)
+L=16 direct x_{j+L}>x_j record run=41 at x=60975
+L=16 b-criterion record run=42 at x=82411 (orbit length 194)
+L=16 direct x_{j+L}>x_j record run=42 at x=82411
+L=16 b-criterion record run=48 at x=270271 (orbit length 256)
+L=16 direct x_{j+L}>x_j record run=48 at x=270271
+L=16 b-criterion record run=50 at x=360361 (orbit length 258)
+L=16 direct x_{j+L}>x_j record run=50 at x=360361
+L=16 b-criterion record run=52 at x=480481 (orbit length 260)
+L=16 direct x_{j+L}>x_j record run=52 at x=480481
+L=16 b-criterion record run=54 at x=1542921 (orbit length 192)
+L=16 direct x_{j+L}>x_j record run=54 at x=1542921
+L=16 b-criterion record run=56 at x=3362671 (orbit length 258)
+L=16 direct x_{j+L}>x_j record run=56 at x=3362671
+L=16 N=4000000 bmin=11 done; max b-run=56, max direct run=56
+L=32 b-criterion record run=20 at x=27 (orbit length 70)
+L=32 direct x_{j+L}>x_j record run=20 at x=27
+L=32 b-criterion record run=21 at x=54 (orbit length 71)
+L=32 direct x_{j+L}>x_j record run=21 at x=54
+L=32 b-criterion record run=23 at x=73 (orbit length 73)
+L=32 direct x_{j+L}>x_j record run=23 at x=73
+L=32 b-criterion record run=25 at x=97 (orbit length 75)
+L=32 direct x_{j+L}>x_j record run=25 at x=97
+L=32 b-criterion record run=33 at x=2463 (orbit length 132)
+L=32 direct x_{j+L}>x_j record run=33 at x=2463
+L=32 b-criterion record run=34 at x=5673 (orbit length 130)
+L=32 direct x_{j+L}>x_j record run=34 at x=5673
+L=32 b-criterion record run=35 at x=11346 (orbit length 131)
+L=32 direct x_{j+L}>x_j record run=35 at x=11346
+L=32 b-criterion record run=37 at x=27177 (orbit length 129)
+L=32 direct x_{j+L}>x_j record run=37 at x=27177
+L=32 b-criterion record run=59 at x=60975 (orbit length 211)
+L=32 direct x_{j+L}>x_j record run=59 at x=60975
+L=32 b-criterion record run=60 at x=121950 (orbit length 212)
+L=32 direct x_{j+L}>x_j record run=60 at x=121950
+L=32 b-criterion record run=61 at x=243900 (orbit length 213)
+L=32 direct x_{j+L}>x_j record run=61 at x=243900
+L=32 b-criterion record run=62 at x=886953 (orbit length 280)
+L=32 direct x_{j+L}>x_j record run=62 at x=886953
+L=32 b-criterion record run=70 at x=1357855 (orbit length 233)
+L=32 direct x_{j+L}>x_j record run=70 at x=1357855
+L=32 b-criterion record run=71 at x=1988859 (orbit length 270)
+L=32 direct x_{j+L}>x_j record run=71 at x=1988859
+L=32 b-criterion record run=72 at x=3977718 (orbit length 271)
+L=32 direct x_{j+L}>x_j record run=72 at x=3977718
+L=32 N=4000000 bmin=21 done; max b-run=72, max direct run=72

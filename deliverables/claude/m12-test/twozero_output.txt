@@ -1,0 +1,1 @@
+need=535 (keys outside A), covered=535 after 42125 of 534061 two-zero itineraries; uncovered=[]

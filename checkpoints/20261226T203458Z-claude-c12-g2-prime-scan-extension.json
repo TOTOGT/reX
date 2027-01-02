@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:34:58.485196+00:00",
+ "id": "20261226T203458Z-claude-c12-g2-prime-scan-extension",
+ "items": [
+  {
+   "bytes": 1423,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "e2de08c093a54380086edccd42855577f567419c53f88bb40404e6ea20064419",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 473,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/scan_p.c",
+   "sha256": "a01cfc93ff45ec3f0dfdc23ec983b416a7acd44e2ac98d8cbbaa560654819840",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 134,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_a11_new_prime.txt",
+   "sha256": "7b34cfaaf4efd3fabb6b9088be6046c4da2c9aff9ad88b711d82adfd1fb5b0f5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)",
+  "B2 m=8 fullness needs >7GB DP"
+ ],
+ "not_claimed": [
+  "proof of c!=0",
+  "completeness beyond scanned j",
+  "independent verification"
+ ],
+ "parent_commit": "424df6d116733b3425b74d044ed5d7bedbfbf76a",
+ "summary": "C12 G2 p!=3: fast C scan of p|C_a to j<1.5e9 for a=11,12,13; one new prime at a=11 (p=23646486308779) with c!=0.",
+ "topic": "c12-g2-prime-scan-extension"
+}

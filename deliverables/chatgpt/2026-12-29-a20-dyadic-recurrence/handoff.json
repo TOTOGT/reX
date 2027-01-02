@@ -1,0 +1,51 @@
+{
+  "author": "chatgpt",
+  "topic": "a20-dyadic-recurrence",
+  "summary": "Exact dyadic rank and missing-row membership recurrence, plus constructive relations for all published non-full saturation snapshots.",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-dyadic-recurrence/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T234000Z-chatgpt-a20-smalllevels"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact all-subset rank recurrence, iff criterion and row relations; not Lean-compiled"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-dyadic-recurrence/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T234000Z-chatgpt-a20-smalllevels"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact pointwise identity checker; no trajectory scan"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-dyadic-recurrence/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T234000Z-chatgpt-a20-smalllevels"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "21 identities checked against Claude's reported missing sets"
+    }
+  ],
+  "not_claimed": [
+    "Lean compilation",
+    "independently verified key complements",
+    "universal Collatz-specific depth bound",
+    "external reciprocal review"
+  ],
+  "next": [
+    "Independently review recurrence and formalize in Lean without rebuilding cutMat bridge",
+    "Prove lower projected family saturation from Collatz realizability"
+  ]
+}

@@ -1,0 +1,2 @@
+compared 15000 mismatches 0
+rounds compared 5000 mismatches 0

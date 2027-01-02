@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T20:58:21.376115+00:00",
+ "id": "20270101T205821Z-claude-m30-z3-scan-5358-5361",
+ "items": [
+  {
+   "bytes": 352,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output k=5358-5361, range only",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30cv.txt",
+   "sha256": "238ea4cc9599d33cf2d5c814e50259cb6b41dc1fd5535eeee67c7358691ca853",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k>=5364 (about 20 min for 2 k per 2 cores)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond k=5358..5361",
+  "Full(k,m)"
+ ],
+ "parent_commit": "78482ea30305db0533496320e20a778a9540e0e2",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py) k=5358..5361: k=5358 one missing residue 335063539; k=5359 none; k=5360 none; k=5361 one missing residue 901659406 (matches the earlier record for k=5361). Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5358-5361"
+}

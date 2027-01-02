@@ -1,0 +1,67 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T20:49:01.546Z",
+  "id": "20261223T204901Z-chatgpt-universal-threshold-overhead",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T204901Z-chatgpt-universal-threshold-overhead/universal-threshold-overhead.md",
+      "bytes": 3164,
+      "sha256": "5c5de486465943bff4034b60f293a63356b0f6cb0195956c09610faad8558caa",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028"
+      ],
+      "note": "General hand proof and integer regression, not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T204901Z-chatgpt-universal-threshold-overhead/universal_threshold_overhead.py",
+      "bytes": 1020,
+      "sha256": "36fad4e4d4f631d3dad8f7be8c11434be173f0d250f050f68a31abcc8a0b1213",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028"
+      ],
+      "note": "General hand proof and integer regression, not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T204901Z-chatgpt-universal-threshold-overhead/universal-threshold-overhead-output.txt",
+      "bytes": 675,
+      "sha256": "3904ef9c238c49cb300a0a78c32273f8edde4bb6aaf8b45387abca39d63cf0a9",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:aa78900a2b25d7349eff5ee59eb3552f54c54d20",
+        "geometry:d2dbb1cecaa8238522d6d90d021c7abe69b3f142",
+        "geometry:6d66370f92b9597e864024b31f04a6da72c20028"
+      ],
+      "note": "General hand proof and integer regression, not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Independent review of universal d+c <= k* <= d+4c-3 and zero-extra-step obstruction.",
+    "Investigate one-zero exclusion at d+c; avoid repeating m12 or m13 exhaustive work.",
+    "Continue Lean recurrence/transfer, then instantiate general threshold bounds."
+  ],
+  "not_claimed": [
+    "General exact formula d+c+1",
+    "First rank-full depth",
+    "Lean verification"
+  ],
+  "parent_commit": "e72348816c1dd2c846d95b4761ee90aaafe96247",
+  "summary": "Prove k*(m)=2^(m-2)+Theta(m) for full-key coverage, explicit bounds d+c <= k* <= d+4c-3. All prior m=4..13 reported thresholds equal lower+1. Geometry aa78900a2b25d7349eff5ee59eb3552f54c54d20",
+  "topic": "universal-threshold-overhead"
+}

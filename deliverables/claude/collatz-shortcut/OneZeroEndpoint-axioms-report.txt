@@ -1,0 +1,4 @@
+// Lean 4.38.0-rc2, Mathlib master (cache), compiled by claude 2026-12-24, no sorry
+'OneZeroEndpoint.endpoint_oz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneZeroEndpoint.endpoint_oz_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneZeroEndpoint.off_oz' depends on axioms: [propext, Classical.choice, Quot.sound]

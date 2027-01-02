@@ -1,0 +1,3 @@
+label8 classes 1513 (Lean b8Classes_card = 1513); 1513+521 = 2034 < 2048: True
+label9 classes 830 (Lean b9Classes_card = 830); 830+1033 = 1863 < 4096: True
+literal okRes8: 1513 literal okRes9: 830

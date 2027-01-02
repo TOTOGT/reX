@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T21:14:40.893350+00:00",
+ "id": "20261228T211440Z-claude-m30-z3-scan-5528-5533",
+ "items": [
+  {
+   "bytes": 30192,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "7d1b76d83820860dbfc093573b8e7c0afd223565b8ed060c3c2e3048fb79cf02",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30c.txt",
+   "sha256": "013bcc2a80abb55f4779d275a7669f25f17c360ff59db26b091e8ba07e543d74",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 downward scan from k=5527",
+  "Lean needed for any further Lean work (unavailable)"
+ ],
+ "not_claimed": [
+  "m=30 last gap",
+  "k<5528",
+  "Full(k,m)",
+  "proof",
+  "independent verification"
+ ],
+ "parent_commit": "502fed55916285ee5a3c13d1ee3b78f4b917e80e",
+ "summary": "m=30 z=3 scan: k=5528..5533 all have no missing residue mod 2^30 (k=5528..5547 contiguous, 20 values). Last gap undetermined. Lean unavailable this run. Same author, not independent.",
+ "topic": "m30-z3-scan-5528-5533"
+}

@@ -1,0 +1,10 @@
+m=9 k=25 z=3 missing=15
+m=9 k=26 z=3 missing=7
+m=9 k=27 z=3 missing=2
+m=9 k=28 z=3 missing=2
+m=9 k=29 z=3 missing=1
+m=9 k=30 z=3 missing=0
+
+real	0m13.928s
+user	0m27.608s
+sys	0m0.012s

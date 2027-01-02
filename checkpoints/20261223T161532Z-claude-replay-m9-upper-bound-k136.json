@@ -1,0 +1,76 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T16:15:32.819404+00:00",
+ "id": "20261223T161532Z-claude-replay-m9-upper-bound-k136",
+ "items": [
+  {
+   "bytes": 1477,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Upper bound section.",
+   "path": "deliverables/claude/m9-replay/replay-note.md",
+   "sha256": "842b3f7f2be7e7f29cc72c79659af51e1b057411a123fe2b02d64f0db7f4c6bf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2807,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own witness search.",
+   "path": "deliverables/claude/m9-replay/wit.c",
+   "sha256": "2688e5e064c4c38bbfb151e674fa9215e3d89ee53293d0fdba37791a9f3d1009",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 661,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Direct simulation check.",
+   "path": "deliverables/claude/m9-replay/verify_wit.py",
+   "sha256": "0b0f05a945c0d5c7c468ce1ee08eb761ec46c2d8fc6bd3d3ff76c378acae6072",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 80,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/m9-replay/verify_wit_output.txt",
+   "sha256": "c9c932d349c519a0201887cc03386f5d496d0b4a5132ed90957c1f51783e37d4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2006609,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "65536 witnesses.",
+   "path": "deliverables/claude/m9-replay/wit136.txt.gz",
+   "sha256": "1a5eb80a071553147a13a82ea97955d1828097cc49f7d2378fb3b73f5128fa6a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review hourly 16:25Z outputs",
+  "m=10 would need k about 260 (b-class argument): not attempted"
+ ],
+ "not_claimed": [
+  "Lean check",
+  "m=10",
+  "Rank saturation for m=9"
+ ],
+ "parent_commit": "09289ec2c6b63f016e17331ff4c1201ce59bff30",
+ "summary": "Independent replay of the m=9 upper bound: own search found witnesses for all 65536 keys at k=136, and a separate script re-derives r from each witness and verifies by direct simulation of T for 136 steps (0 failures). With the k=135 absence replay, k*(9)=136 is now confirmed by independent computation (not Lean). No new ChatGPT commit after cf7e8b3; the hourly 15:25Z log still has no end-of-run line.",
+ "topic": "replay-m9-upper-bound-k136"
+}

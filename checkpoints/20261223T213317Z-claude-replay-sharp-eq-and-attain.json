@@ -1,0 +1,29 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T21:33:17.424867+00:00",
+ "id": "20261223T213317Z-claude-replay-sharp-eq-and-attain",
+ "items": [
+  {
+   "bytes": 1046,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "rebuild log",
+   "path": "deliverables/claude/run-log/replay-sharp-eq-20261223T2130Z.md",
+   "sha256": "3362b471e5a0dd3dc16d7c40ac8ccd64b9ac963056141279e87c54e86904873d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: upper inclusion E[k,b] subset V_b, then exact equality; explicit k0 in rank_cutMat_eventually"
+ ],
+ "not_claimed": [
+  "Independent verification"
+ ],
+ "parent_commit": "54ef625915dc19f2a580c78680175830d87bed81",
+ "summary": "Fresh builds in a new session (Lean 4.38.0-rc2, Mathlib master): FoldedRankSharp3 Sharp.sharp_eq and Attain.lean (d860639) both compile with 0 errors, no sorry, Sharp.sharp_eq axioms standard. Same-author rebuilds, not independent verification.",
+ "topic": "replay-sharp-eq-and-attain"
+}

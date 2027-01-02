@@ -1,0 +1,121 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T10:54:01.033043+00:00",
+ "id": "20261227T105401Z-claude-a12-z3-m27-complete",
+ "items": [
+  {
+   "bytes": 7023,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "f5ee4c66b30135bf4cb87b2c310f031bc2eb5b5212ecd707e2d3990fccb9303e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27f.txt",
+   "sha256": "060542ecfd8cf05e22ee251d8876aa413fd2713160462efc079b4e20a83345b9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27g.txt",
+   "sha256": "68b7bfdb609766ef5ba7a2fc1f49441070de2cdf31dd6e1dac128d289be88c8e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27h.txt",
+   "sha256": "836cac9d78c12296253d70d563f99a960f84035b03e863a93d0b17e8fc1608b8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 175,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27i.txt",
+   "sha256": "03d6f746e02520c7bc7917b551cdf91b7d15d7a4a94b2ec59d1ab61d60de8942",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1560,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27j.txt",
+   "sha256": "9d870af2b59b996f0f9573dedc2fb93f11ef65291217b69aaeaae4ff041c89dd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1560,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m27k.txt",
+   "sha256": "b93d790a1465145774ef45d2968ebe7e39390d8bfe10b2098afb77e28a261471",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 371,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/down.py",
+   "sha256": "65ca263702e728d33f34dfe9b579eed7c95e5b09a52f38f901661ec2f1dab395",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 307,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/list.py",
+   "sha256": "447bb6bb882fad7fb31ad597d4b331f8db01bdb2dd76d18f6a9ade3be7f13b16",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "m=28 prediction (tail-sum 3380) recorded before any scan"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond k=2699",
+  "proof",
+  "Full(k,m) for key set"
+ ],
+ "parent_commit": "03b4dae9342af614dabe7ee4df087938a0122f64",
+ "summary": "m=27 z=3 scan completed: last gap k=2582 (1 missing residue 27591902); k=2583..2699 contiguous, no gap; window [2574,2699] inside; offset -67. Computed, same author, not independent.",
+ "topic": "a12-z3-m27-complete"
+}

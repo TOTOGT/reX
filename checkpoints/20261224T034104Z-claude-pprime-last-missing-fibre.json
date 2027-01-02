@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T03:41:04.463652+00:00",
+ "id": "20261224T034104Z-claude-pprime-last-missing-fibre",
+ "items": [
+  {
+   "bytes": 2643,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-dp-missing.cpp",
+   "sha256": "5b4ae8cb9f1cd65dd80e02532e28bdbc13f142704a5639440668afefccebdad4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3501,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "heuristic section labelled as such",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "fabe784cf749f9218512659c169e8db4a394c420f091d9f68cc69e56f6383e64",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8): bound the tail fibres b<=5 directly",
+  "test K(9) prediction if a larger-memory DP becomes available"
+ ],
+ "not_claimed": [
+  "any proof of P' fullness",
+  "K(9) value",
+  "coupon-collector reading as a theorem"
+ ],
+ "parent_commit": "ad5de007af5539934412f4340d1141d012ac274e",
+ "summary": "Last-missing P' classes sit in the smallest-b fibres (b=3..5 mod 2^(m-3)) at m=6,7,8; heuristic reading via the sparse real fibre b'=2^(m-3)+b* and coupon-collector scale reproduces K(6),K(7),K(8)=15,23,40 and predicts K(9) in {72,73}. Heuristic only, untested at m=9.",
+ "topic": "pprime-last-missing-fibre"
+}

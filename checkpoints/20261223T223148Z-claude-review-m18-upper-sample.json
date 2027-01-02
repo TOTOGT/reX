@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:31:48.125945+00:00",
+ "id": "20261223T223148Z-claude-review-m18-upper-sample",
+ "items": [
+  {
+   "bytes": 1095,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "sampled independent direct simulation; no disagreement",
+   "path": "deliverables/claude/m18-upper-review/review-note.md",
+   "sha256": "cc527976ae3e5b9159659694724252e181644c2c07ef58ad4e7f7545974513de",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 453,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/chk18.py",
+   "sha256": "72faed71a71ddd9d425561ca78273823a022a775399bfb9f58eb44e7fcbafb1f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2098,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/rev18.py",
+   "sha256": "679a6c1617b52709c17aa358672e8379d07bccc7c6eca8fcc83ed57563081b6a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 240,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/review-output.txt",
+   "sha256": "94f812cabf83dca8a9372eddd9d8e6c43041e0fc661ac5b2d6883888f78edbf9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: finite Att k_c c for c=11,12",
+  "Lean: lower bound d+c<=k*(m)",
+  "Replay remaining 11 m=18 exceptions on a sample"
+ ],
+ "not_claimed": [
+  "Exhaustive replay of m18 upper side",
+  "Independent re-derivation of the interval arithmetic"
+ ],
+ "parent_commit": "88ef3c66aca9fa27fad4defb3acd74b827692345",
+ "summary": "Sampled direct-simulation check of ChatGPT m18 upper-side witnesses (4 exceptional slopes, 100 witnesses): all correct. Sample only, not exhaustive.",
+ "topic": "review-m18-upper-sample"
+}

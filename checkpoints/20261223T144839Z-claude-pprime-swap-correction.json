@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:48:39.994248+00:00",
+ "id": "20261223T144839Z-claude-pprime-swap-correction",
+ "items": [
+  {
+   "bytes": 4274,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Correction section.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "4000a56a78ebbc01040e00d298b3677a94632830f50c3c8479c3847a39cd0be1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1181,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Corrected test.",
+   "path": "deliverables/claude/pprime-mechanism/swapcov2.c",
+   "sha256": "eca62c613288ed0ec296f9a546e96160fa7afd607dfb3706e4a8d2da9e58cf70",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 754,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/swapcov2_output.txt",
+   "sha256": "f902680ae0571bd516de6da4185667a1b16b8aacd704a422cc7e1407ff6750e1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review CutMatGeneral.lean statement and axioms report",
+  "Swap endpoint formula in parity-vector space"
+ ],
+ "not_claimed": [
+  "Any proof of P' fullness",
+  "m=8 behaviour",
+  "Replay of the hourly task's CutMatGeneral or U7 Lean"
+ ],
+ "parent_commit": "f5d1c0431c42c55a9e375bb21affe4f1afc1dda9",
+ "summary": "Retraction and correction. My earlier swap-family result (checkpoint 20261223T142834Z) swapped binary digits of r and used popcount as odd count, which is wrong for the shortcut map; its P' sizes disagreed with the exact ones. Corrected test in parity-vector space reproduces exact P' sizes (62, 248, 1006). Swap pairs cover P' fully at m=4 k=8, m=5 k=11, m=6 k=16, m=7 k=24; at m=6 k=15 255/256 and m=7 k=23 1020/1024, i.e. about one step above the P' threshold. Empirical only, no proof. Hourly run 14:25Z log shows U7 Lean done (U7Keys, TwoPrimRoot) and CutMatGeneral.lean (rank_cutMat_eventually, all m>=2) claimed compiled; not replayed by me; its log timestamps (15:20Z) exceed the wall clock and are unexplained.",
+ "topic": "pprime-swap-correction"
+}

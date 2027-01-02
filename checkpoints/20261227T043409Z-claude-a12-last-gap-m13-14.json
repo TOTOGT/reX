@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:34:09.687214+00:00",
+ "id": "20261227T043409Z-claude-a12-last-gap-m13-14",
+ "items": [
+  {
+   "bytes": 2470,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/note.md",
+   "sha256": "4c3b0dc582f9f430e902921148ec903ac3255795510d863426f091e3c2e8c6ca",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4435,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/m13.txt",
+   "sha256": "56af3dd1ad2da93b15819247b2843fa34554a4cd67e98c1447766145e054bbdf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6327,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-last-gap-m11-12/m14.txt",
+   "sha256": "c5ca46ec8cdb001d43f7cb820eed8651b784c8fc3dc512a8763cd36e95618cbf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "C20",
+  "Lean toolchain installed (elan v4.37.1 + mathlib cache) at /home/claude/mathlib4"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence",
+  "fit"
+ ],
+ "parent_commit": "2c0e990a4f32003456e7cce144aec2b013d4d4a0",
+ "summary": "A12 addendum: two-zero image last gap m=13 (k=475) and m=14 (k=706); my pre-registered range for m=14 was wrong (15.19 pairs/M).",
+ "topic": "a12-last-gap-m13-14"
+}

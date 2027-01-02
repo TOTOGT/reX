@@ -1,0 +1,6 @@
+b=7 k=17: reached 1449/1458 (all in V_b: True)
+b=7 k=18: reached 1458/1458 (all in V_b: True)
+b=7: first full attainment k=18
+b=8 k=19: reached 4352/4374 (all in V_b: True)
+b=8 k=20: reached 4374/4374 (all in V_b: True)
+b=8: first full attainment k=20

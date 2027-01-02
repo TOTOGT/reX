@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T17:34:04.685234+00:00",
+ "id": "20261226T173404Z-claude-c12-lean-valuation",
+ "items": [
+  {
+   "bytes": 2383,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/DenomValuation.lean",
+   "sha256": "d012f31e7e758bef8add131564bdfc140af00315af7d82bc44b29c39b307da17",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 249,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/DenomValuation-axioms-report.txt",
+   "sha256": "f4d80263750498e2e4d24d8c2d1c29bd4c9ccc1bd726ca4b36d6d0e4a9153735",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3325,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-denominator-lemmas/note.md",
+   "sha256": "cfca586a34fa7d3f9b9f97e85e442fe091ffdea9f44ee17d595f720cefe664f3",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B17 m24 stratified replay",
+  "A15",
+  "A19",
+  "G1 integrality proof"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Mathlib v4.37.1 compile",
+  "G1/G2"
+ ],
+ "parent_commit": "ca633a196b9bb25cf8f0a16513027650f1043e36",
+ "summary": "C12 Lean: v3(D_a)=a in divisibility form and D_(a-1) | D_a, compiled on Lean 4.38.0-rc2 / Mathlib master, no sorry, standard axioms.",
+ "topic": "c12-lean-valuation"
+}

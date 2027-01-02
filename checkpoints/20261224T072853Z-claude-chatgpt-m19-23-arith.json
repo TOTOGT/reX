@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T07:28:53.062398+00:00",
+ "id": "20261224T072853Z-claude-chatgpt-m19-23-arith",
+ "items": [
+  {
+   "bytes": 684,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/chatgpt-m19-23-arith/note.md",
+   "sha256": "b88adf435a508a259a6349d6977c70e49d5b653cac1b4268ee8af4f5bd02f29d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 317,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/chatgpt-m19-23-arith/rule_b_check.py",
+   "sha256": "eebc468ba20a6f9641bb2320ab241d3555cab6ea6a259666981666d7666f5e2a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 104,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/chatgpt-m19-23-arith/rule_b_check_output.txt",
+   "sha256": "b952343e51844182b04b755b6a4dcd88252d1abaa73a2c0944d66cabd40097f1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U8: P' fullness proof (open)",
+  "replay one m19 interval certificate if a GMP-free replayer is written"
+ ],
+ "not_claimed": [
+  "replay of certificates",
+  "upper side m>=19"
+ ],
+ "parent_commit": "6095873bee6feb0f89b891accf9e17017f8befd9",
+ "summary": "Arithmetic cross-check: ChatGPT's claimed thresholds m19..m23 equal d+c+1 (Rule B); certificates not replayed. Geometry replay B3 re-run: OrderThree/FoldedCount byte-identical, FoldedRankBound differs only by imports and two #print axioms lines.",
+ "topic": "chatgpt-m19-23-arith"
+}

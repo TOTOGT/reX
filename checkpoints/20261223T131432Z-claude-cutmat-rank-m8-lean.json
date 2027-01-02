@@ -1,0 +1,61 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:14:32.817545+00:00",
+ "id": "20261223T131432Z-claude-cutmat-rank-m8-lean",
+ "items": [
+  {
+   "bytes": 395413,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Full 71 8 and rank_cutMat_71_8 (=10926, all k>=71); kernel-checked 16384 witnesses; compiled 447s, no sorry.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit8.lean",
+   "sha256": "374bbcf44d8be9f0ee7eedcc9df22aa4d3b3d9bda22f36c3267c7e1603086078",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 169,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "#print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/CutMatWit8-axioms-report.txt",
+   "sha256": "38c80bdf17265c2b6c2ec5fc60f3aaf09de69b6de96a5a5a057b595209250f0d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2628,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "updated with Lean pointer",
+   "path": "deliverables/claude/fullness-replay/m8-threshold-note.md",
+   "sha256": "f5631ae22e1f22cbf9763efb1678870efaf66a4e221041fe1160a8d85649b57d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4271,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "rows O5, T19",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "6a3ff2a0b4495202f297fff5ab71d244500f78dc4b9e381cac46909b27c68f56",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "U7: general bound on k*(m)",
+  "rank saturation threshold for m=8 (other session's rankcov, needs 16384 Gram, heavy)"
+ ],
+ "not_claimed": [],
+ "parent_commit": "9bb79cb4ba8347cfaf48bc0eb2710ff3a52f5852",
+ "summary": null,
+ "topic": "cutmat-rank-m8-lean"
+}

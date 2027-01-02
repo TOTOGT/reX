@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:48:02.925731+00:00",
+ "id": "20261225T174802Z-claude-b5-window-excess-table",
+ "items": [
+  {
+   "bytes": 1387,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess.py",
+   "sha256": "18b4c7c64c3f431a083a92d957dda49c3a3d6f92d12846a28da4d5a37f65d4ab",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1386,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_output.txt",
+   "sha256": "8aae98cdff9ee20ca3c13ddf38ac22fa828e39519d9689f75d76ecafa895359a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1721,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "215453798cbda4a466f65345be5bca719747c6606f3d7d79366894d6ecdc09c0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "mid-orbit windows conditioned on current size",
+  "complement levels general proof",
+  "closing the d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "any bound on excess for all x",
+  "windows starting mid-orbit",
+  "independent verification"
+ ],
+ "parent_commit": "a1a60583a11717c492eb0b1fa268a4029680b05c",
+ "summary": "B5/B8: exact finite table of the maximal excess of odd steps over L/2 in start windows of orbits of x<2^22 by bit length (E(22)=40 at x=3732423, E(n)/n rising to 1.82); refutes excess<=n/2+O(1) at x=27. Computation only; no inference claimed.",
+ "topic": "b5-window-excess-table"
+}

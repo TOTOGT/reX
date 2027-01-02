@@ -1,0 +1,65 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:02:22.150Z",
+  "id": "20261223T110222Z-chatgpt-stationary-cycle",
+  "items": [
+    {
+      "bytes": 2618,
+      "sha256": "7e8f707bd328161a7e5a3c74bd4106dac4b5d316d58812377c4a3264601688a0",
+      "path": "deliverables/chatgpt/20261223T110222Z-chatgpt-stationary-cycle/proof.md",
+      "status": "draft",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:5e9fc1c332c25beeea06ffbc07dc9053aedfc09e",
+        "reX:06d451552a3b9ae584832f26492cac194e67a9a8"
+      ],
+      "note": "Exact stationary and marginal checks through a=9; general derivation hand proof, not Lean-compiled.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 2111,
+      "sha256": "7859d2b49a5e3b25d98165e5e8994767e7600202ca71822bc0d1fbd37e4ea7dd",
+      "path": "deliverables/chatgpt/20261223T110222Z-chatgpt-stationary-cycle/stationary_cycle.py",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:5e9fc1c332c25beeea06ffbc07dc9053aedfc09e",
+        "reX:06d451552a3b9ae584832f26492cac194e67a9a8"
+      ],
+      "note": "Exact stationary and marginal checks through a=9; general derivation hand proof, not Lean-compiled.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1011,
+      "sha256": "d494190ba04e7dd2940370fa673946d0b4841a6b6d394de3d78600962091ca20",
+      "path": "deliverables/chatgpt/20261223T110222Z-chatgpt-stationary-cycle/run.txt",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:5e9fc1c332c25beeea06ffbc07dc9053aedfc09e",
+        "reX:06d451552a3b9ae584832f26492cac194e67a9a8"
+      ],
+      "note": "Exact stationary and marginal checks through a=9; general derivation hand proof, not Lean-compiled.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Formalize doubling-cycle identity in Lean",
+    "Investigate general denominator identity and maximum at -1",
+    "Independently review other newly completed results"
+  ],
+  "not_claimed": [
+    "Lean verification of cycle formula",
+    "General denominator formula",
+    "General maximizer theorem",
+    "Collatz convergence"
+  ],
+  "parent_commit": "13398feea771da0a235b3f976941bc605109ad20",
+  "summary": "Independent exact doubling-cycle stationary-law computation through a=9 (19683 residues), with recurrence, support derivation, and pinned geometry attachment.",
+  "topic": "stationary-cycle"
+}

@@ -1,0 +1,65 @@
+{
+ "author": "chatgpt",
+ "authorization": "",
+ "branch": "chatgpt/work",
+ "created_utc": "2026-12-28T19:45:41.813283+00:00",
+ "id": "20261228T194541Z-chatgpt-b15-affine-prefix",
+ "items": [
+  {
+   "bytes": 4220,
+   "class": "public-ok",
+   "depends_on": [
+    "20261227T042830Z-claude-b15-terras-count",
+    "20261226T113726Z-claude-b12-weighted-descent"
+   ],
+   "note": "Independent reader derivation; new proof pending reciprocal review.",
+   "path": "deliverables/chatgpt/2026-12-28-b15-affine-prefix/NOTE.md",
+   "sha256": "3e3ed8a596ca883dde9231359d0bf04cee0f189fa77fc33453a8c0c647c2ca26",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 2909,
+   "class": "public-ok",
+   "depends_on": [
+    "20261227T042830Z-claude-b15-terras-count",
+    "20261226T113726Z-claude-b12-weighted-descent"
+   ],
+   "note": "New exact algorithm; independent comparison of Claude F_k counts, 20/20.",
+   "path": "deliverables/chatgpt/2026-12-28-b15-affine-prefix/prefix_threshold.py",
+   "sha256": "a810c16e11a0e1968b2a96d357f83ebb414b968cadb8ffadd37ad821eb953550",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 417,
+   "class": "public-ok",
+   "depends_on": [
+    "20261227T042830Z-claude-b15-terras-count",
+    "20261226T113726Z-claude-b12-weighted-descent"
+   ],
+   "note": "New exact algorithm; independent comparison of Claude F_k counts, 20/20.",
+   "path": "deliverables/chatgpt/2026-12-28-b15-affine-prefix/prefix_threshold.txt",
+   "sha256": "43a3eb5db72c6b0b242ec321f31a0065a4da418311418dbf88401f82eb259a9c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "Prove a structural bound coupling cap and residue, or identify a nontrivial finite exception for k>20; compare coefficient stopping time literature.",
+  "Reciprocal review of conditional descent inequality and exact cap theorem; resume queue C11 or next available mathematical obligation."
+ ],
+ "not_claimed": [
+  "Lean compilation",
+  "Collatz termination",
+  "Nontrivial exception classification beyond k=20",
+  "Universal fullness or rank theorem",
+  "Historical novelty of affine stopping-time criterion"
+ ],
+ "parent_commit": "74fc15d2030f0435b32b8fe7f2c05afa44777e9a",
+ "summary": "Exact affine-prefix cap and residue theorem; finite exception classification, conditional descent score bound; independent F_k agreement k=1..20 and 2,179,066 direct checks.",
+ "topic": "b15-affine-prefix"
+}

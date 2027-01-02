@@ -1,0 +1,9 @@
+root 13371194527 bits 34 g 84.0
+  -> 17828259369 bits 35 g 84.0
+  chain stops: next y = 17828259369 mod 3 = 0
+root 31694683323 bits 35 g 84.0
+  chain stops: next y = 31694683323 mod 3 = 0
+root 75128138247 bits 37 g 84.0
+  chain stops: next y = 75128138247 mod 3 = 0
+root 133561134663 bits 37 g 84.0
+  chain stops: next y = 133561134663 mod 3 = 0

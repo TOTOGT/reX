@@ -1,0 +1,84 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:37:46.901543+00:00",
+ "id": "20261224T043746Z-claude-label7-lean",
+ "items": [
+  {
+   "bytes": 2518,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/SharpLower.lean",
+    "deliverables/claude/collatz-shortcut/Mod3Lemma.lean"
+   ],
+   "note": "b=7 half",
+   "path": "deliverables/claude/collatz-shortcut/Label7B7.lean",
+   "sha256": "40548c30fbd9308e81a139272b673f0151f99120b776fbaada525ffb12e17ffb",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2176,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label7B7.lean",
+    "deliverables/claude/collatz-shortcut/CountBound.lean"
+   ],
+   "note": "combines halves",
+   "path": "deliverables/claude/collatz-shortcut/Label7Final.lean",
+   "sha256": "d3502283da95118549510d5e2191d939fc5377fd68037554cb62701ad036b714",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 165,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7B7-axioms-report.txt",
+   "sha256": "9922cdec25d5da043e662f55bb90ed0d6f3770d9d4bbfc72f292f3e214c7a49e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 86,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7Final-axioms-report.txt",
+   "sha256": "d9adf77aef1f0493d655642ed20cb537378d3e749733076510fe2abdf2a0a54b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2762,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "c6a787e922f7016184c4c59a92eccc0cdf4dba24b97f429b6b6ce52b9d7e693a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "state P' fullness via PpN/keysAt and derive not-full for all k<=264 in Lean",
+  "K(12) upper bound by witnesses",
+  "U8"
+ ],
+ "not_claimed": [
+  "link to PpN/keysAt definitions",
+  "persistence step in Lean",
+  "K(11)<=265 in Lean",
+  "independent verification"
+ ],
+ "parent_commit": "ad9d0b33855ecfca74ccf68fe9b437eec70bf98a",
+ "summary": "Lean: CutFolded.label7_missing, the counting core of K(11)>=265 (P' label 7 has a missing class at k=264, m=11), standard axioms, no sorry. Not linked to PpN/keysAt.",
+ "topic": "label7-lean"
+}

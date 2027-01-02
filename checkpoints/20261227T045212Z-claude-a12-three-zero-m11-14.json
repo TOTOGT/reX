@@ -1,0 +1,99 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:52:12.225200+00:00",
+ "id": "20261227T045212Z-claude-a12-three-zero-m11-14",
+ "items": [
+  {
+   "bytes": 2876,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/note.md",
+   "sha256": "d88711cfde5ac9dff7d16811229b94e05e7311e4c33ca06a604f95c33be15b73",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/three_only.py",
+   "sha256": "0bde5edfef3d81cd431535e99974a370786ab46654065d9bfea0c12559597a47",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 456,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/summ3.py",
+   "sha256": "4d4df15263bbd4d8094840b4a8d11c8de6c7e5fe8ccc5d85edb9304498072dd1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 843,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m11_z3.txt",
+   "sha256": "b6676394fa152c6211621d80cfc1eb29374fe228746b47c48854a91b7a65eb78",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 946,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m12_z3.txt",
+   "sha256": "15f7c746bf88a1c1696922618da2f22a3d6fee3e8d5f909052680a4d6c7a0944",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1292,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m13_z3.txt",
+   "sha256": "e4634b2415aeb99c8047f705f90b2ce6bca20509a0b9de4676e12b3c73db854e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1422,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-three-zero/m14_z3.txt",
+   "sha256": "da87e052609fd7eae8a091f8074d8772647d685ad0cb4ef4881de07b8079ca28",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C20",
+  "A15",
+  "three-zero m15+ in C"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "proof"
+ ],
+ "parent_commit": "8ef767809862f27a98edf0f7dfc42591f9e3fe54",
+ "summary": "z=3 image last gap m=11..14: k=48,65,84,101 (scans to 79,99,129,149); with m=6..10 gives 12,17,22,29,40,48,65,84,101.",
+ "topic": "a12-three-zero-m11-14"
+}

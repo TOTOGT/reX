@@ -1,0 +1,7 @@
+x=1 cycle 1,2,1,2,... (limiting empirical law uniform on residues of 1 and 2) vs pi_a:
+ a=1 TV(cycle,pi_a)=1/6 =0.166667   [TV(cycle,uniform)=0.333333]
+ a=2 TV(cycle,pi_a)=13/21 =0.619048   [TV(cycle,uniform)=0.777778]
+ a=3 TV(cycle,pi_a)=11107/12483 =0.889770   [TV(cycle,uniform)=0.925926]
+ a=4 TV(cycle,pi_a)=828356455986787/857828500451523 =0.965643   [TV(cycle,uniform)=0.975309]
+ a=5 TV(cycle,pi_a)=1925470032053892999617177652552020646885198632149/1948668849774537224271579776955044026207910057301 =0.988095   [TV(cycle,uniform)=0.991770]
+x<2^16, L=128, residues mod 3 of orbit vs pi_1: TV>0.1 for 28506 of 65535; TV>0.2 for 9; max 0.2214 at x=49152;

@@ -1,0 +1,16 @@
+m=28 k=3418 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3416 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3414 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3412 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3410 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3408 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3406 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3404 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3402 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3400 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3398 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3396 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3394 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3392 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3390 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3388 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[39927207]

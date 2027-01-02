@@ -1,0 +1,88 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:38:25.989497+00:00",
+ "id": "20261224T093825Z-claude-m23-replay",
+ "items": [
+  {
+   "bytes": 2096,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Replay + limits; not independent derivation.",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "24bb3d54cf65fbf58bb79bf82acceedd595d96fb962a437d5c0e67f9909b4836",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1369,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own-formula witness check.",
+   "path": "deliverables/claude/m23-replay/m23_independent_check.py",
+   "sha256": "69c7ef7100bcbcb2d3bc39c620747227035169127bb94d0a2b0ac3499dff05df",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 0,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/independent_check_output.txt",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3721,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/upper_output.txt",
+   "sha256": "4998cd0c2c2ac7416e0f6e16a4da2839413bced4f2df9074380044e41d3daa97",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 217,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/generate_output.txt",
+   "sha256": "6280d5b54d6368cdc34529d19db705e55c82809e289dfb0c813719833f7b5c40",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 64,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/verify_output.txt",
+   "sha256": "c76893b8bb42fbf399ff1a3010db96646538f0b948a18ce2f0526afd73345c93",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=24 prediction 4194321 only a lower bound; universal proof of Mis not in E1 open",
+  "Lean m=20 via cheaper per-j check",
+  "U8 P' fullness proof"
+ ],
+ "not_claimed": [
+  "independent verification of all witnesses",
+  "Lean for m=23",
+  "universal statement"
+ ],
+ "parent_commit": "5f3fd5afcebe4e254cdca1f452a2f22dea38fcad",
+ "summary": "Replayed ChatGPT m=23 certificate: generate/m23/verify outputs identical (digests, 434 PASS); lower 809436/1855509/631211/5960301 matches my window-formula computation; own-formula check of 38 sampled witnesses 38/38.",
+ "topic": "m23-replay"
+}

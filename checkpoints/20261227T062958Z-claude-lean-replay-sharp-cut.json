@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T06:29:58.345543+00:00",
+ "id": "20261227T062958Z-claude-lean-replay-sharp-cut",
+ "items": [
+  {
+   "bytes": 1081,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "replay by same model",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/note.md",
+   "sha256": "c30d0c07ffa6f6437b61b0a929980a01b0869340e683c3a3f6de6dd46aa143ef",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion attempt",
+  "A18 certificate bridge",
+  "U7 sharp upper bound"
+ ],
+ "not_claimed": [
+  "independent verification"
+ ],
+ "parent_commit": "6b98670bdd88797222cf98732c2f558ec217ccc3",
+ "summary": "Fresh Lean 4.37.1/Mathlib replay: folded_rank_eq (B1 sharpness), cut_rank_le, cutMat_rank_le, cutMat_rank_eq compile, no sorry, standard axioms.",
+ "topic": "lean-replay-sharp-cut"
+}

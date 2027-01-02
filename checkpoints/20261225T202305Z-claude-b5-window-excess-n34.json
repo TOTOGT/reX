@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T20:23:05.834075+00:00",
+ "id": "20261225T202305Z-claude-b5-window-excess-n34",
+ "items": [
+  {
+   "bytes": 737,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_c_25_33_output.txt",
+   "sha256": "f74bc6ca68be7403a48ab4ba2373942235ab3c5c724fc5cc1872b290433aebfc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4340,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "3ea8a627c7fcb0d752efbc486b243a769650147bd5bb124f07388f1c6871587d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=35 (about 80 min on 2 cores)",
+  "complement levels general proof (Mis not subset of E1)",
+  "closing the d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "any bound on excess",
+  "n>=35",
+  "independent verification",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "f38fd6158bab23b1889093973237e18c0afc69d4",
+ "summary": "B5: window-excess table extended to n=34 (128-bit): E(34)=84.0 at x=13371194527 (L=716), E/n=2.471. Finite table only.",
+ "topic": "b5-window-excess-n34"
+}

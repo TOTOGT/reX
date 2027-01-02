@@ -1,0 +1,78 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:39:55.069150+00:00",
+ "id": "20261226T113955Z-claude-a12-two-zero-image",
+ "items": [
+  {
+   "bytes": 2042,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image/a12-note.md",
+   "sha256": "69f1e43efdd21efe7aea0746b0edf2715bc99e3eb9a36ab6258064199b86c1f9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1678,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image/two_zero_image.py",
+   "sha256": "2e3c94f92539f54ee1cf9496dc2b9beb88c59bc3d5b221026eb49c0881442e44",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1005,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image/two_zero_image_output.txt",
+   "sha256": "1f8e8b756b7467a0bc84112488b46060f1cb7695cc54a43a89ed421ae13ab45d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image/two_zero_min_k.py",
+   "sha256": "5862acd23958140912839f21f2f2dc10193ca331a6d27f67334a4ffb4a54e1c9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 672,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-two-zero-image/two_zero_min_k_output.txt",
+   "sha256": "d6e08b7d1b66957b20d7fed0a9a83a6a1f0cf27c991c1ee5a4122f5fed22286d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion attempt",
+  "A19 cutMat vs folded bridge (needs Lean)",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "provable sufficient criterion for two-zero coverage",
+  "Lean",
+  "independent verification",
+  "anything about full key set"
+ ],
+ "parent_commit": "3a8c2cc90156a1950d4510040b508e975c95e665",
+ "summary": "A12 numerics: two-zero endpoint image mod 2^m is full at k*(m) for m=6..10, collision multiplicities recorded; image is not monotone in k; no sufficient criterion proved.",
+ "topic": "a12-two-zero-image"
+}

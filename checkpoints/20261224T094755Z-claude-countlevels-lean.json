@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:47:55.890237+00:00",
+ "id": "20261224T094755Z-claude-countlevels-lean",
+ "items": [
+  {
+   "bytes": 4347,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.38.0-rc2, Mathlib master; imports CountBound, DensityCount, CDef",
+   "path": "deliverables/claude/m23-replay/CountLevels.lean",
+   "sha256": "c8f19b59eb0ee42c387e573e93472ccaf4857d1dd52e9966b436d2629e916809",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 182,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/CountLevels-axioms-report.txt",
+   "sha256": "2de7a20ba60c668642dada681c052783f6d40254d7a21f638f132e9546c62853",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 8462,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "9103d03db75097846f3c5cfa5393a30bec52673ab60a67e9129cd9d8837810be",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "general-m instance via cdef: statement that L>d+c holds on a density of levels (hand proof only so far)",
+  "Lean m=20 cheaper per-j check",
+  "universal Mis not in E1"
+ ],
+ "not_claimed": [
+  "universal counting statement for all m",
+  "upper bound at counting levels"
+ ],
+ "parent_commit": "f9486dd73c13b4281ce3eae03fac263db0ede0cc",
+ "summary": "Lean: bridge Missing<->DensityCount.hit and counting lower bound d+c+1 on both closed-form cases; instances m=5 and m=22 by norm_num. Compiled no sorry.",
+ "topic": "countlevels-lean"
+}

@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T12:18:55.962255+00:00",
+ "id": "20270101T121855Z-claude-m30-z3-gap-replays-5300-5308",
+ "items": [
+  {
+   "bytes": 1493,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "finite computation, range only; same author, formulas for C and A_j shared with drive.py; not independent verification",
+   "path": "deliverables/claude/a12-z3-m21-prediction/replay/README.md",
+   "sha256": "bded7b0fa13ca567d4474be2285bb9864293b3a19376ef29324d415a4cb6ae61",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 507,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan.c output k=5303..5308 and 5303/5304 earlier; finite computation",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30rep1.txt",
+   "sha256": "239aa49a0489c3e2152b997d7c543b32fabd286afa785c17236d9565d3a8c6ce",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5309..5336 and k>=5845 (each k about 16 min/core with scan.c; replay of each gap takes ~1 min with replay/hit.c)",
+  "consider a faster gap finder using replay/hit.c style code without the 1GB seen array"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "anything beyond the scanned k",
+  "Full(k,m)"
+ ],
+ "parent_commit": "246d3e5792591742de21e41bbdc8491d8e4eae2f",
+ "summary": "m=30 z=3: k=5303..5308 scanned with scan.c (gaps at k=5304 residue 185961201 and k=5306 residue 54435556; k=5303,5305,5307,5308 no gap). New single-target replay (hit.c: 90 fractional bits, own table build, cross-checked against exact big-int code) reproduces the gaps k=5300, 5304, 5306: 0 hits, 2 ambiguous triples resolved exactly, neither the target.",
+ "topic": "m30-z3-gap-replays-5300-5308"
+}

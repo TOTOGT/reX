@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T16:26:55.206636+00:00",
+ "id": "20261226T162655Z-claude-b17-lower-recount",
+ "items": [
+  {
+   "bytes": 1345,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-lower-recount/note.md",
+   "sha256": "0dd85f3237c3e525cacfc4cada08a5116e953ec3f94a8a5c2617245a8812df06",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 812,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-lower-recount/recount.py",
+   "sha256": "1450cd539afb40912bd8af4abe5fbd304ac8a4cf4955901ac35bafa54669d430",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 828,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-lower-recount/recount_output.txt",
+   "sha256": "faba0eb80f03825b6eebe23f45c884ab9f8fed08d80fa0933d89cb3d0eef2a9d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A19 cutMat vs folded row-map hand check",
+  "A11 exceptional slope reduction",
+  "C12 denominator lemmas"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "m24 upper side",
+  "Collatz"
+ ],
+ "parent_commit": "82f008d3f2ec76cf1506bbb98e300f4b4d49e144",
+ "summary": "B17 lower side: direct bitmap recount of missed-residue counts m=7..25 matches closed forms; counting criterion does not apply at m=25 (prediction unsupported as lower bound, not refuted). Lean unavailable this run.",
+ "topic": "b17-lower-recount"
+}

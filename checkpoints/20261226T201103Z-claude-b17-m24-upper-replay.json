@@ -1,0 +1,189 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:11:03.135573+00:00",
+ "id": "20261226T201103Z-claude-b17-m24-upper-replay",
+ "items": [
+  {
+   "bytes": 4487,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "premises not re-proved; geometry m24 certificate not compared",
+   "path": "deliverables/claude/b17-m24-replay/note.md",
+   "sha256": "7c4aec5f3087921191dc3066942742105370669dd4c19e728584973838e0c297",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2262,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24t.cpp",
+   "sha256": "c2b76e081235c5cc4828887d3e51a7792c08fc7d42a555bfb48c1fbccb1c7eb9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4254,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24r.cpp",
+   "sha256": "d024fb0494783d68de936a97462be4866dbe7ecf312486afbe33a406328eac54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4125,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "ChatGPT m23.cpp with m=24 and filenames only",
+   "path": "deliverables/claude/b17-m24-replay/m24.cpp",
+   "sha256": "241f937b7ce8cbd120055e587d75a6833983ad1585a36fd3fd47445e14d5d1a3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4574,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "ChatGPT generate.cpp, m=24 only",
+   "path": "deliverables/claude/b17-m24-replay/generate.cpp",
+   "sha256": "b23a5f18e309c504904fa1ee1c8327ea4f2a58a7141631a174c35c18c28029cf",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3047,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "ChatGPT verify.cpp, m=24 only",
+   "path": "deliverables/claude/b17-m24-replay/verify.cpp",
+   "sha256": "2a024b7a4a7d485a23fa23b97ac839f6bc2617a25415c0dd349c994615ce3ec4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3827,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24_out.txt",
+   "sha256": "9496e457b13b469534dc2328cb692225e690b75ecdd590f0598e4aec248afa22",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 276,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/generate_out.txt",
+   "sha256": "5148f0b3a6a773fb0ad395aa3441b494eaca93807cc4f161e10c796261902de3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 336,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24r_out.txt",
+   "sha256": "f4a99b1ec9915030ff09ff33d7bcdb189b1efeedaaad036f8f674cff95999d56",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 159,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24t_11.txt",
+   "sha256": "db563e4a52fbd3adeb9b13eb565d6d3cfa9490f3c9f7bce7b13e4e9e5a9ebba3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 161,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24t_22.txt",
+   "sha256": "8eb6de59384d610945e31f41b6a3d23e7f722913d8a2b8076c7754d763d261e3",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 127,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/verify_out.txt",
+   "sha256": "f9e9f2c1f45c0c379936b5b3e443b507da07eca906f634f980846f44f4c7ae46",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 135,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/indep_out.txt",
+   "sha256": "7809fa5d229481a56f4a47579d02d8d0b2ef548ceb70f43b2a468eb1e5432fcb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1569,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/m24_independent_check.py",
+   "sha256": "3404ac07fbe0f4703692bdd83a6d3ac19d681f8284163db9c2724dbcaa9be09d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 614,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b17-m24-replay/check_missing_target.py",
+   "sha256": "01e800c93e40986c83b218454d9eb0cd31062a48176700c72c652cb1595ee927",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "G2 p!=3: prove c!=0 or find structural zero",
+  "A15 hand argument",
+  "A18 certificate bridge (m24 parameter inequalities)",
+  "compare with geometry m24 certificate"
+ ],
+ "not_claimed": [
+  "independent verification of premises",
+  "every witness checked",
+  "m>=25",
+  "Lean for m24 upper side"
+ ],
+ "parent_commit": "e46b5a499e70a93a0983deea365a66d4ff66cfe1",
+ "summary": "Fresh m=24 run of the m23 certificate programs (constants only changed): lower side 7211278 missed residues (matches Lean count), 19 exceptional classes; 18 fully covered, class b=4194314 left residue t=15548004 under the 360M budget; wide-position search found two witnesses, both checked by my ZeroSum formula; verify 734 PASS; stratified own check 76/76. Executable certificate for Full(4194321,24) complete under the m23 premises. Computed, not Lean.",
+ "topic": "b17-m24-upper-replay"
+}

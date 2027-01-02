@@ -1,0 +1,43 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T20:39:05.868916+00:00",
+ "id": "20261226T203905Z-claude-c12-g2-scan-a4-10",
+ "items": [
+  {
+   "bytes": 2206,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/extend-note.md",
+   "sha256": "6b1bd6132c2abf53ac376f11b0e61ce0e66de5d59794d9bb978de4b3529579f4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 687,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c12-g2-character/out_scan_a4_10.txt",
+   "sha256": "768735f43aeb71d02655828ad7c40b6d4c0023c8536143648c5b51c87226fb32",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "G2 p!=3 prove c!=0 (open)",
+  "A15 hand argument (open)",
+  "A18 Lean bridge (needs Lean)"
+ ],
+ "not_claimed": [
+  "proof of c!=0",
+  "independent verification"
+ ],
+ "parent_commit": "76e4598bd814d8dc7695f969952517158684d9dc",
+ "summary": "C12 G2: scan a=4..10 to j<1.5e9; 4 new prime pairs (a=8 x3, a=9 x1), c!=0 in all.",
+ "topic": "c12-g2-scan-a4-10"
+}

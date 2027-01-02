@@ -1,0 +1,16 @@
+1 D=3 sum n = 3
+2 N=6 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+3 N=18 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 7 ; gcd(D_a, n_a(z) over units visited) = 1 after 3 units => lcm of denominators = D_a EXACTLY
+4 N=54 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 7 ; gcd(D_a, n_a(z) over units visited) = 1 after 5 units => lcm of denominators = D_a EXACTLY
+5 N=162 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+6 N=486 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+7 N=1458 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+8 N=4374 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+9 N=13122 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+10 N=39366 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+11 N=118098 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+12 N=354294 cycle closed, sum n = D ok gcd(D_a, n_a(1)) = 1 ; gcd(D_a, n_a(z) over units visited) = 1 after 1 units => lcm of denominators = D_a EXACTLY
+
+real	1m46.284s
+user	1m45.569s
+sys	0m0.542s

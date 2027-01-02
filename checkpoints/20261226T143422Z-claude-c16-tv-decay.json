@@ -1,0 +1,79 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T14:34:22.309215+00:00",
+ "id": "20261226T143422Z-claude-c16-tv-decay",
+ "items": [
+  {
+   "bytes": 2923,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/note.md",
+   "sha256": "e37c504818569789976db6a6afef9540d28d2988e385bac6b6a11bdaf15d2d2a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 899,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/tv_decay.py",
+   "sha256": "28889a84635e9f8a4d338e4b32d09a590b5b8fd3a4390afc272deefec56535e0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1196,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/tv_decay_output.txt",
+   "sha256": "d7842a884933308deb72fcfeca0ef33522fbf5e8a5c66607b401e64c6d60526c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 739,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/jordan_half.py",
+   "sha256": "d414f2d18912ef70ce804e86bb8ebad2dfb282b75d1152784a91312370a49c8e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 652,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c16-exact/jordan_half_output.txt",
+   "sha256": "1c7c7a7bd8bc7cbc5db9adb48b9dad5ca3b556abe82ed50bd4d12085f2d9098c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "A12 two-zero split-sum image",
+  "A18 certificate bridge",
+  "exact TV prefactor in a"
+ ],
+ "not_claimed": [
+  "Lean",
+  "independent verification",
+  "rate in a",
+  "orbits"
+ ],
+ "parent_commit": "421785bdb723d52f38f407bd9b2302217198d3ff",
+ "summary": "C16 addenda: worst-start TV decay a<=8 shows rate 1/2 with a-growing prefactor; eigenvalue +-1/2 geometric multiplicity a for a<=5 (float).",
+ "topic": "c16-tv-decay"
+}

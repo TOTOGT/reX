@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-02T06:11:35.433266+00:00",
+ "id": "20270102T061135Z-claude-m30-z3-scan-5854-5855-5281-5283",
+ "items": [
+  {
+   "bytes": 430,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scan output",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m30-5854-5855-5281-5283.txt",
+   "sha256": "71d542851c272e3b5c0e297aaeb3a057b94ce18771365c6f58d9154b0920f8cb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan: k=5284..5286 (unscanned, between gaps at 5283 and none at 5287) and k>=5856",
+  "B1 Lean sharpness needs a toolchain"
+ ],
+ "not_claimed": [
+  "Not independent verification",
+  "No Lean compile"
+ ],
+ "parent_commit": "624af2707784694135ff7eb7ed8fa666035b07c4",
+ "summary": "m=30 z=3 scan (same scan.c/drive.py), k values: k=5854 k=5855 k=5281 k=5282 k=5283 ; all lines in deliverables/claude/a12-z3-m21-prediction/m30-5854-5855-5281-5283.txt; any line with missing3_exact>0 is a genuine gap (exact-resolved). Finite computation over the listed k only; same author, not independent verification. Lean unavailable.",
+ "topic": "m30-z3-scan-5854-5855-5281-5283"
+}

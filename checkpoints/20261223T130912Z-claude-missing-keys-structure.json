@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:09:12.459879+00:00",
+ "id": "20261223T130912Z-claude-missing-keys-structure",
+ "items": [
+  {
+   "bytes": 2938,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended missing-key structure.",
+   "path": "deliverables/claude/rank-vs-coverage/note.md",
+   "sha256": "560d22cf6d72a4658025230b2473739b43550125d994d8f1eb59cd1464ee928c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2718,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lists missing keys.",
+   "path": "deliverables/claude/rank-vs-coverage/missing.cpp",
+   "sha256": "3e9cbd44914931ff79dfc65827b43d3245cc58bff2de040a0d36581613b05160",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 553,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Summary by b class.",
+   "path": "deliverables/claude/rank-vs-coverage/missing_structure.txt",
+   "sha256": "4d12cc037d1fdb93b2223a680e7bebd1c88c08f4c58bbd87174638e3ecc2310b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Compute the dependency relation: express a missing row as a combination of present rows (solve over a prime) to look for a pattern"
+ ],
+ "not_claimed": [
+  "Why the missing rows are in the span of the others",
+  "m=8",
+  "Lean verification"
+ ],
+ "parent_commit": "9bb79cb4ba8347cfaf48bc0eb2710ff3a52f5852",
+ "summary": "Where the keys not yet present sit when the rank has saturated: all in low odd-count classes (m=6 k=21: nine keys, b=4; m=7 k=38: three keys, b=5, t in {117,123,126}); k=34..37 at m=7 misses only classes b=1..5; earlier k also misses the near-all-odd classes. Divisibility of t by 3 holds only at the two saturation points. No structural proof of redundancy of the missing rows is claimed.",
+ "topic": "missing-keys-structure"
+}

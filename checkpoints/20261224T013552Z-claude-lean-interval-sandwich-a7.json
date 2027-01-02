@@ -1,0 +1,51 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T01:35:52.573972+00:00",
+ "id": "20261224T013552Z-claude-lean-interval-sandwich-a7",
+ "items": [
+  {
+   "bytes": 4097,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports IntervalCert; no sorry",
+   "path": "deliverables/claude/collatz-shortcut/IntervalSandwich.lean",
+   "sha256": "4b5b4fd45f6c12901111a9ced13eaef41e49e48eef84aaa3e2517aca6202e88e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 136,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "standard axioms",
+   "path": "deliverables/claude/collatz-shortcut/IntervalSandwich-axioms-report.txt",
+   "sha256": "cc50c5bfa666bb265c975244fb62541799dfcb4c248810d9e2462a15e0796ae1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2702,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "A7 status",
+   "path": "deliverables/claude/CLAUDE-CHECKLIST.md",
+   "sha256": "4d5d44e1823fa820b4967f5ec8bc689f5ddebd7097f4aadc7d002a089338bfea",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "A8: formalize recursive rank identity pieces, or general h-zero endpoint identity generalising SparseZero.",
+ "not_claimed": [
+  "Formal general sparse-zero Q identity",
+  "Replay of ChatGPT certificates",
+  "Covering lemma"
+ ],
+ "parent_commit": "bc6f09ccbe5e58833dae34118bd68246172d0899",
+ "summary": "A7 connected to ChatGPT's m17 interval-accelerated certificate arithmetic: Lean module IntervalSandwich proves cdiv monotone, ceiling of a scaled fraction, the bracket ceil(lo/G)<=ceil(X/(S*G))<=ceil((lo+u)/G) from S*lo<=X<S*(lo+u), exactness when both ends agree, independence of P*ceil(Q/2^k) mod M from the representative of Q mod 2^k*M, and the high-part sum bound. No sorry, standard axioms, single-machine compile. The general h-zero Q identity and the witness DP remain outside Lean.",
+ "topic": "lean-interval-sandwich-a7"
+}

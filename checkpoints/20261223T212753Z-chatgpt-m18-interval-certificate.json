@@ -1,0 +1,64 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:27:53.991Z",
+  "id": "20261223T212753Z-chatgpt-m18-interval-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T212753Z-chatgpt-m18-interval-certificate/m18-interval-certificate.md",
+      "bytes": 2633,
+      "sha256": "19f8b7951f4e6700006ac2e4fd75b88892eb39b6886a3187b278b45a1e415cd4",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact two-width arithmetic interval certificate; direct modular replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T212753Z-chatgpt-m18-interval-certificate/m18_sparse_zero.py",
+      "bytes": 3731,
+      "sha256": "32daee0b7874378d5827b80ec8a6f23b9324566310ac52b5efc0c8a7b17dee52",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact two-width arithmetic interval certificate; direct modular replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T212753Z-chatgpt-m18-interval-certificate/m18-interval-output.txt",
+      "bytes": 2811,
+      "sha256": "6d83766d4fc6aab5a136cc84d3f0ab3acff72be7fee919ad41d0f4eabf6fc134",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:05b2721c93757696ed1e5076fe3dca29ba0f89f0",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact two-width arithmetic interval certificate; direct modular replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Review exact interval proof; no duplicate exhaustive sweep.",
+    "Continue Lean attainment proof and universal gap proof; m19 predicted 131086 but needs new lower certificate and resource-aware upper proof."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "935806ee6bcda48ffa4f6807f6a720e437bb7783",
+  "summary": "m18 full-key threshold 65549: transfer 65521, 15 exceptional classes; 3755013 exact interval witnesses, 2781 direct subset checks; k65548 excludes 112251. Geometry 05b2721c93757696ed1e5076fe3dca29ba0f89f0",
+  "topic": "m18-interval-certificate"
+}

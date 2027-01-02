@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:27:49.194496+00:00",
+ "id": "20261226T112749Z-claude-a17-density",
+ "items": [
+  {
+   "bytes": 3777,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "c053980bae53a44fd4298a1643472bfddeddb300c65a5e54f6197a788d06da3f",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1579,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17_check.py",
+   "sha256": "7e68cd0c707e97c1ea35fd30746ff9235db7be3f4da4599a09db426b752a343b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 170,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17_check_output.txt",
+   "sha256": "35dcb020ebed3189bc5076f7b45d78722ff0eb210996b300b0e580d8d4369843",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C17 paper audit",
+  "A19 cutMat vs folded bridge (Lean needed)",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Hlev<=>L>d+c for all m (reduces to an unsolved exponential Diophantine equation)",
+  "Lean formalization of density"
+ ],
+ "parent_commit": "65b111e2dd2750b83e2b1c33c4fa731dc3ff8f16",
+ "summary": "A17: hand proof that Hlev <=> L>d+c for m>=7 except possibly m even, 3^n+3n+5=5*2^(m-2) (n=c-1); no solution for n<=20000 and agreement checked m=7..6000; natural density log_3(15/8) via Weyl with O(m/2^m) boundary perturbation. Not Lean-formalized.",
+ "topic": "a17-density"
+}

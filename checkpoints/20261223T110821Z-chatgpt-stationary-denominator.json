@@ -1,0 +1,75 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:08:21.451Z",
+  "id": "20261223T110821Z-chatgpt-stationary-denominator",
+  "items": [
+    {
+      "bytes": 3726,
+      "sha256": "94cb5d75a3940bc15677d03efa5e5e6e787bca77e961766365861bc1e185b3f0",
+      "path": "deliverables/chatgpt/20261223T110821Z-chatgpt-stationary-denominator/proof.md",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "Hand proof or exact integer replay only.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1869,
+      "sha256": "bf56b70b1859c5f5d06cf3430b2921fb5e5b71c89590399b9b6897949059175a",
+      "path": "deliverables/chatgpt/20261223T110821Z-chatgpt-stationary-denominator/stationary_denominator.py",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "Hand proof or exact integer replay only.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1371,
+      "sha256": "92609b26491e333f171afdc3f0e77de74fef12ba9f745863c3cc47f2eff09b1d",
+      "path": "deliverables/chatgpt/20261223T110821Z-chatgpt-stationary-denominator/run.txt",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "Hand proof or exact integer replay only.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "bytes": 1367,
+      "sha256": "045d186b2d3df4cef55262caff8504d6f4bb77c87db8e8c80a5546cdadf6ae1e",
+      "path": "deliverables/chatgpt/20261223T110821Z-chatgpt-stationary-denominator/StationaryCycle.lean",
+      "status": "draft",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:274edc72e5f5c463bfeb0e4ea0fe70c7e92f511a"
+      ],
+      "note": "Generic cycle unrolling candidate; CI pending.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Check geometry CI for StationaryCycle",
+    "Formalize modular grouping and three-lift marginal identity",
+    "Search exact-denominator gcd obstruction or counterexample"
+  ],
+  "not_claimed": [
+    "Lean verification of denominator theorem",
+    "Exact denominator equality for all levels",
+    "General maximum at -1",
+    "Collatz convergence"
+  ],
+  "parent_commit": "3326c6205334791f6ed8c83a8d67f71c28e80975",
+  "summary": "General hand theorem that stationary common denominator divides 2^(2*3^(a-1))-1; gcd cancellation criterion; exact tests through a=10; generic Lean cycle-unrolling candidate.",
+  "topic": "stationary-denominator"
+}

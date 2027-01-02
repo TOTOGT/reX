@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:38:57.000085+00:00",
+ "id": "20261223T233857Z-claude-gap-inequality-scan-3e6",
+ "items": [
+  {
+   "bytes": 892,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/gap_delta_scan.py",
+   "sha256": "38adf808a5f7003c8d5f301ea89a7ea9f7ab9e225326876b7a688625b7d37ca9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 122,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/gap_delta_scan_output.txt",
+   "sha256": "8c285c7f4d78cbcd38ff9424186a56d04e2d666e0a3fc2b3d91e94e37b83a672",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4691,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "3573d96df14aeaf9e85e15d592b0a16b4ff9fcffb6ef2b6aef922ff679f1b816",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Individual-orbit obstruction C1-F or Lean statement of nesting K_k subset K_(k+1) (r -> 2r)"
+ ],
+ "not_claimed": [
+  "gap inequality for all b",
+  "an effective irrationality measure for log2 3",
+  "independent verification"
+ ],
+ "parent_commit": "c5f630b30468a83736c33c51cb3ff4d4a51223da",
+ "summary": "Window-descent gap inequality verified for all b<=3,000,000 (min delta_b=2^-23.36 at b=190537 vs needed 2^(1-b)); general b still open, no effective irrationality measure for log2 3 found/sourced.",
+ "topic": "gap-inequality-scan-3e6"
+}

@@ -1,0 +1,8 @@
+m=28 k=3435 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3433 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3431 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3429 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3427 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3425 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3423 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=28 k=3421 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0

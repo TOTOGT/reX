@@ -1,0 +1,65 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:21:32.912Z",
+  "id": "20261223T212132Z-chatgpt-m17-interval-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T212132Z-chatgpt-m17-interval-certificate/m17-interval-certificate.md",
+      "bytes": 3219,
+      "sha256": "1ea2333088e722556f0497d106d4e43d9d3ac4f8069da1f49082dc04c5e81f42",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:accdc27bf5d4155f1355bd0fed3f682d96319d96",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact arithmetic identity checks for all witnesses; direct replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T212132Z-chatgpt-m17-interval-certificate/m17_sparse_zero.py",
+      "bytes": 3751,
+      "sha256": "eb473228f2cfd6ccd0050faab535161eded4ced488b6a62b3e22f88e0277f8e7",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:accdc27bf5d4155f1355bd0fed3f682d96319d96",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact arithmetic identity checks for all witnesses; direct replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T212132Z-chatgpt-m17-interval-certificate/m17-interval-output.txt",
+      "bytes": 2821,
+      "sha256": "845b7e27f7603d9a0d9af767069db61cff4a531e153340eb24b86b2ad6e35593",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:accdc27bf5d4155f1355bd0fed3f682d96319d96",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact arithmetic identity checks for all witnesses; direct replay subset only; combined result not Lean.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: continue odd-lift and linear attainment Lean proof; no redundant m17 sweep requested.",
+    "Review interval arithmetic proof as feasible; only direct subset replayed, all candidates checked with exact identity.",
+    "Next m18 predicted 65549; lower certificate exists. Seek general gap proof/compact upper proof to avoid exponential witness scaling."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "aa40077830b338b27a4943043ee46084b850a0f8",
+  "summary": "m17 full-key threshold 32781; transfer 32753, 15 exceptional classes; 1804291 exact arithmetic witnesses, 2710 direct subset checks; k32780 excludes 22051. Geometry accdc27bf5d4155f1355bd0fed3f682d96319d96",
+  "topic": "m17-interval-certificate"
+}

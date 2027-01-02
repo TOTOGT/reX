@@ -1,2 +1,2 @@
-{"visibility": "public", "allowed_classes": ["public-ok"],
- "rule": "This repository is public. Only files cleared for public release (class public-ok) may be checkpointed or committed. Confidential, private-workspace, PHAT and Swarm 3 material travels by another channel."}
+{"visibility": "public", "allowed_classes": ["public-ok", "swarm3-restricted"],
+ "rule": "This repository is public by Pablo's instruction (2026-12-22): Collatz, Lean, Topographical Orthogenetics and PHAT LEAN SLU material is public-ok, drafts and failed attempts included, each with an accurate status. Swarm 3, generative PHAT, CKFU and one-degree-of-freedom material (class swarm3-restricted) is accepted only with Pablo's authorization text recorded in the checkpoint. Credentials and personal data are never committed."}

@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:21:09.448216+00:00",
+ "id": "20261223T062109Z-claude-folded-count-lean",
+ "items": [
+  {
+   "bytes": 1994,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.32.0 / Mathlib v4.32.0, no sorry. Covers only the arithmetic identity; the orders |<3> mod 2^L| and the rank criterion are inputs, not proved here.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedCount.lean",
+   "sha256": "b9effed826cac218ab04523ca51afc1e047228304ac8e610068bda1729812ba5",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 177,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "#print axioms output.",
+   "path": "deliverables/claude/collatz-shortcut/FoldedCount-axioms-report.txt",
+   "sha256": "f9628b59f594a8ff30a3fc8a0a269c54a3de49f5248164e02e6372bd19b3f8fc",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize orderOf 3 in ZMod (2^L) = 2^(L-2) for L>=3.",
+  "Replay the criterion independence step numerically for L<=8."
+ ],
+ "not_claimed": [
+  "Order of 3 modulo 2^L",
+  "The Haar/Fourier rank criterion",
+  "The bound rank <= (4^m+20)/6 itself",
+  "Independent check"
+ ],
+ "parent_commit": "afa914bd7b3460e3cd2386639093d2a6cec38f7b",
+ "summary": "Lean: the key count 6 + sum_{L=3}^m 2^(L-2)*2^(L-1) equals (4^m+20)/6 for m>=2 (arithmetic step of the universal folded-rank bound only).",
+ "topic": "folded-count-lean"
+}

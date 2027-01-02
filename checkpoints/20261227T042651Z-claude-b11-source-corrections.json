@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:26:51.647979+00:00",
+ "id": "20261227T042651Z-claude-b11-source-corrections",
+ "items": [
+  {
+   "bytes": 1571,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b11-corrections/note.md",
+   "sha256": "c6498b6674f247a9a7ded7f09552cedab33b711dc6f3bb10126eeca54ba7ffd0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1861,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b11-corrections/b11_check.py",
+   "sha256": "ea54328e79f3c742e5fa3193306cadc02d1cbda6fc5ce8c004fa8a400f65d693",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 486,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b11-corrections/b11_output.txt",
+   "sha256": "7d473baefa1a210f688e379732fa8cb1ad8e994514a0a9aa92ce1721bd8ddb3f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14462,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "5851aee344452617c44fac4b09061ec010e8e39f68bacbc4d6a31220150a7f60",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean 4.37.1 install and next open item (C20/A15)",
+  "chapter 5.10-6 wording audit needs geometry read"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "global maximum",
+  "chapter wording checked"
+ ],
+ "parent_commit": "b1e97783d26f5f90db3de0907d57ddf789de9cd3",
+ "summary": "B11: exact own-solver recheck of stationary law (B not injective, pi_a nonuniform, TV 1/6, 13/21, 11107/12483); E(37)=84 conditional supersedes [83,84] bracket. Geometry chapter not inspected.",
+ "topic": "b11-source-corrections"
+}

@@ -1,0 +1,2 @@
+prefix-period pairs 16002 integer realizations 651 positive realizations 165
+prefix-endpoint pairs 12827

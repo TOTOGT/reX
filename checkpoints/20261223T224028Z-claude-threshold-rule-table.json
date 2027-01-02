@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:40:28.562534+00:00",
+ "id": "20261223T224028Z-claude-threshold-rule-table",
+ "items": [
+  {
+   "bytes": 1550,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "empirical fit",
+   "path": "deliverables/claude/threshold-rule/rule-note.md",
+   "sha256": "bdc884f70d1bdc42539d11512b3603edef77ed45130972f9ac669e88e9a7f51c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 967,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/rule_table.py",
+   "sha256": "4aa8ed05afd92e9e03a9547f096b6355779d8d29b1d8c6a4bf58a505b79c719a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 854,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/threshold-rule/rule_table_output.txt",
+   "sha256": "25fbd0148185812a78323a38036310d9f25e3e80d028d54e141f6db644059bde",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Test the ratio<1.3 +1 pattern: needs k*(20) (predicted 262158 or 262159); lower side check via Lean CountClosed",
+  "Lean: define c from m and discharge b=c-1 side conditions"
+ ],
+ "not_claimed": [
+  "Proof of the rule",
+  "Upper bounds for m>=19",
+  "The ratio cut value"
+ ],
+ "parent_commit": "af22b337b138cc1d0daf03b90e448fe2a083671a",
+ "summary": "Rule A (k*=2^(m-2)+b0+1) matches 11 of 14 recorded thresholds; the 3 misses (m=7,12,15, each +1) are exactly those with ratio 2*3^(b0-1)/2^m < 1.3. Empirical fit only; predictions m=19..26 unverified.",
+ "topic": "threshold-rule-table"
+}

@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T05:50:32.997991+00:00",
+ "id": "20261224T055032Z-claude-m24-lower-density",
+ "items": [
+  {
+   "bytes": 709,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/density-review/m24_lower.py",
+   "sha256": "2aae473a7f5204676e378a9e1b3cdb1787d8087f5f2cd3ca122cd13501fb9f9a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 105,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/density-review/m24_lower_output.txt",
+   "sha256": "25d96e4b9c59436dbac2e9fbecd31877811cb4a52424dff9503ee4e327d6b54c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 17128,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "bf98fdcae3f82357925964c49bb2f032e1022786dde932ca8fc5452b39b12fd4",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "K(13) exact: witnesses at k=1034 (17 limbs)",
+  "U8: P' fullness proof"
+ ],
+ "not_claimed": [
+  "upper bound at m=24",
+  "independent verification of the m=23 exact threshold",
+  "re-derivation of the L>n lower-bound inference"
+ ],
+ "parent_commit": "773f024f4163684bc87e040846fd1ccb26376e2e",
+ "summary": "Own recomputation at m=24: L(24)=7211278 > n=4194320, so counting alone gives k*(24)>=4194321 (lower bound only, inference taken from the m22 density note).",
+ "topic": "m24-lower-density"
+}

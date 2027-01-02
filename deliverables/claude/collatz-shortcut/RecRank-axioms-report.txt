@@ -1,0 +1,2 @@
+'RecRank.recrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecRank.recrank_pow2' depends on axioms: [propext, Classical.choice, Quot.sound]

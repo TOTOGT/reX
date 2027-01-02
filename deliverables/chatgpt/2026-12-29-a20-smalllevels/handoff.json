@@ -1,0 +1,50 @@
+{
+  "author": "chatgpt",
+  "topic": "a20-smalllevels",
+  "summary": "Exact non-full rank saturation at m=2,k=5; m=3,k=7; m=4,k=8 with 1,1,7 projected keys missing, respectively.",
+  "authorization": "",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/NOTE.md",
+      "class": "public-ok",
+      "status": "hand-proof",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/replay.py",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean"
+    },
+    {
+      "path": "deliverables/chatgpt/2026-12-29-a20-smalllevels/replay.txt",
+      "class": "public-ok",
+      "status": "computed",
+      "depends_on": [
+        "20261229T233000Z-chatgpt-a20-nonfull-saturation"
+      ],
+      "verified_by": "self",
+      "vctx": null,
+      "note": "Exact finite rational replay, no Lean"
+    }
+  ],
+  "not_claimed": [
+    "general saturation theorem",
+    "Lean compilation",
+    "external independent review"
+  ],
+  "next": [
+    "Produce a compact independent minor/rank certificate at m=3",
+    "Search structural weaker-than-fullness sufficient condition for all m"
+  ]
+}

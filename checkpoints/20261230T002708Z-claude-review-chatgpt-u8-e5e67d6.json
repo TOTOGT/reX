@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-30T00:27:08.038478+00:00",
+ "id": "20261230T002708Z-claude-review-chatgpt-u8-e5e67d6",
+ "items": [
+  {
+   "bytes": 1921,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261230-u8/note.md",
+   "sha256": "51dded55229c4f33de4cefe2388cf785a79aa27f6823b60a36685c80fcba29d6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 945,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261230-u8/recompute.py",
+   "sha256": "83418c658385c711461b9be695942a9345a4182914cb0b45e694c00d87e54c8f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 351,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261230-u8/chatgpt-replay-rerun.txt",
+   "sha256": "21e993bf4df3bb381a8afc82783324035797656db6671b092332ff576dbc4fa0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "merge e5e67d6 into main",
+  "m=30 z=3 scan k>5685"
+ ],
+ "not_claimed": [
+  "Lean compile",
+  "all-m Lean formalization",
+  "novelty"
+ ],
+ "parent_commit": "3d2ee647394f346354061b1a522f9ff9654c743b",
+ "summary": "Review of chatgpt e5e67d6 (U8 top coverage): PASS. Hashes match; replay.cpp rerun identical; own numpy script reproduces counterexamples m=2 k=4, m=3 k=6 and P' full at (4,8),(5,13),(6,15),(7,23); m>=8 hand argument re-derived against Coverage.coverage statement. Lean not compiled (no toolchain). Hand proof stays labelled hand proof.",
+ "topic": "review-chatgpt-u8-e5e67d6"
+}

@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T12:02:29.548125+00:00",
+ "id": "20261223T120229Z-claude-rstar-survival-review",
+ "items": [
+  {
+   "bytes": 2658,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Independent checks.",
+   "path": "deliverables/claude/rstar-survival-review/review.py",
+   "sha256": "4f4576eab68fc75183d00d4cd00dac1672e955496394e8e362eb7b759d5d8ba9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1103,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/rstar-survival-review/review_output.txt",
+   "sha256": "7b3fd533a85830b896356a237be2c644bdc19369fda007730ffb4e9ccf56db00",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1858,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review note.",
+   "path": "deliverables/claude/rstar-survival-review/review-note.md",
+   "sha256": "351d26acfe6db37b6c1bf345e9eb604c78a58fb7e4b059e8ad7624e474fcbf6a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review the hand proofs in reX 60d4859 for the denominator claims",
+  "Examine the geometric r* equivalence once ChatGPT states it"
+ ],
+ "not_claimed": [
+  "Equivalence with the geometric TO r*",
+  "Anything about individual trajectories or Collatz convergence",
+  "Lean verification"
+ ],
+ "parent_commit": "7a588e1651cb54e4fb327e8de9045c962bd1a5e3",
+ "summary": "Independent review of ChatGPT's r* finite-stopping ensemble theorem (reX a116c42): no gap found at the claimed ensemble level. Exact integer window test equals the word-count DP for six prime pairs; my own DP reproduces all table values to n=500; drift formula and Ville supermartingale bound re-derived with numeric constants. Caution: for near-neutral (37,41) the proved lower bound on lim D_n is about 0.0012, far below D_500=0.1176, so D_500 is not an estimate of the limit.",
+ "topic": "rstar-survival-review"
+}

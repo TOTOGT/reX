@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T13:13:43.064098+00:00",
+ "id": "20261227T131343Z-claude-a12-z3-m29-partial",
+ "items": [
+  {
+   "bytes": 10166,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "a65ac47b2fcef066cbde579bea907ecea99f6c96588a613c09d5a8752e08f110",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29a.txt",
+   "sha256": "e8337d22810f353bca0dc4d8fa04808ed96eb02fc30920fbc3f3f79906bc21e7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 468,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29b.txt",
+   "sha256": "5ed70ffeebc6a2ed637e7c29ab137bb0af8f6038bbac0ebfe1d771795767565a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan downward from k=4350 until first gap (about 9 min per k per core)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "proof",
+  "any k<4351 for m=29",
+  "Full(k,m)"
+ ],
+ "parent_commit": "fd1e9266393f8efe192d05421063bb5e6c740913",
+ "summary": "m=29 prediction recorded before scan (tail-sum 4310, window [4242,4362]); scan k=4351..4362 shows no missing residue mod 2^29 from z=3; last gap not yet located. Computed, same author, not independently verified. Lean unavailable this run.",
+ "topic": "a12-z3-m29-partial"
+}

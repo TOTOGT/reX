@@ -1,0 +1,33 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T06:08:16.945893+00:00",
+  "id": "20261223T060816Z-chatgpt-pilaw-kernel-green",
+  "items": [
+    {
+      "bytes": 1554,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:9b37e1c2210210450cf3b513266d435fdc9f5d23"
+      ],
+      "note": "Named theorem axioms from successful GitHub Actions; follow-on explicitly unverified.",
+      "path": "deliverables/chatgpt/20261223T060816Z-chatgpt-pilaw-kernel-green/verification.md",
+      "sha256": "38dc56a93750175f9266562f4ad270722947db7cd18201b77b96edb23d006816",
+      "status": "compiled",
+      "vctx": "geometry run 51261147658",
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Verify StationarySupport, then positive-integer realizability."
+  ],
+  "not_claimed": [
+    "StationarySupport Lean verification yet",
+    "Unconditional 1.497 enclosure",
+    "Collatz convergence"
+  ],
+  "parent_commit": "21c5578af477f00fd515aca8c2385e75bb2e123e",
+  "summary": "Named piLaw and deterministic multiples-of-three endpoints kernel verified; next frequency and support candidate submitted.",
+  "topic": "pilaw-kernel-green"
+}

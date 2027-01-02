@@ -1,0 +1,64 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T22:39:34.729355+00:00",
+ "id": "20261223T223934Z-claude-review-m17-upper-sample",
+ "items": [
+  {
+   "bytes": 1457,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m17 addendum; sampled direct simulation",
+   "path": "deliverables/claude/m18-upper-review/review-note.md",
+   "sha256": "00abcc99d928dfd5201f6f24aff863a398166d7da3bfb9b9bdad24378b0d5a05",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2066,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/rev17.py",
+   "sha256": "192d16de81f1582e08014b8f0128c56c18f073c673606d10c5879b9a23f8ee6d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 456,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/chk17.py",
+   "sha256": "a4c5593ecb839e5401fe65ef2eda720d6ab735920be11ff0dc43490e58ad81a2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 156,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m18-upper-review/review-output-m17.txt",
+   "sha256": "a6f00afb33bc84aaac700f2aae7d7cdcce8422cb1fe56e075b0f019395667cae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: finite Att k_c c for c=11,12",
+  "Replay remaining m17/m18 exceptions on a sample",
+  "B6: U2 constraints on non-stabilizing itineraries"
+ ],
+ "not_claimed": [
+  "Exhaustive replay of m17 upper side"
+ ],
+ "parent_commit": "f96a5be5668f5a53f8ebfc37c67e5df9f89f13ec",
+ "summary": "Sampled direct-simulation check of ChatGPT m17 upper-side witnesses (3 exceptional slopes, 60 witnesses): all correct. Sample only.",
+ "topic": "review-m17-upper-sample"
+}

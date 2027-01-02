@@ -1,0 +1,4 @@
+'CutFolded.full_22_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_cutMat_22_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.full_39_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutFolded.rank_cutMat_39_7' depends on axioms: [propext, Classical.choice, Quot.sound]

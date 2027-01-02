@@ -1,0 +1,36 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T23:29:00.035727+00:00",
+ "id": "20261222T232900Z-claude-slu-ledger-update",
+ "items": [
+  {
+   "bytes": 12975,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Updated: H1, H2 proved; U1 partly closed; T14, C1, C2, U6 added.",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.json",
+   "sha256": "0d24de7ddfa2684d108988aa9e1b6b10f6c1cb6d7f352243b30f75ad5826388c",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2599,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "dafa3788bac6ecbb87256f5335b56f71b9e92e10aa703a9bbf1d6f72f96c1596",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "ce35715251f5e791328fd8432caed47e98f9dc22",
+ "summary": null,
+ "topic": "slu-ledger-update"
+}

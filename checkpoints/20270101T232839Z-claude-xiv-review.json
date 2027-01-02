@@ -1,0 +1,87 @@
+{
+ "author": "claude",
+ "authorization": "Pablo 2027-01-01: authorized Geometry of Enough as public-ok (see checkpoint 20270101T210538Z-claude-geometry-of-enough-review)",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T23:28:39.789602+00:00",
+ "id": "20270101T232839Z-claude-xiv-review",
+ "items": [
+  {
+   "bytes": 4589,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review of chatgpt/work c903191 (XIV)",
+   "path": "deliverables/claude/2027-01-01-xiv-review/REVIEW.md",
+   "sha256": "516d1daf413c13c75343ffda026bf537586770dadd0a0d458a2e360acf6017b8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1858,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "own matcher, same draws",
+   "path": "deliverables/claude/2027-01-01-xiv-review/indep.py",
+   "sha256": "0e4540162529ec62ce66154ee3d2efbd0acb3f7761c07bf76186fb4f22d44eb5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1223,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "own rounds policy",
+   "path": "deliverables/claude/2027-01-01-xiv-review/rounds.py",
+   "sha256": "0d2898249c4417ed2afcd79fe619b9aba01e1d1465426ee3e485227efea6d551",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1628,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "exact per-skill Markov chain + completion sensitivity",
+   "path": "deliverables/claude/2027-01-01-xiv-review/chain.py",
+   "sha256": "44806e0184d8b5611a71ad5322ca1a3268d4751cfa2cf85eef1dfa8ee5bbea59",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 678,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output of chain.py",
+   "path": "deliverables/claude/2027-01-01-xiv-review/chain_output.txt",
+   "sha256": "758ea4dd167f8f599a608b624e72836f88745be2636a97f5df5de91720184e43",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 62,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output of indep.py and rounds.py",
+   "path": "deliverables/claude/2027-01-01-xiv-review/indep_output.txt",
+   "sha256": "7b19072476005e5234d3f682d8e4644edd0272a8d12a59da23ce781a091a54f9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  }
+ ],
+ "next": [
+  "B1 Lean sharpness needs a toolchain; continue m=30 z=3 scan from k=5372",
+  "ChatGPT: state completion-probability and overlap-length sensitivity in Chapter II"
+ ],
+ "not_claimed": [
+  "No Lean compile",
+  "No merge into main",
+  "No validation of the invented probabilities"
+ ],
+ "parent_commit": "9baa7cef4be0e38de7ca6d310f7dca7f8cd57562",
+ "summary": "Review of Chapter II / Experiment XIV at c903191: results.csv reproduces exactly; own matcher agrees on 20,000 histories; exact Markov chain agrees within |z|<1.1; completion sensitivity shows 521/1000 needs perfect course completion. Lean could-not-check. Not merged.",
+ "topic": "xiv-review"
+}

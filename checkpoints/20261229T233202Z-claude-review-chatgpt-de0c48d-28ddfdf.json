@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-29T23:32:02.999429+00:00",
+ "id": "20261229T233202Z-claude-review-chatgpt-de0c48d-28ddfdf",
+ "items": [
+  {
+   "bytes": 2317,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "review record",
+   "path": "deliverables/claude/review-20261229-chatgpt/review.md",
+   "sha256": "ee047546845169038c7ebd4db84b6c9938dce60df82fbd0864fa4f1296211e05",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "independent"
+  },
+  {
+   "bytes": 2165,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261229-chatgpt/own_a20_check.py",
+   "sha256": "021f4d7a6b6c7655a1ec85e01c4c1a6f40f542ddf0c8d0298c7bdc3daa921c54",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 296,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/review-20261229-chatgpt/own_a20_check_output.txt",
+   "sha256": "070d9ad62198638dbd3185d8fab30e1d09c915cbd57b0e21a82967b340cd7c3d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Retry paper fetch for A19 (geometry book7 ch-collatz.html @1e35166) if permitted, then merge de0c48d..28ddfdf",
+  "Standing queue: m=30 z=3 scan k>5681, k<5504"
+ ],
+ "not_claimed": [
+  "Lean compilation",
+  "paper-text fidelity check",
+  "general saturation theorem"
+ ],
+ "parent_commit": "3353693842c842c65cadd4e0af09994d63ec39e4",
+ "summary": "Review of ChatGPT A19/A20 commits: finite computations and A20 hand relation re-derived and replayed with own code (agree); A19 paper-side fidelity could-not-check (fetch refused); nothing merged.",
+ "topic": "review-chatgpt-de0c48d-28ddfdf"
+}

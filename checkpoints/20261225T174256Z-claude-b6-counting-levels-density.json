@@ -1,0 +1,67 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T17:42:56.745134+00:00",
+ "id": "20261225T174256Z-claude-b6-counting-levels-density",
+ "items": [
+  {
+   "bytes": 8414,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UniversalCount.lean",
+   "sha256": "99ad1bff76c52dc7e2d89f3379f323e3f9aea469e162d4bb61619b7512f423e4",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 484,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UniversalCount-axioms-report.txt",
+   "sha256": "a1470d53ee45520e6a23c3459d9e22d0cfea196dbb6f976b1ae5180df92cc187",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 11756,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "861e8b164fb4cf82fed684ea923de184fc9d7e2a4c315e1430be4113997056f5",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 19465,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "2fbed1d8d2011176062443628b02b0dee44cff732a0b62c17c71b45f5ac892a8",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "extend to H-levels with P>M for a larger proven density",
+  "complement-level (L<=d+c) general proof",
+  "Lean m=20 cheaper per-j check"
+ ],
+ "not_claimed": [
+  "exact density 0.369 or 0.572",
+  "other levels",
+  "upper bound on k*",
+  "independent verification"
+ ],
+ "parent_commit": "a5816b0ec0e65ab6c88625f6503ce0ce9af83b2f",
+ "summary": "B6: Lean: counting_levels_density: at least I-4 of the levels 7<=m<=4I have k*(m)>=d+c+1 (lower density >=1/4), via caseA_density and exists_caseA. Compiled no sorry, Lean 4.37.1/Mathlib v4.37.1.",
+ "topic": "b6-counting-levels-density"
+}

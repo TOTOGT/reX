@@ -1,0 +1,15 @@
+m=5 b*=3 k=13 b'=11: |V mod 2^m|=18, missing 14, two-zero image 30 (pairs 78, repeats 48), image covers 14 of missing, uncovered 0, image outside missing 16
+m=6 b*=4 k=22 b'=20: |V mod 2^m|=48, missing 16, two-zero image 64 (pairs 231, repeats 167), image covers 16 of missing, uncovered 0, image outside missing 48
+m=7 b*=5 k=39 b'=37: |V mod 2^m|=124, missing 4, two-zero image 128 (pairs 741, repeats 613), image covers 4 of missing, uncovered 0, image outside missing 124
+m=8 b*=5 k=71 b'=69: |V mod 2^m|=162, missing 94, two-zero image 256 (pairs 2485, repeats 2229), image covers 94 of missing, uncovered 0, image outside missing 162
+m=9 b*=6 k=136 b'=134: |V mod 2^m|=414, missing 98, two-zero image 512 (pairs 9180, repeats 8668), image covers 98 of missing, uncovered 0, image outside missing 414
+m=10 b*=6 k=264 b'=262: |V mod 2^m|=486, missing 538, two-zero image 1024 (pairs 34716, repeats 33692), image covers 538 of missing, uncovered 0, image outside missing 486
+
+real	0m7.679s
+user	0m7.667s
+sys	0m0.000s
+m=11 b*=7 k=521 b'=519: |V mod 2^m|=1412, missing 636, two-zero image 2048 (pairs 135460, repeats 133412), image covers 636 of missing, uncovered 0, image outside missing 1412
+
+real	2m17.481s
+user	2m17.332s
+sys	0m0.004s

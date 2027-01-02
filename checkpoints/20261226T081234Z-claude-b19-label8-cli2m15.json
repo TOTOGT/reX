@@ -1,0 +1,77 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T08:12:34.436418+00:00",
+ "id": "20261226T081234Z-claude-b19-label8-cli2m15",
+ "items": [
+  {
+   "bytes": 7215,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/Label8Split.lean",
+   "sha256": "2244d27447cab923d53dc8075936200ab4f0026d6b8c46c60a7ba4cfd302be3d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/Label8Split.build-output.txt",
+   "sha256": "c4898b2f7f53095fec6bc4b9432025819abcedd436f2389d7b285178e9a3a9be",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14346,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/ComplementLowerInst2m15.lean",
+   "sha256": "36e7592f66cfc17cf2c8a7f0efa7a9859b208b880294b8618652d79282fa2193",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 305,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/ComplementLowerInst2m15.build-output.txt",
+   "sha256": "1d346e58f16bf858735832879defacd7354cbc604d15991e2420a4e24129fdda",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4312,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "354659337b48ca59f5ec42518272806b71183f357651c319c8981deac0c35db7",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B19 ComplementLowerInst2 m=17 per-block build (CLI2m17s)",
+  "A17 density",
+  "C17 paper audit"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "ComplementLowerInst2 lower_m17",
+  "CutMatWit7/8"
+ ],
+ "parent_commit": "572db36c10f710030642a557bae0e8fd064f79a2",
+ "summary": "B19: Label8 OOM was pow3_inj12 (quadratic nested decide); fixed, compiles 4s. ComplementLowerInst2 m=15 compiles alone; m=17 split attempt still running at checkpoint time.",
+ "topic": "b19-label8-cli2m15"
+}

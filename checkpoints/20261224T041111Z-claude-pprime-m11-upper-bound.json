@@ -1,0 +1,109 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:11:11.228014+00:00",
+ "id": "20261224T041111Z-claude-pprime-m11-upper-bound",
+ "items": [
+  {
+   "bytes": 3537,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "witness generator, untrusted",
+   "path": "deliverables/claude/pprime-m8/pprime-wit-big.cpp",
+   "sha256": "da20e94577d3d9ccc298af1d58db81053717f3764e7a47545a7ae0871b339e45",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1393,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "direct-trajectory verifier",
+   "path": "deliverables/claude/pprime-m8/pprime_wit_verify.py",
+   "sha256": "d4c85b7d7d23b4be1922da8caa451ec607bb6eba5face9cf3eeb5803c375b089",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 1963,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime_witness.py",
+   "sha256": "4e24495f55672e1b884185b916f0a4e07494962a06819ab381133e5018205dc2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 132,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m11-wit-verify-k265.txt",
+   "sha256": "a52200438f83de35c59a61f832e8887e2836d572f0a73f9ff28b87ab715199ae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 132,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m8/pprime-m11-wit-verify-k266.txt",
+   "sha256": "c2932da9ce17b1a69c6a65aad7aa209eb6cd07d1abfbcbd23f896681f0d89824",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 140,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "sampling evidence only",
+   "path": "deliverables/claude/pprime-m8/pprime-m11-wit-verify-k264.txt",
+   "sha256": "c0c95f4246f7a7846bfd69509696447254f786bd5d2e040b2458600d1ac51f9e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 150,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "sampling evidence only",
+   "path": "deliverables/claude/pprime-m8/pprime-m11-wit-verify-k262.txt",
+   "sha256": "489208578b6f1e6403a263e4e1a47852130e6925cd90822557e106aae65b340f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "self"
+  },
+  {
+   "bytes": 11211,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "m=11 section",
+   "path": "deliverables/claude/pprime-m8/pprime-m8-note.md",
+   "sha256": "bfb4c94438cc8970e621e2cc20388230f51f81a8653ecfefba7ac1d5b1de6aa5",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "P' fullness proof for itinerary key sets (U8)",
+  "exact lower bound K(11)>=265 needs a >128-bit restricted DP or a direct argument for label 7 at k=264"
+ ],
+ "not_claimed": [
+  "K(11)=265 (lower bound is sampling evidence only)",
+  "proof for general m (U8)",
+  "independent verification"
+ ],
+ "parent_commit": "c32901329735f16e7451868055a1dad0a4d55995",
+ "summary": "P' at m=11 is full at k=265 (525090 witnesses, each re-verified by direct trajectory), so K(11)<=265; sampling at k=264 leaves label 7 at 395/1024 (evidence, not proof) so K(11)=265 is a candidate matching 2^(m-3)+9.",
+ "topic": "pprime-m11-upper-bound"
+}

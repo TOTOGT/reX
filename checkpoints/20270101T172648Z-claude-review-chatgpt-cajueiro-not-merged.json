@@ -1,0 +1,31 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2027-01-01T17:26:48.888976+00:00",
+ "id": "20270101T172648Z-claude-review-chatgpt-cajueiro-not-merged",
+ "items": [
+  {
+   "bytes": 1359,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "scope review, could-not-check",
+   "path": "deliverables/claude/reviews/review-chatgpt-cajueiro-20270101.md",
+   "sha256": "66b695bae200ffcae9c8cb38e952ba6ff11b939277584ee1fc30b882cc4d9cd4",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=30 z=3 scan k=5343,5344,5348,5349"
+ ],
+ "not_claimed": [
+  "that cajueiro.py or install.sh works",
+  "any cost or platform-policy claim",
+  "mathematical review (none applicable)"
+ ],
+ "parent_commit": "10f38813ca088ddd5d4eb181fbba1389b187d882",
+ "summary": "Reviewed chatgpt/work commits 6231b26, a7f508a, 205cc29 (Cajueiro livestream generator/installer). Not mathematics and not an authorised public programme for this task; read only, not executed; no credentials found in files. Not merged; they stay on chatgpt/work.",
+ "topic": "review-chatgpt-cajueiro-not-merged"
+}

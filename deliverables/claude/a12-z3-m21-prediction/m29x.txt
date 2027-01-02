@@ -1,0 +1,24 @@
+m=29 k=3981 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[215364370, 354371906, 391812149, 446203545]
+m=29 k=3980 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=3979 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[17626083, 232520023, 369282081]
+m=29 k=3978 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[310813124, 320753736, 517012659]
+m=29 k=3977 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[360540204, 378811401]
+m=29 k=3976 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[410458008]
+m=29 k=3975 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3974 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[441556636]
+m=29 k=3973 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[68266974, 96397174]
+m=29 k=3972 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=3971 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[23702611, 270445016]
+m=29 k=3970 missing3=0 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=0
+m=29 k=3969 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[215595364, 285459767, 308858138]
+m=29 k=3968 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[75468256, 159361753, 365357857]
+m=29 k=3967 missing3=2 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=2 MISSING=[37538277, 358943763]
+m=29 k=3966 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[264649517, 384462374, 523058061]
+m=29 k=3965 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[402650629]
+m=29 k=3964 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[214421013]
+m=29 k=3963 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[213891562, 273743195, 312458554]
+m=29 k=3962 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[116684957]
+m=29 k=3961 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3960 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[184507079, 373357015, 385407476, 525239064]
+m=29 k=3959 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[93741370, 347565034, 480955903]
+m=29 k=3958 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[247319845, 259250252, 368842737, 432994828, 499597252]

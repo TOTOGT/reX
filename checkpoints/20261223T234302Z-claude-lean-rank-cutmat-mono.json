@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:43:02.842053+00:00",
+ "id": "20261223T234302Z-claude-lean-rank-cutmat-mono",
+ "items": [
+  {
+   "bytes": 2012,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/CutMatMono.lean",
+   "sha256": "6fe352b5c101aa395394137ef47013c5b674ac5bae2f0cfba4264333c67afe85",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 179,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/CutMatMono-axioms-report.txt",
+   "sha256": "1f4d493520c5cc2677e03f8e6f65d71dd36aadfb12210eaa2cfe144c7397f69b",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3366,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/rank-vs-coverage/m9-rank-note.md",
+   "sha256": "373a8de3fc8631bbad151b1273c4f61c24347161f0a75266217466211be181ee",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean: state recrank identity (C1-E) for matrices over folded key sets, or C1-F orbit obstruction"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Lean proof of recrank identity",
+  "Lean proof of the m=9 absence enumeration"
+ ],
+ "parent_commit": "c2567f3fa87ae263816de6d432d73dcf085b65bc",
+ "summary": "Compiled in Lean: rank (cutMat k m) <= rank (cutMat (k+1) m), hence nondecreasing in k (row-submatrix via (r,w) -> (2r, false::w)). Built on ShortcutSelection.lean with Lean 4.38.0-rc2 and Mathlib master; standard axioms; no sorry. Makes the m=9 rank saturation threshold 135 depend on Lean-checked monotonicity (identity and absence enumerations still unverified in Lean).",
+ "topic": "lean-rank-cutmat-mono"
+}

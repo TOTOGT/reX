@@ -1,0 +1,53 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:17:57.809507+00:00",
+ "id": "20261223T141757Z-claude-pprime-fullness-mechanism-negative",
+ "items": [
+  {
+   "bytes": 1659,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Negative result and next candidates.",
+   "path": "deliverables/claude/pprime-mechanism/note.md",
+   "sha256": "2a61fe78d20a1fa51b39cc61eafbd1a24956bdb22ce6ddb4a669aa984f188261",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1742,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own test.",
+   "path": "deliverables/claude/pprime-mechanism/mech.py",
+   "sha256": "59b30d20b141b0de5161a2213551ca073d89712de346db32d12642aa0d701a1b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 480,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/pprime-mechanism/mech_output.txt",
+   "sha256": "3514cddca54842d8e76b4c17375e7fd93146e828d25c486a0b2a6ddce7bfeeb9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Test the b1, b1+ord variant of the U7 construction for P' pairs",
+  "Check hourly run 14:25"
+ ],
+ "not_claimed": [
+  "Any proof of P' fullness",
+  "Anything beyond the two (m,k) tested"
+ ],
+ "parent_commit": "bc51e0b81899ceb89e204dc33c49cb3e856dc542",
+ "summary": "One real attempt at P' fullness: the top-bit perturbation r' = r + 2^(k-1) always changes the odd count by exactly one (all 2048 cases at m=5,k=12; all 512 at m=4,k=10), so it moves between neighbouring slopes a and 3a and cannot produce the pairs (a,t),(a,t+h) in one fibre. Realized pairs show no fixed-position perturbation structure. Negative result recorded; P' fullness remains unproved. Next candidate: the U7 construction with b1 and b1 + ord, padded by leading even steps.",
+ "topic": "pprime-fullness-mechanism-negative"
+}

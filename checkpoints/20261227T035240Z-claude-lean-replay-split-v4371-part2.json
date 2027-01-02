@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T03:52:40.403019+00:00",
+ "id": "20261227T035240Z-claude-lean-replay-split-v4371-part2",
+ "items": [
+  {
+   "bytes": 3444,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/note.md",
+   "sha256": "3443ec63b6214aa2ca042c0b031c4a0f8d637ea631e3ad7926e65eb224883a78",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 6350,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/replay_results.jsonl",
+   "sha256": "424b1dfa3c9a7232ef3be6849cf05d75a4f9ed57fad88eef1d0bfc9236536b56",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 216,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/axioms_wit8_m15.txt",
+   "sha256": "f668e2a71246fa59e782ab2e56be11cf17c631ccc5859b6dbc8a880d4744c02c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1995,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227b-split/CutMatMono.v4371.lean",
+   "sha256": "f55633166bd41b89a762958be49d0b08a3b41fe384205f16c0489a870ad9ec5f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "unsplit NonFullGeneric and ComplementLowerInst2 remain memory-killed; use split pieces",
+  "A15 hand argument (open)",
+  "next unclaimed task from RESEARCH-QUEUE.md (C20/B20)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "statement fidelity"
+ ],
+ "parent_commit": "9a9f5e1f109fe84d6207bf93c7b05403f0d2ecd3",
+ "summary": "v4.37.1 rebuild of CutMatWit8 split chain (full_71_8, rank_cutMat_71_8), ComplementLowerInst2m15, and CutMatMono rename patch: all compile, no sorry, standard axioms only. Same-author rebuild.",
+ "topic": "lean-replay-split-v4371-part2"
+}

@@ -1,0 +1,5 @@
+m 8 k 16 pairs/M=2.19 mean var/lam=1.163 empty frac obs=0.1445 poisson=0.1122
+m 8 k 20 pairs/M=4.45 mean var/lam=1.129 empty frac obs=0.0156 poisson=0.0116
+m 8 k 30 pairs/M=15.86 mean var/lam=0.986 empty frac obs=0.0000 poisson=0.0000
+m 10 k 34 pairs/M=5.84 mean var/lam=1.169 empty frac obs=0.0049 poisson=0.0029
+m 10 k 50 pairs/M=19.14 mean var/lam=1.133 empty frac obs=0.0000 poisson=0.0000

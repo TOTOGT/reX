@@ -1,0 +1,44 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T01:42:28.315985+00:00",
+ "id": "20261226T014228Z-claude-b6-window-excess-n38-slices3-5",
+ "items": [
+  {
+   "bytes": 10260,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "partial finite search, not a proof",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "ed6b38d9b944d1e144583928b887c52e4a4b84d179bd9e0f0bfec693c1c6ac65",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 261,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n38_slices3plus_output.txt",
+   "sha256": "77e6da0e41b6bc439638a32979693fa7aaa1ac20eb124343ee72389a2b42ef3a",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "finish n=38 slices 6-16",
+  "then n=39 slices 3-16",
+  "B1 Lean sharpness needs a Lean toolchain (none in this session)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "E(38) exact value",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "bed33342b8b61036415058172247eb1ddc98c3ce",
+ "summary": "n=38 window-excess search, slices 3-5 of 16 of [2^37,2^38): maxima 84.5 (x=158294678119, L=737), 85.5 (x=166763117679, L=745, rechecked in python), 79.5. E(38)>=85.5 as attained lower bound; slices 6-16 not yet recorded; E(38) not computed.",
+ "topic": "b6-window-excess-n38-slices3-5"
+}

@@ -1,0 +1,4 @@
+'AllOddSuffixAlt.Tn_allodd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOddSuffixAlt.allodd_run_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOddSuffixAlt.exists_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllOddSuffixAlt.mul_pow3_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

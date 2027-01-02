@@ -1,0 +1,3 @@
+validation bad: 0
+b=6 distinct y: 486 b=262 distinct: 232 union: 596 absent (6,y): 428 [0, 6, 9, 12, 15, 21, 24, 27, 33, 36, 45, 48, 51, 54, 57, 60, 63, 66, 69, 75]
+rank full 174766 rank minus absent 174705 target 174766

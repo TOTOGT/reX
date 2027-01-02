@@ -1,0 +1,122 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T08:49:22.513633+00:00",
+ "id": "20261227T084922Z-claude-a12-z3-m21-24",
+ "items": [
+  {
+   "bytes": 2866,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "564fc393bfcff69dcf8d8ad08745ec7cd95bbf29c8d83bc85d0ee529aecb30f1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 718,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/PREDICTION.md",
+   "sha256": "187e70671165feaea1b069fe3388ae55488633eb4328387d49d87609fab6fcfb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1653,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/scan.c",
+   "sha256": "30b1e3c7c88445a86fa96d698357ca5c745cc0ed194c74165b09ef7087167fbe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1672,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/drive.py",
+   "sha256": "ce3cfa971fab9631246572f481c5c38e7b58755e22c8cefe870d5443f9eb4c18",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13149,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m21.txt",
+   "sha256": "ac42b8074af95225d547c36c424005f25737685ee508caaa50d9207de10fd5a8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 14708,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m22.txt",
+   "sha256": "6749806a788357debe680bbe87670127ce0ba8da3bf0da28e135a82d4e574736",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16415,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m23.txt",
+   "sha256": "caecc0ab9aa3da03fe2f624ac883651708d29b27e0f649efce9b726ce9abcebe",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 16838,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m24.txt",
+   "sha256": "26dd973800c2bda176dc4c9163ae219bb82248073cab92aea8c59d932fa12de6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 22266,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "e1ca0f3e0634017cd0ea881438d663947eaac189ceebf465967fecf61e593bb2",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "test tail-sum rule at m=25,26 (k about 1600-2100)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "persistence beyond scan",
+  "m>=25",
+  "proof",
+  "z=3 coverage implies Full"
+ ],
+ "parent_commit": "2fb53f45bb64c6498cd6a5809e88103e4e5cf959",
+ "summary": "z=3 last gaps m=21..24 = 606, 780, 1009, 1293 (computed by Lean-backed table method, validated on m=12,20); a prediction window recorded beforehand failed for m=22,23,24; tail-sum heuristic within 21. SLU ledger gets T47-T52, O19. Same author; not independent.",
+ "topic": "a12-z3-m21-24"
+}

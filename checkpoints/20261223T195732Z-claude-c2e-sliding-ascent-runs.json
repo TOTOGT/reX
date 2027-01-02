@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T19:57:32.208454+00:00",
+ "id": "20261223T195732Z-claude-c2e-sliding-ascent-runs",
+ "items": [
+  {
+   "bytes": 1772,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Search program.",
+   "path": "deliverables/claude/c2e-window-descent/slide_run.c",
+   "sha256": "34c656542879ea2f48ceff36bcc0c280aa14774e5c1a298b24461f12ddfca13a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5049,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/c2e-window-descent/slide_run_output.txt",
+   "sha256": "692b20ce8a5dece3deda4ac9172dd0c46827f4f4f5512bd9df85ed4a07f215ae",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3822,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Appended section.",
+   "path": "deliverables/claude/c2e-window-descent/c2e-note.md",
+   "sha256": "9629925ab9d9ca808facadcf59dfd60b89c2ab2d0a5b96e6355a91129f381e0b",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C1-B two-zero endpoint formula",
+  "Two-block overlap: relate run length to x via peak height",
+  "Gap inequality for all b"
+ ],
+ "not_claimed": [
+  "run-length bound",
+  "orbit-level descent theorem"
+ ],
+ "parent_commit": "43b4ad44094d02e44c3c8dda37dc99f1e13fd2a4",
+ "summary": "Exact search over all x<=4e6: longest run of consecutive ascending sliding windows along an orbit is 36 (L=8, x=2655609), 56 (L=16, x=3362671), 72 (L=32, x=3977718), records still increasing at the top of the range. Records only; no run-length bound proved.",
+ "topic": "c2e-sliding-ascent-runs"
+}

@@ -1,0 +1,5 @@
+a=1 divides_2^(2*3^(a-1))-1=True v3(D)=1 (claim 1) D==F=True v3(F)=1
+a=2 divides_2^(2*3^(a-1))-1=True v3(D)=2 (claim 2) D==F=True v3(F)=2
+a=3 divides_2^(2*3^(a-1))-1=True v3(D)=3 (claim 3) D==F=True v3(F)=3
+a=4 divides_2^(2*3^(a-1))-1=True v3(D)=4 (claim 4) D==F=True v3(F)=4
+a=5 divides_2^(2*3^(a-1))-1=True v3(D)=5 (claim 5) D==F=True v3(F)=5

@@ -1,0 +1,3 @@
+'DenomVal.three_dvd_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenomVal.not_three_dvd_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenomVal.D_pred_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,64 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:12:29.165Z",
+  "id": "20261223T211229Z-chatgpt-m15-sparse-zero-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T211229Z-chatgpt-m15-sparse-zero-certificate/m15-sparse-zero-certificate.md",
+      "bytes": 1937,
+      "sha256": "9535c152fda556b4be742e754035486deaa81f355582b36b35cca947474cd986",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:7ac6c52c54bdc028160122728f7ddcb7ad5065b3",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T211229Z-chatgpt-m15-sparse-zero-certificate/m15_sparse_zero.py",
+      "bytes": 2640,
+      "sha256": "c1488898ad705b3f93902163fdb2f3fd4c6edd6034006eee66466f7d7d4072ea",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:7ac6c52c54bdc028160122728f7ddcb7ad5065b3",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T211229Z-chatgpt-m15-sparse-zero-certificate/m15-sparse-zero-output.txt",
+      "bytes": 2096,
+      "sha256": "b441fb07fe07159909136c58ee77c2c372d03fe8306ce9f9f77e879fc3907300",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:7ac6c52c54bdc028160122728f7ddcb7ad5065b3",
+        "geometry:f0d4c7bddb2887813ddd8ae2297dbe0128e3754b"
+      ],
+      "note": "Exact witness check and prior lower certificate; combined result not Lean-verified.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Independently replay m15 exceptional classes and existing lower certificate; avoid duplicate full sweeps.",
+    "For next upper test m16=16396, use sparse-zero modular method and measured compute budget.",
+    "Continue proof/falsification of universal exact gap; Lean recurrence and individual orbit research."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "0d1d85cc46665a0e65051f8ed2f07d6dcf115b72",
+  "summary": "m15 full-key threshold 8204: transfer covers 8178, 14 exceptional classes and 408463 retained exact witnesses certified; k8203 excludes 1709 residues. Geometry 7ac6c52c54bdc028160122728f7ddcb7ad5065b3",
+  "topic": "m15-sparse-zero-certificate"
+}

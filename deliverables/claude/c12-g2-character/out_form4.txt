@@ -1,0 +1,26 @@
+2 7 True
+3 19 True
+3 73 True
+4 87211 True
+4 262657 True
+5 163 True
+5 2593 True
+5 71119 True
+5 135433 True
+5 97685839 True
+6 487 True
+6 1459 True
+6 139483 True
+7 80191 True
+7 97687 True
+7 379081 True
+7 227862073 True
+8 17497 True
+8 39367 True
+8 5419387 True
+8 6049243 True
+9 52489 True
+9 209953 True
+9 1299079 True
+9 28934011 True
+pairs 25 mismatches 0

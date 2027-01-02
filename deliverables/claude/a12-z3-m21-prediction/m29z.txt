@@ -1,0 +1,18 @@
+m=29 k=3931 missing3=7 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=7
+m=29 k=3930 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[5957860, 25373252, 64689444, 244608862]
+m=29 k=3929 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3928 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[10846687, 67090929, 496210911, 528992545]
+m=29 k=3927 missing3=1 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=1 MISSING=[418205102]
+m=29 k=3926 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[232386920, 253256263, 475575261]
+m=29 k=3925 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3924 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[112979919, 143797748, 258307451]
+m=29 k=3923 missing3=3 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=3 MISSING=[78780257, 237235722, 255981042]
+m=29 k=3922 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3921 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[226159954, 274151749, 313247774, 346625341]
+m=29 k=3920 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[8942288, 162740279, 340630232, 344226892, 391440967]
+m=29 k=3919 missing3=6 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=6
+m=29 k=3918 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[48658859, 123730700, 222829440, 508401103]
+m=29 k=3917 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[197637408, 215568588, 275696511, 474853392]
+m=29 k=3916 missing3=5 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=5 MISSING=[78939269, 88742366, 139823229, 168324075, 532820138]
+m=29 k=3915 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[111062074, 328902964, 415829068, 521561112]
+m=29 k=3914 missing3=4 ambiguous=2 resolved_ambiguous_hits=0 missing3_exact=4 MISSING=[244312322, 253415717, 312436251, 357918458]

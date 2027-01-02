@@ -1,0 +1,8 @@
+m=7 d=32 c=6 b=5 P<=M:False missed=4 closed=4 d+b+1=38 missed>d+b+1:False d+c+1=39
+m=10 d=256 c=7 b=6 P<=M:True missed=538 closed=538 d+b+1=263 missed>d+b+1:True d+c+1=264
+m=16 d=16384 c=11 b=10 P<=M:True missed=26170 closed=26170 d+b+1=16395 missed>d+b+1:True d+c+1=16396
+m=20 d=262144 c=14 b=13 P<=M:False missed=167610 closed=167610 d+b+1=262158 missed>d+b+1:False d+c+1=262159
+m=22 d=1048576 c=15 b=14 P<=M:False missed=1201880 closed=1201880 d+b+1=1048591 missed>d+b+1:True d+c+1=1048592
+m=23 d=2097152 c=16 b=15 P<=M:False missed=809436 closed=809436 d+b+1=2097168 missed>d+b+1:False d+c+1=2097169
+m=24 d=4194304 c=16 b=15 P<=M:True missed=7211278 closed=7211278 d+b+1=4194320 missed>d+b+1:True d+c+1=4194321
+m=25 d=8388608 c=17 b=16 P<=M:False missed=8020714 closed=8020714 d+b+1=8388625 missed>d+b+1:False d+c+1=8388626

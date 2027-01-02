@@ -1,0 +1,3 @@
+TransferStep.lean and TransferLemma.lean compiled on Lean 4.32.0 / Mathlib (imports ShortcutSelection, CutMatFolded, TransferCore). No sorry.
+'TransferLemma.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferStep.step' depends on axioms: [propext, Classical.choice, Quot.sound]

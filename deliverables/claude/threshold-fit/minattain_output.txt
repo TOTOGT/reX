@@ -1,0 +1,6 @@
+b=1: V_b first fully attained at k=2 (|V_b|=2, C(k,b)=2)
+b=2: V_b first fully attained at k=6 (|V_b|=6, C(k,b)=15)
+b=3: V_b first fully attained at k=9 (|V_b|=18, C(k,b)=84)
+b=4: V_b first fully attained at k=11 (|V_b|=54, C(k,b)=330)
+b=5: V_b first fully attained at k=14 (|V_b|=162, C(k,b)=2002)
+b=6: V_b first fully attained at k=16 (|V_b|=486, C(k,b)=8008)

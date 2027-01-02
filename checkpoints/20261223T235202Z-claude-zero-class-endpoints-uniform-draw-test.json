@@ -1,0 +1,40 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T23:52:02.885152+00:00",
+ "id": "20261223T235202Z-claude-zero-class-endpoints-uniform-draw-test",
+ "items": [
+  {
+   "bytes": 540,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "seed 1, about 2 minutes",
+   "path": "deliverables/claude/exceptional-zero-classes/random_z_cover.py",
+   "sha256": "4eeaa7c9a3657eb8500e4eac870766e93200cabe8d7ea91e7a2aff5c48aa0f85",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5071,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "A6 update section",
+   "path": "deliverables/claude/exceptional-zero-classes/note.md",
+   "sha256": "08eefd9cff9b48f4fe210cf31e9b61945ec8e554af04aa0812125c917329ba7e",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": "Seek a rigorous route for L2 via the closed form; otherwise move to A7 exact interval-certificate arithmetic.",
+ "not_claimed": [
+  "Proof of H(m)",
+  "Sharp threshold k*(m)=d+c+1",
+  "m>=12"
+ ],
+ "parent_commit": "98ff94fc7ecd83b7d7c0fdbd45f76d7602225842",
+ "summary": "Random zero-set sampling at k=d+c+1, m=9..11, z in {2,3,4,5,8,16}: all 18 cases cover Z/2^m in 0.9 to 1.2 times M ln M samples, as for i.i.d. uniform draws. Supports H(m) for m>=6 statistically; no proof.",
+ "topic": "zero-class-endpoints-uniform-draw-test"
+}

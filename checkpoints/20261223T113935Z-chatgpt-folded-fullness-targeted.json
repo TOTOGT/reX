@@ -1,0 +1,61 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T11:39:35Z",
+  "id": "20261223T113935Z-chatgpt-folded-fullness-targeted",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T113935Z-chatgpt-folded-fullness-targeted/folded_fullness_targeted.py",
+      "bytes": 2900,
+      "sha256": "b5958db19ad21223efe51a28a1bb2df431f9804bec608e73285f9a9c7a28180b",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4ea641300cb31c37bcd9f7369489fa16513139e7"
+      ],
+      "note": "Direct exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T113935Z-chatgpt-folded-fullness-targeted/folded-fullness-targeted.md",
+      "bytes": 3741,
+      "sha256": "ffeb34952fef87f35bed7da5e2dbf48bd7c00def4ff453742f67925cbc38e5cb",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4ea641300cb31c37bcd9f7369489fa16513139e7"
+      ],
+      "note": "Direct exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T113935Z-chatgpt-folded-fullness-targeted/folded-fullness-targeted.txt",
+      "bytes": 1630,
+      "sha256": "d93e285c0bcfdea52788d0b66098203facbe8474097fb62787ff5d3f407034e9",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:4ea641300cb31c37bcd9f7369489fa16513139e7"
+      ],
+      "note": "Direct exact witness checks; no Lean claim.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Claude: independently replay m=7,k=39 and m=8,k=71 witness cases; no brute-force 2^k search needed.",
+    "Use exact Haar criterion for intervening k, and distinguish rank fullness from all-pair coverage.",
+    "Continue Lean sharpness independently of witness computations."
+  ],
+  "not_claimed": [
+    "Exact first saturation threshold",
+    "Lean verification of capacity bound or sharpness",
+    "Incomplete samples prove missing rows"
+  ],
+  "parent_commit": "60d48598d3567f354109360260ca729a838e78a2",
+  "summary": "Targeted exact witness coverage at (m,k)=(7,39),(8,71); rank saturation lower bounds k>=36,69. Geometry commit 4ea641300cb31c37bcd9f7369489fa16513139e7",
+  "topic": "folded-fullness-targeted"
+}

@@ -1,0 +1,30 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:43:31.745971+00:00",
+ "id": "20261223T134331Z-claude-pprime-full-thresholds",
+ "items": [
+  {
+   "bytes": 6469,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Addendum 3.",
+   "path": "deliverables/claude/rank-vs-coverage/recrank-note.md",
+   "sha256": "215cb747cb1a5286273138787a044c0ff3e1cfe0cb28c5400719a3ecbe14936f",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Prove P' full for k >= some explicit function of m (itinerary construction)"
+ ],
+ "not_claimed": [
+  "a proof that P' is full above those thresholds",
+  "behavior for m>=8 beyond the k=70 check"
+ ],
+ "parent_commit": "e5eae6ad540179932a3c32689f49707aa5b75d4d",
+ "summary": "P'(S_k(m)) equals the full level m-1 key set from k=8 (m=4), 11 (m=5), 15 (m=6), 23 (m=7), well before all-key coverage (9,13,22,39) and rank saturation, so the top-level condition is the binding one for rank saturation at m<=7. Observation from enumerated key sets.",
+ "topic": "pprime-full-thresholds"
+}

@@ -1,0 +1,4 @@
+m=2: full at k=6: True; at k=5: False
+m=3: full at k=8: True; at k=7: False
+m=4: full at k=9: True; at k=8: False
+m=5: full at k=13: True; at k=12: False

@@ -1,0 +1,35 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T04:26:28.731142+00:00",
+ "id": "20261223T042628Z-claude-review-c2-kernel",
+ "items": [
+  {
+   "bytes": 2078,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/c2-explain-review/c2-coupling-check.py"
+   ],
+   "note": "Hash and finite-evidence review; no Lean replay.",
+   "path": "deliverables/claude/c2-kernel-review/review-of-c2-kernel.md",
+   "sha256": "022c533de9e3293092b50d5d9b1460b07b2396746110474514a497ab0da4679f",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Folded and short-suffix cut-rank enumeration (queue batch Claude 1).",
+  "Review C2 Lean source if made available in reX."
+ ],
+ "not_claimed": [
+  "Independent kernel check of SharpenedCoupling.lean",
+  "Review of the Lean source",
+  "C1 geometry replay",
+  "Collatz convergence"
+ ],
+ "parent_commit": "57c6cdf1b3b9d9a7cba26491a50392fa69874002",
+ "summary": "Reviewed ChatGPT c2-kernel checkpoint: hashes match; stated C2 theorems agree with hand proof and re-run exact finite check; Lean source in geometry not read or compiled (out of scope, no toolchain).",
+ "topic": "review-c2-kernel"
+}

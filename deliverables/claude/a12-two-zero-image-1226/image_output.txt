@@ -1,0 +1,20 @@
+formula verified vs direct iteration, k=3..12, all pairs
+m=6 k=21 pairs=210 covered=63/64 (random model 61.6) missing=1 maxmult=8; missing mod 2: Counter({0: 1})
+m=6 k=22=k* pairs=231 covered=64/64 (random model 62.3) missing=0 maxmult=7; missing mod 2: Counter()
+m=6 k=24 pairs=276 covered=63/64 (random model 63.1) missing=1 maxmult=9; missing mod 2: Counter({1: 1})
+m=7 k=38 pairs=703 covered=128/128 (random model 127.5) missing=0 maxmult=10; missing mod 2: Counter()
+m=7 k=39=k* pairs=741 covered=128/128 (random model 127.6) missing=0 maxmult=11; missing mod 2: Counter()
+m=7 k=41 pairs=820 covered=128/128 (random model 127.8) missing=0 maxmult=12; missing mod 2: Counter()
+m=8 k=70 pairs=2415 covered=256/256 (random model 256.0) missing=0 maxmult=18; missing mod 2: Counter()
+m=8 k=71=k* pairs=2485 covered=256/256 (random model 256.0) missing=0 maxmult=17; missing mod 2: Counter()
+m=8 k=73 pairs=2628 covered=256/256 (random model 256.0) missing=0 maxmult=19; missing mod 2: Counter()
+m=9 k=135 pairs=9045 covered=512/512 (random model 512.0) missing=0 maxmult=33; missing mod 2: Counter()
+m=9 k=136=k* pairs=9180 covered=512/512 (random model 512.0) missing=0 maxmult=32; missing mod 2: Counter()
+m=9 k=138 pairs=9453 covered=512/512 (random model 512.0) missing=0 maxmult=35; missing mod 2: Counter()
+m=10 k=263 pairs=34453 covered=1024/1024 (random model 1024.0) missing=0 maxmult=52; missing mod 2: Counter()
+m=10 k=264=k* pairs=34716 covered=1024/1024 (random model 1024.0) missing=0 maxmult=58; missing mod 2: Counter()
+m=10 k=266 pairs=35245 covered=1024/1024 (random model 1024.0) missing=0 maxmult=56; missing mod 2: Counter()
+
+real	0m1.401s
+user	0m1.395s
+sys	0m0.004s

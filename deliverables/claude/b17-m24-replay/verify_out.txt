@@ -1,0 +1,7 @@
+19:56:50
+exact full precision and direct modular subset checks: 734 PASS
+
+real	8m35.922s
+user	12m51.518s
+sys	0m1.455s
+20:05:26

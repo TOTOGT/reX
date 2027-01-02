@@ -1,0 +1,65 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T06:49:48.765187+00:00",
+ "id": "20261227T064948Z-claude-lean-replay-broad-4371",
+ "items": [
+  {
+   "bytes": 2479,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/note.md",
+   "sha256": "a41dc49eedff0e3d28cbfb9605e0d3c8101e0f5743bdc613358ce58495091465",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1995,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "one-lemma-name patch for Mathlib v4.37.1",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/CutMatMono_v4371.lean",
+   "sha256": "f55633166bd41b89a762958be49d0b08a3b41fe384205f16c0489a870ad9ec5f",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 543,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/replay_pass1.txt",
+   "sha256": "a043421ac1c7bb58f468c117d67cd96cd5f049d89b13725bab70dec51f3aba6d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 870,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/lean-replay-20261227d-sharp-cut/replay_pass2.txt",
+   "sha256": "1fb9caddb08287d01de72803942835ba46b19d8b68549aa7ae4e45214b426b3d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "retry Label8 and NonFullGeneric alone with less memory contention",
+  "A12 deterministic criterion",
+  "A18 certificate bridge"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "Label8/Label9/NonFullGeneric/CutMatWit*/CountClosed* under 4.37.1"
+ ],
+ "parent_commit": "004f9e7550219c9c3fd8f26cfdd7682cb89471d9",
+ "summary": "Broad Lean 4.37.1 replay: ~60 files compile incl. UniversalCount T40/T45; CutMatMono needs one Mathlib rename (patched copy); Label8/NonFullGeneric OOM, PiLawBridge/EnclosureBridge need RamanujanJordan, heavy witness files skipped.",
+ "topic": "lean-replay-broad-4371"
+}

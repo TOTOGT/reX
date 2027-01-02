@@ -1,0 +1,6 @@
+m=2 vectors=6 (4^m+20)/6=6 max|offdiag|=0.0e+00 nonzero=True rowrank=6
+m=3 vectors=14 (4^m+20)/6=14 max|offdiag|=0.0e+00 nonzero=True rowrank=14
+m=4 vectors=46 (4^m+20)/6=46 max|offdiag|=0.0e+00 nonzero=True rowrank=46
+m=5 vectors=174 (4^m+20)/6=174 max|offdiag|=0.0e+00 nonzero=True rowrank=174
+m=6 vectors=686 (4^m+20)/6=686 max|offdiag|=0.0e+00 nonzero=True rowrank=686
+m=7 vectors=2734 (4^m+20)/6=2734 max|offdiag|=0.0e+00 nonzero=True rowrank=2734

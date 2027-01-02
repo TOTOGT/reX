@@ -19,14 +19,14 @@ def check(cp_path, ref=None):
     return bad
 
 def chain():
-    lp = os.path.join(ROOT, "ledger", "LEDGER.jsonl")
-    if not os.path.exists(lp):
-        return 0
-    prev = "0" * 64; bad = 0
-    for i, l in enumerate(x for x in open(lp).read().splitlines() if x.strip()):
-        if json.loads(l)["prev_line_sha256"] != prev:
-            print("LEDGER CHAIN BROKEN at line", i + 1); bad += 1
-        prev = hashlib.sha256(l.encode()).hexdigest()
+    import glob
+    bad = 0
+    for lp in sorted(glob.glob(os.path.join(ROOT, "ledger", "LEDGER*.jsonl"))):
+        prev = "0" * 64
+        for i, l in enumerate(x for x in open(lp).read().splitlines() if x.strip()):
+            if json.loads(l)["prev_line_sha256"] != prev:
+                print("LEDGER CHAIN BROKEN", os.path.basename(lp), "line", i + 1); bad += 1
+            prev = hashlib.sha256(l.encode()).hexdigest()
     print("ledger chain", "OK" if not bad else "BROKEN")
     return bad
 

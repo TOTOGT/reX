@@ -1,0 +1,2 @@
+actual orbits tested 12001 failures 0
+random pairs 60000 integral 4837 no counterexample to 'non-divisible => no integer realization' in |x|<=300

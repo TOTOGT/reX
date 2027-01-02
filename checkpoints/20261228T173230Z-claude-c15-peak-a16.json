@@ -1,0 +1,57 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-28T17:32:30.862023+00:00",
+ "id": "20261228T173230Z-claude-c15-peak-a16",
+ "items": [
+  {
+   "bytes": 1915,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "script",
+   "path": "deliverables/claude/c15-enclosure/peak_extend.py",
+   "sha256": "1420689f0e781f7bf6589892a3235fdaf770aa7f3be5a49ac11c5ad3c9e05504",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2949,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "output a=1..16",
+   "path": "deliverables/claude/c15-enclosure/peak_extend_output.txt",
+   "sha256": "5f50fc6612380d0e72932355e170c3ff7eb2dd6b2222735f4c5e3c19594b93dd",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2243,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "note",
+   "path": "deliverables/claude/c15-enclosure/note.md",
+   "sha256": "360db063bb0c1f3aadb116be7a3c2cf479ab332318843924e3a08f28eef4dc25",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "C20/A12 deterministic z=3 criterion",
+  "B17 m24 stratified replay",
+  "C12 denominator lemmas"
+ ],
+ "not_claimed": [
+  "a>16",
+  "monotonicity/convergence for all a",
+  "exact C",
+  "the private stated facts",
+  "independent verification"
+ ],
+ "parent_commit": "84f64b54ee8b3040854ab39fdd3c74700ca023e0",
+ "summary": "C15: c_a=2^a max pi_a computed a=1..16 by float64 power iteration; argmax -1 throughout; c_16=1.462063>1.462 (consistent with stated lower enclosure given monotonicity); stated speed bound consequence c_m-c_n<=0.27r^(n+1) holds for 8<=n<m<=16 but is loose. Same author, not independent, no Lean.",
+ "topic": "c15-peak-a16"
+}

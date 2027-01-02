@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T19:19:38.858172+00:00",
+ "id": "20261227T191938Z-claude-a12-z3-m29-k4263-4278",
+ "items": [
+  {
+   "bytes": 14293,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/note.md",
+   "sha256": "0545d18189d31e6f11e56e7ba8d3b60db2f622163d8ba67190866cc75462a2e2",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m29h.txt",
+   "sha256": "90dd46fe28908cdc845439bbb1545d7a11a8805d28b68009c7196ac2713979d8",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4263",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4263 or k>4362",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification"
+ ],
+ "parent_commit": "6bb2713bc37acf3ef8bfa5919290f63656789b24",
+ "summary": "A12 z=3 scan at m=29, k=4263..4278 (16 values): no missing residue. With earlier files k=4263..4362 is contiguous; gaps there are only k=4290 and k=4282. Computed, same author, not independent.",
+ "topic": "a12-z3-m29-k4263-4278"
+}

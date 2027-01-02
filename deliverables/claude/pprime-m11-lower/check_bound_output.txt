@@ -1,0 +1,1 @@
+itineraries with b=7: 112776 max endpoint 2186 violations 0

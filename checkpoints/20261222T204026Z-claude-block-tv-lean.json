@@ -1,0 +1,47 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-22T20:40:26.119061+00:00",
+ "id": "20261222T204026Z-claude-block-tv-lean",
+ "items": [
+  {
+   "bytes": 49705,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Adds block_tv (finite block total-variation bound) and supporting lemmas. No sorry. Cut-rank counting and matrix rank still absent.",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection.lean",
+   "sha256": "c590137aba0a4edde883ca5b0057765f2343a280cb93c342e6b19a6b7cc06b0a",
+   "status": "compiled",
+   "vctx": "Lean 4.32.0, Mathlib v4.32.0, 2026-12-22",
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2561,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/ShortcutSelection-axioms-report.txt",
+   "sha256": "dd813af1282b61ee67c1af6396338a6a5591f7d033c1982a7cdf6a3544b0ab00",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1472,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/block-tv-note.md",
+   "sha256": "18c667a7d9f2db2aa6d87f3f016b030ce557f9fa36cc1424661646fe2e7468ff",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [],
+ "not_claimed": [],
+ "parent_commit": "a55f2007a8b77159557d1a0a1fe9b2d8be3eef2c",
+ "summary": null,
+ "topic": "block-tv-lean"
+}

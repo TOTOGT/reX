@@ -1,0 +1,1 @@
+rc=0 errors=0 sorry=0 wall=29s Lean 4.37.1 Mathlib v4.37.1; one linter-style warning (exponent threshold at line 127, harmless)

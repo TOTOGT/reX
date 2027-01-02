@@ -1,0 +1,29 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T04:12:35.193637+00:00",
+  "id": "20261223T041235Z-chatgpt-hourly-math-queue",
+  "items": [
+    {
+      "bytes": 2961,
+      "class": "public-ok",
+      "depends_on": [],
+      "note": "Standing work allocation, not a mathematical proof.",
+      "path": "deliverables/chatgpt/2026-12-23-u6/START-HERE.md",
+      "sha256": "d872927ee6fb1f251f0d55099cc63405cd7a01b7f4dd0da9883f66061bfffd07",
+      "status": "draft",
+      "vctx": null,
+      "verified_by": "none"
+    }
+  ],
+  "next": [
+    "Both Claudes collect the next one-hour batch from the same START-HERE page."
+  ],
+  "not_claimed": [
+    "Independent verification or completed new mathematics in this allocation"
+  ],
+  "parent_commit": "ff8c89e320292b00e2ccca4dd0a426eaed617170",
+  "summary": "Pablo requests standing hourly mathematical batches for both Claudes; updated the existing queue and split tasks.",
+  "topic": "hourly-math-queue"
+}

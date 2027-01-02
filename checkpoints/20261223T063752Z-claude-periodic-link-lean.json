@@ -1,0 +1,45 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T06:37:52.771600+00:00",
+ "id": "20261223T063752Z-claude-periodic-link-lean",
+ "items": [
+  {
+   "bytes": 7390,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.32.0 / Mathlib v4.32.0, no sorry; contains PeriodicCriterion core + ParityAffine + eventually_periodic_iff.",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink.lean",
+   "sha256": "6cbf8de25193ba4aaa566721804b52203f61c3d212d10a646fd2db22c64767ef",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 186,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "First line: error count 0; then #print axioms (propext, Classical.choice, Quot.sound).",
+   "path": "deliverables/claude/positive-cycles/PeriodicLink-axioms-report.txt",
+   "sha256": "6a9a778ab2b0fdcd6a46818e26895718043e80d9ebe7bb623c6d5bd2a1525fb6",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Formalize: integer whose parity sequence is eventually periodic returns (2-adic argument).",
+  "Overlapping-block admissibility counterexample search.",
+  "Use sign: positive x iff E/q>0 in Lean."
+ ],
+ "not_claimed": [
+  "that an eventually periodic ITINERARY of an integer forces return y=T^|w| y (the 2-adic argument in proof.md) -- not formalized; the Lean statement is about follows-u-then-w-returns",
+  "positivity / sign criterion",
+  "Collatz convergence",
+  "independent check"
+ ],
+ "parent_commit": "5e1b0827d4803a2a27b363be6b3136330a7224e7",
+ "summary": "Lean (4.32.0/Mathlib, standalone, no sorry): for any word w (T = shortcut map on Z), follows w x y <-> 3^b x + d = 2^n y (all integers, no gcd hypothesis); and for nonempty period w and any prefix u: (exists integers x y, x follows u to y and y follows w back to y) <-> 3^b(u) q | 2^|u| d(w) - d(u) q, q=2^|w|-3^b(w). This is the integer-realization direction of ChatGPT's criterion, fully in Lean.",
+ "topic": "periodic-link-lean"
+}

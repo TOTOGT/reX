@@ -1,0 +1,52 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T20:06:55.282951+00:00",
+ "id": "20261223T200655Z-claude-c1b-two-zero-closed-form",
+ "items": [
+  {
+   "bytes": 1328,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed-form test.",
+   "path": "deliverables/claude/threshold-fit/twozero_formula.py",
+   "sha256": "cd41c5ddb6c227475ad42e473ce0f9d06676367a5bcd1aafbe87764ae47a5b0d",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 159,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/threshold-fit/twozero_formula_output.txt",
+   "sha256": "9538b16b0d9e602300620658202602ecdfc1755cbdf3a27af4b8c54eb97ba262",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 21463,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Closed form section.",
+   "path": "deliverables/claude/threshold-fit/note.md",
+   "sha256": "7d5f745b8f2cab13c5a1d1ab0a91fe83e974b3b3c55b777ab05ec8024fa3a992",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Surjectivity via the (2/3)^z structure",
+  "m=12 class pruning using 4b-2"
+ ],
+ "not_claimed": [
+  "Surjectivity of the two-zero image for general m"
+ ],
+ "parent_commit": "3bb8fae3bc97a1d0a220f42d7d80fe44bb4b3dd5",
+ "summary": "Closed form for the two-zero lifted itinerary: D = 3^(k-2) - 2^k + 2^z1 3^(k-2-z1) + 2^z2 3^(k-1-z2); verified exactly against direct sums (k=6,9,13,22) and endpoint residues for all 3535 pairs at (m,k)=(5,13),(6,22),(7,39),(8,71) with 0 mismatches. Reduces coverage to a two-parameter problem in (2/3)^z1, (2/3)^z2; no surjectivity proof for general m.",
+ "topic": "c1b-two-zero-closed-form"
+}

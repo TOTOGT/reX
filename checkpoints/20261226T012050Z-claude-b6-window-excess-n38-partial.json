@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T01:20:50.880379+00:00",
+ "id": "20261226T012050Z-claude-b6-window-excess-n38-partial",
+ "items": [
+  {
+   "bytes": 9702,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "partial finite search, not a proof",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "0eb1abbb3ce9fed35e44c2dea6c604208a0351142660b50e5f8611c784da0b7d",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 174,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n38_output.txt",
+   "sha256": "63dd4903983abffc10b749df04553e3db44f9dffedf0d2b362cd00eeb787220d",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 174,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n39_partial_output.txt",
+   "sha256": "172491c474cb3cecd40fecc290fb7a92d8d8d420a8c9acee10687400fc2ebc00",
+   "status": "reported-unverified",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "finish n=38 slices 3-16 of [2^37,2^38) (about 9 min each on 2 cores, ~2h)",
+  "finish n=39 [2^38,2^39) slices 3-16 (reuse same script)",
+  "replay ComplementLowerInst2, CutMatWit6, Label8, NonFullGeneric with more memory",
+  "complement levels general proof"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "E(38) or E(39) exact values",
+  "population-to-orbit inference"
+ ],
+ "parent_commit": "6f325d8db87c4132a84ab74b7150bb8086406ed4",
+ "summary": "Partial n=38 and n=39 window-excess searches: n=39 attained lower bound 87.0 at x=277625049031 (rechecked in python); n=38 only 2 of 16 slices done (max 83.5), not computed.",
+ "topic": "b6-window-excess-n38-partial"
+}

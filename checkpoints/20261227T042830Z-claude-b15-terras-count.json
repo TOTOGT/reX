@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T04:28:30.234584+00:00",
+ "id": "20261227T042830Z-claude-b15-terras-count",
+ "items": [
+  {
+   "bytes": 1807,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-terras-count/note.md",
+   "sha256": "3e16c14438f1411f5542f522c1701e4e3daa4f6a0494b89d16f8266b0fce9931",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1886,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-terras-count/terras_count.py",
+   "sha256": "7b51315d0015cd7f645ff6788af4f55ee5e0ed34e61b995dd93d35eb89fc33f0",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 714,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b15-terras-count/terras_output.txt",
+   "sha256": "70f40267929e4c9b80e14cf775965b4a162f3111fbe439a7ee898f054f2a6105",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A15 hand argument",
+  "C20 next theorem",
+  "Lean 4.37.1 install in progress"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "novelty",
+  "individual-orbit statement"
+ ],
+ "parent_commit": "53b7e7bf1424314e78ac80c3193f919b68b84e1b",
+ "summary": "B15: exact N(k) of non-dropping parity vectors by DP, matched to direct integer iteration for k<=20 (0 mismatches); known Terras/Everett density, population-level only.",
+ "topic": "b15-terras-count"
+}

@@ -1,0 +1,55 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T09:36:17.949355+00:00",
+ "id": "20261227T093617Z-claude-a12-z3-m26-complete",
+ "items": [
+  {
+   "bytes": 775,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26-completion.md",
+   "sha256": "e871e669e4b12f316200be374a19a52aafaa897b539a0367d6a31838233f4bd1",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26e.txt",
+   "sha256": "6a99a2027d269bb0e7505d747bc2e0ddf8f3687fbbe3a02e9fd6d60cf8dfc8ef",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1248,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m21-prediction/m26f.txt",
+   "sha256": "df1898ade54ce03a82bc9a667efb3313fc287ec5c57c2370d311f7a23b50af23",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "k outside 1960..2149",
+  "persistence",
+  "m>=27",
+  "proof"
+ ],
+ "parent_commit": "d318f6d7c26f775e57c996e7ef4a376e56fea009",
+ "summary": "m=26 z=3 scan completed for k=2093..2109 and 2134..2149: no missing residue; scanned range 1960..2149 complete, last gap k=2026. Computed, same author, not independent.",
+ "topic": "a12-z3-m26-complete"
+}

@@ -1,0 +1,69 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T04:42:58.834545+00:00",
+ "id": "20261224T044258Z-claude-pfull-11-persist-lean",
+ "items": [
+  {
+   "bytes": 1706,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/Label7Link.lean",
+    "deliverables/claude/collatz-shortcut/CutMatMono.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7Persist.lean",
+   "sha256": "58d91141ddea695fa6ecfe116357453cff06285b4bfa875fd2135fa4b9bd2921",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/collatz-shortcut/Label7Persist-axioms-report.txt",
+   "sha256": "8a48b9a6d00a89973d97366bfb6468f632f20e3ad843b1e933f0fa968f8dbc9d",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 13422,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "row T35",
+   "path": "deliverables/claude/collatz-shortcut/SLU-ledger-collatz-shortcut.md",
+   "sha256": "30deb4a64497d81425cf497b025c1026b45c750c367508991d46b0bb9b876c39",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3200,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/pprime-m11-lower/note.md",
+   "sha256": "d72eb7cc4a82718d9358e12a76f2fc0395f6118846be9f72e898bdded2efbb8a",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for general m label counting (K(12)>=522)",
+  "K(12) upper bound by witnesses",
+  "U8"
+ ],
+ "not_claimed": [
+  "K(11)<=265 in Lean",
+  "independent verification",
+  "exact K(12), K(13)"
+ ],
+ "parent_commit": "9482a1fc7048344d8f09932a86c1120dc38d450e",
+ "summary": "Lean: not_pfull_11_le, P' hypothesis fails for every k<=264 at m=11 (keysAt_mono, PpN_mono). Ledger row T35.",
+ "topic": "pfull-11-persist-lean"
+}

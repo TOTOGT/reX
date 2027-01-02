@@ -1,0 +1,58 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T14:35:32.893286+00:00",
+ "id": "20261223T143532Z-claude-cutmat-general-saturation-lean",
+ "items": [
+  {
+   "bytes": 3208,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/collatz-shortcut/U7Keys.lean",
+    "deliverables/claude/collatz-shortcut/CutMatPersist.lean"
+   ],
+   "note": "rank_cutMat_eventually; no sorry",
+   "path": "deliverables/claude/collatz-shortcut/CutMatGeneral.lean",
+   "sha256": "4d07ba1de9d83a077b67a522ed0c6d98c088e3bb25b45e868a96557d17eaa13e",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 147,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "axiom audit",
+   "path": "deliverables/claude/collatz-shortcut/CutMatGeneral-axioms-report.txt",
+   "sha256": "a087412430ea643006569f8a6685de439bec3409ee275c968009af1d1c5cb838",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 914,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "statement and chain",
+   "path": "deliverables/claude/collatz-shortcut/cutmat-general-note.md",
+   "sha256": "0c548a1288c1c6950f46469c175357dc01964b83176c1bd5fc0f1c6b417947dc",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean for the recursive rank identity",
+  "P' fullness proof",
+  "Check B3 replay when WebFetch approved"
+ ],
+ "not_claimed": [
+  "Any bound on k0",
+  "Anything about individual orbits",
+  "Independent verification"
+ ],
+ "parent_commit": "0dce0b72233700493c871dac06e3ac194155898e",
+ "summary": "Compiled in Lean: for every m>=2 there is k0 with rank(cutMat k m)=(4^m+20)/6 for all k>=k0 (CutFolded.rank_cutMat_eventually), from U7Keys.key_occurs + persistence + finite sup + existing fullness-to-rank bridge. Standard axioms, no sorry. Generalizes the explicit m=2..8 witnesses.",
+ "topic": "cutmat-general-saturation-lean"
+}

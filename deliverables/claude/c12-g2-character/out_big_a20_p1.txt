@@ -1,0 +1,1 @@
+A=20 p=38539400089977793 c=I_A(1)=15541055111877431 (bucketed c-only; zeros/charlaw not checked)

@@ -1,0 +1,59 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T08:35:25.120197+00:00",
+ "id": "20261227T083525Z-claude-a18-lean-chunk-and-bounds",
+ "items": [
+  {
+   "bytes": 3549,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/a18-lean-bridge/TableInv.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/ChunkStart.lean",
+   "sha256": "32f743f6425ee383dd401ef3bbfd36f51338c79b12927e5d60c6f147b38c9125",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 2536,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/a18-lean-bridge/CertifiedEndpoint.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/Bounds128.lean",
+   "sha256": "c12261252d1a7efa6c7b819efa487dd0eac4a0d6373adab12fcfe96c42abee62",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 4670,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a18-lean-bridge/note.md",
+   "sha256": "277279432f47674e641dfbd66c684f1a3a8a1856ab0997b3c6292d0c2ca69179",
+   "status": "draft",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A12 deterministic criterion for z=3 (restricted sumset)",
+  "Lean: uint32/uint64 cast bounds and lo48 prefilter (A18 facts 3,5)"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "C++ source behaviour",
+  "uint32/uint64 casts and 48-bit prefilter",
+  "endpoint restriction and transfer premises"
+ ],
+ "parent_commit": "4fbd57985da7a886a8af8f272ab139da1052d93f",
+ "summary": "Lean: chunk starts of generate.cpp reproduce the sequential table (chunk_matches), stored shifted entries = floor(A_j/2^s), entries < 2^(m+64), E=(3^z+1)/2 and lo+E+2^64<2^128 for z<=20 (fits128). Compiled, no sorry, standard axioms. Same model; not independent.",
+ "topic": "a18-lean-chunk-and-bounds"
+}

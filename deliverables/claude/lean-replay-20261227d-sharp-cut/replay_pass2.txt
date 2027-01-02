@@ -1,0 +1,34 @@
+ComplementLowerInst SKIPPED-heavy
+ComplementLowerInst2 SKIPPED-heavy
+CountClosed SKIPPED-heavy
+CountClosed2 SKIPPED-heavy
+CutMatWit5 SKIPPED-heavy
+CutMatWit6 SKIPPED-heavy
+CutMatWit7 SKIPPED-heavy
+CutMatWit8 SKIPPED-heavy
+PiLawBridge rc=1 errors=1
+EnclosureBridge rc=1 errors=1
+EvenLift rc=0 errors=0
+FoldedNest rc=0 errors=0
+FourShift rc=0 errors=0
+IntervalSandwich rc=0 errors=0
+Label7B7 rc=0 errors=0
+Label7Final rc=0 errors=0
+Label7Link rc=0 errors=0
+Label7Persist rc=0 errors=0
+Label8 rc=137 errors=0
+Label8 rc=137 errors=0
+Label9 rc=1 errors=1
+ModThree rc=0 errors=0
+NonFullGeneric rc=137 errors=0
+OddLift rc=0 errors=0
+PfullGenericInst SKIPPED-heavy
+PiLawBridge rc=1 errors=1
+RecRankInst4 rc=0 errors=0
+RecRankInst5 rc=0 errors=0
+SharpTV rc=0 errors=0
+TernarySelection rc=0 errors=0
+DivThree rc=0 errors=0
+FlooredSum rc=0 errors=0
+IntervalCeil rc=0 errors=0
+DONE

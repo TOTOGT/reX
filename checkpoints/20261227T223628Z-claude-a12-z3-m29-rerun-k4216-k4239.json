@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-27T22:36:28.530370+00:00",
+ "id": "20261227T223628Z-claude-a12-z3-m29-rerun-k4216-k4239",
+ "items": [
+  {
+   "bytes": 1919,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "appended k=4216,k=4239 re-run section",
+   "path": "deliverables/claude/a12-z3-m29-recheck/note.md",
+   "sha256": "62a6c63c7725d0c17613b724198c6e1f7da4a0f41baf101926fe840e0a80b282",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 85,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/k4216.txt",
+   "sha256": "13969979e808ab8a288f4e47aed725dfbf2a19c6934b6ec449761a5120778e95",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 85,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a12-z3-m29-recheck/k4239.txt",
+   "sha256": "6557cbe5e576726cdc3f92cf2fa358dec8aa3cf6b9495b00261683048c4f5787",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "m=29 scan below k=4214 (downward chain running from 4213)",
+  "A12 deterministic z=3 criterion",
+  "m=30 prediction (tail-sum 5495)"
+ ],
+ "not_claimed": [
+  "k<4214",
+  "Full(k,m)",
+  "proof",
+  "independent-author verification"
+ ],
+ "parent_commit": "2ef0d482228297bdfa9da4519e192da5381d5034",
+ "summary": "Independent-code (rescan.c/recheck.py, same author) re-run of m=29 z=3 gaps: k=4216 MISSING=[171943541], k=4239 MISSING=[355019048], both agree with scan.c results. Not independent-author verification, not proof.",
+ "topic": "a12-z3-m29-rerun-k4216-k4239"
+}

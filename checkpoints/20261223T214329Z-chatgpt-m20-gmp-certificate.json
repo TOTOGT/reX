@@ -1,0 +1,121 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T21:43:29.995Z",
+  "id": "20261223T214329Z-chatgpt-m20-gmp-certificate",
+  "items": [
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/generate.cpp",
+      "bytes": 3346,
+      "sha256": "e58014ba933a3fdcf726de6d59c5c5c4c6326d4c81b048ef3d717d94cb286753",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/m20.cpp",
+      "bytes": 3635,
+      "sha256": "c619ebf86224af4a927db44d599d4efc253cf734be42e162893e1e957ae2a256",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/verify.cpp",
+      "bytes": 2422,
+      "sha256": "8e5ad23324622ab50ee2ed985d7a60cc8de7b8f549c93014a0fc228cdde0d50c",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/generate-output.txt",
+      "bytes": 194,
+      "sha256": "a378168942aace1f5e781c47e7dae69fb9aa1ac78aeca71f71854359817e9f1c",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/upper-output.txt",
+      "bytes": 3271,
+      "sha256": "9045c67d788c3d20d59e74341ef36707a31e855250498e3d783d2a3b4f42680f",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/verify-output.txt",
+      "bytes": 64,
+      "sha256": "857bf24c2377cbab1ec4471556cc5770420425cb3b3d5fe36e36a2a48d5cd753",
+      "status": "computed",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    },
+    {
+      "path": "deliverables/chatgpt/20261223T214329Z-chatgpt-m20-gmp-certificate/m20-compiled-certificate.md",
+      "bytes": 3755,
+      "sha256": "8051f138567530ef7b33b68fd029d6e7f9d6244913923b6eb4fe3a626dedc5b2",
+      "status": "hand-proof",
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+        "geometry:b8e95bdda1b07e2a87ea6c96b3d83ee7822fdfdd"
+      ],
+      "note": "Exact GMP lower scan and integer interval coverage; 639 direct sampled checks; not Lean verification.",
+      "vctx": null,
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Review GMP generator and exact interval coverage; avoid redundant exhaustive sweep.",
+    "Next predicted threshold m21=524303; adapt compiled method (c=14).",
+    "Continue universal threshold proof and Lean attainment/transfer proofs."
+  ],
+  "not_claimed": [
+    "Universal exact formula",
+    "First rank-full depth",
+    "Direct replay of every witness",
+    "Lean verification of complete certificate"
+  ],
+  "parent_commit": "1508f2e98e2bf05110d6faa9152a3e561fdd1bd6",
+  "summary": "m20 full-key threshold 262159: transfer covers 262127 slopes; 17 exceptional slopes, 16413385 interval-certified targets, 639 direct subset checks; k262158 missing 130568 in critical slope. Geometry 3bdbbd43d889d80b125ab56bbc9456b024d779e4",
+  "topic": "m20-gmp-certificate"
+}

@@ -1,0 +1,2 @@
+'CountLevels.counting_lower_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountLevels.counting_lower_gt' depends on axioms: [propext, Classical.choice, Quot.sound]

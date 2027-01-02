@@ -1,0 +1,54 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T13:57:56.565015+00:00",
+ "id": "20261223T135756Z-claude-review-u7-key-finiteness",
+ "items": [
+  {
+   "bytes": 1999,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Review note.",
+   "path": "deliverables/claude/collatz-shortcut/u7-review-note.md",
+   "sha256": "274d21a685c53fef48e0fc66d9198ac65cefb8f85f70d6d5fa93844f2988be5c",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1745,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Own check.",
+   "path": "deliverables/claude/collatz-shortcut/u7_window_check.py",
+   "sha256": "2ef35f2515e82da94098300e0761036bfa823756abab951fed28db9c6fa2c62e",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 120,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Output.",
+   "path": "deliverables/claude/collatz-shortcut/u7_window_check_output.txt",
+   "sha256": "04df3f47fbad3b0be266415e8d468143323b93adfaac4a419f3f51e4521d7675",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Review newest hourly checkpoints (levels of the recursive identity, P' fullness thresholds)",
+  "Any new ChatGPT commit"
+ ],
+ "not_claimed": [
+  "Lean proof of U7",
+  "Replay of classes needing b1>8",
+  "Any sharper bound on k*(m)"
+ ],
+ "parent_commit": "8514c161864e53e4e59c26f659443e9db4e6dfa0",
+ "summary": "Review of the hourly task's U7 proof (every key occurs, so k*(m) is finite): proof re-derived, no gap; the 2-adic window identity of step 4 verified directly in 45,920 cases (b1<=8, m<=7, all n) with 0 mismatches; the primitive-root claim of step 5 verified; construction replayed with big integers on 956 keys (m=2..7, b1<=8), 0 failures. Also confirms that the recursive-rank-identity predictions agree with my Gram ranks at m=7, k=34..37.",
+ "topic": "review-u7-key-finiteness"
+}

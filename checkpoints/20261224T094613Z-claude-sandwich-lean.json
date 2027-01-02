@@ -1,0 +1,99 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-24T09:46:13.457378+00:00",
+ "id": "20261224T094613Z-claude-sandwich-lean",
+ "items": [
+  {
+   "bytes": 1805,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.38.0-rc2, Mathlib master; imports Threshold, CDef",
+   "path": "deliverables/claude/m23-replay/ConnectC.lean",
+   "sha256": "d595d10afe2a527d77f8425f0b1ceb94b2ac5a855f77c5e4b592dedcf9dbf0d9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1835,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "imports Threshold, Coverage, CDef",
+   "path": "deliverables/claude/m23-replay/UpperFull.lean",
+   "sha256": "58c87c19a38bf98b1c98f546a7ab79c9d133f78b89b7f4fd79edb5a077de4c24",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1197,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/Sandwich.lean",
+   "sha256": "06e30aa77e7367c617ebe5689fbb3f4b7436f3f06abf6024e06a43c0f325faab",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 86,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/ConnectC-axioms-report.txt",
+   "sha256": "82ed4524e5ff93f246ff1a2d7fb086da88ee4798deb0a58cdc9926ffe656e528",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/UpperFull-axioms-report.txt",
+   "sha256": "270c84ad3c30f4366a1e4397db377f812656ff0102f653e0da6d59bc49f350eb",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 87,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/Sandwich-axioms-report.txt",
+   "sha256": "68ea681fc9bce59f28faea9636f1f051c7767b0f1ab477570c1f5cfb251840e6",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 7478,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m23-replay/note.md",
+   "sha256": "bcee86664e8941f45e6febcc646972f038364c358a3a66acb95bbdaf7092e4d9",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "import CountBound to get d+c+1 on the counting levels inside the same Sandwich",
+  "Lean m=20 cheaper per-j check",
+  "universal Mis not in E1"
+ ],
+ "not_claimed": [
+  "exact threshold",
+  "rank saturation",
+  "m<4"
+ ],
+ "parent_commit": "75e100e72da66abb6d2a5ff85e54b775e9a88dda",
+ "summary": "Lean sandwich for m>=4: Full(d+4c-3) m and Full k m -> d+c<=k, so the least full depth exists in [d+c, d+4c-3]; c=cdef m side conditions proved. Built on existing modules recompiled this session; no sorry.",
+ "topic": "sandwich-lean"
+}

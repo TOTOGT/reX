@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T07:56:34.469594+00:00",
+ "id": "20261226T075634Z-claude-b19-cutmatwit6-split",
+ "items": [
+  {
+   "bytes": 14794,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit6Split.lean",
+   "sha256": "1b203d29632a668ecf260a5dc041676810966467cbf8ace8f1f216f48b06bea0",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 169,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/CutMatWit6Split.build-output.txt",
+   "sha256": "645cb4aa40b7211e20fc8954af28e4bd79875bd3976b2927c0d1e638dabc38f9",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 3189,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/b19-oom-split/note.md",
+   "sha256": "e997c0441756eb39fcf0314f1bc53b3715b9ff6068bdc96f35a3d400b5286fdb",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "B19 Label8 / ComplementLowerInst2 OOM split",
+  "A17 density",
+  "C17 paper audit"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "ComplementLowerInst2",
+  "Label8",
+  "CutMatWit7/8"
+ ],
+ "parent_commit": "2c683feecb0a1250361b511583d0104f005966a9",
+ "summary": "B19: CutMatWit6 (OOM rc=137) reproduced via per-row integer Bool checks; full_22_6 and rank_cutMat_22_6 compile, rc=0, no sorry, standard axioms. ComplementLowerInst2 and Label8 still OOM.",
+ "topic": "b19-cutmatwit6-split"
+}

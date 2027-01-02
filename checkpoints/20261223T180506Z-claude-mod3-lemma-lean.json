@@ -1,0 +1,42 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-23T18:05:06.517054+00:00",
+ "id": "20261223T180506Z-claude-mod3-lemma-lean",
+ "items": [
+  {
+   "bytes": 1850,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "Lean 4.20 / Mathlib v4.20.0, no sorry; imports first 466 lines of ShortcutSelection.lean",
+   "path": "deliverables/claude/m11-test/Mod3Lemma.lean",
+   "sha256": "1af965e544eaf2302585c5b4e335918116b8d3e719b6d1be369c7adf952865c9",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 419,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/m11-test/Mod3Lemma-axioms-report.txt",
+   "sha256": "d76547eea2d56d4c24e63865c34518492cdebae9b77c4b71a0633dab16c8b837",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "Lean counting step for class 7 at k=520, m=11 (needs value-set cardinality 1365 and itinerary count 520)"
+ ],
+ "not_claimed": [
+  "Lean proof of the counting step 1365+520<2048",
+  "compiled against the newer Mathlib used by other repo files",
+  "independent verification"
+ ],
+ "parent_commit": "c3b4ecab7ac194e2a7bfc611ede874ec31a2d639",
+ "summary": "Lean: if the first k steps from r contain an odd step, 3 does not divide Tn k r (off w mod 3 induction). Used in the k*(11)=521 class-7 counting bound.",
+ "topic": "mod3-lemma-lean"
+}

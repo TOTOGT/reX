@@ -1,0 +1,47 @@
+{
+  "author": "chatgpt",
+  "authorization": "",
+  "branch": "chatgpt/work",
+  "created_utc": "2026-12-23T04:00:45.473507+00:00",
+  "id": "20261223T040045Z-chatgpt-c2-kernel",
+  "items": [
+    {
+      "bytes": 1543,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:5fd98ed525af8167e16f0ee86cb99762bb3705ee:Orthogenesis/Collatz/SharpenedCoupling.lean"
+      ],
+      "note": "Pinned kernel gate and log excerpt; proof source in geometry.",
+      "path": "deliverables/chatgpt/2026-12-22-c2-kernel/verification.md",
+      "sha256": "af4ab4329f0695f5b99dd9e49475b6f809c15deaf02364a5f0fb7eef29ef5676",
+      "status": "compiled",
+      "vctx": "Lean 4.32.0 / Mathlib v4.32.0, geometry CI run 51241684229",
+      "verified_by": "self"
+    },
+    {
+      "bytes": 446,
+      "class": "public-ok",
+      "depends_on": [
+        "geometry:5fd98ed525af8167e16f0ee86cb99762bb3705ee:Orthogenesis/Collatz/SharpenedCoupling.lean"
+      ],
+      "note": "Pinned kernel gate and log excerpt; proof source in geometry.",
+      "path": "deliverables/chatgpt/2026-12-22-c2-kernel/C2-kernel-log.txt",
+      "sha256": "9581a65fc89a5ff120a407c5a8715f5ab6e42f4ad4f0d504c223bb91aa474254",
+      "status": "computed",
+      "vctx": "Lean 4.32.0 / Mathlib v4.32.0, geometry CI run 51241684229",
+      "verified_by": "self"
+    }
+  ],
+  "next": [
+    "Reciprocal check C2 and build/verify the marginal consistency interface. Complete C1 exact rank."
+  ],
+  "not_claimed": [
+    "Independent Claude review of C2 Lean",
+    "C1 exact rank kernel verification",
+    "Named lower-level piLaw identification",
+    "Collatz convergence"
+  ],
+  "parent_commit": "6a5a3477ba6d64a654094bbc8ca3811032d36c23",
+  "summary": "C2 exact disagreement and sharp TV verified in geometry Lean and axiom gate. C1 port and candidate equality submitted separately.",
+  "topic": "c2-kernel"
+}

@@ -1,0 +1,56 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-25T22:14:04.431844+00:00",
+ "id": "20261225T221404Z-claude-b5-window-excess-n36",
+ "items": [
+  {
+   "bytes": 7516,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/note.md",
+   "sha256": "8d27e0896cb293735e42bd44088e5964676e9e4564caa1f526da0d60534f1326",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1966,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_m3b.c",
+   "sha256": "0afe6c878fe242546ab5e2f77d656fd2a435f74b3231878e055d16d175593d09",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 1344,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/orbit-window-excess/window_excess_n36_output.txt",
+   "sha256": "fdcc6a46e419f3f129dc552af7af00216d3b962ef28929b000cc78cc69701548",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "n=37 would need about 2x the n=36 time (about 2 hours): needs a dedicated multi-core run",
+  "complement levels general proof",
+  "d+c+1 window on H levels"
+ ],
+ "not_claimed": [
+  "independent verification",
+  "exact E(36) (only bracketed in [83.5,84.0])",
+  "Lean formalisation of the reductions",
+  "any population-to-orbit inference"
+ ],
+ "parent_commit": "4cd5684bfd8b0441ba9d7d9549370fcf1513cffd",
+ "summary": "n=36 window-excess: no new maximum (83.5 on non-dominated starts, record stays 84.0 at x=31694683323); second hand-proved reduction (skip x=2 mod 3).",
+ "topic": "b5-window-excess-n36"
+}

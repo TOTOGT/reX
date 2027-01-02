@@ -1,0 +1,60 @@
+{
+ "author": "claude",
+ "authorization": "",
+ "branch": "claude/work",
+ "created_utc": "2026-12-26T11:49:53.809291+00:00",
+ "id": "20261226T114953Z-claude-a17-link-lean",
+ "items": [
+  {
+   "bytes": 4247,
+   "class": "public-ok",
+   "depends_on": [
+    "deliverables/claude/density-review/DensityCount.lean",
+    "deliverables/claude/m23-replay/CDef.lean"
+   ],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Link.lean",
+   "sha256": "904e2f0882d4219ccf5af0e916657330ffcaeb512981a26a6288bc638fca8da3",
+   "status": "compiled",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 244,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/A17Link-axioms-report.txt",
+   "sha256": "d0289b71f48644b0d8eb7bbe3687cab1dc728e922b52073feb5f17ba361fcda4",
+   "status": "computed",
+   "vctx": null,
+   "verified_by": "none"
+  },
+  {
+   "bytes": 5817,
+   "class": "public-ok",
+   "depends_on": [],
+   "note": "",
+   "path": "deliverables/claude/a17-density/a17-note.md",
+   "sha256": "ede6bc5cc81dd5fb697da8709f5d1b39718dd4ec751797d525c2a5cc20d58267",
+   "status": "hand-proof",
+   "vctx": null,
+   "verified_by": "none"
+  }
+ ],
+ "next": [
+  "A16 one-zero window lemma (Lean)",
+  "A15 structured targets",
+  "Lean: P<=M case of A17"
+ ],
+ "not_claimed": [
+  "case P<=M in Lean",
+  "nonexistence of the exceptional equation",
+  "density in Lean",
+  "import of UniversalCount.Hlev",
+  "independent verification"
+ ],
+ "parent_commit": "9521b0cecdd41e2fbcad78d4d890e5f16b828864",
+ "summary": "A17Link.lean compiled (Lean 4.37.1/Mathlib v4.37.1, no sorry, standard axioms): against DensityCount cardinality and cdef, m odd: d+c<L <-> Hlev; m even: Hlev -> d+c<L and only exceptional equation separates them (case 2^m<3^(c-1)).",
+ "topic": "a17-link-lean"
+}
